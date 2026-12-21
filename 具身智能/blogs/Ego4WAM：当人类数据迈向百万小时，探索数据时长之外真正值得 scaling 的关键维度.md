@@ -31,9 +31,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 > 用户关注点（TG）：Ego4WAM 正是沿着这两个问题展开：一方面，将 Egocentric Data 拆解为 Human-Robot Alignment、Data Duration、Task Diversity、以及 Action Supervision 等不同维度；Ego4WAM 通过大规模系统性的实验总结出三个主要结论：任务对齐的人类演示能够改善域外泛化并减少机器人数据需求；数据时长和任务多样性对机器人操作性能有着不同影响；没有动作标签的视频数据也能提供有效的动态先验。Data Duration 与 Task Diversity 是两条不同的 scaling 轴，收益取决于目标能力与任务分布，盲目扩大长尾覆盖甚至可能损害精细操控表现。 -- 是不是意味着在minimal的真机数据下，砸海量人咧数据，甚至砸海量人类仿真数据，泛化能力依旧可以有足够的提高
 
 ## 观点
-- 观点：复旦大学与地平线机器人联合发布的 Ego4WAM 证明，在极少真机数据下投入第一视角人类数据可显著拉升闭环泛化，但真机示范无法归零、盲目扩充长尾任务多样性还会诱发负迁移；最优配方是先用无动作纯视频奠定前向物理动态，再用高频任务密度与 Joint Shared-Attention 提取动作收益。
-- 定义：基于 OpenWAM（Wan-DiT 潜空间流匹配双分支骨干）的第一视角人类数据缩放评测框架与统一世界动作模型（WAM）。
-- 背景与归属：论文 `arXiv:2609.40341`（2026-09-30），一作孙志浩、通讯吴祖煊（复旦大学），联合 Horizon Robotics、HUST 与 ZJUT，权重与 RoboDojo 数据包已在 Hugging Face 开源。
+
+- 观点：复旦大学与地平线机器人联合发布的 Ego4WAM 证明，在极少真机数据下投入大规模第一视角人类数据可显著拉升闭环泛化，但真机示范无法归零、盲目扩充长尾任务多样性会引发负迁移，最优配置是先以无动作纯视频确立前向物理动态，再用高频任务密度与 Joint Shared-Attention 提取动作收益。
+- 定义：Ego4WAM 是基于 OpenWAM（Wan-DiT 潜空间流匹配双分支骨干）的第一视角人类数据缩放评测框架与统一世界动作模型（WAM），通过三层 Egocentric Data Pyramid 解耦人机对齐、时长密度、任务多样性与动作监督四个维度。
+- 背景与归属：论文为 `arXiv:2609.40341`（2026-09-30），一作孙志浩（Zhihao Sun）、通讯吴祖煊（Zuxuan Wu，复旦大学），联合 Horizon Robotics、HUST 与 ZJUT 发布，已在 Hugging Face 开源权重与 RoboDojo 数据包。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 1: Overview of the egocentric data pyramid.](assets/auto_pdf_2168953c_fig1.webp)
@@ -44,28 +45,26 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.9 · Figure 6: Real-robot evaluation across diverse manipulation tasks.](assets/auto_pdf_2168953c_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 三层数据金字塔与 Joint Shared-Attention
+## 三层数据金字塔与 Joint Shared-Attention 架构
 
-| 金字塔层级 | 规模与数据类型 | 在训练管线中的作用 |
-| --- | --- | --- |
-| Tier 1 | 约 4 h 与机器人工作空间/视角对齐的任务演示 | 提供最贴近部署本体的直接动作与视角锚点 |
-| Tier 2 | 约 12,000 h 覆盖 6,000 类任务、配对 3D 手部轨迹 | 供给跨任务操作先验，但稀疏长尾会稀释收益 |
-| Tier 3 | 120,000 h 数据池（消融采样 15,000 h）：含 Ego4D、EPIC-KITCHENS、Ego-Exo4D、HoloAssist 等无动作纯视频 | 不再丢弃无 3D 手部标注语料，先确立前向物理动态 |
-
-OpenWAM 双分支中，Video Branch 预测未来视觉潜隐表征，Action Branch 经跨本体掩码接口输出动作块。Base Shared-Attention 仅将未来视觉当作训练期辅助正则；Joint Shared-Attention（Ego4WAM-Joint）令动作 token 同时关注当前观测与预测的未来视觉表征，从而显式求解逆动力学。
+- 分层利用异构人类数据：摒弃“缺 3D 手部标注即丢弃”的粗放做法，构建三层 Egocentric Data Pyramid——Tier 1（约 4h）为与机器人工作空间和视角对齐的任务演示。
+- Tier 2（约 12,000h）覆盖 6,000 类任务配对 3D 手部动作轨迹；Tier 3（120,000h 数据池，消融采样 15,000h）整合含动作视频纯视觉流与 Ego4D、EPIC-KITCHENS、Ego-Exo4D、HoloAssist 等无动作原始视频。
+- 两种共享注意力配方：基于 OpenWAM 双分支（Video Branch 预测未来视觉潜隐表征，Action Branch 经跨本体掩码接口输出动作块），Base Shared-Attention 仅将未来视觉作为训练期辅助正则；Joint Shared-Attention（Ego4WAM-Joint）令动作 token 同时关注当前观测与预测的未来视觉表征，显式求解逆动力学。
 
 ## 闭环真机压缩与正交缩放实证
 
-- 零 OOD 真机跃升：双臂 Piper 平台 Place into the Basket 任务中，补充零条 OOD 真机数据的对齐人类演示把 Object-OOD / Scene-OOD 成功率从 10% / 0% 推至 60%（6.0×）/ 20%。
-- 15 倍真机数据压缩：Fold Cloth 柔性折衣任务把真机示范从 300 条压至 20 条时，单靠对齐演示会崩塌；叠加 12,000 h 多任务中训后可将 ID / Object-OOD / Scene-OOD 恢复至 80% / 80% / 60%，并在叠毛巾、拧瓶盖、叠碗盘与微波炉加热等共 6 项真机任务验证优势。
-- 时长密度胜过长尾多样性：在 RoboDojo 正交消融中，将 4,000 h 集中投入前 500 类高频任务（Axis A），Generalization 由 5.0% 升至 7.8%（+56%）、Long-Horizon 由 12.0% 升至 16.2% 且 Precision 单调改善；而按约 2 h/task 分散扩至 6,000 类共 12,000 h（Axis B），Generalization 仅 7.0% 且 Precision 下滑，证实稀疏噪声长尾诱发负迁移。
-- 无动作纯视频杠杆：固定约 100 h 真机后训练预算，纯真机基线在 RoboDojo 成功率仅 3.15%（Avg Score 6.39）；12,000 h 有动作中训达 6.42%（10.28）；15,000 h 零动作纯视频预训练达 9.45%（14.13）；叠加 Joint Shared-Attention 后跃至 14.35%（Score 20.29；Generalization 12.17%、Precision 22.25%、Long-Horizon 29.75%）。
+- 零 OOD 真机跃升与 15 倍数据压缩：在双臂 Piper 平台 Place into the Basket 任务上，补充零条 OOD 真机数据的对齐人类演示将 Object-OOD / Scene-OOD 成功率由 10% / 0% 推升至 60%（6.0x）/ 20%。
+- 在 Fold Cloth 柔性折衣任务上，真机演示由 300 条压缩 15 倍至 20 条时，单靠对齐演示会崩塌，叠加 12,000h 多任务中训后可将 ID / Object-OOD / Scene-OOD 恢复至 80% / 80% / 60%，并在叠毛巾、拧瓶盖、叠碗盘与微波炉加热等共 6 项真机任务验证优势。
+- 时长密度胜过长尾多样性：在 RoboDojo 正交消融中，将 4,000h 集中投入前 500 类高频任务（Axis A）使 Generalization 由 5.0% 升至 7.8%（+56%）、Long-Horizon 由 12.0% 升至 16.2% 且 Precision 单调改善。
+- 而以约 2h/task 分散扩至 6,000 类共 12,000h（Axis B），Generalization 仅 7.0% 且 Precision 下滑，证实稀疏噪声长尾任务会触发负迁移。
+- 无动作纯视频杠杆与课程顺序：固定约 100h 真机后训练预算，纯真机基线在 RoboDojo 仅得 3.15% 成功率（Avg Score 6.39）；12,000h 有动作中训达 6.42%（10.28）。
+- 而 15,000h 零动作纯视频预训练即达 9.45%（14.13），启用 Joint Shared-Attention 后总成功率跃至 14.35%（Score 20.29；Generalization 12.17%、Precision 22.25%、Long-Horizon 29.75%）。
 
 ## 交叉核查与口径边界
 
-- 对标定位：核查 `arXiv:2609.40341` 与 Hugging Face 仓库，相比 EgoScale（20,854 h）与 Dyna-2（100 万小时）偏重总时长与开环误差，Ego4WAM 给出了闭环真机与正交消融实证。
-- 适用边界：实验仅限于平行夹爪双臂 Piper 桌面场景与单一 Wan-DiT 骨干，纯视频消融采样上限为 15,000 h，未覆盖高自由度灵巧手、触觉力控或仿真合成数据的替代效应。
-- 本工作台推断：具身数据采购应从单纯堆叠总小时与长尾类目，转向「纯视频预训练底座 + 高频任务密度 + 少量真机校准」的非对称配比。
+- 本工作台核查 arXiv:2609.40341 与 Hugging Face 仓库：相较 EgoScale（20,854h）与 Dyna-2（100 万小时）偏重总时长标量与开环误差，Ego4WAM 提供了闭环真机与正交消融实证。
+- 实验边界限于配备平行夹爪的双臂 Piper 桌面场景与单一 Wan-DiT 骨干，纯视频消融仅采样 15,000h，未涵盖高自由度灵巧手、触觉力控或人类仿真合成数据的替代效应。
+- 本工作台推断：具身数据采购应从“堆总小时与长尾类目”转向“纯视频预训练底座 + 高频任务密度 + 极少真机校准”的非对称配比。
 
 ---
 

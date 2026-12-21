@@ -31,34 +31,33 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
 > 用户关注点（TG）：这篇很不错
 
 ## 观点
-- 观点：斯坦福 Fall 2026 新课 CS146S 把 AI 编程教学推向「可观察、可约束、可评估」的 Harness 工程闭环，一年内已完成从 IDE 工具演示向 CLI Coding Agent、FastMCP 协议、Agent Skills 与自动化仓库就绪度审计的迁徙，提供了可直接复用的契约化蓝图。
-- 定义：CS146S（The Modern Software Developer）是 3 学分、10 周 20 讲 AI 原生软件工程课程，围绕 Coding Agent、MCP、Skills 与 Software Factory 展开。
-- 背景与归属：Stanford 讲师 Mihail Eric 主讲，嘉宾涵盖 Boris Cherney（Anthropic）、Lee Robinson（Vercel）、Martin Casado（a16z）等，公开含前 5 周作业与 8 套（127 页）HTML 讲义。
 
-## Harness 分层与课程工程脉络
+- 观点：斯坦福大学 Fall 2026 新课 CS146S 将 AI 编程教学推进至“可观察、可约束、可评估”的 Harness 工程闭环，一年内已从早期 IDE 工具演示全面转向 CLI Coding Agent、FastMCP 协议栈、Agent Skills 与自动化仓库就绪度审计，为复杂工程团队提供了可直接复用的契约化落地蓝图。
+- 定义：CS146S（The Modern Software Developer）是斯坦福开设的 3 学分、10 周 20 讲 AI 原生软件工程课程，围绕 Coding Agent、MCP、Skills 与 Software Factory 构建可验证开发工作流。
+- 背景与归属：由 Stanford 讲师 Mihail Eric 主讲，嘉宾涵盖 Claude Code 作者 Boris Cherney（Anthropic）、Vercel 的 Gaspar Garcia 与 Lee Robinson、a16z 的 Martin Casado 及 Cognition/Warp/Semgrep/Graphite 工程师，公开资料含前 5 周作业与 8 套（127 页）HTML 讲义。
 
-- 分层架构（L01–L02）：最小 Coding Agent 在客户端执行 `Read_file`、`List_dir`、`Edit_file` 并回传真实结果；完整 Harness 统筹 system prompt、配置、工具清单、plan mode、Hooks、Subagents 与 compaction，主张用更少更强的工具减轻上下文负担。
-- RePPIT 规格工程（L03）：提出 Research、Propose、Plan、Implement、Test 五阶段流程，对照 Superpowers 与 OpenSpec 要求规格提交前人工审阅归档；把上下文逼近上限导致理解退化的区间称为 dumb zone，给出 1/2–3/4 占用经验值。
-- MCP 与 Skills（L04–L05）：从 M×N 集成痛点切入 MCP（stdio 与 Streamable HTTP，`tools/list` 暴露 JSON schema），海量工具下引入按需 Search/Execute 的 Code Mode。Skills 遵循单一职责与 progressive disclosure，用 `SKILL.md` 沉淀反复纠正的决策逻辑。
-- 就绪度与审查（L07/L09/L11）：`AGENTS.md` / `CLAUDE.md` 提供真实目录地图、构建命令与禁改边界（建议 <300 行）；Hooks 在 `PreToolUse`、`PostToolUse`、`UserPromptSubmit`、`PreCompact` 执行确定性拦截；后台并发靠 Git worktree 隔离（数据库与端口仍存冲突）；Agentic Code Review 拆为安全、架构、质量与性能多维审查器。
+## Harness 工程闭环与课程讲义脉络
 
-## Week 1–5 量化实操（100 分制，Python 3.12 + Poetry）
+- 模型与 Harness 分层（L01–L02）：最小 Coding Agent 在客户端执行 `Read_file`、`List_dir`、`Edit_file` 等工具并回传真实结果；完整 Harness 统筹 system prompt、配置文件、tool list、plan mode、Hooks、Subagents 与上下文 compaction，强调用更少且更强的工具减轻上下文负担。
+- RePPIT 规格工程与退化区间（L03）：提出 Research、Propose、Plan、Implement、Test 五阶段流程，对照 Superpowers 与 OpenSpec 要求规格提交前人工审阅归档；将上下文逼近上限引发的理解退化称为 dumb zone，给出 1/2–3/4 占用区间的教学经验。
+- MCP 协议与 Agent Skills（L04–L05）：以 M×N 集成难题切入 MCP（支持 stdio 与 Streamable HTTP，通过 `tools/list` 暴露 JSON schema），在海量工具下引入按需 Search/Execute 的 Code Mode。
+- Agent Skills 遵循单一职责与 progressive disclosure，以 `SKILL.md` 沉淀反复纠正的决策逻辑而非普通脚本别名。
+- 仓库就绪度与多维审查（L07/L09/L11）：`AGENTS.md` / `CLAUDE.md` 需提供真实目录地图、精确构建命令与禁改边界（建议 <300 行）；Hooks 在 `PreToolUse`、`PostToolUse`、`UserPromptSubmit` 与 `PreCompact` 执行确定性拦截。
+- 后台并发依赖 Git worktree 隔离（但数据库与端口仍存冲突）；Agentic Code Review 按安全、架构、质量与性能拆分多维审查器并用历史缺陷 PR 评测。
 
-| 周次 | 实操任务 | 技术栈与验收门槛 |
-| --- | --- | --- |
-| Week 1 | 用 mitmproxy 反向代理（127.0.0.1:58888）截获 Claude Code `POST /v1/messages` | 逐条标注 `[OBSERVED]`/`[INFERRED]` 并拆解 `<system-reminder>` |
-| Week 2 | 用 FastMCP 封装真实 OAuth 2.0 第三方 API | 至少 3 读 1 写，带 `readOnlyHint` 与 `dry_run` |
-| Week 3 | 为陌生开源仓（htmx/dayjs/yt-dlp 等）编写 `SKILL.md` | 通过 3 触发与 1 近似不触发对照 |
-| Week 4 | 为外部仓库撰写 `AGENTS.md` | 用 2 项真实任务验证指令有效性 |
-| Week 5 | 使用 Factory Droid CLI 运行 `/readiness-report` | 横评 3 个仓库的 8 大维度 60+ 项工程指标 |
+## Week 1–5 量化实操与工具栈演进
 
-一年内工具栈迁徙尤为显著：Stanford Bulletin 仍保留 Cursor、Warp、Coderabbit 与 Qodo 描述，Fall 2026 公开作业已全面转向 Claude Code、FastMCP、Agent Skills 与 Factory Droid。对比哈佛 CS2680 偏重 LLM Serving 底层系统，CS146S 锚定应用侧生命周期契约。
+- 五周递进实操（100 分制量化验收，Python 3.12 + Poetry + FastAPI/pytest/ruff）：Week 1 用 mitmproxy 反向代理（127.0.0.1:58888）截获 Claude Code `POST /v1/messages`，逐条标注 `[OBSERVED]`/`[INFERRED]` 并拆解 `<system-reminder>`。
+- Week 2 用 FastMCP 封装真实 OAuth 2.0 第三方 API（至少 3 读 1 写，带 `readOnlyHint` 与 `dry_run`）；Week 3 为陌生开源仓（htmx/dayjs/yt-dlp 等）写 `SKILL.md` 并过 3 触发与 1 近似不触发对照。
+- Week 4 为外部仓库撰写 `AGENTS.md` 并以 2 项真实任务验证；Week 5 使用 Factory Droid CLI 运行 `/readiness-report`，横向评估 3 个仓库的 8 大维度 60+ 项工程指标。
+- 一年内的工具栈迁徙：Stanford Bulletin 仍留存 Cursor、Warp、Coderabbit、Qodo 表述，但 Fall 2026 公开作业已全面切向 Claude Code、FastMCP、Agent Skills 与 Factory Droid。
+- 对比哈佛 CS2680 偏重 LLM Serving 底层系统，CS146S 聚焦应用侧生命周期契约，其 `AGENTS.md`/`SKILL.md` 方法亦具备向 ROS 2 等复杂工程仓迁移的参考价值。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查公开仓库：仅 L01–L05、L07、L09、L11 共 8 套/127 页讲义与 Week 1–5 模板公开，L06 PDF、L08/L10/L12–L20 及 Week 6–10（安全分诊、异步 Agent 集群、Software Factory）未公开全文与参考实现。
-- 课件宣称的 10× 目标、90+% token 降幅与 2×+ 效率均属讲师引述，无独立对照复现。
-- 本工作台推断：1/2–3/4 上下文区间与 300 行文档上限属经验法则，非平台硬约束。
+- 本工作台核查官网与公开仓库：仅 L01–L05、L07、L09、L11 共 8 套/127 页讲义与 Week 1–5 模板公开，L06 PDF、L08/L10/L12–L20 及 Week 6–10（安全分诊、异步 Agent 集群、Software Factory）作业均未公开全文与参考实现。
+- 课件提及的 10x 目标、90+% token 降幅与 2x+ 效率均属讲师引述或行业宣称，无课程独立对照复现数据。
+- 本工作台推断：1/2–3/4 上下文区间与 300 行文档上限属经验法则，非平台硬约束，Week 5 三仓库样本亦不可直接外推全行业。
 
 ---
 

@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 51 | 32 | 35 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 124 | 124 | 75 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 126 | 124 | 76 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 16 | 13 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -197,6 +197,7 @@
 | OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) | 1 | 1 | 3 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [web](https://openai.com/) | [From better models to faster inference with E…](https://openai.com/index/faster-inference-with-etched) | 1 | 1 | 1 | 官方发布主体 | [查看档案](companies/OpenAI.md) |
 | OPPO | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OPPO.md) |
+| Opus Bloom Capital | — | 待补 | 1 | 0 | 9 | — | [查看档案](companies/Opus%20Bloom%20Capital.md) |
 | Oracle | [机构官网](https://www.oracle.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天… | [查看档案](companies/Oracle.md) |
 | Orbit Alpha | [Website](https://www.orbitalpha.cloud/) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) +1 | 1 | 2 | 2 | 因 Rocket Lab 官网及 GlobeNewswire 返回 403 拦截，作为 Q3 8-K 数字核验辅助入口。 | [查看档案](companies/Orbit%20Alpha.md) |
 | Piotech | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Piotech.md) |
@@ -221,6 +222,7 @@
 | SMIC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/SMIC.md) |
 | Solaris Energy Infrastructure | [Official Website](https://www.solaris-energy.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +1 | 2 | 2 | 3 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | SpaceX | [官方网站](https://www.spacex.com/) | [Fusion Fund Investment Methodology, CXO Netwo…](https://www.fusionfund.com/insights) +4 | 5 | 5 | 13 | 商业航天、Starlink 与轨道/地面 AI 算力公司（NASDAQ: SPCX）；2026 年 6 月完成 IPO，采用 Class A… | [查看档案](companies/SpaceX.md) |
+| Tecogen | — | 待补 | 1 | 0 | 9 | — | [查看档案](companies/Tecogen.md) |
 | Tenaga Nasional Berhad (TNB) | [TNB Official Site](https://www.tnb.com.my/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 马来西亚国家电网运营商与算力供电核心审批方。 | [查看档案](companies/Tenaga%20Nasional%20Berhad%20%28TNB%29.md) |
 | thyssenkrupp nucera AG & Co. KGaA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/thyssenkrupp%20nucera%20AG%20%26%20Co.%20KGaA.md) |
 | thyssenkrupp nucera Official Website | [web](https://www.thyssenkrupp-nucera.com/) | [thyssenkrupp nucera to supply 150 MW of scalu…](https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/thyssenkrupp-nucera-to-supply-150-mw-of-scalumr-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable) +1 | 2 | 2 | 4 | — | [查看档案](companies/thyssenkrupp%20nucera%20Official%20Website.md) |

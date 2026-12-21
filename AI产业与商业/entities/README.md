@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 53 | 44 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 76 | 111 | 86 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 54 | 44 | 40 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 77 | 112 | 87 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 21 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -45,6 +45,7 @@
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
+| mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [查看档案](companies/mp.weixin.qq.com.md) |
 | Nature | [Academic Journal](https://www.nature.com/) | [查看档案](companies/Nature.md) |
 | Noah Shinn | [GitHub](https://github.com/noahshinn) | [查看档案](people/Noah%20Shinn.md) |
 | Noah Shinn | [Official Website](https://noahshinn.com/) | [查看档案](people/Noah%20Shinn.md) |
@@ -90,6 +91,7 @@
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) +1 | 1 | 2 | 1 | Phys. Rev. Lett. 132, 181901 同源预印本归档 | [查看档案](people/BESIII%20Collaboration.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
 | Brian McCullough | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Brian%20McCullough.md) |
+| Carl Icahn | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Carl%20Icahn.md) |
 | Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
 | Chris Dixon | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Chris%20Dixon.md) |
 | Cong-Feng Qiao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Qiao%2C+Cong-Feng) | [Decipher the nature of glueball candidate X(2…](https://arxiv.org/abs/2609.05908) | 1 | 1 | 1 | arXiv:2609.05908 理论研究团队 | [查看档案](people/Cong-Feng%20Qiao.md) |
@@ -179,6 +181,7 @@
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
+| mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [250亿到10亿，卡尔·伊坎的暮年悲歌与聪明病](https://mp.weixin.qq.com/s/IsahRIinGC8UCd-xEWmU3A) | 1 | 1 | 2 | — | [查看档案](companies/mp.weixin.qq.com.md) |
 | Nature | [Academic Journal](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Nature 主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 2 | — | [查看档案](companies/Navan.md) |
 | NeXT | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/NeXT.md) |

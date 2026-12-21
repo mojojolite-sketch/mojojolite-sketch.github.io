@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "weekday": "周四",
   "generated_at": "2026-12-17T06:12:39+00:00",
-  "headline": "AI应用与开发工具 · 分布式计算 · 具身智能 · 宏观与金融 · AI产业与商业（15 篇一手研究更新：The a16z Show (a16z Podcast)、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、arXiv:2612.01109 · TouchMem、arXiv:2608.05483 · PLoRA）",
+  "headline": "AI应用与开发工具 · 分布式计算 · 具身智能 · 宏观与金融 · AI产业与商业（15 篇一手研究更新：The a16z Show (a16z Podcast)、SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）、arXiv:2612.01109 · TouchMem、arXiv:2608.05483 · PLoRA、SEC EDGAR 美股设备与硬科技大额合同公告（8-K）",
   "counts": {
     "discovered_total": 15,
     "approved_updates": 15,
@@ -15,7 +15,8 @@
     "recommended_sources": 6,
     "open_questions": 247,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "radar_updates": 15
   },
   "direct_signals": [],
   "top_signals": [
@@ -42,17 +43,17 @@
       "item_id": "a29419928aa6e642544c24799f800246c52ddb4382ccc8002e7866e27f84bbcd",
       "card_id": "d0403",
       "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "",
+      "blog_file": "Tecogen 与 Opus Bloom Capital 签署 USD 150M 能源即服务（EaaS）备忘录：以表后燃气制冷释放算力电力.md",
       "origin_group": "radar",
       "sector": "分布式计算",
       "title": "TECOGEN INC. (TGEN) (8-K) — 重大合同/订单披露 (2026-12-16)",
-      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm",
-      "has_blog": false,
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Tecogen%20%E4%B8%8E%20Opus%20Bloom%20Capital%20%E7%AD%BE%E7%BD%B2%20USD%20150M%20%E8%83%BD%E6%BA%90%E5%8D%B3%E6%9C%8D%E5%8A%A1%EF%BC%88EaaS%EF%BC%89%E5%A4%87%E5%BF%98%E5%BD%95%EF%BC%9A%E4%BB%A5%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E5%88%B6%E5%86%B7%E9%87%8A%E6%94%BE%E7%AE%97%E5%8A%9B%E7%94%B5%E5%8A%9B.md",
+      "has_blog": true,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "SEC 8-K (Items: 8.01, 9.01, SIC: 3585) | ... ET Opus Bloom Capital and Tecogen Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure Up to $150 million program lets data centers add capacity per kilowatt with…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "Site 导读 + W 档案",
       "triage_score": 0.97
     },
     {
@@ -300,7 +301,7 @@
     },
     {
       "sector": "AI产业与商业",
-      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
       "metric_text": "Projected monetary amount of the investment: NT$ 138,926 million 4.",
       "url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526498401/umc-ex99.htm"
     }
@@ -424,17 +425,17 @@
         "item_id": "a29419928aa6e642544c24799f800246c52ddb4382ccc8002e7866e27f84bbcd",
         "card_id": "d0403",
         "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "",
+        "blog_file": "Tecogen 与 Opus Bloom Capital 签署 USD 150M 能源即服务（EaaS）备忘录：以表后燃气制冷释放算力电力.md",
         "origin_group": "radar",
         "sector": "分布式计算",
         "title": "TECOGEN INC. (TGEN) (8-K) — 重大合同/订单披露 (2026-12-16)",
-        "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+        "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm",
-        "has_blog": false,
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Tecogen%20%E4%B8%8E%20Opus%20Bloom%20Capital%20%E7%AD%BE%E7%BD%B2%20USD%20150M%20%E8%83%BD%E6%BA%90%E5%8D%B3%E6%9C%8D%E5%8A%A1%EF%BC%88EaaS%EF%BC%89%E5%A4%87%E5%BF%98%E5%BD%95%EF%BC%9A%E4%BB%A5%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E5%88%B6%E5%86%B7%E9%87%8A%E6%94%BE%E7%AE%97%E5%8A%9B%E7%94%B5%E5%8A%9B.md",
+        "has_blog": true,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "SEC 8-K (Items: 8.01, 9.01, SIC: 3585) | ... ET Opus Bloom Capital and Tecogen Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure Up to $150 million program lets data centers add capacity per kilowatt with…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "Site 导读 + W 档案",
         "triage_score": 0.97
       },
       {

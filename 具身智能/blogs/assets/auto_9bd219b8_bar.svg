@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 472" width="960" height="472" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
+  <rect x="0" y="0" width="960" height="472" rx="8" fill="#FAF7F0"/>
+  <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · 具身智能</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">营收占比（%）</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">营收结构跃迁、并表剥离与利润表质量拆解 · N=5</text>
+  <rect x="34" y="94" width="892" height="328" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
+  <line x1="296.0" y1="108" x2="296.0" y2="388" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="296.0" y="406.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>
+  <line x1="370.2" y1="108" x2="370.2" y2="388" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="370.2" y="406.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">13.4%</text>
+  <line x1="443.8" y1="108" x2="443.8" y2="388" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="443.8" y="406.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">26.7%</text>
+  <line x1="518.0" y1="108" x2="518.0" y2="388" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="518.0" y="406.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">40.1%</text>
+  <line x1="592.0" y1="108" x2="592.0" y2="388" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="592.0" y="406.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">53.47%</text>
+  <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">全尺寸具身人形机器人</text>
+  <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="123" width="257.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="135.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">46.5% · 1H26 营收: 59,030</text>
+  <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">非具身人形机器人</text>
+  <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="177" width="14.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="189.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">2.6% · 1H26 营收: 3,273</text>
+  <line x1="50" y1="216" x2="910" y2="216" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="244.0" fill="#1F2421" font-size="12.4" font-weight="600">其他智能机器人</text>
+  <rect x="296" y="231" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="231" width="107.4" height="16" rx="3" fill="#945610"/>
+  <text x="610.0" y="243.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">19.4% · 1H26 营收: 24,575</text>
+  <line x1="50" y1="270" x2="910" y2="270" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">其他智能硬件</text>
+  <rect x="296" y="285" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="285" width="112.9" height="16" rx="3" fill="#5A554C"/>
+  <text x="610.0" y="297.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">20.4% · 1H26 营收: 25,938</text>
+  <line x1="50" y1="324" x2="910" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
+  <text x="50.0" y="352.0" fill="#1F2421" font-size="12.4" font-weight="600">园林/汽车/液压零部件（锋龙）</text>
+  <rect x="296" y="339" width="296" height="16" rx="3" fill="#ECE7DC"/>
+  <rect x="296" y="339" width="60.9" height="16" rx="3" fill="#A63A20"/>
+  <text x="610.0" y="351.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">11.0% · 1H26 营收: 13,918</text>
+  <text x="34.0" y="446.0" fill="#5A554C" font-size="12.2" font-weight="400">来源：优必选(09880.HK)2026年中期业绩亮眼：总营收12.7亿元，全尺寸具身智能人形机器人收入同比增长1445%</text>
+</svg>

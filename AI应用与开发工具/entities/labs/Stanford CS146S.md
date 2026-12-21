@@ -21,7 +21,7 @@
 
 - 这篇很不错
 
-> 导读要点：观点：斯坦福 Fall 2026 新课 CS146S 把 AI 编程教学推向「可观察、可约束、可评估」的 Harness 工程闭环，一年内已完成从 IDE 工具演示向 CLI Coding Agent、FastMCP 协议、Agent Skills 与自动化仓库就绪度审计的迁徙，提供了可直接复用的契约化蓝图。
+> 导读要点：观点：斯坦福大学 Fall 2026 新课 CS146S 将 AI 编程教学推进至“可观察、可约束、可评估”的 Harness 工程闭环，一年内已从早期 IDE 工具演示全面转向 CLI Coding Agent、FastMCP 协议栈、Agent Skills 与自动化仓库就绪度审计，为复杂工程团队提供了可直接复用的契约化落地蓝图。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

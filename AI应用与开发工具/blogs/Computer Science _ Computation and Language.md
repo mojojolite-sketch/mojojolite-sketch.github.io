@@ -33,6 +33,15 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "custom_rl_
 - 续前：并配套树分解 Listwise 损失与三项 Top-64 KL 散度锚点实现保持通用对话能力的有界微调。
 - 背景与归属：一手来源为 arXiv:2610.02076 (Microsoft · Yinheng Li & Justin Wagle)；口径、样本与利益相关方披露见正文核查。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.2 · Figure 1 | Overview of LLM-as-Jev, illustrating prompt prefilling, candidate suffix t…](assets/auto_pdf_61252402_fig1.webp)
+![原论文 p.4 · Figure 2 | Forward evaluation steps after prompt KV-cache prefill versus candidate co…](assets/auto_pdf_61252402_fig2.webp)
+![原论文 p.5 · Figure 3 | Action sites of the tree-factorized listwise loss and KL regularization an…](assets/auto_pdf_61252402_fig3.webp)
+![原论文 p.9 · Figure 4 | Change from the original model after training on the intent (Intent-1ep)…](assets/auto_pdf_61252402_fig4.webp)
+![原论文 p.10 · Figure 5 | Anchor-weight (𝜆) and LoRA ablations on Reason+Long-12k across benchmark…](assets/auto_pdf_61252402_fig5.webp)
+![原论文 p.11 · Figure 6 | Public JevBench accuracy of Qwen3.5-4B across thinking budgets with the L…](assets/auto_pdf_61252402_fig6.webp)
+<!-- primary-visual-gallery:end -->
+
 ### 研究背景、发布主体与立场归属
 
 - 背景与主体：论文《LLM-as-Jev: LLMs Are Already Jev-Style Decision Models—When and How to Fine-Tune Them》（arXiv:2610.02076v3。

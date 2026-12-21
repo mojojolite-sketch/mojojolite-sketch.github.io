@@ -34,7 +34,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 - 背景与归属：WNT Energy Research（Tony Hwong）原创研究，经 Siemens Energy FY26 年报与美日财报核验；利益披露：WNT 与东方汽轮机签有加拿大 50 Hz 燃机推广协议，摩根大通（目标价 €250）与花旗（€162）对退槽买方的指向均属二级市场推断。
 
 <!-- primary-visual-gallery:begin -->
-![原论文 p.6 · Our leadership team 6](assets/auto_pdf_1d0ae3b7_p6.webp)
+![原论文 p.20 · Siemens Energy is a trademark licensed by Siemens AG.](assets/auto_pdf_1d0ae3b7_p20.webp)
 <!-- primary-visual-gallery:end -->
 
 ## 一、Note 31 退槽账本与 Q4 转化骤停
