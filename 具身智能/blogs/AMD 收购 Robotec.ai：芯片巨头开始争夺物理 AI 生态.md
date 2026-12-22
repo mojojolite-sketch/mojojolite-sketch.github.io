@@ -29,24 +29,40 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 [本地原件归档](../../../raw/c3ecb094d1b2f31e9684a1608205c350d2bccf657ecbdb3990403ec8ba9fe3ba) · 固定材料版本 `digest-material-c3ecb094d1b2f31e9684a1608205c350d2bccf657ecbdb3990403ec8ba9fe3ba@1` · [一手原站](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) · [触发线索（PhysicsAI）](https://mp.weixin.qq.com/s/EuZQ8keJsBg-chNbKBSxCQ)
 
 ## 观点
-
-- 观点：AMD 收购 Robotec.ai 将芯片竞争从峰值算力延伸至开发验证工具链卡位，连同三周前 \$82 亿收购 World Labs，首次凑齐对标 NVIDIA「Cosmos + Isaac Sim + Jetson」的物理 AI 全栈雏形，但软件管线整合与第三方端到端实测仍待公布。
-- 定义：AMD 于 2026-12-07 宣布收购波兰华沙机器人仿真与数字孪生公司 Robotec.ai（约 50–60 人），将其仿真与硬件在环（HIL）验证直连 AMD 异构算力。
-- 背景与归属：AMD AECG 负责人 Salil Raje 与 Robotec.ai CEO Michał Niezgoda 发布；利益披露：AMD 借仿真工具链导流 Ryzen AI Embedded、Kria AI SOM 与 Instinct GPU，交易金额未披露。
+- 观点：==AMD 收购 Robotec.ai 补齐物理仿真层，直指英伟达全栈==；与 World Labs 及硬件端形成闭环。
+- 定义：本文复盘 AMD 收购波兰机器人仿真与 Digital Twin（数字孪生，物理系统的实时虚拟映射）厂商 Robotec（Robotec.ai）的业务拼图与竞争口径。
+- 背景与归属：据 AMD 2026 年 12 月 7 日官方公告与公开产品资料整理；交易对价未披露。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_c3ecb094_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-## 标的产品矩阵与对标 NVIDIA 全栈拼图
+## 触发起因与主体业务锚定
+2026 年 12 月 7 日，AMD 宣布收购总部位于波兰华沙的机器人仿真企业 Robotec.ai（约 50 至 60 名员工，联合创始人兼 CEO 为 Michał Niezgoda）。AMD 自适应与嵌入式计算事业部高级副总裁 Salil Raje 指出，仿真工具让客户在锁定设计前即可评估算力切分与硬件取舍。
 
-- Robotec.ai 资产：含全栈仿真平台 RoSi（支持 SIL/HIL，可编排 Isaac Sim/Genesis/O3DE）、仓储 2D 数字孪生 AIKROS（最高 10,000 倍实时加速，年费 15,000–35,000 EUR）、7 天生成 OpenUSD 资产的 SLINGSHOT，以及开源 RGL/RAI 与主导制定的 ROS 2 跨仿真器标准接口；已与 Analog Devices 及 AMD/Liquid AI 联合演示落地。
-- 硬件前置锁定与三连并购：配合 2026-07 发布的 Ryzen AI Embedded X100（16 核 Zen 5、50 TOPS NPU、128 GB 内存，自称实时可靠性超 Jetson T5000 3.4 倍，CUDA-to-ROCm 保留 75% 代码）与 Kria AI SOM，HIL 可在流片选型前锁定异构分区；叠加 11-16 交割的 World Labs（\$82 亿全股票、1,497.83 万股，李飞飞任 EVP 兼首席科学家，补 Marble/Atlas 世界模型）及 11-17 收购 Taalas，对标 NVIDIA 全栈。
+此前 AMD 已于 2026 年 11 月 16 日完成以 82 亿美元全股票（1497.83 万股，9 月 26 日签约）收购李飞飞创立的 World Labs（主打 Marble 与 Atlas 世界模型，李飞飞出任执行副总裁兼首席科学家），并于 11 月 17 日完成收购 Taalas。硬件侧则以 2026 年 7 月发布的 Ryzen AI Embedded X100（16 核 Zen 5、50 TOPS NPU、128 GB 内存）与 Kria AI SOM 为底座，对标英伟达 Cosmos、Isaac Sim 与 Jetson 体系。
+
+收购 World Labs 补齐生成式世界模型 → 并购 Robotec.ai 补齐工程级物理仿真 → 联动 Ryzen AI 与 Kria 硬件切入物理 AI 堆栈。
+
+## 产品矩阵与客户验证拆解
+Robotec.ai 的产品线覆盖物理仿真、物流推演、场景重建与具身智能体四层：
+- RoSi（全物理仿真平台，用于物理 AI 的闭环测试）：支持软件在环（SiL）与 Hardware-in-the-Loop（硬件在环，把真实控制器接入虚拟环境跑闭环验证），可集成 Isaac Sim、Genesis 与 O3DE（Open 3D Engine，开源三维引擎）并做多传感器仿真。
+- AIKROS 与 SLINGSHOT：AIKROS 面向仓储物流提供二维流程数字孪生，最高 10000 倍实时加速，可跑 10000 组假设推演，年费 1.5 万至 3.5 万欧元；SLINGSHOT 支持 7 天内将激光雷达、照片与视频转为 OpenUSD 三维动态数字孪生。
+- 开源生态与 RAI（机器人智能体框架，将大视觉语言模型接入 ROS 2 与 MoveIt 执行任务）：配合开源 RGL 雷达库，已落地多项企业案例。
+
+| 合作方 | 落地场景与技术栈 | 公开验证口径 |
+| --- | --- | --- |
+| AWS | O3DE 结合 ROS 2 的云原生机器人仿真 | 官方联合案例 |
+| AMD 与 Liquid AI | 基于 Ryzen AI 与 RAI 的仓储移动操作臂硬件在环验证 | 边缘侧 VLM 实测 |
+| AMD Kria KR260 | RoSi 驱动的嵌入式硬件在环开发套件 | 既有硬件合作 |
+| Tier IV 与 Boliden | Autoware/AWSIM 自动驾驶与矿山数字孪生；Kiteshield 井下 UWB 混合现实安全 | 行业客户部署 |
+
+从商业化链路看，SLINGSHOT 压缩建模周期 → RoSi 承担传感器与硬件在环验证 → 降低机器人客户从仿真迁移至真机的试错成本。
 
 ## 交叉核查与口径边界
-
-- 本工作台核查（时间线与披露缺口）：SEC 文件确认 World Labs 9-26 签约、11-16 交割；Robotec.ai 交易对价、团队并入方式及 Marble 与 RoSi 整合时间表均未披露，X100 3.4 倍优势属厂商基准。
-- 本工作台推断（中立性张力）：RoSi 原本靠兼容 Isaac Sim 等开放生态获客，并入后如何在保持中立与向 AMD 硬件倾斜间平衡决定生态转化率。
+- 交易与整合未披露项：本工作台核查发现，公告未披露收购金额、交易结构、交割时间表，以及 World Labs 的 Marble 世界模型与 RoSi 的产品整合路线图。
+- 性能与中立性边界：Ryzen AI Embedded X100 较 Jetson T5000 提升 3.4 倍实时可靠度、CUDA 转 ROCm 保留 75% 代码均属厂商自测口径，缺乏第三方复现；本工作台推断，RoSi 此前保持跨引擎中立，并入 AMD 后其与 Isaac Sim 生态的兼容性及独立客户留存仍待观察。
+- 抓取文本口径说明：原始网页抓取了 AMD 媒体库页眉条款，含 AMD Mark（AMD 商标标识）、Confidential Information（保密信息）、Licensed Images（授权素材图）及 Licensee（被授权方）等法务声明词，属门户固定版权页眉，不构成收购协议正文条款。
 
 ---
 

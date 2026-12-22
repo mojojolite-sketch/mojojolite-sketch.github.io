@@ -28,34 +28,33 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/91c9fed04a1c282cd0c8c7d536c109d5bac40519ef36678008dec7b98fdb5109) · 固定材料版本 `digest-material-91c9fed04a1c282cd0c8c7d536c109d5bac40519ef36678008dec7b98fdb5109@1` · [一手原站](https://arxiv.org/abs/2505.07294)
 
 ## 观点
-- 观点：清华大学交叉信息研究院（IIIS）高阳团队提出 HuB 框架，通过四道物理纠偏提纯单目视频 SMPL 动作并改用局部本体感知与平衡塑形奖励，将 Unitree G1 极端单腿静态平衡真机成功率推升至 80%–100%，但仍属单动作特化策略且受限于单目视频遮挡提取瓶颈。
-- 定义：HuB（Humanoid Balance，CoRL 2025 Oral，arXiv:2505.07294）是面向 23 自由度人形机器人的极端静态平衡强化学习控制框架，放弃全局里程计而依托纯本体 IMU 与平衡奖励实现高质心单腿稳控。
-- 背景与归属：Human Data EP05 访谈围绕一作张彤（Tong Zhang）、郑博远、高阳及 UC Berkeley Koushil Sreenath 等人的论文展开，出处为 arXiv（https://arxiv.org/abs/2505.07294）。
+- 观点：==HuB经四道视频纠偏与局部本体平衡奖励，将Unitree G1单腿平衡真机成功率推至80%–100%==；属单动作策略。
+- 定义：HuB（Humanoid Balance）是弃用全局里程计、仅靠本体IMU实现23自由度人形极限平衡的框架。
+- 背景与归属：清华IIIS高阳团队联合UC Berkeley发布于CoRL 2025（Conference，arXiv:2505.07294）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: Extreme Balance Tasks. HuB enables humanoids to perform extreme quasi-stati…](assets/auto_pdf_91c9fed0_fig1.webp)
 ![原论文 p.4 · Figure 2: HuB Overview. To tackle the challenges of extreme balance tasks on humanoid…](assets/auto_pdf_91c9fed0_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-## 参考动作物理纠偏与平衡感知策略
-- Reference Motion Refinement 针对固定机位健身、武术与体操互联网视频（用 WHAM 提取 SMPL）串联四道修正：SMPL-Initialized Retargeting 以欧拉角初始化梯度优化，避免零位姿在 Deep Squat 深蹲中卡死；Grounded Foot Correction 平移根部高度与平面偏移锚定支撑脚。
-- 后两道纠偏为 COM Filtering（依据机器人 URDF 刚体参数剔除质心投影偏离支撑脚中心超 0.2 m 的非物理帧）与 Transition Stabilization（拉长双足与单足首尾稳态过渡时长以匹配真实保持期）。
-- Balance-Aware Policy Learning 打破 H2O、OmniH2O、ExBody2、HumanPlus、PHC 与 TWIST 对全局轨迹的强锁死惩罚。
-- 将追踪高斯半径放宽至 sigma = 0.6 m（消融涵盖 0.15 m、0.3 m、1.2 m），叠加质心投影奖励（COM-reward）、足地接触不一致惩罚（Contact Mismatch Penalty）与过近自碰撞惩罚（Close Feet Penalty）。
-- 无里程计 Sim2Real 设计在教师与学生策略中全面移除外部 VIO 视觉里程计与全局位置观测，全部改用局部坐标系目标与纯本体感知；仿真以每 1 s 高频推搡（最高 0.5 m/s）替代 5 s 低频冲击，并注入以 IMU 为核心的耦合 Ornstein-Uhlenbeck（OU）欧拉角姿态噪声，真机仅凭 50 Hz 机载传感器即可完成 10 连踢与足球撞击自恢复。
+## 命题界定、主旨定义与操作框架
+Human Data EP05访谈聚焦一个长期被低估的具身难题：为何现有全身运动追踪器（如H2O即早期人机同步遥操基线、OmniH2O即其全向扩展版本，以及ExBody2、HumanPlus、PHC、TWIST）在慢走或挥手上表现尚可，一旦进入高质心单腿Balance Tasks（平衡类高难姿态任务，如武术侧踢与瑜伽燕式）便在真机几乎全军覆没。关键矛盾在于两处：单目互联网视频经WHAM提取的SMPL动作充满浮空、滑步与质心越界伪影；同时过往Reinforcement Learning（强化学习）强锁死全局位置追踪并依赖外部VIO（视觉惯性里程计），一旦真机发生微小打滑便因强拉回全局坐标而失衡倒地。
 
-## 仿真与真机实证及赛道定位
-- 仿真基准（Table 1/8，100 次试验带推扰与 OU 噪声）显示：Swallow Balance（燕式平衡）HuB 达 100%（Epos 83.15 mm），而 H2O 与 OmniH2O 均 0%。
-- Bruce Lee's Kick（李小龙侧踢）100% 对比 4%/3%；Ne Zha Pose（哪吒造型）与单腿站立均 97% 对比 0%。消融表明删除接触惩罚后燕式跌至 74%、侧踢跌至 62%，sigma 放宽至 1.2 m 则跌回 73%。
-- 噪声与推扰消融（Table 9）证实：耦合 OU 噪声令燕式成功率 100% 且脚底打滑压至 76.44 mm/s（独立均匀噪声 98%、打滑 162.63 mm/s）；1 s 高频推扰 100% 优于 5 s 低频推扰 97% 与无推扰 90%。
-- Unitree G1 真机实测（Table 2，每项 5 次）录得燕式平衡 4/5（80%，Epos-l 38.31 mm），侧踢、哪吒造型、单腿站立与深蹲均 5/5（100%，Epos-l 27.87–30.91 mm），同期 OmniH2O 前 4 项均 0/5。
-- 本工作台推断，HuB 与 VideoMimic、GAE 及 SONIC 形成明确象限分工：其以重度参考纠偏换取准静态极限平衡上限，但 5 个招牌动作各自独立训练单策略（Single-Motion Policy），尚未打通多技能无感切换与通用移动底座。
-- 赛道横向对照（对比 VideoMimic、GAE 与 SONIC）：VideoMimic 依托手持移动视频（MonST3R + 10% LAFAN）与 LiDAR Fast-lio2 高程图攻克上下楼与坐椅交互；GAE 融合万小时级动捕与视频构建 852M MoE 实时追踪器；SONIC 依托 611–700 小时高精度光学动捕打通 VR/VLA 多接口。
-- 工程演进定位：相较上述路线，HuB 立足固定机位互联网视频与 Max Planck Institute 提出的 SMPL 参数模型，完全抛弃外部里程计与地形感知，在有限执行器与无足底力觉传感器条件下将准静态单腿平衡榨取至接近物理上限，但在连续奔跑、跨障与多动作无缝切换上尚不具备通用底座能力。
+- 四道参考动作物理纠偏：以SMPL-Initialized Retargeting防深蹲卡死，Grounded Foot Correction锚定支撑脚，COM Filtering依URDF剔除质心（Center of Mass）偏离超0.2米伪影，并用Transition Stabilization拉长首尾稳态过渡。
+- 局部无里程计Balance-Aware策略：在教师与学生PPO策略中彻底移除外部VIO与全局位置观测，全部改用局部坐标系目标与纯本体IMU感知，真机仅凭50 Hz机载传感器即可完成10连踢与足球撞击自恢复。
+- 平衡感知Shaping Reward（塑形奖励，通过精细化中间激励引导策略学习稳定姿态）：将追踪高斯半径由过紧阈值放宽至sigma=0.6 m，叠加质心投影奖励（COM-reward）、Contact Mismatch（足地接触不一致，即仿真支撑脚与参考动作触地状态错配的Mismatch惩罚）及过近自碰撞惩罚（Close Feet Penalty）。
+
+## 仿真消融、真机实测与赛道象限
+为拉满Sim-to-real（仿真到真机）Transfer（迁移）的Stability（抗扰稳定性），仿真训练引入两项关键抗扰机制：将传统每5秒一次的低频推搡加密为每1秒一次高频Perturbation（外力推扰，最高0.5 m/s，复数Perturbations指多向随机冲击），并向IMU姿态注入耦合Ornstein-Uhlenbeck（OU）欧拉角漂移噪声，逼迫策略学会用脚踝微调与上身摆动动态保衡。
+
+- 单目视频伪影加全局强锁死 → 四道纠偏、放宽sigma=0.6 m与高频推扰加OU噪声 → ==仿真Swallow Balance与Bruce Lee侧踢均达100%，对比H2O/OmniH2O的0%–4%==（Swallow即燕式单腿伸展；失效边界：sigma=1.2 m跌至73%，去接触惩罚燕式74%/侧踢62%）。
+- 仿真Ablation（消融，Table 1/8/9，100次带推扰测试）：哪吒造型与单腿站立均达97%（对比基线0%）；耦合OU噪声使燕式成功率100%且脚底打滑压至76.44 mm/s（独立均匀噪声98%、打滑162.63 mm/s）；1秒高频推扰（100%）优于5秒低频（97%）与无推扰（90%）。
+- Unitree G1真机实测（Table 2，每项5次）：燕式平衡4/5（80%，局部位置误差38.31 mm），侧踢、哪吒造型、单腿站立与深蹲均5/5（100%，误差27.87–30.91 mm）；同期OmniH2O前4项全为0/5。
+- 赛道象限对照：相较VideoMimic（手持移动视频+LiDAR高程图攻克上下楼）、GAE（万小时数据852M MoE追踪）与SONIC（611–700小时光学动捕多接口），HuB立足固定机位互联网视频，在无足底力觉与无里程计下把准静态Balance（静态平衡）压榨至物理极限，但5项动作各自独立训练单策略，尚未打通多技能切换与连续移动底座。
 
 ## 交叉核查与口径边界
-- 本工作台核查确认，访谈中“99% 人类做不到”属修辞比喻，实则反映刚性平底脚掌缺少人类脚趾主动抓地与足底力觉反馈；真机每项仅测 5 次样本偏小。
-- 论文与访谈均承认 WHAM 仅适用固定机位小位移视频，“叶问蹲”等大幅自遮挡动态动作在源头提取即失败，无法进入训练阶段。
+- 本工作台核查确认，访谈中“99%人类做不到”属修辞表达，工程本质是人形机器人刚性平底脚掌缺少人类脚趾主动抓地与足底力觉反馈；此外真机每项仅测5次，统计置信区间偏宽。
+- 论文与访谈均承认WHAM仅适用固定机位小位移视频，“叶问蹲”等大幅自遮挡动态动作在源头提取即失败；本工作台推断，若需迈向通用全身移动控制，HuB须从单动作策略扩展至多技能统一底座并补足动态步态切换。
 
 ---
 

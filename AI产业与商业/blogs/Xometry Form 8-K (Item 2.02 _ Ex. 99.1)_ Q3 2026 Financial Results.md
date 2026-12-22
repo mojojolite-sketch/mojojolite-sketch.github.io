@@ -28,15 +28,18 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/3a7642c34fc647b80cef1b81393d05f5dd325132341adb0c9b7b92f7b892e6b9) · 固定材料版本 `digest-material-3a7642c34fc647b80cef1b81393d05f5dd325132341adb0c9b7b92f7b892e6b9@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm)
 
 ## 观点
+- 观点：==Xometry 年化破 \$1B 且首录营业盈利，现金流与 Q4 指引承压==。
+- 定义：按需制造 Q3 Financial Results 与渠道验证。
+- 背景与归属：Xometry Investor Relations（CIK 0001657573）SEC 8-K。
 
-- 观点：Xometry Q3 2026 Financial Results（8-K）营收 \$252.4M（+40% YoY），首次单季 GAAP 营业盈利（\$57k），但前九月自由现金流仍为 -\$13.5M。
-- 定义：核查 Xometry（NASDAQ: XMTR）财报业绩、Workcenter 与 TradeCentric 渠道壁垒。
-- 背景与归属：依据 2026 年 11 月 3 日 SEC Form 8-K 与 Investor Relations 披露，经本工作台核查。
+## 触发起因与主体业务锚定
+Siemens \$50M 嵌 NX CAD，叠加 Workcenter（供应商工作台）与 TradeCentric（ERP 采购集成，连 220+ 系统）→ 平台收 \$238.0M（+43% YoY，毛利 36%）→ 总收 \$252.4M（+40%），首录 GAAP 盈利 \$57k。
 
-## 业绩与边界
-
-- 增长与嵌入：平台收入 \$238.0M（+43% YoY，毛利率 36.0%），借 Siemens \$50M 入股嵌入 NX CAD，并通过 TradeCentric 打通 220+ ERP。
-- 质量预警：本工作台核查提示，Non-GAAP 净利 \$18.6M 较 GAAP 差 \$16.6M 且年初改口径；Q4 指引 \$254M–\$256M 环比放缓。
+|项|Q3数据|本工作台核查|
+|---|---|---|
+|盈利|Non-GAAP净利\$18.6M|与GAAP差\$16.6M且改口径|
+|现金|9M自由现金流-\$13.5M|尚未转正现金流|
+|指引|Q4 \$254M–\$256M|环比放缓；对照Networks Q3（Arista同季）|
 
 ---
 

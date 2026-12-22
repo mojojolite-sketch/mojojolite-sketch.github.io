@@ -72,10 +72,23 @@
 > “Three numbers make that measurable: end-to-end pipeline yield, marginal information gain per delivered hour, and coverage against a declared state taxonomy. Only the first is well-defined today. The second and third are open problems, and whoever defines them first will set the standard the market prices against.”
 > — 摘录（TG#250）
 
-> 导读要点：观点：针对供应链线索核验，原文一手实锤了 Maxinsights 同时担任 Dyna Robotics 百万小时世界—动作模型 Dyna-2 的最大第一视角人类数据供应商，以及 Genesis AI 灵巧操作基模 GENE-26.5（Genie）200,000 小时第一视角数据供应商与 MaxGlove 触觉手套共研伙伴；
+> 导读要点：观点：物理AI数据竞争已从纯小时数堆砌转向“规模×单小时经验密度”与端到端制造良率；Maxinsights凭200万+小时与99.90% SLAM完整度切入头部底座，但面临买方集中压力。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280 Du28
+
+2026-12-22 · 来源：Maxinsights · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.linkedin.com/posts/maxinsights-ai_2027-robotics-and-automation-predictions-activity-7539099511097569280-Du28) · [本地原件](../../../../raw/d91c3d2c7a915c915b5156b37ddd47f9b6ba1de29b5ff9fa440cd767773963fe) · 固定版本 `digest-material-d91c3d2c7a915c915b5156b37ddd47f9b6ba1de29b5ff9fa440cd767773963fe@1`
+
+> Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280
+
+关联一手材料：
+
+- Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280 Du28（Maxinsights）· [原站](https://www.linkedin.com/posts/maxinsights-ai_2027-robotics-and-automation-predictions-activity-7539099511097569280-Du28) · [本地原件](../../../../raw/d91c3d2c7a915c915b5156b37ddd47f9b6ba1de29b5ff9fa440cd767773963fe) · 版本 `digest-material-d91c3d2c7a915c915b5156b37ddd47f9b6ba1de29b5ff9fa440cd767773963fe@1`
+  > Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280 — 原文提取
 
 ### [MaxUMI & MaxGlove 发布：可扩展夹爪与视触觉融合数采方案](../../blogs/MaxUMI%20%26%20MaxGlove%20%E5%8F%91%E5%B8%83%EF%BC%9A%E5%8F%AF%E6%89%A9%E5%B1%95%E5%A4%B9%E7%88%AA%E4%B8%8E%E8%A7%86%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E6%95%B0%E9%87%87%E6%96%B9%E6%A1%88.md)
 
@@ -191,6 +204,7 @@
 - `not_disclosed`：MaxSLAM 官方博客未公开自研双目头戴相机的具体基线间距（mm）、全局快门 CMOS 型号、帧率（Hz）、IMU 型号及单台硬件 BOM 成本，亦未开源该 20 段动捕评测序列供外部独立复现。（关联：[《MaxSLAM: Millimeter-Level Spatial Trajectories for Egocentric Embodied AI Data》](../../blogs/MaxSLAM_%20Millimeter-Level%20Spatial%20Trajectories%20for%20Egocentric%20Embodied%20AI%20Data.md)）
 - `not_disclosed`：文中称其数据已支撑硅谷湾区大多数基模开发团队（majority of foundation model developers in the Bay Area），除已公开具名的 Dyna Robotics 与 Genesis AI 外，其余北美头部客户名单受保密协议约束未予公开。（关联：[《Maxinsights Egocentric Data Now Embedded in the Training of Leading Robotic Foundation Models》](../../blogs/Maxinsights%20Egocentric%20Data%20Now%20Embedded%20in%20the%20Training%20of%20Leading%20Robotic%20Foundation%20Models.md)）
 
+- 《Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280 Du28》：站点增量发现链接（来源入口：https://www.linkedin.com/company/maxinsights-ai/）
 - [《MaxUMI & MaxGlove 发布：可扩展夹爪与视触觉融合数采方案》](../../blogs/MaxUMI%20%26%20MaxGlove%20%E5%8F%91%E5%B8%83%EF%BC%9A%E5%8F%AF%E6%89%A9%E5%B1%95%E5%A4%B9%E7%88%AA%E4%B8%8E%E8%A7%86%E8%A7%A6%E8%A7%89%E8%9E%8D%E5%90%88%E6%95%B0%E9%87%87%E6%96%B9%E6%A1%88.md)：Maxinsights 官方公众号（海宇维界）2026-12-18 一手产品发布全文已入库归档。公司正式推出新一代 Physical AI 数据采集方案 MaxUMI（支持定制夹爪、轨迹追踪、同步视频与触觉扩展）与 MaxGlove（视触觉融合以减少对 EMF/IMU 的依赖，面向百万小时级规模）。原文为短发布公告，未披露硬件 BOM 成本、采样率、触觉分辨率及客户部署量。
 - [《Maxinsights 3,000 万美元种子轮：第一视角多模态数采规模化与 2.5 亿美元 ARR 预期核查》](../../blogs/%E5%8D%8E%E4%BA%BA%E7%89%A9%E7%90%86AI%E5%85%AC%E5%8F%B8%E5%AE%8C%E6%88%903000%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE.md)：穿透整合 Business Wire 官方更正版 \$30M 融资暨 MaxLoop/MaxGlove 发布通稿、2026-11-09 PitchBook 专访（\$250M 预计 ARR、1.5 周交付 30 万+ 小时、前三大客户占 30%）及 Ashby 17 个在招研发岗位；勘误二手微信稿『头/腕/胸三路相机、6国』失真，完成单位经济学与 Eidon AI 停摆判词的正反对账。
 - [《物理AI涌现与具身数据采集产业链：四条数采路线、千亿规模测算与部署回流壁垒》](../../blogs/%E7%89%A9%E7%90%86AI%E6%B6%8C%E7%8E%B0%E4%B8%8E%E5%85%B7%E8%BA%AB%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86%E4%BA%A7%E4%B8%9A%E9%93%BE%EF%BC%9A%E5%9B%9B%E6%9D%A1%E6%95%B0%E9%87%87%E8%B7%AF%E7%BA%BF%E3%80%81%E5%8D%83%E4%BA%BF%E8%A7%84%E6%A8%A1%E6%B5%8B%E7%AE%97%E4%B8%8E%E9%83%A8%E7%BD%B2%E5%9B%9E%E6%B5%81%E5%A3%81%E5%9E%92.md)：以浙商证券研究所文姬（2026-10-28）行业专题研报《具身智能的核心“燃料”：数据采集产业链梳理》公开备案摘要为起点，关联 NVIDIA SRL Astranomy、NTU MARS Lab（arXiv:2611.29377 Contact Harness）与 Maxinsights（Beyond 1M Hours）三份一手文献及 A 股三季报交叉核验；中金公司《人机系列07》（2026-12-02）与浙商完整机构版 PDF 需持牌终端权限（由『激光雷达老炮儿』线索引入），缺口已如实登记。

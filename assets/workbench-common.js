@@ -1191,11 +1191,403 @@
     };
   })();
 
+  let yuasaInkInitialized = false;
+  function initYuasaLinkInk() {
+    if (yuasaInkInitialized || typeof document === 'undefined' || typeof window === 'undefined') return;
+    yuasaInkInitialized = true;
+
+    const NS = 'http://www.w3.org/2000/svg';
+    const TARGET_SELECTOR = 'a[href], .pnp-edge-chip, .pnp-row-btn, .pnp-jump, .wb-cv-copy, [data-open-blog], [data-open-entity]';
+    const BOX_SELECTOR = '.ent-hub-card, .ent-idx-item, .pnp-edge-chip';
+    const SKIP_SELECTOR = '.skip-link, .pnp-sector-cta, .sec-chip, .btn-primary, .wb-st-bloom, .wb-st-node, .wb-st-era-btn, .theme-swatch, .living-stage';
+
+    const THEME_YUASA = {
+      pine: { main: '#1aa384', ink: '#146e5b', ext: '#e54d34', extInk: '#c6351d' },
+      cobalt: { main: '#2474d6', ink: '#1a4f9c', ext: '#e54d34', extInk: '#c6351d' },
+      slate: { main: '#1696a8', ink: '#0d6873', ext: '#e58a16', extInk: '#a85f0b' },
+      leuchtturm: { main: '#e54d34', ink: '#b3321d', ext: '#e59a16', extInk: '#9c620b' },
+    };
+    const TONE_YUASA = {
+      accent: { main: '#1aa384', ink: '#146e5b' },
+      ochre: { main: '#e59a16', ink: '#9e6208' },
+      terracotta: { main: '#e54d34', ink: '#b3321d' },
+      violet: { main: '#6d5bd0', ink: '#4b3ba6' },
+      cobalt: { main: '#2474d6', ink: '#1a4f9c' },
+    };
+
+    const reducedMotion = Boolean(
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    );
+
+    let svgEl = null;
+    let activeEl = null;
+    let boilTimer = null;
+    let boilFrame = 0;
+
+    function mkEl(tag, attrs) {
+      const n = document.createElementNS(NS, tag);
+      if (attrs) {
+        Object.keys(attrs).forEach(function (k) { n.setAttribute(k, String(attrs[k])); });
+      }
+      return n;
+    }
+
+    function ensureSvg(host) {
+      if (!svgEl) {
+        svgEl = mkEl('svg', {
+          id: 'rw-yuasa-link-svg',
+          'class': 'rw-yuasa-link-svg',
+          'aria-hidden': 'true',
+        });
+      }
+      if (svgEl.parentNode !== host) {
+        host.appendChild(svgEl);
+      }
+      return svgEl;
+    }
+
+    function resolvePalette(el) {
+      const toneHost = el.closest('[data-tone]');
+      const toneKey = toneHost ? toneHost.getAttribute('data-tone') : '';
+      if (toneKey && TONE_YUASA[toneKey]) return TONE_YUASA[toneKey];
+      const theme = document.documentElement.getAttribute('data-theme') || 'pine';
+      const th = THEME_YUASA[theme] || THEME_YUASA.pine;
+      const href = String(el.getAttribute('href') || '');
+      const isExt = el.getAttribute('target') === '_blank'
+        || /^https?:\/\//i.test(href)
+        || el.matches('.rail-actions a, .pnp-head-actions a, .dispatch-foot a, .wb-cv-link, .wb-cv-copy');
+      return isExt ? { main: th.ext, ink: th.extInk } : { main: th.main, ink: th.ink };
+    }
+
+    function isEligible(el) {
+      if (!el || !el.nodeType || el.nodeType !== 1) return false;
+      if (el.closest('svg')) return false;
+      if (el.matches(SKIP_SELECTOR)) return false;
+      if (el.closest('.topbar-nav') && !String(el.textContent || '').trim()) return false;
+      const r = el.getBoundingClientRect();
+      return r.width >= 4 && r.height >= 6;
+    }
+
+    function getMergedLineRects(el, isBox) {
+      if (isBox) {
+        const br = el.getBoundingClientRect();
+        return br.width >= 4 && br.height >= 6 ? [{ left: br.left, top: br.top, right: br.right, bottom: br.bottom, width: br.width, height: br.height }] : [];
+      }
+      let raw = [];
+      try {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        raw = Array.from(range.getClientRects()).filter(function (r) {
+          return r.width >= 3 && r.height >= 6;
+        });
+      } catch (_e) {
+        raw = [];
+      }
+      if (!raw.length) {
+        const fr = el.getBoundingClientRect();
+        return fr.width >= 4 && fr.height >= 6 ? [{ left: fr.left, top: fr.top, right: fr.right, bottom: fr.bottom, width: fr.width, height: fr.height }] : [];
+      }
+      const sorted = raw.map(function (r) {
+        return { left: r.left, top: r.top, right: r.right, bottom: r.bottom, width: r.width, height: r.height };
+      }).sort(function (a, b) {
+        return (Math.abs(a.top - b.top) < 4) ? (a.left - b.left) : (a.top - b.top);
+      });
+      const merged = [];
+      for (let i = 0; i < sorted.length; i++) {
+        const r = sorted[i];
+        const prev = merged.length ? merged[merged.length - 1] : null;
+        if (prev && Math.abs(r.top - prev.top) < Math.min(r.height, prev.height) * 0.55) {
+          prev.left = Math.min(prev.left, r.left);
+          prev.right = Math.max(prev.right, r.right);
+          prev.top = Math.min(prev.top, r.top);
+          prev.bottom = Math.max(prev.bottom, r.bottom);
+          prev.width = prev.right - prev.left;
+          prev.height = prev.bottom - prev.top;
+        } else {
+          merged.push(r);
+        }
+      }
+      return merged.slice(0, 4);
+    }
+
+    function computeClipRect(el, vw, vh) {
+      let x1 = 0;
+      let y1 = 0;
+      let x2 = vw;
+      let y2 = vh;
+      let anc = el.parentElement;
+      while (anc && anc !== document.body && anc !== document.documentElement) {
+        const cs = window.getComputedStyle(anc);
+        const ovX = cs.overflowX;
+        const ovY = cs.overflowY;
+        const clipX = ovX === 'auto' || ovX === 'scroll' || ovX === 'hidden' || ovX === 'clip';
+        const clipY = ovY === 'auto' || ovY === 'scroll' || ovY === 'hidden' || ovY === 'clip';
+        if (clipX || clipY) {
+          const ar = anc.getBoundingClientRect();
+          if (clipX) {
+            x1 = Math.max(x1, ar.left);
+            x2 = Math.min(x2, ar.right);
+          }
+          if (clipY) {
+            y1 = Math.max(y1, ar.top);
+            y2 = Math.min(y2, ar.bottom);
+          }
+        }
+        if (anc.tagName === 'DIALOG') break;
+        anc = anc.parentElement;
+      }
+      return {
+        x: Math.max(0, x1 - 14),
+        y: Math.max(0, y1 - 8),
+        w: Math.max(0, Math.min(vw, x2 + 14) - Math.max(0, x1 - 14)),
+        h: Math.max(0, Math.min(vh, y2 + 8) - Math.max(0, y1 - 8)),
+      };
+    }
+
+    function buildMainSlash(rx, ry, rw, rh, variant, isBox, isLast) {
+      const padL = isBox ? 7 : 5;
+      const padR = isLast ? (isBox ? 9 : 8) : 4;
+      const padY = isBox ? 2.5 : 1.2;
+      const slant = (variant === 1 ? -1 : 1) * (isBox ? 3.0 : 2.2);
+      const flickY = isLast ? (variant === 0 ? -3.4 : variant === 1 ? 3.2 : -2.2) : 0;
+      const xL = rx - padL;
+      const xR = rx + rw + padR;
+      const cyMid = ry + rh * 0.5;
+      const txL = xL + (variant === 1 ? 2.6 : 0.7);
+      const tyL = ry - padY - slant * 0.42;
+      const bxL = xL + (variant === 1 ? 0.4 : 3.2);
+      const byL = ry + rh + padY - slant * 0.34;
+      const txR = Math.max(txL + 10, xR - (isLast ? 8.5 : 4.5));
+      const tyR = ry - padY + slant * 0.48 + (flickY < 0 ? -0.9 : 1.5);
+      const bxR = Math.max(bxL + 10, xR - (isLast ? 10.0 : 5.5));
+      const byR = ry + rh + padY + slant * 0.38 + (flickY > 0 ? 0.9 : -2.4);
+      const tipY = cyMid + slant * 0.32 + flickY;
+      const mx = (txL + txR) * 0.52;
+      const topCtrlY = (tyL + tyR) * 0.5 + (variant === 0 ? -2.4 : variant === 1 ? 1.5 : -2.0);
+      const botCtrlY = (byL + byR) * 0.5 + (variant === 0 ? 2.2 : variant === 1 ? -1.4 : 2.6);
+      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + topCtrlY.toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+        + ' Q ' + (xR - 1.4).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+        + ' Q ' + (xR - 2.6).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + botCtrlY.toFixed(1) + ' ' + bxL.toFixed(1) + ' ' + byL.toFixed(1)
+        + ' Q ' + (xL - 3.2).toFixed(1) + ' ' + (cyMid - slant * 0.2).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    }
+
+    function buildOverprintSlash(rx, ry, rw, rh, variant, isBox) {
+      const dx = variant === 1 ? -2.8 : 3.2;
+      const dy = variant === 2 ? -1.8 : 2.1;
+      const slant = (variant === 1 ? -1 : 1) * (isBox ? 3.0 : 2.2);
+      const oppSlant = -slant * 1.12;
+      const sh = Math.max(8, rh * 0.64);
+      const cy = ry + rh * 0.5 + dy;
+      const xL = rx + dx - 4.0;
+      const xR = rx + rw + dx + 5.0;
+      const txL = xL + 1.6;
+      const tyL = cy - sh * 0.5 - oppSlant * 0.45;
+      const byL = cy + sh * 0.5 - oppSlant * 0.34;
+      const txR = Math.max(txL + 9, xR - 6.0);
+      const tyR = cy - sh * 0.4 + oppSlant * 0.48;
+      const bxR = Math.max(xL + 9, xR - 7.5);
+      const byR = cy + sh * 0.34 + oppSlant * 0.4;
+      const tipY = cy + oppSlant * 0.44 + (variant === 1 ? -1.9 : 1.7);
+      const mx = (txL + txR) * 0.5;
+      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + (Math.min(tyL, tyR) - 1.6).toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+        + ' Q ' + (xR - 1.1).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+        + ' Q ' + (xR - 2.1).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + (Math.max(byL, byR) + 1.5).toFixed(1) + ' ' + xL.toFixed(1) + ' ' + byL.toFixed(1)
+        + ' Q ' + (xL - 2.6).toFixed(1) + ' ' + (cy - oppSlant * 0.18).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    }
+
+    function clearActive() {
+      if (boilTimer !== null) {
+        clearInterval(boilTimer);
+        boilTimer = null;
+      }
+      if (activeEl) {
+        activeEl.classList.remove('is-yuasa-link-hover', 'is-yuasa-box-hover');
+        activeEl = null;
+      }
+      if (svgEl) {
+        svgEl.innerHTML = '';
+      }
+    }
+
+    function paintFor(el) {
+      clearActive();
+      if (!isEligible(el)) return;
+      const isBox = el.matches(BOX_SELECTOR);
+      const rects = getMergedLineRects(el, isBox);
+      if (!rects.length) return;
+
+      activeEl = el;
+      el.classList.add(isBox ? 'is-yuasa-box-hover' : 'is-yuasa-link-hover');
+
+      const host = el.closest('dialog[open]') || document.body;
+      const svg = ensureSvg(host);
+      const vw = Math.max(1, window.innerWidth || document.documentElement.clientWidth || 1280);
+      const vh = Math.max(1, window.innerHeight || document.documentElement.clientHeight || 800);
+      svg.setAttribute('viewBox', '0 0 ' + vw + ' ' + vh);
+      svg.innerHTML = '';
+
+      let minX = Infinity;
+      let minY = Infinity;
+      let maxX = -Infinity;
+      let maxY = -Infinity;
+      rects.forEach(function (r) {
+        if (r.left < minX) minX = r.left;
+        if (r.top < minY) minY = r.top;
+        if (r.right > maxX) maxX = r.right;
+        if (r.bottom > maxY) maxY = r.bottom;
+      });
+      const fx = Math.round(minX - 36);
+      const fy = Math.round(minY - 24);
+      const fw = Math.max(80, Math.round((maxX - minX) + 72));
+      const fh = Math.max(52, Math.round((maxY - minY) + 48));
+
+      const defs = mkEl('defs');
+      [2, 11, 29].forEach(function (seed, fi) {
+        const wf = mkEl('filter', {
+          id: 'rw-yl-wash-' + fi,
+          filterUnits: 'userSpaceOnUse',
+          x: String(fx), y: String(fy),
+          width: String(fw), height: String(fh),
+        });
+        wf.appendChild(mkEl('feTurbulence', {
+          type: 'fractalNoise', baseFrequency: '0.032', numOctaves: '2', seed: '9', result: 'shapeNoise',
+        }));
+        wf.appendChild(mkEl('feDisplacementMap', {
+          in: 'SourceGraphic', in2: 'shapeNoise', scale: '4.8',
+          xChannelSelector: 'R', yChannelSelector: 'G', result: 'gouache',
+        }));
+        wf.appendChild(mkEl('feTurbulence', {
+          type: 'turbulence', baseFrequency: '0.042', numOctaves: '2', seed: String(seed), result: 'boilNoise',
+        }));
+        wf.appendChild(mkEl('feDisplacementMap', {
+          in: 'gouache', in2: 'boilNoise', scale: '1.6',
+          xChannelSelector: 'R', yChannelSelector: 'G',
+        }));
+        defs.appendChild(wf);
+      });
+
+      const clip = computeClipRect(el, vw, vh);
+      const cp = mkEl('clipPath', { id: 'rw-yl-clip' });
+      cp.appendChild(mkEl('rect', {
+        x: clip.x.toFixed(1), y: clip.y.toFixed(1),
+        width: clip.w.toFixed(1), height: clip.h.toFixed(1),
+      }));
+      defs.appendChild(cp);
+
+      const pal = resolvePalette(el);
+      const clipG = mkEl('g', { id: 'rw-yl-clip-g', 'clip-path': 'url(#rw-yl-clip)' });
+      const layer = mkEl('g', { id: 'rw-yl-layer', filter: 'url(#rw-yl-wash-0)' });
+      const grp = mkEl('g', { 'class': 'rw-yl-g is-painted' + (isBox ? ' is-box' : '') });
+
+      rects.forEach(function (r, li) {
+        const isLast = li === rects.length - 1;
+        const variant = li % 3;
+        grp.appendChild(mkEl('path', {
+          'class': 'rw-yl-outer',
+          d: buildMainSlash(r.left, r.top, r.width, r.height, variant, isBox, isLast),
+          fill: pal.main,
+        }));
+        grp.appendChild(mkEl('path', {
+          'class': 'rw-yl-core',
+          d: buildOverprintSlash(r.left, r.top, r.width, r.height, variant, isBox),
+          fill: pal.main,
+        }));
+        if (!isBox) {
+          const uy = r.bottom + 0.5;
+          grp.appendChild(mkEl('path', {
+            'class': 'rw-yl-line',
+            d: 'M ' + (r.left - 2).toFixed(1) + ' ' + uy.toFixed(1)
+              + ' Q ' + (r.left + r.width * 0.5).toFixed(1) + ' ' + (uy + 1.5).toFixed(1)
+              + ' ' + (r.right + 4).toFixed(1) + ' ' + (uy - 1.0).toFixed(1),
+            stroke: pal.ink,
+          }));
+        }
+        if (isLast) {
+          const flickY = variant === 0 ? -3.4 : variant === 1 ? 3.2 : -2.2;
+          const deg = variant === 1 ? 14 : -12;
+          const flecks = [
+            { cx: r.right + (isBox ? 11 : 10), cy: r.top + r.height * 0.5 + flickY, frx: 2.2, fry: 1.15, rot: deg },
+            { cx: r.right + (isBox ? 14 : 13), cy: r.top + r.height * 0.5 + flickY * 1.45 + (variant === 0 ? -2.8 : 3.2), frx: 1.4, fry: 0.95, rot: -deg * 0.8 },
+          ];
+          if (isBox) {
+            flecks.push({ cx: r.left - 9, cy: r.top + (variant === 1 ? r.height + 2.8 : -2.8), frx: 1.7, fry: 1.0, rot: deg });
+          }
+          flecks.forEach(function (fl) {
+            grp.appendChild(mkEl('ellipse', {
+              'class': 'rw-yl-fleck',
+              cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
+              rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
+              transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
+              fill: pal.main,
+            }));
+          });
+        }
+      });
+
+      layer.appendChild(grp);
+      clipG.appendChild(layer);
+      svg.appendChild(defs);
+      svg.appendChild(clipG);
+
+      if (!reducedMotion) {
+        boilFrame = 0;
+        boilTimer = setInterval(function () {
+          if (!activeEl || !activeEl.isConnected || !layer.isConnected) {
+            clearActive();
+            return;
+          }
+          boilFrame = (boilFrame + 1) % 3;
+          layer.setAttribute('filter', 'url(#rw-yl-wash-' + boilFrame + ')');
+        }, 165);
+      }
+    }
+
+    document.addEventListener('pointerover', function (ev) {
+      if (ev.pointerType === 'touch') return;
+      const target = ev.target && ev.target.closest ? ev.target.closest(TARGET_SELECTOR) : null;
+      if (!target) {
+        if (activeEl) clearActive();
+        return;
+      }
+      if (target === activeEl) return;
+      if (!isEligible(target)) {
+        if (activeEl) clearActive();
+        return;
+      }
+      paintFor(target);
+    });
+
+    document.addEventListener('pointerout', function (ev) {
+      if (!activeEl) return;
+      const rel = ev.relatedTarget;
+      if (ev.target && activeEl.contains(ev.target) && (!rel || !activeEl.contains(rel))) {
+        clearActive();
+      }
+    });
+
+    document.addEventListener('mouseleave', clearActive);
+    document.addEventListener('scroll', clearActive, { capture: true, passive: true });
+    document.addEventListener('pointerdown', clearActive, { passive: true });
+    window.addEventListener('blur', clearActive);
+    window.addEventListener('resize', clearActive, { passive: true });
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) clearActive();
+    });
+  }
+
   if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function () { Feedback.autoMountHosts(); });
+      document.addEventListener('DOMContentLoaded', function () {
+        Feedback.autoMountHosts();
+        initYuasaLinkInk();
+      });
     } else {
       Feedback.autoMountHosts();
+      initYuasaLinkInk();
     }
   }
 
@@ -1210,6 +1602,7 @@
     initScrollSpy: initScrollSpy,
     initLivingCharts: initLivingCharts,
     initGlobalSearch: initGlobalSearch,
+    initYuasaLinkInk: initYuasaLinkInk,
     loadEntityRollup: loadEntityRollup,
     normEntityLookupKey: normEntityLookupKey,
     renderEpistemicMixBarHtml: renderEpistemicMixBarHtml,

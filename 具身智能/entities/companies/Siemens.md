@@ -18,9 +18,9 @@
 
 - ← [Dassault Systèmes](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Dassault%20Syst%C3%A8mes.md) · 竞争 / 对标 · 工业CAD与AI商业化竞对（rule_verified/verified）
 - ← [UC Berkeley](../companies/UC%20Berkeley.md) · 合作 / 联合研发 · VABAR · joint\_research（rule_verified/verified）
-- → [Xometry, Inc. (NASDAQ: XMTR)](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Xometry.md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-06..至今]（rule_verified/verified）
+- → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry%2C%20Inc..md) · 合作 / 联合研发 · designcenter\_ai\_quoting\_and\_supplyframe\_thomas [2026-05-06..至今]（rule_verified/verified）
 - → [PhysicsX](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/PhysicsX.md) · 投资 / 领投 [2025-06-01..至今]（rule_verified/verified）
-- → [Xometry, Inc. (NASDAQ: XMTR)](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Xometry.md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
+- → [Xometry, Inc. (NASDAQ: XMTR)](../companies/Xometry%2C%20Inc..md) · \$50M 战略入股并嵌入 NX 原生实时报价 [2026-11-05..至今]（human_certified/verified）
 - ← [FuelCell Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/FuelCell%20Energy.md) · 合作 / 联合研发（rule_verified/verified）
 - ← [Eugen Solowjow](../people/Eugen%20Solowjow.md) · 任职 / 隶属 · Researcher / VABAR Co-author（rule_verified/verified）
 

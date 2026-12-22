@@ -28,35 +28,39 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 
 ## 观点
 
-- 观点：Maxinsights（海宇数维）发布的 MaxSLAM 用实测动捕数据证明，穿戴式第一视角具身数采的第一道硬壁垒在于前端亚毫秒硬同步双目+IMU终端与学习特征全局束平差的软硬协同；唯有同时守住 >99.5% 帧完整率与 <5 mm / <0.6° 相机精度，才能把人手末端世界系误差压进 1 cm 内并规避动作块断裂。
-- 定义：MaxSLAM 是 Maxinsights 面向第一视角（Egocentric）人类灵巧操作自研的五层空间轨迹引擎，将晃动相机系下的局部三维关节点精确对齐至固定世界参考系，支撑 Beyond 1M Hours 的首关高良率质检。
-- 背景与归属：出自 Maxinsights 官方工程博客（2026-08-20），属数据供应商商业技术白皮书，须严格区分光学动捕实测数据与官方声明为概念示意（Illustrative trends）的 VLA 训练曲线。
+- 观点：==穿戴式第一视角数采须靠硬同步双目IMU与学习特征全局优化，同时守住99.5%以上帧完整率与5 mm内误差==；仅看表面ATE会落入丢帧幸存者偏差。
+- 定义：Maxinsights自研五层空间轨迹引擎MaxSLAM，把晃动头显下的局部手部关节点对齐至固定世界系。
+- 背景与归属：Maxinsights（2026-08-20）官方工程博客，属数据商技术白皮书，含概念趋势示意。
+
+## 旧范式痛点与工程基线对照
+
+第一视角具身视频中，手部3D关节点需借SLAM相机位姿转入世界系；但近距遮挡、大幅转身（Turning）与Viewpoint Changes（剧烈视角切换）会击穿常规VIO。Maxinsights（亦作Max Insights）在20段动捕序列（58.37分钟）上横向对比三套开源基线：
+
+| 方法 | 帧完整率 | 位置ATE RMSE (mm) | 短板 |
+| --- | --- | --- | --- |
+| MaxSLAM | 99.90% | 4.24 | 短序列测试，长程温漂未测 |
+| Basalt | 99.80% | 80.12 | 遮挡期漂移严重（降错94.7%） |
+| ORB-SLAM3 | 74.30% | 14.89 | 25.7%遮挡帧断流移出分母 |
+| OKVIS2 | 72.50% | 13.94 | 27.5%遮挡帧断流截断动作块 |
+
+OKVIS2（基于关键帧非线性优化的开源视觉惯性SLAM）与ORB-SLAM3表面误差偏低，实因将跟丢帧排除在Valid Samples（可对齐动捕真值的有效帧样本）之外，造成1至2秒动作块在接触瞬间断裂。
 
 ![MaxSLAM 软硬协同五级空间轨迹引擎、四大操作场景动捕对账与开源基线丢帧幸存者偏差拆解](assets/maxinsights_maxslam_architecture_benchmark.svg)
-![MaxSLAM 官方图 1：SLAM 轨迹质量与 VLA 训练收敛示意趋势（注：官方声明为概念趋势而非实测训练曲线）](assets/maxslam-training-trends.png)
+![MaxSLAM 官方图 1：SLAM 轨迹质量与 VLA 训练收敛示意趋势（注：官方声明为概念趋势，非实测训练曲线）](assets/maxslam-training-trends.png)
 ![MaxSLAM 官方图 2：内部评测中 MaxSLAM 与 ORB-SLAM3、Basalt、OKVIS2 的位置误差（ATE）与位姿帧完整率双维对比](assets/maxslam-accuracy-comparison.png)
 
-## 四类动捕实测与杠杆臂误差传播
+## 五层软硬协同与动捕实测
 
-- 20 段动捕基准实测：在覆盖近距遮挡、大幅转身与频繁俯仰的 20 段操作序列（累计 58.37 分钟）上，MaxSLAM 在头戴左目原点取得池化 Positional ATE RMSE = 4.24 mm、P95 = 8.63 mm、Orientation RMSE = 0.57°。
-- 四类场景均保持 <6 mm / <1°，其中精密维修装配低至 2.84 mm（单序列 2.69 mm），杂物装箱 3.49 mm，家庭折衣 5.43 mm，大纸箱打包 5.60 mm（0.85°）。
-- 指尖杠杆臂放大测算：原文 4.24 mm 度量头显相机光心，但策略消费末端手腕/指尖轨迹；按操作臂展 L=0.50 m 测算，0.57° 姿态误差即引入 4.97 mm 横向偏移，与平移误差正交合成达 6.53 mm（纸箱打包工况达 9.30 mm），证实相机精度必须死守 <5 mm / <0.6° 红线方能确保末端亚厘米级监督。
+MaxSLAM将终端与算法耦合为五层：硬件Synchronization（双目曝光中点与IMU时钟亚毫秒硬同步）配短曝光、出厂联合标定、学习视觉特征滤动态外点、双目视觉—惯性紧耦合桥接遮挡，以及局部滑窗加全局回环束平差输出Trajectory与Trajectories轨迹。
 
-## 开源基线幸存者偏差与五层软硬协同
+近距遮挡致开源VIO丢帧或漂移80.12 mm → 硬同步双目IMU配学习特征与全局优化 → ==池化ATE RMSE降至4.24 mm（P95 8.63 mm、姿态0.57度）且完整率99.90%==（边界：长程无回环与温漂未测）。
 
-- 揭露开源 VIO 丢帧幸存者偏差：同集横评中，MaxSLAM 位姿输出帧完整率达 99.90%（ATE 4.24 mm）；Basalt 完整率 99.80% 却在遮挡期累积 80.12 mm 严重漂移（MaxSLAM 降错 94.7%）。
-- ORB-SLAM3（14.89 mm）与 OKVIS2（13.94 mm）表面误差偏低，实因分别在最难的 25.7% 与 27.5% 遮挡帧直接放弃输出且将跟丢帧排除在 ATE 分母之外，造成 1–2 秒 Action Chunking 轨迹在关键接触瞬间拦腰断裂。
-- 五层软硬一体架构：通过自研终端实现双目与 IMU 硬件级曝光中点同步及主动短曝光、出厂联合标定锁死米制尺度、端到端学习视觉特征替代脆弱手工角点以滤除动态手物外点、紧耦合双目视觉—惯性桥接短时遮挡，并以局部滑窗加全局回环束平差压低累积漂移。
-- 真实场景任务覆盖：MaxSLAM 工程博客（Engineering Blog）展示了四类真实具身数据任务——装配（Assembly）、分拣装箱（Boxing Assorted Items / Packing）、纸箱整理（Carton Organization）与家居收纳（Household Organization）。
-- 覆盖抓取（Picking）、放置（Placing）、弯腰（Bending）与伸手（Reaching）等高频动作。
-- 几何与感知融合细节：自研技术（In-House Technology）将传感器标定（Calibration）、成像控制（Imaging Control）、多模态融合（Fusion）与地图优化（Map Optimization）协同耦合。
-- 专门应对近距遮挡（Close-Range Occlusion）与剧烈视角变化（Viewpoint Changes），在 Error P95 与 Spatial Trajectories 完整性上显著领先 Open-Source Methods，支撑 Egocentric Embodied AI Data 落地。
+在Across Four Real-World Task（四类真实操作任务评测集）的Categories分组下（覆及Objects抓取与Bending弯腰）：Repair（维修）与Assembly（装配）低至2.84 mm（单序列2.69 mm）；Boxing Assorted Items（杂物装箱，Assorted Items指混杂待分拣物件）3.49 mm；Household Organization（家居收纳）5.43 mm；纸箱Organization打包5.60 mm（0.85度）。按0.50 m臂展换算，0.57度姿态误差在指尖放大为4.97 mm，与平移误差正交合成6.53 mm（纸箱工况9.30 mm）。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查官网源码：官方图 1（0.08 vs 0.49 损失曲线）alt 属性明确声明为概念示意（ILLUSTRATIVE TRENDS），非实测 VLA 消融数值，不可误引为实测增益。
-- 内部动捕评测单段均长仅 2.92 分钟且高频回环，未覆盖跨房间 30–120 分钟无回环行走及连续佩戴 2–4 小时温漂对双目基线的影响（仍依赖 MaxLoop 在线拦截）。
-- 本工作台推断：前端硬同步与 >99.5% 帧完整率使消费手机/GoPro 加开源 SLAM 的轻资产众包路线在精细操作赛道丧失竞争力。
+- 本工作台核查：官方图1 alt声明属概念示意，不可误引为实测VLA消融；20段均长2.92分钟高频回环，未测30至120分钟无回环及温漂。
+- 本工作台推断：99.5%帧完整率与硬同步门槛，使消费手机或GoPro配开源SLAM的轻资产众包在精细操作赛道失去竞争力。
 
 ---
 

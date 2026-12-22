@@ -29,26 +29,30 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：NVIDIA 官宣的 Skild AI 合作揭示了 2026 年头部具身基模的真实工程范式——用 Cosmos/Isaac Lab/Newton 物理仿真生成接触动力学数据、以 S1 单视频上下文学习解决冷启动，再借 Foxconn 产线回流数据修正 Sim-to-Real 误差；但 66% 单步成功率与未拆解的 \$100M 年化运行率，仍不足以证明纯靠单条视频即可无工程介入稳定接管高节拍工位。
-- 定义：本篇拆解 Skild AI 将单视频上下文学习基础模型（S1 / Skild Brain）绑定至 NVIDIA Physical AI 全栈工具链（Cosmos、Omniverse、Isaac Lab、Newton 与 TensorRT）并联合 Foxconn 装配 Blackwell 系统的工程路径。
-- 背景与归属：出自 NVIDIA 官方博客（2026-09-10，Sasa Docca 撰，引述 Skild AI CEO Deepak Pathak 证言），属标杆生态伙伴背书稿，须严格区分可核验工程合作与单方自报财务/指标口径。
+- 观点：==Skild AI借NVIDIA四段栈跑通S1单视频泛化，单步66%且10个月达\$100M年化收入==；属自报非GAAP口径。
+- 定义：零权重更新单视频模型S1及NVIDIA仿真推理栈产线落地。
+- 背景与归属：NVIDIA 2026-09-10官宣，引述CEO Deepak Pathak。
 
-## Blackwell 产线实景与 NVIDIA Physical AI 四段式绑定
+## 旧范式痛点与工程基线对照
 
-- 工业产线实景首披：区别于泛化演示，Skild AI、NVIDIA 与 Foxconn 正将 Skild Brain 部署于双臂机械臂产线，执行 NVIDIA Blackwell 算力系统精密装配，覆盖汇流排（Busbar）安装、限位块放置、16 颗螺钉紧固及产线扰动下的接触力控纠偏；在盆栽测试中，S1 从录视频到真机执行总耗时压缩至 11 分钟。
-- 合成数据与仿真强化学习闭环：Skild 以 NVIDIA Cosmos 生成并转写多形态训练数据、经 Cosmos Curator 清洗标注，在 Omniverse 与 Isaac Sim 虚拟环境中依托基于 Newton 引擎的 Isaac Lab 运行强化学习，专攻接触、碰撞与力控建模以弥合 Sim-to-Real 鸿沟。
-- 底层求解器共研与端侧推理加速：双方正联合开发 GPU 加速刚体接触与抓握仿真求解器并计划通过 Newton 开源；训练分析用 Nsight、真机高频闭环部署用 TensorRT SDK，双向强化了 NVIDIA 在具身中间件生态中的事实标准，但也抬高了未来向非 NVIDIA 端侧芯片迁移的重写成本。
+传统机器人落地每接入新任务需数百条遥操作示范并重训权重，耗费50至100小时。Skild AI联手NVIDIA推出的S1采用单视频上下文学习，零权重更新即可泛化执行最长10分钟未见过任务（如11分钟录制到执行的盆栽移栽、摊煎饼、手冲咖啡与套件组装）。S1单步成功率达66%，较同类AI基线9%高出7x以上，单段视频约等价380条人工示范。在Manufacturing（电子总装制造）现场，Skild AI联合NVIDIA与Foxconn在Blackwell服务器产线部署双臂机器人，完成母线排与限位块安装、16颗螺钉锁附及扰动后自主恢复。
 
-## 商业化运行率与单步成功率口径对账
+## NVIDIA四段物理AI栈与商业飞轮
 
-- \$100M ARR 与客户数据飞轮：官方称首个商业部署 10 个月后自报年化营收运行率（Run Rate）达 \$100M，积累 60 余项覆盖制造、物流、巡检、安防与备餐的部署合作；文章披露客户协议允许将真实部署经验回流反哺模型，长尾接触失败数据回流才是推高工业良率的关键燃料。
-- 单步 66% 与 380 条等效样本边界：官方宣称 S1 可凭 1 条演示视频零微调执行最长 10 分钟任务，新多步任务单步成功率达 66%（对照同类 9% 提升超 7 倍），1 条视频约等效 380 条人工示教（省 50–100 小时），但未披露对照基线名称、测试全集、传感器配置及多步串联后的端到端整程通过率。
+Skild AI CEO Deepak Pathak拆解了支撑其Intelligence（具身通用策略）的四段NVIDIA栈：
+
+- 合成数据：用NVIDIA Cosmos与Cosmos Curator（NVIDIA大规模清洗与筛选视频及合成轨迹的数据策展工具）驱动Data Generation（规模化合成数据生成）。
+- 仿真与训练：在Omniverse与Isaac Sim中完成工位Design（产线布局设计），再进Isaac Lab配开源引擎Newton做并行训练，双方正联合开发GPU接触抓取求解器回馈Newton。
+- 端侧推理：通过Nsight剖析并以TensorRT编译加速，压低双臂实时控制延迟。
+
+单视频上下文学习省去380条遥操作 → NVIDIA四段栈叠加客户产线数据回流条款 → ==首次部署10个月后自报年化收入运行率达\$100M，签约超60家伙伴==（失效边界：若10步长程串联良率远低于66%单步指标，商业复购将承压）。
+
+同期NVIDIA博客侧栏的Supercomputing（高性能超算）与SC26（2026年国际超算大会）议程还串联了CUDA-X（科学计算与AI加速软件库）、Buck Kicks Off NVIDIA（Ian Buck大会开场演讲）、Accelerate Scientific Discovery（AI加速科研议题）、Bring Quantum Computing Into（量子接入经典超算进展）、Boosts AI Factory Resiliency（AI工厂高可用升级）、Awards（行业年度奖项）与Demand（算力需求动向），与GTC生态呼应。
 
 ## 交叉核查与口径边界
 
-- 本工作台核查确认：\$100M 属初创公司自报年化运行率（非审计 GAAP 营收），未拆解硬件集成交付与纯软件授权占比，亦未区分 60+ 合作中付费量产与 POC 试点比例。
-- 针对外部“170 亿估值”传闻，本篇 NVIDIA 一手原文未披露任何股权估值或融资条款，不可混同信源。
-- 本工作台推断：单步 66% 若无高鲁棒误差恢复难以支撑 10 步以上无人值守产线，后续成色需看 Foxconn 产线的连续班次稼动率。
+- 本工作台核查（营收口径）：\$100M为厂商自报年化运行率（非GAAP审计营收），未拆硬件与软件占比，也未区分POC与长期采购合同。
+- 本工作台核查与推断（指标留白）：原文未提外界流传的170亿估值；66%仅系单步成功率，本工作台推断10步长程端到端良率与Blackwell工位节拍仍待实测验证。
 
 ---
 

@@ -29,20 +29,17 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "utility_grid
 [本地原件归档](../../../raw/52b530b0a9beb72408c090908d7a8e76c0c828c8d2ac26f0cad721096781e0d9) · 固定材料版本 `digest-material-52b530b0a9beb72408c090908d7a8e76c0c828c8d2ac26f0cad721096781e0d9@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/d176167dex991.htm)
 
 ## 观点
+- 观点：==Flex 锁定 2027-01-04 分拆 Axiom 上市，AI 800 VDC 供电液冷资产重估==。
+- 定义：FLEX 分拆供电液冷为 AXM（FY26 营收 \$6.6B，+38%）。
+- 背景与归属：SEC EDGAR 2026-12-14 8-K 与 EX-99.1，无关联。
 
-- 观点：Flex 锁定 2027-01-04 分拆 Axiom 独立上市，==AI 800 VDC 供电与液冷基建资产正式剥离重估==。
-- 定义：Flex 于 2026-12-14 提交 Form 8-K 及 Exhibit 99.1，分拆 Cloud and Power Infrastructure 业务为 Axiom Solutions（AXM，FY26 营收 \$6.6B，+38%）。
-- 背景与归属：SEC EDGAR 官方备案（Flex 0001193125-26-495915 暨 Axiom 0001193125-26-495914）；利益披露：本工作台无涉事方关联。
+## 触发起因与主体业务锚定
+Flex LTD（FLEX，电子制造服务商）与分拆主体 Axiom Solutions International, Inc.（简称 Solutions International / AXM，主营 800 VDC 供电与液冷的 AI Power Infrastructure 电力基建商）于 2026-12-14 同步向 SEC EDGAR 提交 Exhibit 99.1（SIC 3672，致股东信首句「Dear Flex Ltd. Shareholder」）。高增供电资产剥离 → 引 \$2.0B 优先股与 \$4.565B 信贷 → ==对标 Vertiv 重估，但受 FCF 转负与大客户集中约束==（边界：受反垄断等待期牵制）。
 
-## 分拆条款与财务边界
-
-本工作台核查：Flex Ltd.（CIK 866374）与 Axiom Solutions International, Inc.（CIK 2130999）于 2026-12-14 同步提交同源 Exhibit 99.1 分拆信息声明（Item 5.02/5.03/8.01/9.01，SIC 3672），原标题「重大合同/订单」与巡检中 OPPO/Tempus AI 属采集噪音。高增长 AI 供电液冷业务剥离 → 引入 \$2.0B 战略可转优先股与独立银团信贷 → ==对标 Vertiv 与 Eaton 估值重塑，但面临现金流转负与大客户集中约束==。
-
-| 实体 | 事件/机制 | 量化口径 | 边界与风险 |
+| 实体 | 事件与机制 | 量化口径 | 边界与核查（本工作台核查） |
 | --- | --- | --- | --- |
-| Flex Ltd. (FLEX) | 实物派发分拆并保留少数股权，完成高管换届与新加坡减资审批 | 2026-12-21 股权登记，2027-01-04 按 1:1 派发约 88.0% 股份（预计美国联邦税免税），保留 12% 拟两年内变现；Michael P. Hartung 任 CEO（年薪 \$1.2M） | 仍受 Hart-Scott-Rodino 反垄断等待期、Form 10 生效及交割条件约束 |
-| Axiom Solutions (AXM) | 承接 800 VDC 供电、液冷 CDU、Axiom AI Modules 及 EPC Power，于 Nasdaq 独立上市 | Form 10 已于 12-10 生效，12-28 起代码 AXMVV；FY26 净销售额 \$6.6B（+38% / +\$1.8B）；截至 2026-09-25 六个月净销售额 \$4.710B（+44.7%）、净利 \$335M；获 General Catalyst 与 Koch 等 \$2.0B 可转优先股（初始 EV \$37.5B） | 六个月 FCF 转负至 -\$306M（上年同期 +\$43M），前两大客户占 FY26 营收 64% |
-| 管理层与资本结构 | 原 Flex CEO Revathi Advaithi 携 CFO Kevin Krumm、法务长 Scott Offer 整体转任 Axiom；Flex 侧由 Amy B. Schwetz 任 CFO、Rodrigo Castanho DallOglio 任 COO | 2026-10-14 完成 \$4.4B 收购 EPC Power 并签 \$4.565B 银团信贷支持独立运营 | 本工作台推断：杠杆抬升且高度绑定超大规模云厂商 CapEx 周期 |
+| FLEX | 1:1 实物派发分拆 | 12-21 登记、2027-01-04 派发 88%（拟免税），留 12% 两年变现 | 原标「重大合同」与 OPPO（消费电子商）/Tempus AI 属采集噪音 |
+| AXM | Nasdaq 上市（AXMVV） | FY26 \$6.6B（+38%）；半年 \$4.71B、净利 \$335M；初始 EV \$37.5B | 半年 FCF -\$306M，前两客占 64%；原高管转任，杠杆抬升（本工作台推断） |
 
 ---
 

@@ -28,15 +28,18 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 [本地原件归档](../../../raw/bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840) · 固定材料版本 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm)
 
 ## 观点
+- 观点：==Caterpillar 靠 AI 燃机重估，能源登顶第一板块==；Backlog \$78.0B。
+- 定义：重机巨头向算力电源商切换。
+- 背景与归属：Caterpillar（NYSE:CAT，CIK 0000018230）2026Q3 SEC 10-Q。
 
-- 观点：Caterpillar（NYSE: CAT）2026 Q3 Form 10-Q 显示，Power & Energy 跃居第一大板块，AI Data Center Turbines 带动 Power Generation Sales 大增 30% YoY，Backlog 达 \$78.0B。
-- 定义：核查 Caterpillar 电力板块增速、OPM、排期与订单质量。
-- 背景与归属：依据 2026 年 11 月 4 日 SEC Form 10-Q（CIK 0000018230），经本工作台核查。
+## 触发起因与主体业务锚定
+AI 缺电 → 抢购 Center Turbines（数据中心燃机）→ 拉动 Generation Sales（发电营收）+30% YoY。Solar Turbines 排期至 2029–2030，Anthropic 付 \$3.4B 锁 1.7 GW。
 
-## 电力放量与边界
-
-- 板块与席位：Q3 Power & Energy 营收 \$8.784B（+18% YoY），营业利润 \$2.143B（+31%，OPM 24.4%），Power Generation Sales 达 \$3.421B；Solar Turbines 排至 2029–2030 年，Anthropic 斥 \$34 亿买 OnePWR 1.7 GW 席位。
-- 风险核查：本工作台核查提示，\$78.0B Backlog 含定金锁定席位，信贷收紧时存取消风险。
+| 板块 | Q3 数据 | 本工作台核查 |
+|---|---|---|
+| 集团 | \$20.682B（+17% YoY）；Backlog \$78.0B | 含定金锁单，信用收紧具撤单风险 |
+| 能源 | \$8.784B（+18%），利 \$2.143B（OPM 24.4%） | 超越工程机械居首 |
+| 发电 | Power Generation \$3.421B（+30% YoY） | 受制并网与扩产 |
 
 ---
 

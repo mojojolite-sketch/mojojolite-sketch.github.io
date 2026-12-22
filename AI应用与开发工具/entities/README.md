@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 90 | 68 | 56 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 124 | 241 | 89 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 125 | 250 | 98 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -26,7 +26,7 @@
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [查看档案](people/Alec%20Flowers.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | Anthropic | [Official Site](https://claude.com/) | [查看档案](companies/Anthropic.md) |
-| Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [GitHub](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | Arjun Shukla | [GitHub](https://github.com/arjun988) | [查看档案](people/Arjun%20Shukla.md) |
 | BeyondMath | [LinkedIn](https://www.linkedin.com/company/beyondmath/) | [查看档案](companies/BeyondMath.md) |
 | BeyondMath | [X (Twitter)](https://x.com/BeyondMathLtd) | [查看档案](companies/BeyondMath.md) |
@@ -215,9 +215,10 @@
 | @YODELAGARZA (X) | [X](https://x.com/YODELAGARZA) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40YODELAGARZA%20%28X%29.md) |
 | ABB | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/ABB.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 8 | — | [查看档案](companies/Akamai.md) |
+| Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [Amazon and Instinct partner to make agentic s…](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) | 1 | 1 | 0 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/AMD.md) |
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
-| Anthropic | [github](https://github.com/anthropics)、[Web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +8 | 5 | 9 | 12 | Anthropic 开源项目 Rattle 发布主体入口 Claude 官方入口 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [GitHub](https://github.com/anthropics)、[web\_search\_only](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +9 | 6 | 10 | 12 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | AspenTech | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AspenTech.md) |
 | AVEVA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AVEVA.md) |
@@ -273,7 +274,7 @@
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 11 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | Meta | [Official Site](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat F… | [查看档案](companies/Meta.md) |
 | Microsoft | [机构官网](https://www.microsoft.com/en-us/research/) | [LLM-as-Jev: LLMs Are Already Jev-Style Decisi…](https://arxiv.org/abs/2610.02076) | 1 | 1 | 1 | • Microsoft Research 研究团队发布 LLM-as-Jev（arXiv:2610.02076v3）。 | [查看档案](companies/Microsoft.md) |
-| Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；… | [查看档案](companies/Modal.md) |
+| Modal | [Official Site](https://modal.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/Modal.md) |
 | Model Hardware Standard (MHS) | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Model%20Hardware%20Standard%20%28MHS%29.md) |
 | Modular | [official](https://www.modular.com/)、[github](https://github.com/modular) | [MAX 26.8: 20 new models across 13 architectur…](https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types) | 1 | 1 | 2 | MAX 推理平台与 Mojo 系统编程语言官方发布主体 MAX 与 Mojo 开源代码与内核仓库入口 | [查看档案](companies/Modular.md) |
 | Montaj | [Web](https://montaj.ag/) | [theSamPadilla/montaj: README & 2026-11-27 Ren…](https://github.com/theSamPadilla/montaj) | 1 | 1 | 3 | — | [查看档案](companies/Montaj.md) |
@@ -281,11 +282,11 @@
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
 | Notion | [website](https://www.notion.com/) | [The Next Era of Notion](https://www.notion.com/blog/the-next-era-of-notion) +4 | 1 | 5 | 3 | — | [查看档案](companies/Notion.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +7 | 6 | 8 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +8 | 7 | 9 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Ollama | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ollama.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [The path to an AI-native SDLC: where and how …](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) +4 | 5 | 5 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
-| OpenAI | [web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +5 | 6 | 6 | 3 | 官方发布主体 | [查看档案](companies/OpenAI.md) |
+| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [The path to an AI-native SDLC: where and how …](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) +10 | 11 | 11 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
+| OpenAI | [web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +6 | 7 | 7 | 3 | — | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
 | OSIsoft | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OSIsoft.md) |
 | PhysicsX | [Official Website](https://www.physicsx.ai/) | [How an AI Agent Cracked an Industry Benchmark](https://www.physicsx.ai/resources/how-an-ai-agent-cracked-an-industry-benchmark) +1 | 1 | 2 | 2 | PhysicsX 公司主页 | [查看档案](companies/PhysicsX.md) |

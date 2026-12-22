@@ -28,33 +28,53 @@ origin_domain: "other"
 
 ## 观点
 
-- 观点：Linear 借低延迟工艺质感与零付费买量在成立第 2 年实现盈利、第 7 年迈过 \$1 亿 ARR 且录得 177% NRR，其近期跃升不仅源于设计口碑，更因卡位 AI Coding Agent 工作流协调中枢，但该意见化极简模式难直接平移至强定制传统大企业。
-- 定义：由 Karri Saarinen 等创立的软件研发与 AI 代理协作系统，以「Craft（工艺）」替代流水线功能堆砌，通过产品重力实现零营销口碑扩散。
-- 背景与归属：综合 CEO Karri Saarinen 2025-05 Figma Config 演讲、2025-06 C 轮公告、2026-08 员工回购披露及 Cosign 榜单核验；Saarinen 代表管理层对传统重配置工具 Jira 开展差异化对位。
+- 观点：==Linear 以工艺自律与 AI 代理重构软件协作，跑出超高人效==；不过早期零营销说法与社区榜单需按一手时间线核实。
+- 定义：工艺复归周期指工业品经手工、指标化量产后，因同质化倦怠而重回品质与判断力的历史规律。
+- 背景与归属：Linear 联合创始人兼 CEO Karri Saarinen（萨里宁）2025 年 Figma Config 演讲、Series C 博客及 2026 年公开披露。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · The cycle of craft: Craft leads to new technology which enables us to build faster which…](assets/auto_web_3a64ce7d_fig1.webp)
 ![原站图表 · A venn diagram with three circles: Belief, care, and craft. Quality happens at the inter…](assets/auto_web_3a64ce7d_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-## 工艺周期、AI 不可外包性与七项内部法则
+## 命题界定、主旨定义与操作框架
 
-1. 工艺周期与 AI 底材变革：Saarinen 援引 1927 年《大西洋月刊》指出，技术跃迁反复经历「工艺孕育新技术、规模降本稀释品质、用户厌倦平庸触发复兴」的循环。生成式 AI 是类似电力的底材（Substrate），工业化剥离了双手，而 AI 试图将创作者的判断力与 Taste 一并外包；引用 Christopher Alexander 的「无名的品质」，强调在代码生成边际成本归零时，不可外包的用心与审美反成软件护城河。
-2. 资本效率与 AI 代理增长极：Linear 2019 年创立，公开 Beta 后约 12 个月盈利；过去 6 年零 A/B 测试、零 SEO 与增长黑客，在达 \$1.25B 估值（2025-06 完成 \$8,200 万 C 轮）前累计仅融资 \$1.342 亿。2026 年 ARR 破 \$1 亿、付费企业超 40,000 家（涵盖 OpenAI 约 3,000 用户、Cursor、Salesforce、Figma、Ramp、Cognition）、NRR 达 177%，8 月按 \$2.5B 估值回购 \$9,900 万员工股；其 AI Agent 平台覆盖 95% 付费工作区并生成 50% 新建任务。
-3. 落地的七项品质法则：内部执行「品质为北极星」「直觉与客户对话优先于局部数据」「引入实操试工期招聘」「3–5 人自治小组决策」「取消流水线交接全程迭代」「MVP 仅限内部试用」及「7 天零 Bug 闭环」，交汇于 Belief、Craft 与 Care 三支柱。
+2025 年 5 月 27 日，Saarinen 在 Figma Config 提出“为何品质如此稀缺”，引用 1927 年《大西洋月刊》文章指出，工业社会总在手工、量产与品质复归间循环。大规模生产曾把工匠的手与成品剥离，而生成式 AI 作为类似电力与互联网的基质跃迁，正试图把判断力与品味一并外包。
 
-## 常见误传与一手时间线对账
+Saarinen 援引建筑理论家 Christopher Alexander（亚历山大）的“无名之质”，主张代码生成成本趋近于零时，==稀缺资源已从代码吞吐转向人的审美判断与克制==。在 Linear，这一命题落为由信念、工艺与用心串联的七项准则：
 
-| 核查维度 | 常见误传口径 | 一手信源核实结果 |
-| :--- | :--- | :--- |
-| \$1 亿 ARR 时间点 | 误传零营销第 4 年破 \$1 亿 ARR | 第 2 年盈利、第 4 年超 10,000 付费客户；破 \$1 亿 ARR 实为 2026 年（第 7 年） |
-| 零营销支出口径 | 笼统称营销费用为零 | 早期累计付费投放约 \$3.5 万–\$3.6 万，后期已增设 Field Marketing 岗位 |
-| a16z Taste 榜单 | 误传为 a16z 官方评选固定榜 | 实为 a16z 孵化受邀制社区 Cosign 动态投票快照（2026-10 末 Apple 第 1、Linear 第 2） |
+- 品质为北极星：将交互流畅度置于短期指标之上，不做 A/B 测试，也不靠 SEO（搜索引擎优化）或增长黑客拉新。
+- 直觉与客户先于数据：决策来自一线客户反馈与产品直觉，避免仪表盘指标替代真实体验。
+- 试工招聘与无交接小队：通过真实试工筛选在意细节的人，保持 3–5 人自治小队端到端负责，消除交接损耗。
+- 内部 MVP 与七日清零缺陷：MVP 仅限内部打磨，上线后执行 7 天 Zero Bugs 纪律防技术债堆积。
+
+小团队端到端自治 → 消除跨部门交接与指标内耗 → 以高完成度触发开发者口碑扩散
+
+## 商业化轨迹与 AI 代理转型
+
+Linear 成立于 2019 年，公测约 12 个月即在第二年盈利，第四年突破 10,000 家付费客户。2025 年 6 月 10 日完成 \$82M Series C 融资（估值 \$1.25B，此前累计融资 \$134.2M），由 Accel 领投，Sequoia（Sequoia Capital，红杉资本）、01A、Designer Fund（专注设计驱动型初创公司的风投基金）、Seven Seven Six 与 Indie.vc 参投。彼时客户超 15,000 家，含 OpenAI、CashApp（Block 旗下移动支付与金融应用）、Ramp、Scale AI 与 Boom。
+
+2026 年（第七年），Linear 经常性收入突破 \$100M，服务超 40,000 家付费企业（OpenAI 约 3,000 席，新增 Salesforce、Figma、Cursor、Cognition），净美元留存率 177%，8 月以 \$2.5B 估值完成 \$99M 员工老股要约收购。产品端，Linear for Agents 与 Linear AI 覆盖 95% 付费工作区并生成约 50% 新建工单：
+
+AI 编码代理批量产出任务 → 传统工单系统沦为低效表单 → Linear 承接代理分发与人工审阅
+
+## 硅谷社区背书与 Cosign 生态观察
+
+在 Andreessen Horowitz（a16z）孵化的邀请制创业背书社区 Cosign（联合签名背书平台，由受邀创始人与投资人实名投票推荐公司）中，2026 年 10 月下旬快照显示 Linear 紧随 Apple 排第二。
+
+平台聚集一批活跃 Founder 与 Partner（风投合伙人，主导投资与投后决策的角色），如 Affirm（美国先买后付金融科技公司）创始人 Max Levchin、Sequoia Capital Partner Jim Goetz，及掌舵 Andreessen Horowitz 旗下 American Dynamism（美国活力赛道，聚焦国防、制造与基建等硬科技领域）的 David Ulevitch。Matrix 合伙人 Ilya Sukhar 亦在社区公开赞誉 Charlie（查理，Matrix 生态获背书的创业者）与 Jackson，平台同时沉淀出 AML（反洗钱，金融犯罪监测与合规审查技术）Leaders 等垂直榜单。
+
+| 流传说法 | 一手时间线核实 | 口径差异 |
+| --- | --- | --- |
+| 四年达 \$100M ARR | 第四年超 10,000 客户；第七年（2026）破 \$100M ARR | 压缩了三年扩张周期 |
+| 严格零营销投入 | 早期广告约 \$35k–\$36k，后期设 Field Marketing | 极低获客成本，与字面零支出有别 |
+| Cosign 为 a16z 固定榜 | 邀请制动态投票，2026 年 10 月下旬快照排第二 | 随投票浮动且具圈层偏差 |
 
 ## 交叉核查与口径边界
 
-- 本工作台核查：中文传播普遍将第 4 年客户里程碑与第 7 年营收里程碑错位混写；Linear 财务利润率明细与细分获客漏斗未经公开审计披露。
-- 本工作台推断：Linear 破亿 ARR 与 177% NRR 的爆发高度受益于 2025–2026 年承接 Coding Agent 任务协同，其极简意见化范式在强合规审批或非软件主导传统组织中的渗透天花板仍存。
+- 本工作台核查：Saarinen 七项原则与 2025 年 6 月 \$82M Series C、\$1.25B 估值有官方博客支撑；2026 年 \$100M ARR、177% NRR 与 \$2.5B 估值来自科技媒体披露，未经审计。
+- 本工作台核查：Cosign 榜单反映硅谷受邀 Founder 与 Partner 偏好，与大众企业软件市场份额存在错位。
+- 本工作台推断：AI 代理接管一半工单后，Linear 估值弹性取决于按席位收费向代理用量计费的过渡能力。
 
 ---
 

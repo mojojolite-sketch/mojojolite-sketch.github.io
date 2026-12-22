@@ -1583,96 +1583,123 @@ mark,
   font-size: 12px;
   color: var(--muted);
 }
+/* Mineral watercolor washes behind topic bubbles (Yuasa Ink) */
+.topic-wash-g {
+  mix-blend-mode: multiply;
+  transition: opacity 200ms ease;
+}
+.topic-wash-outer { opacity: 0.14; stroke: none; }
+.topic-wash-inner { opacity: 0.17; stroke: none; }
+.topic-wash-g.is-dimmed { opacity: 0.04; }
+.topic-wash-g.is-selected .topic-wash-outer,
+.topic-wash-g.is-hover-target .topic-wash-outer { opacity: 0.24; }
+.topic-wash-g.is-selected .topic-wash-inner,
+.topic-wash-g.is-hover-target .topic-wash-inner { opacity: 0.28; }
+.topic-wash-g.is-neighbor .topic-wash-outer { opacity: 0.18; }
+.topic-wash-g.is-neighbor .topic-wash-inner { opacity: 0.21; }
+
 .topic-bubble-group { cursor: pointer; }
 .topic-bubble-circle {
-  fill: var(--paper-alt);
-  stroke: var(--accent);
-  stroke-width: 1.6px;
-  transition: fill 150ms ease, stroke-width 150ms ease, opacity 150ms ease;
+  fill: transparent;
+  stroke: transparent;
+  stroke-width: 1.4px;
+  stroke-dasharray: 5 3;
+  transition: stroke 160ms ease, stroke-opacity 160ms ease, opacity 150ms ease;
 }
 .topic-bubble-group.is-fallback .topic-bubble-circle {
-  fill: var(--ink-blue-soft);
-  stroke: var(--ink-blue);
-  stroke-dasharray: 5 4;
+  stroke-dasharray: 3 4;
 }
 .topic-bubble-group:hover .topic-bubble-circle,
 .topic-bubble-group.is-selected .topic-bubble-circle {
-  fill: var(--highlight);
-  stroke-width: 2.5px;
+  stroke: var(--tb-ink, #176b5e);
+  stroke-opacity: 0.58;
+  stroke-width: 1.6px;
 }
 .topic-bubble-group.is-neighbor .topic-bubble-circle {
-  fill: var(--paper-alt);
-  stroke-width: 2.2px;
+  stroke: var(--tb-ink, #176b5e);
+  stroke-opacity: 0.42;
+  stroke-width: 1.35px;
 }
-.topic-bubble-group.is-dimmed { opacity: 0.34; }
+.topic-bubble-group.is-dimmed { opacity: 0.24; }
 .topic-bubble-dot {
-  fill: var(--accent);
-  opacity: 0.85;
+  fill: var(--tb-ink, #176b5e);
+  opacity: 0.56;
+  mix-blend-mode: multiply;
   cursor: pointer;
-  transition: transform 120ms ease, opacity 120ms ease;
+  transition: transform 120ms ease, opacity 120ms ease, stroke-width 120ms ease;
 }
 .topic-bubble-dot[data-kind="dialogue"],
 .topic-bubble-dot[data-kind="research"] {
-  fill: #6a8376;
+  fill: #546e66;
+  opacity: 0.42;
 }
 .topic-bubble-dot[data-kind="news"] {
-  fill: #9c4a39;
+  fill: #b83324;
+  opacity: 0.52;
 }
 .topic-bubble-dot.is-fresh {
-  stroke: var(--ink);
-  stroke-width: 1.35px;
-  opacity: 1;
+  stroke: #1a1d1b;
+  stroke-opacity: 0.55;
+  stroke-width: 1.15px;
+  opacity: 0.78;
 }
 .topic-bubble-group.is-fallback .topic-bubble-dot {
-  fill: var(--ink-blue);
+  fill: #6a736e;
+  opacity: 0.46;
 }
+/* Translucent soaking mineral bridge beads (zero hard rim / zero hollow ring) */
 .topic-bubble-dot.is-bridge {
-  fill: var(--paper);
-  stroke: var(--accent);
-  stroke-width: 1.8px;
+  fill: var(--tb-ink, #176b5e);
+  stroke: none;
+  opacity: 0.68;
 }
 .topic-bubble-dot.is-bridge[data-kind="dialogue"],
 .topic-bubble-dot.is-bridge[data-kind="research"] {
-  stroke: #6a8376;
+  fill: #546e66;
+  stroke: none;
 }
 .topic-bubble-dot.is-bridge[data-kind="news"] {
-  stroke: #9c4a39;
+  fill: #b83324;
+  stroke: none;
 }
 .topic-bubble-dot.is-bridge.is-fresh {
-  stroke: var(--ink);
-  stroke-width: 2.1px;
+  stroke: #1a1d1b;
+  stroke-opacity: 0.6;
+  stroke-width: 1.25px;
 }
 .topic-bubble-group.is-fallback .topic-bubble-dot.is-bridge {
-  fill: var(--paper);
-  stroke: var(--ink-blue);
+  fill: #6a736e;
+  stroke: none;
 }
-.topic-bubble-dot.is-dimmed { opacity: 0.2; }
+.topic-bubble-dot.is-dimmed { opacity: 0.12; }
 .topic-bubble-dot.is-edge-lit {
-  opacity: 1 !important;
-  fill: var(--accent);
-  stroke: var(--ink);
-  stroke-width: 2px;
+  opacity: 0.92 !important;
+  stroke: #1a1d1b;
+  stroke-width: 1.5px;
 }
 .topic-bubble-dot:hover {
-  opacity: 1;
+  opacity: 0.94;
+  stroke: #1a1d1b;
+  stroke-width: 1.3px;
 }
 .topic-bubble-title {
-  fill: var(--ink);
+  fill: #161816;
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: 13.5px;
+  font-weight: 500;
   paint-order: stroke;
-  stroke: var(--paper);
-  stroke-width: 4px;
+  stroke: rgba(248, 247, 242, 0.90);
+  stroke-width: 3.4px;
   stroke-linejoin: round;
 }
 .topic-bubble-meta {
-  fill: var(--ink-body);
-  font-family: var(--font-sans);
+  fill: #4f5450;
+  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
-  font-size: 12px;
+  font-size: 11px;
   paint-order: stroke;
-  stroke: var(--paper);
-  stroke-width: 4px;
+  stroke: rgba(248, 247, 242, 0.90);
+  stroke-width: 3.2px;
   stroke-linejoin: round;
 }
 .topic-legend-bar {
@@ -1697,24 +1724,23 @@ mark,
   background: var(--accent);
   display: inline-block;
 }
-.topic-legend-dot.is-hard { background: var(--accent); }
-.topic-legend-dot.is-secondary { background: #6a8376; }
-.topic-legend-dot.is-news { background: #9c4a39; }
+.topic-legend-dot.is-hard { background: #176b5e; }
+.topic-legend-dot.is-secondary { background: #546e66; }
+.topic-legend-dot.is-news { background: #b83324; }
 .topic-legend-dot.is-fresh {
-  background: var(--accent);
-  box-shadow: 0 0 0 1.4px var(--paper), 0 0 0 2.6px var(--ink);
+  background: #176b5e;
+  box-shadow: 0 0 0 1.4px var(--paper), 0 0 0 2.6px #1a1d1b;
 }
 .topic-legend-dot.is-bridge {
-  background: var(--paper);
-  border: 1.8px solid var(--accent);
-  width: 10px;
-  height: 10px;
-  box-sizing: border-box;
+  background: #176b5e;
+  box-shadow: 0 0 0 1.4px #f8f7f2;
+  width: 9px;
+  height: 9px;
 }
 .topic-legend-line {
   width: 22px;
   height: 2px;
-  background: var(--accent);
+  background: #d4381c;
   opacity: 0.65;
   display: inline-block;
 }
@@ -1729,10 +1755,28 @@ mark,
   stroke-width: 16px;
   cursor: pointer;
 }
+.topic-edge-glow {
+  fill: none;
+  stroke: #e86b42;
+  stroke-width: 7.5px;
+  stroke-linecap: round;
+  mix-blend-mode: multiply;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+.topic-edge-g:hover .topic-edge-glow,
+.topic-edge-g.is-lit .topic-edge-glow {
+  opacity: 0.26;
+}
+.topic-edge-g.is-selected .topic-edge-glow {
+  opacity: 0.34;
+}
 .topic-edge-path {
   fill: none;
-  stroke: var(--accent);
+  stroke: rgba(26, 30, 28, 0.28);
   stroke-linecap: round;
+  mix-blend-mode: multiply;
   transition: stroke-opacity 150ms ease, stroke-width 150ms ease, stroke 150ms ease;
 }
 .topic-edge-g.is-weak .topic-edge-path {
@@ -1741,11 +1785,30 @@ mark,
 .topic-edge-g:hover .topic-edge-path,
 .topic-edge-g.is-lit .topic-edge-path,
 .topic-edge-g.is-selected .topic-edge-path {
-  stroke: var(--accent);
+  stroke: #d4381c;
   stroke-opacity: 0.92 !important;
 }
 .topic-edge-g.is-selected .topic-edge-path {
-  stroke-width: 3.6px !important;
+  stroke-width: 3.0px !important;
+}
+.topic-edge-end,
+.topic-edge-fleck {
+  fill: #d4381c;
+  stroke: none;
+  mix-blend-mode: multiply;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease;
+}
+.topic-edge-g:hover .topic-edge-end,
+.topic-edge-g.is-lit .topic-edge-end,
+.topic-edge-g.is-selected .topic-edge-end {
+  opacity: 0.80;
+}
+.topic-edge-g:hover .topic-edge-fleck,
+.topic-edge-g.is-lit .topic-edge-fleck,
+.topic-edge-g.is-selected .topic-edge-fleck {
+  opacity: 0.58;
 }
 .topic-edge-g.is-dimmed,
 .topic-edge-badge-g.is-dimmed {
@@ -1760,14 +1823,20 @@ mark,
 .topic-edge-badge-g:hover .topic-edge-badge-bg,
 .topic-edge-badge-g.is-lit .topic-edge-badge-bg,
 .topic-edge-badge-g.is-selected .topic-edge-badge-bg {
-  stroke: var(--accent);
-  fill: var(--highlight);
+  stroke: transparent;
+  fill: rgba(229, 77, 52, 0.24);
+  mix-blend-mode: multiply;
 }
 .topic-edge-badge-txt {
   fill: var(--ink);
   font-family: var(--font-mono);
   font-size: 11px;
   pointer-events: none;
+}
+.topic-edge-badge-g:hover .topic-edge-badge-txt,
+.topic-edge-badge-g.is-lit .topic-edge-badge-txt,
+.topic-edge-badge-g.is-selected .topic-edge-badge-txt {
+  fill: #121514;
 }
 .topic-edge-badge-g.is-weak .topic-edge-badge-bg,
 .topic-edge-badge-g.is-weak .topic-edge-badge-txt {
@@ -1899,63 +1968,93 @@ mark,
   overflow-y: auto;
   padding-right: 4px;
 }
+.topic-hover-ray-glow {
+  fill: none;
+  stroke: #35a896;
+  stroke-width: 6px;
+  stroke-linecap: round;
+  opacity: 0.18;
+  pointer-events: none;
+}
+.topic-hover-ray-glow.is-cite {
+  stroke: #e86b42;
+}
 .topic-hover-ray {
   fill: none;
-  stroke: var(--accent);
-  stroke-width: 2.1px;
+  stroke: #1f7467;
+  stroke-width: 1.7px;
   stroke-linecap: round;
   transition: stroke-dashoffset 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .topic-hover-ray.is-cite {
-  stroke: var(--ink-blue);
+  stroke: #d4381c;
   stroke-dasharray: 5 4;
 }
 .topic-hover-ray-end {
-  fill: var(--accent);
-  stroke: var(--paper);
-  stroke-width: 1.6px;
+  fill: #1f7467;
+  stroke: none;
+  mix-blend-mode: multiply;
+  opacity: 0.82;
 }
 .topic-hover-ray-end.is-cite {
-  fill: var(--ink-blue);
+  fill: #d4381c;
 }
 .topic-hover-ray-pill {
-  fill: var(--paper);
-  stroke: var(--accent);
+  fill: #f8f7f2;
+  stroke: #1f7467;
   stroke-width: 1.25px;
 }
 .topic-hover-ray-tag.is-cite .topic-hover-ray-pill {
-  stroke: var(--ink-blue);
+  stroke: #d4381c;
 }
 .topic-hover-ray-lbl {
-  fill: var(--ink);
+  fill: #161816;
   font-family: var(--font-sans);
   font-size: 11px;
 }
 .topic-hover-ray-tag.is-cite .topic-hover-ray-lbl {
-  fill: var(--ink-blue);
+  fill: #d4381c;
+}
+.topic-hover-reticle {
+  fill: none;
+  stroke: #d4381c;
+  stroke-width: 1.65px;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+.topic-hover-reticle.is-cooccur {
+  stroke: #1f7467;
 }
 svg.has-dot-hover .topic-bubble-group:not(.is-hover-target) {
-  opacity: 0.42;
+  opacity: 0.30;
+}
+svg.has-dot-hover .topic-wash-g:not(.is-hover-target) {
+  opacity: 0.05;
 }
 svg.has-dot-hover .topic-edge-g,
 svg.has-dot-hover .topic-edge-badge-g {
-  opacity: 0.14;
+  opacity: 0.12;
 }
 .topic-bubble-group.is-hover-target .topic-bubble-circle {
-  stroke-width: 2.2px;
+  stroke: var(--tb-ink, #176b5e);
+  stroke-opacity: 0.56;
+  stroke-width: 1.6px;
 }
 .topic-bubble-dot.is-hover-src {
-  fill: var(--accent) !important;
-  stroke: var(--ink);
-  stroke-width: 2.2px;
+  fill: #d4381c !important;
+  stroke: #1a1d1b;
+  stroke-width: 1.9px;
   opacity: 1 !important;
 }
 .topic-bubble-dot.is-hover-target-dot {
-  fill: var(--ink-blue) !important;
-  stroke: var(--ink);
-  stroke-width: 1.8px;
+  fill: #20428d !important;
+  stroke: #1a1d1b;
+  stroke-width: 1.7px;
   opacity: 1 !important;
 }
+.tb-frame-tick { stroke: rgba(26, 29, 27, 0.30); stroke-width: 0.9px; stroke-linecap: round; }
+.tb-frame-crop { fill: none; stroke: #d4381c; stroke-width: 1.5px; stroke-linecap: round; opacity: 0.80; pointer-events: none; }
+.tb-hanko-mark { opacity: 0.68; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) {
   .topic-hover-ray { transition: none !important; }
 }
@@ -3124,4 +3223,61 @@ details.ent-src-details > ul.md-ul {
   font-family: var(--font-mono);
   font-size: 12px;
   color: var(--muted);
+}
+
+/* Site-Wide Masaaki Yuasa Gouache & Calligraphic Ink Link Hover Overlay */
+@keyframes rwYuasaLinkSlash {
+  0% { opacity: 0; transform: translateX(-8px) scaleX(0.58) skewX(-7deg); }
+  65% { opacity: 1; transform: translateX(1.5px) scaleX(1.02) skewX(1deg); }
+  100% { opacity: 1; transform: translateX(0) scaleX(1) skewX(0deg); }
+}
+.rw-yuasa-link-svg {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  pointer-events: none;
+  z-index: 95;
+  mix-blend-mode: multiply;
+  overflow: visible;
+}
+.rw-yl-g {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+.rw-yl-g.is-painted {
+  animation: rwYuasaLinkSlash 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.rw-yl-outer { opacity: 0.21; }
+.rw-yl-g.is-box .rw-yl-outer { opacity: 0.24; }
+.rw-yl-core { opacity: 0.18; }
+.rw-yl-g.is-box .rw-yl-core { opacity: 0.21; }
+.rw-yl-line {
+  fill: none;
+  stroke-width: 1.55px;
+  stroke-linecap: round;
+  opacity: 0.80;
+}
+.rw-yl-fleck { opacity: 0.38; }
+.rw-yl-g.is-box .rw-yl-fleck { opacity: 0.44; }
+.is-yuasa-link-hover,
+.is-yuasa-link-hover:hover {
+  text-decoration: none !important;
+  color: #121514 !important;
+}
+.is-yuasa-box-hover,
+.is-yuasa-box-hover:hover {
+  border-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  color: #121514 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rw-yl-g.is-painted {
+    animation: none !important;
+    opacity: 1;
+  }
 }

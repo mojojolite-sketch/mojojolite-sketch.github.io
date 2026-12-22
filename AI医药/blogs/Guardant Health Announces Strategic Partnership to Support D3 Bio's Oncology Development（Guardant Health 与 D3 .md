@@ -27,45 +27,41 @@ origin_domain: "press"
 [本地原件归档](../../../raw/5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a) · 固定材料版本 `digest-material-5490d58de548e3e8137438d66d7bad2baf230cb9d2f3e5318fe68611ce61a49a@1` · [一手原站](https://www.prnewswire.com/apac/news-releases/guardant-health-announces-strategic-partnership-to-support-d3-bios-oncology-development-302952622.html)
 
 ## 观点
+- 观点：==Guardant Health 与 D3 Bio 达成三年期肿瘤研发合作，借液体活检切入中国原研药企全球 KRAS 管线==，卡位潜在伴随诊断注册权。
+- 定义：拆解双方覆盖患者分层、纵向分子监测、耐药分析与 CDx 探索的研发协议及 KRAS 管线基线。
+- 背景与归属：Guardant Health 与 D3 Bio 2026-12-03 联合通稿及学术会议一手披露；财务条款未披露。
 
-- 观点：Guardant Health 与 D3 Bio 达成三年期肿瘤研发战略合作，反映 Guardant AMEA 正将液体活检与组织基因组平台切入中国原研出海药企的全球 KRAS 临床管线。
-- 定义：本次合作为临床研发期生物标志物与分子监测框架协议，覆盖患者队列分层、纵向分子反应监测、耐药机制分析及潜在伴随诊断探索，财务条款未披露。
-- 背景与归属：Guardant Health 与 D3 Bio 联合通稿（利益披露：双方商业合作宣发，无第三方审计）。
+## 触发起因与主体业务锚定
+2026 年 12 月 3 日（北美稿 12 月 2 日），精准肿瘤检测龙头 Guardant Health（Nasdaq: GH，主营液体活检与组织基因组检测）与临床阶段药企 D3 Bio, Inc.（2020 年创立于上海，持全部管线全球权益）宣布签署三年期战略合作，由 Guardant Health AMEA CEO Simranjit Singh 与 D3 Bio 创始人兼 CEO 陈之键（George Chen, M.D.）牵头。
 
-## 合作架构与技术交付范围
+协议围绕 D3 Bio 的 KRAS（高频驱动实体瘤生长的致癌基因）靶向管线，由 Guardant 提供血液与组织检测、数据及科研分析，落地四项环节：
+- 患者筛选与队列分层：用液体活检与组织图谱识别获益人群，优化全球试验入组。
+- 纵向分子反应监测：给药期动态追踪分子信号，提供疗效与持久性证据。
+- 生物标志物与耐药分析：解析应答及获得性耐药（如 KRAS 基因扩增）的基因组机制。
+- 潜在伴随诊断（CDx）评估：整合临床与基因组数据辅助联合策略，为注册期 CDx 留接口。
 
-Guardant Health（Nasdaq: GH）与临床阶段生物技术公司 D3 Bio, Inc. 于 2026 年 12 月 3 日（美通社亚太稿；北美稿为 12 月 2 日）联合发布题为《Guardant Health Announces Strategic Partnership to Support D3 Bio's Oncology Development》的官方公告，宣布达成三年期战略合作，合作由 Guardant Health AMEA 首席执行官 Simranjit Singh 与 D3 Bio 创始人、董事长兼首席执行官陈之键（George Chen, M.D.）牵头推进。根据公告，Guardant Health 将提供血液与组织基因组检测技术、数据能力及肿瘤学专业支持，围绕四项研发环节落地：
+D3 Bio 推进多瘤种全球 3 期临床 → 急需跨区域纵向分子监测与耐药分型 → ==Guardant AMEA 借三年框架切入 KRAS 管线，在 Biopharma 赛道对标 Natera==（失效边界：协议未锁定具体检测型号与商业收费）。
 
-- 患者筛选与队列分层：通过液体活检与组织基因组图谱识别最可能从靶向治疗获益的患者人群，优化临床试验入组策略。
-- 纵向分子反应监测：在治疗周期内动态追踪肿瘤分子信号变化，为临床疗效评估与持久性判断提供分子层面证据。
-- 转化生物标志物与耐药分析：依托科研用途（research-use）基因组分析能力，解析靶向治疗应答与获得性耐药的基因组驱动机制。
-- 潜在伴随诊断探索：在现有临床研发合作基础上，为后续注册阶段潜在的伴随诊断（CDx）开发预留合作接口。
+## D3 Bio 管线基线与商业竞争格局
+合作首批聚焦 D3 Bio 的 KRAS 管线：注册临床准备期的 Elisrasib（D3S-001，公司称 Next-Generation KRAS G12C Inhibitor 即新一代 KRAS G12C 抑制剂，共价结合 GDP 非活性态即 OFF 态阻断信号；KRAS G12C 指第 12 位甘氨酸突变为半胱氨酸亚型）、进入 1 期的口服双态（ON/OFF）KRAS G12D（第 12 位甘氨酸突变为天冬氨酸亚型）抑制剂 D3S-003，以及选择性 ERK1/2 抑制剂 D3S-002。
 
-## D3 Bio 肿瘤管线与 KRAS 临床数据基线
+| 管线资产 | 机制与阶段 | 关键疗效与安全性基线（2026 年一手披露） |
+| --- | --- | --- |
+| Elisrasib (D3S-001) | 新一代 OFF 态 KRAS G12C 抑制剂；一线 NSCLC（非小细胞肺癌，ASCO 2026 2 期） | 单药 ORR（客观缓解率，肿瘤显著缩小占比）78.0%（DCR 95.1%、mPFS 12.4 月）；联帕博利珠单抗 ORR 81.3%（DCR 97.9%、mPFS 未达到），跨 PD-L1 有效 |
+| Elisrasib (D3S-001) | 同上（600 mg QD）；二线及以上实体瘤（AACR 即美国癌症研究协会 2026 年会 2 期） | 初治 NSCLC（n=68）ORR 58.8%、mDoR 16.5 月、mPFS 12.2 月；耐药 NSCLC（n=31）ORR 32.3%、mPFS 8.1 月（5 例 KRAS 扩增 4 例缩瘤、DCR 100%）；CRC 单药（n=32）46.9%、联西妥昔单抗（n=29）62.1%；PDAC（n=20）65.0%、mPFS 13.5 月；>=3 级 TRAE 8.7%–15.6% |
+| D3S-003 | 口服双态（ON/OFF）KRAS G12D 抑制剂；2026 年启动 1 期 | 临床前展示抗肿瘤活性并完成药代动力学建模 |
 
-本次合作首批支持 D3 Bio 的 KRAS 靶向肿瘤管线，包括处于临床后期准备阶段的 KRAS G12C 抑制剂 elisrasib（D3S-001）以及已进入 1 期临床的双态 KRAS G12D 抑制剂 D3S-003。结合合作通稿引用及 D3 Bio 于 2026 年 ASCO、AACR 公布的一手 2 期临床数据，主要管线基线如下：
+D3 Bio 已于 2025 年 12 月完成 USD 108M B 轮融资（IDG、松青资本领投，药明康德、淡马锡、HSG、MPCi、Medicxi 跟投）主投美中欧全球 3 期临床。Guardant Health 2026 年 Q3 营收 USD 361M（同比 +36%），FY26 指引上调至 USD 1.36B–1.37B、非 GAAP 毛利率预期 65%。继日本获批 Guardant360 CDx 用于乳腺癌 imlunestrant 后，AMEA 区借本协议切入出海药企管线，在临床分子监测赛道抗衡 Natera（Signatera 绑定 Allogene、Genentech 与 Exelixis）。
 
-| 管线资产 | 靶点与机制 | 适应症与临床阶段 | 关键疗效与进展数据（2026 年公布） |
-|---|---|---|---|
-| elisrasib (D3S-001) | 新一代 GDP 结合态 KRAS G12C 抑制剂 | 一线 KRAS G12C 突变 NSCLC（ASCO 2026，2 期） | 单药 ORR 78.0%（DCR 95.1%，mPFS 12.4 个月）；联合帕博利珠单抗（pembrolizumab）ORR 81.3%（DCR 97.9%，mPFS 未达到），跨 PD-L1 表达水平均见疗效 |
-| elisrasib (D3S-001) | 同上（600 mg QD） | 二线及以上经治实体瘤（AACR 2026，2 期） | G12Ci 初治 NSCLC ORR 58.8%（mPFS 12.2 个月）；G12Ci 耐药 NSCLC ORR 32.3%（mPFS 8.1 个月）；CRC 单药 ORR 46.9%（mPFS 9.5 个月）、联用西妥昔单抗 62.1%；PDAC 单药 ORR 65.0%（mPFS 13.5 个月） |
-| D3S-003 | 双态 KRAS G12D 抑制剂 | 实体瘤（AACR 2026 临床前 / 2026 年进入 1 期） | 临床前展示抗肿瘤活性，已于 2026 年启动 1 期临床试验 |
-
-D3 Bio 于 2020 年成立于上海，保留全部管线的全球权益，并于 2025 年 12 月完成 USD 108M B 轮融资以推进全球临床项目。随着 elisrasib 向一线联合治疗与多瘤种扩展，纵向分子监测与耐药分型（如一线或后线出现的 KRAS 基因扩增等逃逸机制）成为其全球注册试验设计的关键支撑。
-
-## 商业定位与生物制药业务竞争格局
-
-- 本工作台核查：Guardant Health 业务涵盖临床肿瘤检测（Guardant360、GuardantINFINITY、Guardant Reveal）、结直肠癌早筛（Shield）与生物制药合作（Biopharma）。公司 2026 年 Q3 总营收达 USD 361M（同比增长 36%），并将 FY26 全年营收指引上调至 USD 1.36B–1.37B，非 GAAP 毛利率预期为 65%。
-- 本工作台推断：本次签约由 Guardant Health AMEA 牵头，与 Guardant 近期在亚太区的商业推进（如 Guardant Health Japan 获批 Guardant360 CDx 用于乳腺癌 imlunestrant 伴随诊断）形成呼应。在生物制药临床试验分子监测赛道，主要竞争对手 Natera 已通过 Signatera 广泛绑定 Allogene（ALPHA3）、Genentech（AFT-70 NAVIGATE）与 Exelixis（STELLAR-316）等药企项目；Guardant Health 借本次三年期合作切入中国原研出海药企的全球 KRAS 管线，有助于扩充 Biopharma 样本量并提前卡位未来潜在伴随诊断注册权。
+一线 2 期高缓解率与 USD 108M B 轮到位 → 启动美中欧 3 期试验 → ==扩充 Guardant Biopharma 样本量并抢占 CDx 先手==（失效边界：3 期随机对照验证与正式 CDx 协议尚未落地）。
 
 ## 交叉核查与口径边界
-
-| 核查项 | 原文口径 | 一手实证/边界 |
-|---|---|---|
-| 财务与合同规模 | 宣布三年期战略合作 | 本工作台核查：双方未披露预付款、里程碑金额及检测单价，短期财务贡献无法量化。 |
-| 具体检测型号 | 血液与组织检测及科研用途基因组分析 | 本工作台核查：通稿未具名锁定 Guardant360 或 GuardantINFINITY，属研发期框架协议。 |
-| 伴随诊断（CDx） | 探索潜在伴随诊断机会 | 本工作台核查：目前处于意向探索阶段，尚未签署绑定注册路径的正式 CDx 开发协议。 |
-| 管线疗效口径 | 引用 ASCO 2026 一线 NSCLC 78.0% / 81.3% ORR | 本工作台核查：上述数据来自 2 期临床读出，尚未经过 3 期随机对照试验验证。 |
+| 核查项 | 原文口径 | 一手实证与边界（本工作台核查） |
+| --- | --- | --- |
+| 财务规模 | 三年期战略合作 | 未披露预付款、里程碑与检测单价，短期营收难量化 |
+| 检测型号 | 血液与组织检测及科研分析 | 未具名锁定 Guardant360 或 GuardantINFINITY，属框架协议 |
+| 伴随诊断 | 评估潜在 CDx 机会 | 仅处意向评估，未签绑定注册路径的正式 CDx 协议 |
+| 疗效外推 | 2 期 78.0%/81.3% ORR | 本工作台推断：单臂 2 期样本有限（后线 n=20–68），须 3 期对照验证 |
 
 ---
 

@@ -1,47 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 526" width="960" height="526" font-family="-apple-system, BlinkMacSystemFont, &#x27;PingFang SC&#x27;, &#x27;Noto Sans SC&#x27;, &#x27;Helvetica Neue&#x27;, sans-serif">
   <rect x="0" y="0" width="960" height="526" rx="8" fill="#FAF7F0"/>
   <text x="34.0" y="32.0" fill="#1E563A" font-size="11" font-weight="600">AUTO BENCHMARK · AI产业与商业</text>
-  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">远期 EV / 营收（x）</text>
-  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">万亿美元体量的 10x 市销率天花板 · N=6</text>
+  <text x="34.0" y="56.0" fill="#1F2421" font-size="18" font-weight="700">远期增速（%）</text>
+  <text x="34.0" y="76.0" fill="#5A554C" font-size="12.2" font-weight="400">史上最大两宗 IPO 的双生估值与 10x 天花板 · N=6</text>
   <rect x="34" y="94" width="892" height="382" rx="6" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.4"/>
   <line x1="296.0" y1="108" x2="296.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="296.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0x</text>
-  <line x1="369.2" y1="108" x2="369.2" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="369.2" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">2.7x</text>
-  <line x1="445.1" y1="108" x2="445.1" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="445.1" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">5.5x</text>
-  <line x1="518.3" y1="108" x2="518.3" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="518.3" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">8.2x</text>
+  <text x="296.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">0%</text>
+  <line x1="370.0" y1="108" x2="370.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="370.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">134%</text>
+  <line x1="444.0" y1="108" x2="444.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="444.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">267.9%</text>
+  <line x1="518.0" y1="108" x2="518.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="518.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">401.9%</text>
   <line x1="592.0" y1="108" x2="592.0" y2="442" stroke="#E4DDD0" stroke-width="1" stroke-dasharray="3,3"/>
-  <text x="592.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">10.92x</text>
-  <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">Anthropic</text>
+  <text x="592.0" y="460.0" fill="#5A554C" font-size="11.2" font-weight="400" text-anchor="middle">535.9%</text>
+  <text x="50.0" y="136.0" fill="#1F2421" font-size="12.4" font-weight="600">Anthropic（市值 $1.56 万亿）</text>
   <rect x="296" y="123" width="296" height="16" rx="3" fill="#ECE7DC"/>
-  <rect x="296" y="123" width="257.5" height="16" rx="3" fill="#1E563A"/>
-  <text x="610.0" y="135.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">9.5x · 企业价值: $1.30 万亿</text>
+  <rect x="296" y="123" width="159.1" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="129.0" fill="#2E322F" font-size="11.8" font-weight="400">288% · 企业价值: $1.30 万亿（净现金 $2540</text>
+  <text x="610.0" y="144.0" fill="#2E322F" font-size="11.8" font-weight="400">亿）</text>
   <line x1="50" y1="162" x2="910" y2="162" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
-  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">SpaceX</text>
+  <text x="50.0" y="190.0" fill="#1F2421" font-size="12.4" font-weight="600">SpaceX（市值 $1.82 万亿）</text>
   <rect x="296" y="177" width="296" height="16" rx="3" fill="#ECE7DC"/>
-  <rect x="296" y="177" width="257.5" height="16" rx="3" fill="#1E563A"/>
-  <text x="610.0" y="189.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">9.5x · 企业价值: $1.71 万亿</text>
+  <rect x="296" y="177" width="257.4" height="16" rx="3" fill="#1E563A"/>
+  <text x="610.0" y="189.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">466% · 企业价值: $1.71 万亿</text>
   <line x1="50" y1="216" x2="910" y2="216" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
   <text x="50.0" y="244.0" fill="#1F2421" font-size="12.4" font-weight="600">Microsoft</text>
   <rect x="296" y="231" width="296" height="16" rx="3" fill="#ECE7DC"/>
-  <rect x="296" y="231" width="244.0" height="16" rx="3" fill="#945610"/>
-  <text x="610.0" y="243.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">9.0x · 企业价值: $3.73 万亿</text>
+  <rect x="296" y="231" width="10.5" height="16" rx="3" fill="#945610"/>
+  <text x="610.0" y="243.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">19% · 企业价值: $3.73 万亿</text>
   <line x1="50" y1="270" x2="910" y2="270" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
-  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">Google</text>
+  <text x="50.0" y="298.0" fill="#1F2421" font-size="12.4" font-weight="600">Google（Alphabet）</text>
   <rect x="296" y="285" width="296" height="16" rx="3" fill="#ECE7DC"/>
-  <rect x="296" y="285" width="138.2" height="16" rx="3" fill="#5A554C"/>
-  <text x="610.0" y="297.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">5.1x · 企业价值: $3.24 万亿</text>
+  <rect x="296" y="285" width="14.9" height="16" rx="3" fill="#5A554C"/>
+  <text x="610.0" y="297.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">27% · 企业价值: $3.24 万亿</text>
   <line x1="50" y1="324" x2="910" y2="324" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
   <text x="50.0" y="352.0" fill="#1F2421" font-size="12.4" font-weight="600">Meta</text>
   <rect x="296" y="339" width="296" height="16" rx="3" fill="#ECE7DC"/>
-  <rect x="296" y="339" width="138.2" height="16" rx="3" fill="#A63A20"/>
-  <text x="610.0" y="351.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">5.1x · 企业价值: $1.50 万亿</text>
+  <rect x="296" y="339" width="15.5" height="16" rx="3" fill="#A63A20"/>
+  <text x="610.0" y="351.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">28% · 企业价值: $1.50 万亿</text>
   <line x1="50" y1="378" x2="910" y2="378" stroke="#D8D0C0" stroke-width="1" opacity="0.45"/>
   <text x="50.0" y="406.0" fill="#1F2421" font-size="12.4" font-weight="600">Amazon</text>
   <rect x="296" y="393" width="296" height="16" rx="3" fill="#ECE7DC"/>
-  <rect x="296" y="393" width="86.7" height="16" rx="3" fill="#2B4C6F"/>
-  <text x="610.0" y="405.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">3.2x · 企业价值: $2.94 万亿</text>
+  <rect x="296" y="393" width="8.8" height="16" rx="3" fill="#2B4C6F"/>
+  <text x="610.0" y="405.0" fill="#1F2421" font-size="11.4" font-weight="400" font-family="&#x27;SFMono-Regular&#x27;, Menlo, Consolas, monospace">16% · 企业价值: $2.94 万亿</text>
   <text x="34.0" y="500.0" fill="#5A554C" font-size="12.2" font-weight="400">来源：The 10x Wall（10 倍市销率之墙）</text>
 </svg>

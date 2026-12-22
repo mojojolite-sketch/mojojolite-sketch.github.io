@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - web\_search\_only（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -130,7 +130,7 @@
 
 关联文章：[《Anthropic \$3.4B 承接 1.7 GW 卡特彼勒燃机槽位与北美 AI 表后供电路径对比》](../../blogs/Anthropic%20%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BA%B2%E8%87%AA%E4%B8%8B%E5%9C%BA%E4%B9%B0%E5%8F%91%E7%94%B5%E6%9C%BA%EF%BC%9F.md)
 
-> 追查结论摘要：观点：Anthropic 斥资 \$3.4B 承接 OnePWR 的 1.7 GW 卡特彼勒燃机排产槽位，本质是以自身 \$146.6B 强流动性替代非投资级开发商承担尾款信用，把 2029–2030 年供应链排期拉回 2026–2028 年窗口，但最终瓶颈正从设备制造转向天然气管道审批与电网成本分摊监管。
+> 追查结论摘要：观点：Anthropic 斥资 \$3.4B 承接 OnePWR 1.7 GW 燃机槽位，以强信用将交付拉回 2026–2028 年；瓶颈正转向管网与监管。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

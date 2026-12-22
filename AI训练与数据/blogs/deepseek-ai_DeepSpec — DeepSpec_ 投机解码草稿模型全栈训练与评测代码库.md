@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "autoregre
 
 ## 观点
 
-- 观点：DeepSeek-AI 开源 DeepSpec，将投机解码草稿模型的数据再生、隐藏状态缓存、多算法训练与评测封装为统一全栈框架，同步落地自研 DSpark 算法。
-- 定义：DeepSpec 是面向投机解码的 MIT 开源训练评测代码库，通过半自回归草稿架构与置信度前缀调度缓解并行草稿后缀衰减并提升线上吞吐。
-- 背景与归属：DeepSeek-AI 团队于 GitHub 与 arXiv 同步发布；利益披露为其自研推理加速方案的开源生态建设。
+- 观点：==DeepSpec将投机解码全栈开源并落地DSpark，Qwen3较DFlash提长16.3%至18.4%，线上较MTP-1增吞吐51%==；默认缓存占38 TB。
+- 定义：MIT开源投机解码数据再生、缓存、训练与评测库，含12个开源权重。
+- 背景与归属：DeepSeek-AI于GitHub与arXiv（2607.05147）发布，建自研推理加速生态。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.5 · Figure 1 | The DSpark architecture and decoding cycle. Given prompt tokens ABC , the…](assets/auto_pdf_da5c0cbc_fig1.webp)
@@ -42,49 +42,32 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "autoregre
 ![原论文 p.15 · Figure 6 | The Reliability Diagram on Alpaca Dataset. While the raw confidence estim…](assets/auto_pdf_da5c0cbc_fig6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 全栈训练管线与存储开销
+## 上代基线与关键增量速览
 
-DeepSpec（GitHub 已获约 7.4k Stars、709 Forks，采用 MIT 协议）按顺序串联数据制备、草稿训练与离线评测三个阶段，支持团队针对自定义提示分布与目标模型端到端复现投机解码训练。
+在Speculative Decoding（投机解码，轻量草稿多步预测加目标模型单次验证的推理加速技术）中，现有基线各存瓶颈：自回归Eagle3（改编自Apache-2.0 SpecForge的多步串行草稿算法）长块延迟随步数递增；纯并行DFlash（MIT开源整块并行草稿算法）缺块内依赖致后缀接受率骤降；线上基线MTP-1在高并发严SLA下验证浪费显著。
 
-- 开源依赖与代码溯源：整体训练框架与 Eagle3 建模、损失、优化器及评测模块改编自 SpecForge（Apache-2.0 协议），DFlash 架构与训练配方源自 DFlash（MIT 协议），目标模型默认适配 Qwen3 与 Gemma 家族。
-- 数据再生与缓存制备：默认脚本以 mlabonne/open-perfectblend 为提示源（按 0.05 比例切分验证集），通过 SGLang、vLLM 或 TGI 等 OpenAI 兼容推理引擎（默认 8 张 GPU、端口 30000 至 30007、并发数 32、temperature 0.7、top-p 0.8、top-k 20）再生目标模型回复，再以 local-batch-size 16 预计算每 token 目标隐藏状态缓存供训练循环直接读取。
-- 磁盘容量约束：scripts/data/README.md 明确给出存储警示，默认 Qwen/Qwen3-4B 配置生成的目标缓存约占用 38 TB 磁盘空间，并随数据集规模、序列长度与目标隐藏层维度线性增长，磁盘受限时需缩减训练集或减少 model.target_layer_ids 捕获层数。
+DeepSeek-AI开源DeepSpec（7.4k Stars、710 Forks，MIT协议，NOTICE即第三方许可归属声明文件注明SpecForge与DFlash溯源），统一三类Algorithms并落地Xin Cheng（程鑫，一作，联同32位作者在arXiv Artificial Intelligence提交PDF与TeX即LaTeX源码，配套Papers检索、Huggingface等Toggle即外部工具联动开关及Features）提出的DSpark（半自回归草稿配置信度前缀调度新架构）。
 
-## 算法谱系与 DSpark 机制
+纯并行草稿缺块内依赖且盲目验证整块浪费算力 → 并行主干接轻量串行头（增0.2%至1.3%延迟）配顺序温度缩放前缀调度 → ==Qwen3接受长度增16.3%至18.4%，80 tok/s SLA下聚合吞吐较MTP-1增51%==（边界：开源权重仅训non-thinking模式，默认缓存38 TB）。
 
-仓库统一实现了 Eagle3、DFlash 与自研 DSpark 三类草稿模型，覆盖自回归、纯并行与半自回归三条技术路线。配套论文 arXiv:2607.05147（Xin Cheng、Xingkai Yu、Chenze Shao 等，2026-07-06）详细阐述了 DSpark 针对长草稿块后缀衰减与线上固定验证预算浪费的两项设计。
+## 训练管线与跨模型评测
 
-- 半自回归草稿生成：保留高算力并行主干以维持草稿延迟近乎独立于块长度 gamma，随后接入轻量级串行输出头（马尔可夫头或 RNN 头）注入块内 token 局部转移依赖，在全轮次延迟开销仅增加 0.2% 至 1.3% 的前提下显著缓解纯并行草稿的后段准确率衰减。
-- 置信度头与顺序温度缩放（STS）：置信度头以草稿与目标分布的全变差距离软目标进行端到端训练，并利用验证集从左至右逐位执行 1D 网格搜索校准条件概率，连乘得到各位置前缀存活概率。
-- 硬件感知前缀调度器：结合引擎实时吞吐曲线按请求动态分配验证长度，并通过贪心早停机制保证截断决策严格满足因果性（仅依赖已处理前缀），从而在无损恢复目标分布的前提下，将算力集中于高预期收益的 token。
+管线按序串联`open-perfectblend`数据再生（默认8 GPU、并发32、SGLang/vLLM/TGI）、隐藏状态缓存与训练，产出Checkpoints（可加载权重快照）。Hugging Face同步放出12个权重（gamma=7，覆Qwen3-4B/8B/14B与Gemma4-12B-it），离线接受长度tau如下：
 
-## 开源权重矩阵与评测实证
+| 目标模型 | 算法 | GSM8K | AIME25 | HumanEval | MT-Bench | Arena-Hard |
+| --- | --- | --- | --- | --- | --- | --- |
+| Qwen3-4B | Eagle3 / DFlash | 5.14 / 5.40 | 3.92 / 4.15 | 4.16 / 4.74 | 2.39 / 3.07 | 2.55 / 2.83 |
+| Qwen3-4B | DSpark | 6.11 | 4.89 | 5.38 | 3.64 | 3.29 |
+| Qwen3-8B | DFlash / DSpark | 5.33 / 6.17 | 4.07 / 5.01 | 4.64 / 5.52 | 3.11 / 3.72 | 2.81 / 3.21 |
+| Qwen3-14B | DFlash / DSpark | 5.41 / 6.21 | 3.98 / 4.94 | 4.59 / 5.43 | 3.10 / 3.70 | 2.72 / 3.13 |
+| Gemma4-12B | Eagle3 / DSpark | 5.87 / 6.05 | 4.83 / 5.12 | 5.37 / 5.64 | 3.19 / 3.49 | 2.72 / 2.92 |
 
-DeepSeek-AI 在 Hugging Face 同步发布了 12 个草稿模型权重（Eagle3 标记为 ttt7，DFlash 与 DSpark 标记为 block7，均对应块大小 gamma = 7），覆盖 Qwen/Qwen3-4B、Qwen/Qwen3-8B、Qwen/Qwen3-14B 与 google/gemma-4-12B-it 四个目标模型，并在数学（GSM8K、MATH500、AIME25）、代码（MBPP、HumanEval、LiveCodeBench）与对话（MT-Bench、Alpaca、Arena-Hard-v2）共 9 项离线基准上评估平均接受长度 tau。
-
-| 目标模型 | 算法 | GSM8K | MATH500 | AIME25 | HumanEval | LiveCodeBench | MT-Bench | Arena-Hard |
-|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | Eagle3 | 5.14 | 4.62 | 3.92 | 4.16 | 3.77 | 2.39 | 2.55 |
-| Qwen3-4B | DFlash | 5.40 | 4.85 | 4.15 | 4.74 | 4.18 | 3.07 | 2.83 |
-| Qwen3-4B | DSpark | 6.11 | 5.70 | 4.89 | 5.38 | 4.86 | 3.64 | 3.29 |
-| Qwen3-8B | DFlash | 5.33 | 4.91 | 4.07 | 4.64 | 4.39 | 3.11 | 2.81 |
-| Qwen3-8B | DSpark | 6.17 | 5.78 | 5.01 | 5.52 | 5.17 | 3.72 | 3.21 |
-| Qwen3-14B | DFlash | 5.41 | 4.84 | 3.98 | 4.59 | 4.33 | 3.10 | 2.72 |
-| Qwen3-14B | DSpark | 6.21 | 5.74 | 4.94 | 5.43 | 5.02 | 3.70 | 3.13 |
-| Gemma4-12B | Eagle3 | 5.87 | 5.46 | 4.83 | 5.37 | 4.16 | 3.19 | 2.72 |
-| Gemma4-12B | DSpark | 6.05 | 5.78 | 5.12 | 5.64 | 4.51 | 3.49 | 2.92 |
-
-- 跨尺度与长块增益：在 Qwen3-4B、Qwen3-8B 与 Qwen3-14B 上，DSpark 宏平均接受长度较 DFlash 分别提升 16.3%、18.4% 与 18.3%；当草稿块长度扩展至 gamma = 15 时，相对 DFlash 的接受长度优势进一步扩大至数学 30%、代码 26% 与对话 22%。
-- 置信度剪枝与线上吞吐：引入置信度阈值剪枝低概率后缀后，验证通过率在数学、代码、对话场景分别由 76.9%、67.6%、45.7% 提升至 92.5%、92.0%、95.7%；在论文第五节线上生产流量评测中，中等交互约束（80 tok/s/user SLA）下 DSpark 聚合吞吐较生产基线 MTP-1 提升 51%。
+扩至gamma=15时DSpark较DFlash优势扩至数学30%、代码26%、对话22%；置信度剪枝将三类验证通过率由76.9%/67.6%/45.7%提至92.5%/92.0%/95.7%；DeepSeek-V4线上同吞吐单用户提速60%至85%。
 
 ## 交叉核查与口径边界
 
-| 核查项 | 原文口径 | 一手实证/边界 |
-|---|---|---|
-| 训练模式范围 | 开源 12 个权重对应论文 Table 1 | 本工作台核查：权重均在 non-thinking 模式训练，thinking 模式或垂直领域需重新微调 |
-| 开源与线上配置 | 开源权重块大小统一为 gamma = 7 | 本工作台核查：论文线上生产配置为 3 层 MoE、128 滑窗注意力与 gamma = 5 |
-| 吞吐增益基线 | 80 tok/s/user SLA 下聚合吞吐增 51% | 本工作台推断：增益基准为 MTP-1 且依赖特定 SLA，区别于离线接受长度指标 |
-| 存储复现门槛 | Qwen3-4B 默认缓存约占 38 TB | 本工作台核查：大规模隐藏状态缓存对磁盘与 I/O 要求极高，受限时需缩减采样层数 |
+- 本工作台核查：开源12个权重系non-thinking模式与gamma=7训练，论文线上生产为3层MoE、128滑窗注意力与gamma=5，且Qwen3-4B缓存需38 TB磁盘。
+- 本工作台推断：51%聚合吞吐增益以80 tok/s/user SLA下MTP-1为分母，高度依赖并发分布与引擎曲线。
 
 ---
 

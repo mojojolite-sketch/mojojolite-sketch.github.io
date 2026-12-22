@@ -28,9 +28,9 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 [本地原件归档](../../../raw/6541a8fc0fa3b45b66e93c25c0e5e43c4f5099f6121d7b53b471b069fe637113) · 固定材料版本 `digest-material-6541a8fc0fa3b45b66e93c25c0e5e43c4f5099f6121d7b53b471b069fe637113@1` · [一手原站](https://arxiv.org/abs/2403.03950v1)
 
 ## 观点
-- 观点：将可扩展深度强化学习（Scalable Deep RL）中价值函数（Value Functions）的均方误差回归（Regressing）替换为HL-Gauss 分类（Classification）交叉熵损失，可释放大模型参数扩展潜力。
-- 定义：该方法把连续标量时序差分目标投影到均匀分箱的高斯直方图分类分布上，以概率期望恢复动作价值并消除标量回归梯度退化。
-- 背景与归属：场景与利益：Google DeepMind 与 Mila 联合发布（Jesse Farebrother、Rishabh Agarwal、Sergey Levine、Yevgen Chebotar 等），聚焦大模型 RL 基础设施改进，无商业产品利益绑定。
+- 观点：==将RL价值函数的MSE回归替换为HL-Gauss分类交叉熵，可在ResNet、SoftMoE与Transformer中释放达2.1倍增益==；无噪环境优势收敛。
+- 定义：HL-Gauss（高斯直方图损失）将连续标量时序差分目标投影至均匀分箱的高斯分类分布，以概率期望恢复动作价值。
+- 背景与归属：Google DeepMind与Mila联合发表（Jesse Farebrother、Rishabh Agarwal、Sergey Levine等，原始PDF收录），无商业绑定。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · Figure 1 | Performance gains from HL-Gauss cross-entropy loss (§3.1) over MSE regress…](assets/auto_pdf_6541a8fc_fig1.webp)
@@ -53,34 +53,35 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "classification
 ![原论文 p.15 · Figure 18 | Offline QL vs SARSA to ablate policy non- stationarity on Atari (§5.2.3)…](assets/auto_pdf_6541a8fc_fig18.webp)
 <!-- primary-visual-gallery:end -->
 
-## 损失函数重构：从标量回归到分类交叉熵
-传统深度强化学习（RL，如 DQN 与 actor-critic）通常最小化预测价值函数（Value Functions）与自举目标间的均方误差回归（Regressing / MSE），在网络规模扩大时易出现表征退化与优化瓶颈。针对可扩展深度强化学习（Scalable Deep RL），研究团队提出用分类（Classification）交叉熵损失替代 MSE，将动作价值 Q(s,a) 建模为 m 个均匀分箱上的分类分布期望（经 Softmax 输出 logits 概率），比较了三类目标分布构建方案：
-- Two-Hot 编码：仅在紧邻标量目标的上下两个分箱位置分配非零线性插值概率，虽无损还原期望但忽略了连续数值的邻域序数结构。
-- HL-Gauss（高斯直方图损失）：将目标视为均值为 TD 目标、标准差为 σ 的正态分布并在各分箱区间积分，默认设置平滑比例 σ/ς=0.75（将概率质量分散至约 6 个相邻分箱），兼顾标签平滑与序数局部性。
-- C51 分类分布强化学习：直接通过随机分布贝尔曼算子投影未来完整回报分布，计算开销与建模复杂度高于仅对期望回报做直方图投影的 HL-Gauss。
+## 旧范式痛点与工程基线对照
+在传统基于价值的强化学习（Value-Based RL，亦作Value-based RL，如DQN与Actor-Critic框架）中，预测动作价值函数（Value Functions，即估计状态-动作未来累积回报的打分器）普遍沿用均方误差回归（MSE / L2回归）。当网络从轻量CNN扩至数千万乃至数亿参数的ResNets（残差卷积网络）或Transformers（自注意力变换器）时，标量回归暴露出严重扩展墙：在多任务Atari Games（雅达利街机基准游戏）中参数从2M增至44M反而性能倒退，且在离线长训中出现表征坍缩。
+
+- 既有分布基线短板：C51分布强化学习虽采用分类头，但须通过随机分布贝尔曼算子投影完整回报分布，计算与建模复杂度偏高；Two-Hot线性插值编码虽能无损还原期望，却忽略连续数值的邻域序数结构，在Atari单任务在线与离线实测中反弱于MSE。
+- 新方案切入点与代价转换：论文主张全面改用Classification Losses（分类交叉熵损失，Classification即离散分箱概率预测），将连续TD目标建模为m个均匀分箱上的正态分布积分（HL-Gauss，默认平滑比例σ/ς为0.75，将概率质量分散至约6个相邻分箱）。该方法几乎零额外结构成本，仅需预先校准任务值域范围[v_min, v_max]与绝对标准差σ。
 
 ## 跨架构与多模态基准的扩展性实证
-团队在在线与离线设置下，针对 CNN、ResNet、SoftMoE 与 Transformer 架构开展了多维度基准测试（相较 MSE 基线或同口径对比方案）：
-- 单任务 Atari 2600（60 款游戏，200M 帧）：在线 DQN 下 HL-Gauss 在约 3/4 游戏中击败 MSE（半数游戏提升超 10%），且超越 C51；离线 CQL（17 款游戏、10% 回放数据、6.25M 梯度步）下 HL-Gauss 与 C51 保持稳定，而 MSE 随训练延长明显退化，Two-Hot 虽稳定但得分低于 MSE。
-- Mixture-of-Experts 参数扩展（20 款 Atari 子集）：将 Impala 倒数第二层替换为 1/2/4/8 专家的 SoftMoE 后，HL-Gauss 在所有专家规模下较 MSE 带来约 30% 的稳定性能增益。
-- 多任务与多游戏 ResNet 扩展：在在线 IMPALA 多变体任务（Asteroids 63 个变体、Space Invaders 29 个变体，15B 帧）中，网络从 Impala-CNN（<=2M 参数）扩至 ResNet-101（44M 参数）时 MSE 显著下滑，HL-Gauss 持续增长；在 40 款 Atari 离线多游戏基准上，ResNet-101（80M 参数）配合 HL-Gauss 的人类归一化 IQM 得分达到 MSE 基线的 1.8–2.1 倍，较 C51 最优结果再高出约 45%。
-- 高容量 Transformer 任务：125M 参数 GPT 架构离线训练 Wordle 语言智能体（20K 梯度步）成功率提升 40%；270M 参数因果 Transformer 蒸馏 Stockfish 16（1,000 万局棋谱、150 亿样本，128 分箱）在 10,000 道 Lichess 谜题上无搜索对弈较单热目标缩小与 AlphaZero（400 次 MCTS 模拟）差距达 70%；60M 参数 Q-Transformer 离线训练 7 自由度机械臂抓取 17 类厨房物体（50 万条含噪声轨迹）峰值成功率提升 67%。
+团队在在线与离线设置下，横跨CNN、ResNets、SoftMoE与Transformers开展了系统扩展基准测试：
 
-## 增益归因：噪声鲁棒性、表征容量与非平稳适应
-通过三组受控诊断实验，研究拆解了分类交叉熵起效的底层机制：
-- 损失函数主导而非 Softmax 结构：仅给 Q 网络加上 Softmax 分类输出层但保留 MSE 损失（MSE+Softmax），在在线与离线 Atari 上均无增益，证明交叉熵目标本身决定性能跃升。
-- 非平稳目标下的网络可塑性：在 CIFAR-10 高频合成目标（偏置 b 从 0 增至 32）测试中，L2 回归随目标幅值增大丧失拟合速度，HL-Gauss 保持稳定的收敛误差；将离线 Q-learning 切换为策略固定的离线 SARSA 后，HL-Gauss 相对 MSE 的大部分优势消失，印证其核心价值在于应对自举策略演进带来的非平稳性。
-- 动态噪声鲁棒与表征复用：在奖励叠加 (0, η) 均匀噪声（η 取 0.1、0.3、1.0）时 HL-Gauss 退化更缓；在关闭 25% 粘性动作（sticky actions）的确定性 Atari 环境中，HL-Gauss 与 MSE 表现持平；对 200M 帧冻结特征做线性探针（linear probing）评估时，HL-Gauss 的下游策略重训最优性差距最小。
+| 评测任务与模型架构 | 实验设定与数据规模 | HL-Gauss 相对基线量化结果 | 关键对照与边界 |
+| --- | --- | --- | --- |
+| 单任务 Atari 2600（CNN） | 60款在线DQN(200M帧) / 17款离线CQL(10%回放) | 在线约3/4游戏胜MSE（半数升超10%）且胜C51；离线保持稳定 | MSE离线长训退化，Two-Hot得分低于MSE |
+| SoftMoE 专家扩展（Atari 20款） | Impala倒数第二层换1/2/4/8专家 | 全专家规模较MSE带来约30%稳定增益 | 随专家数增加收益持续保持 |
+| 多任务/多游戏 ResNet 扩展 | 在线IMPALA(15B帧) / 离线40款Atari(80M ResNet-101) | 离线人类归一化IQM达MSE的1.8–2.1倍，超C51最优约45% | 在线从2M扩至44M时MSE下滑而HL-Gauss续涨 |
+| 高容量 Transformers 多模态 | 125M Wordle / 270M国际象棋 / 60M机械臂抓取 | Wordle成功率+40%；国际象棋缩减至AlphaZero差距70%；机械臂峰值+67% | 机械臂为50万含噪轨迹7-DoF抓取17类厨房物 |
+
+- 国际象棋蒸馏细项：270M因果Transformer蒸馏Stockfish 16（1,000万局、150亿样本、128分箱），在10,000道Lichess谜题上无Search（无树搜索直出）对弈，较单热目标缩小与AlphaZero（400次MCTS）差距达70%。
+- 具身抓取细项：60M Q-Transformer在离线Robotic Manipulation（机器人操作）50万条含噪轨迹上学习7-DoF机械臂抓取17类厨房物体，HL-Gauss令峰值成功率跃升67%。
+
+## 增益归因：非平稳适应、噪声鲁棒与表征容量
+研究通过三组受控诊断剥离了分类交叉熵生效的底层机理：
+
+- 标量L2回归面对自举目标漂移丧失可塑性 → 用HL-Gauss高斯平滑交叉熵约束梯度并维持表征秩 → ==在Non-Stationarity（目标非平稳性）与高噪声环境下保持稳定收敛，离线多游戏得分翻倍==（失效边界：切至固定策略的离线SARSA或关闭25%粘性动作的确定性Atari后，相对MSE优势显著收窄或持平）。
+- 损失函数决定一切：仅给Q网络套上Softmax分类输出层但保留MSE损失（MSE+Softmax），在在线与离线Atari上均无任何增益，证伪“Softmax结构红利”假说。
+- 非平稳性与表征验证：在CIFAR-10高频合成目标（偏置b由0升至32）中，L2回归随幅值膨胀丧失拟合速度，HL-Gauss误差保持平稳；在奖励注入(0, η)均匀噪声（η取0.1/0.3/1.0）时HL-Gauss退化显著更缓；对200M帧冻结Representations（内部特征表征）做线性探针评估，HL-Gauss的下游策略重训最优性差距最小。
 
 ## 交叉核查与口径边界
-| 核查项 | 原文口径 | 一手实证/边界 |
-|---|---|---|
-| 确定的动力学环境 | 跨任务大幅领先 MSE | 关闭 25% sticky actions 的确定性 Atari 中，HL-Gauss 与 MSE 持平（仅胜过 C51） |
-| Two-Hot 编码表现 | 属于分类交叉熵家族 | 在 Atari 单任务在线与离线实验中均弱于 MSE，工程落地不可直接替代 HL-Gauss |
-| 国际象棋 70% 提升分母 | 图 1 标注 70% 改进 | 270M 模型相对 Stockfish 16 教师差距的缩减比例，基线对比对象为 1-Hot 目标（非 MSE） |
-| 本工作台核查：超参敏感度 | 默认 σ/ς=0.75（约 6 分箱） | 消融证实最优 σ 与分箱数（21 至 201）无关，迁移新任务需按值域 [v_min, v_max] 校准绝对标准差 |
-
-本工作台推断：该工作揭示了当前大模型强化学习在后训练与具身控制阶段扩展受阻的关键瓶颈在于回归损失导致的梯度病态与表征坍缩，将标量价值预测改造为高斯平滑分类头具备极低改造成本与高工程通用性。
+- 本工作台核查确认三处易被忽略的实验边界：其一，在关闭25% sticky actions的确定性Atari环境中，HL-Gauss与MSE打成平手（仅胜过C51）；其二，Two-Hot虽属分类交叉熵家族，但在单任务Atari中弱于MSE，不可直接平替；其三，国际象棋70%改进的分母是相对Stockfish 16教师与1-Hot目标的差距缩减比例，对比基线是1-Hot且非MSE。
+- 超参迁移方面，消融证实最优平滑标准差σ与分箱数（21至201）解耦，但迁移新任务须按回报值域校准绝对σ；本工作台推断，将大模型后训练与具身控制中的标量价值头改为高斯平滑分类头，是极低改造成本、高通用性的基础工程杠杆。
 
 ---
 

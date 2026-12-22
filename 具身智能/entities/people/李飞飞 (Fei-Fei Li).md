@@ -77,7 +77,7 @@
 
 关联文章：[《CoRL 2026 李飞飞 × 苏姿丰：Atlas 空间世界模型与 AMD 云边异构算力协同》](../../blogs/%E7%8E%B0%E5%9C%BA%EF%BD%9CCoRL%E7%8E%B0%E5%9C%BA%E6%9D%8E%E9%A3%9E%E9%A3%9E%20%C3%97%20%E8%8B%8F%E5%A7%BF%E4%B8%B0%EF%BC%9A%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81%E7%AE%97%E5%8A%9B%E4%B8%8E%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5.md)
 
-> 追查结论摘要：观点：AMD 拟以约 \$8.2B 全股票收购 World Labs 并在 CoRL 2026 联合定位「云端多 GW 训练—端侧 FPGA/Ryzen AI 推理」路线，以显式三维几何解耦物理引擎并切入 NVIDIA 之外的异构路径，但 ROCm 整合与实时中间件实测尚未落地。
+> 追查结论摘要：观点：AMD 拟以约 \$8.2B 全股票收购 World Labs 并联合主打「云端多 GW 训练—端侧 FPGA/Ryzen AI 推理」异构路线，以显式三维几何解耦物理引擎对抗 NVIDIA 全栈。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

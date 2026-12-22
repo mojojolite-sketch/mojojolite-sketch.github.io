@@ -27,39 +27,49 @@ origin_domain: "other"
 [本地原件归档](../../../raw/aa22d0e0fb8ab70ce291eee173f803ba181beb585e61cd795c967f169fb173ba) · 固定材料版本 `digest-material-aa22d0e0fb8ab70ce291eee173f803ba181beb585e61cd795c967f169fb173ba@1` · [一手原站](https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/thyssenkrupp-nucera-to-supply-150-mw-of-scalumr-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable) · [触发线索（EQS News 欧洲中小设备商大额订单公告（Ad-hoc / Corporate））](https://www.eqs-news.com/news/media/thyssenkrupp-nucera-to-supply-150-mw-of-scalum-modules-for-tarragona-electrolyzer-co-owned-by-repsol-and-enagas-renovable/9366ce41-9407-4dd4-94cc-2a003765695d_en)
 
 ## 观点
-- 观点：蒂森克虏伯新纪元落地西班牙塔拉戈纳 150 MW 碱水制氢设备合同，叠加 3 月 Huelva 300 MW 订单与葡萄牙组装中心，伊比利亚已成为其在欧洲兑现工业级绿氢订单的支柱市场。
-- 定义：thyssenkrupp nucera 为 Repsol 与 Enagás Renovable 供应 150 MW scalum® 碱水制氢模块，合同金额与投产期未披露。
-- 背景与归属：发行人 thyssenkrupp nucera 通过 EQS-Media 发布的企业新闻稿，利益披露为设备商商业订单公告。
 
-## 合同范围与塔拉戈纳项目参数
+- 观点：==蒂森克虏伯新纪元签下塔拉戈纳 150 MW 碱水制氢合同，叠加 Huelva 300 MW 与葡萄牙组装中心，夯实南欧绿氢支柱==；金额与投产期未披露。
+- 定义：thyssenkrupp nucera 向 Repsol 与 Enagás Renovable 供应 150 MW scalum® 碱水模块，用于炼厂脱碳与制甲醇。
+- 背景与归属：thyssenkrupp nucera（EQS-Media）与 Repsol 官方新闻稿，属商业订单公告。
 
-2026 年 12 月 11 日（15:54 CET/CEST），上市主体 thyssenkrupp nucera AG & Co. KGaA（ISIN: DE000NCA0001）通过 EQS-Media 与公司官网同步公告，与西班牙多能源公司 Repsol 及 Enagás Renovable 签署工程、采购、制造与供货（EPFS）合同，为位于西班牙 Tarragona 的 Repsol 工业综合体提供总装机容量 150 MW 的 scalum® 碱性水电解（AWE）模块。该合同紧随项目前端工程设计（FEED）阶段以及业主方在 2026 年 11 月中旬作出的最终投资决定（FID）。
+## 命题界定、主旨定义与操作框架
 
-- 产能与减排口径：项目投运后预计年产可再生氢超过 22,000 吨，每年可减少最高 250,000 吨二氧化碳排放。
-- 下游消纳与管网定位：所产氢气主要用于 Repsol 塔拉戈纳炼厂工艺脱碳，并作为 Repsol 废料制甲醇工厂 Ecoplanta 的原料；项目隶属加泰罗尼亚氢谷（Hydrogen Valley of Catalonia）与埃布罗氢能走廊（Ebro Hydrogen Corridor）。
-- 资金与股权补充（本工作台核查）：据 Repsol 2026 年 11 月 12 日 FID 公告，塔拉戈纳 150 MW 项目总投资约 EUR 400M，已入选西班牙氢谷计划并获最高 EUR 104M 公共资金支持（来自 NextGenerationEU 框架），股权由 Repsol 持股 75%、Enagás Renovable（Hy24 控股平台）持股 25%，工艺用水设计采用工业再生水。
+欧洲百兆瓦级绿氢项目普遍滞留前端工程设计（FEED）阶段，跨过最终投资决定（FID）并进入制造执行的订单稀缺。本组官方 Press Release（企业及监管新闻稿）披露，2026 年 12 月 11 日，德国上市电解槽商 thyssenkrupp nucera AG & Co. KGaA（ISIN: DE000NCA0001）与西班牙多能源巨头 Repsol（伊比利亚最大氢能产销商）及 Enagás Renovable（英文亦作 Enagas Renovable，由氢能基金 Hy24 持 80%、西班牙天然气运营商 Enagas 持 20%）签署工程、采购、制造与供货（EPFS）合同，为西班牙 Tarragona（塔拉戈纳）炼化基地供应 150 MW scalum® 碱性水电解（AWE）模块。
 
-## scalum® 碱水电解架构与交付底座
+- 关键主旨定义：项目产出工业级 Renewable Hydrogen（可再生能源电解水制取的绿氢，下称 Hydrogen，即工业脱碳氢分子），服务 Repsol 炼厂脱碳及废料制甲醇工厂 Ecoplanta，隶属加泰罗尼亚氢谷与埃布罗氢能走廊。
+- 推进框架：项目依次完成 FEED 设计、2026 年 11 月 12 日 FID 审批与补贴锁定、12 月 11 日 EPFS 签约，并依托欧洲自营 Assembly Hub（电解槽电堆中央组装中心）就近交付。
+- 补贴杠杆因果流：百兆瓦绿氢资本开支高企、纯商业回报承压 → 业主联合入选西班牙氢谷计划并获 NextGenerationEU 最高 EUR 104M 补贴 → ==撬动约 EUR 400M 总投资完成 FID 并推入 150 MW 制造执行==（失效边界：合同单价、购电成本与投产期 COD 未披露）。
 
-thyssenkrupp nucera 此次交付的 scalum® 属于标准化预制碱性水电解单元，面向百兆瓦至吉瓦级工业脱碳场景设计：
+## 塔拉戈纳项目参数与 scalum® 工程底座
 
-- 单模块规格：标准 scalum® 20 MW 单元集成约 300 个单电解槽元件，设计产氢能力为 4,000 Nm³/h，出口氢气纯度大于 99.9%，并获 TÜV Rheinland 的 ISO 22734:2019 第 4 章设计认证。
-- 波动电源适配：运行负荷窗口覆盖 10%–100%，可适配风光可再生能源出力波动，同时配合分散控制系统（DCS）与独立安全仪表系统（SIS）保障工业连续运行。
-- 产能与在手订单：公司已建成 1.5 GW/年电解槽供应链，在手订单超过 3 GW，2024 至 2025 年累计交付 2.7 GW。
+项目由 Repsol 持 75%、Enagás Renovable 持 25%，系两家继卡塔赫纳后的第二座大型合资电解槽，也是 Repsol 迄今获批的最大单体制氢设施。
 
-## 伊比利亚半岛订单集群与区域布局
+- 产出与减排：投运后预计年产可再生氢超 22,000 吨，年减排二氧化碳最高 250,000 吨；全周期创造约 1,000 个直接与间接岗位，工艺用水 100% 采用工业再生水，并预留接入天然气管网与西班牙氢能骨干网接口。
+- scalum® 规格：标准 20 MW 预制模块集成约 300 个单电解槽元件，设计产氢 4,000 Nm³/h，出口纯度大于 99.9%，获 TÜV Rheinland 的 ISO 22734:2019 第 4 章认证。
+- 工况与产能：运行负荷窗口 10%–100%，适配风光波动，配 DCS 分散控制与 SIS 安全仪表系统；公司已具 1.5 GW/年供应链，在手订单超 3 GW，2024–2025 年累计交付 2.7 GW。
 
-本次 150 MW 合同进一步放大了 thyssenkrupp nucera 在西班牙与葡萄牙的区域聚集效应。2026 年 3 月，公司已与 Moeve 签署 300 MW 电解槽 EPFS 合同，用于西班牙 Huelva 省安达卢西亚绿氢谷一期项目 Onuba（Moeve 联合 Enagás Renovable 旗下 Enalter、Hy24 与 COFIDES 共同开发）。两笔项目合计为公司在 2026 年锁定 450 MW 伊比利亚工业级装机。
+## 伊比利亚订单集群与欧洲交付网络
 
-在制造与交付端，thyssenkrupp nucera 于 2026 年 10 月宣布在葡萄牙建设首个公司自营的欧洲电解槽中央组装中心（Assembly Hub），就近支撑南欧大型项目交付。thyssenkrupp nucera CEO Dr. Werner Ponikwar 指出，将塔拉戈纳项目从规划推向执行证明欧洲具体绿氢项目正在落地；Repsol 可再生氢总监 Maribel Rodríguez 强调，该电解槽与 Ecoplanta 共同构成塔拉戈纳工业脱碳平台。
+双方将 Iberian Peninsula（伊比利亚半岛，西班牙与葡萄牙构成的南欧风光与工业枢纽带）视为 Europe（欧洲大陆氢能经济主战场）率先兑现工业绿氢的示范区。
+
+- 区域聚集因果流：南欧风光成本低且存量炼化用氢集中 → 公司 2026 年 3 月签约 Moeve 的 Huelva 300 MW Onuba 合同、10 月落地葡萄牙 Assembly Hub、12 月再签塔拉戈纳 150 MW → ==全年伊比利亚锁定 450 MW 装机并形成就近组装闭环==（失效边界：母公司 11 月 20 日预告绿氢板块因额外项目成本致 EBIT 低于指引，成本管控仍承压）。
+
+| 维度 | 项目与合作方 | 规模与区域 | 消纳与进展 |
+| --- | --- | --- | --- |
+| 本次新签 | Repsol / Enagás Renovable（Tarragona） | 150 MW（西班牙） | 炼厂与 Ecoplanta，已过 FID 进入 EPFS |
+| 伊比利亚存量 | Moeve / Enalter（Onuba 一期） | 300 MW（Huelva） | 安达卢西亚绿氢谷，2026-03 签约 |
+| 全球在建 | Shell / Stegra / Air Products（NEOM） | 200 MW / 740 MW / 2.2 GW | 炼化、绿钢与绿氨，均在实施 |
+| Repsol 矩阵 | Cartagena、Petronor 与 Tarragona | 350 MW（三座合计） | 另含毕尔巴鄂 2.5/10 MW 及 Sines 4 MW |
+
+Repsol 现有制氢能力约 360,000 吨/年，占西班牙 60% 与欧洲 4%。CEO Dr. Werner Ponikwar 与两家业主高管均指出，项目跨入交付验证了欧洲在工业中心就地部署大型电解槽的可行性。
 
 ## 交叉核查与口径边界
 
 | 核查项 | 原文口径 | 一手实证/边界 |
-|---|---|---|
-| 合同金额与投产期 | 12 月 11 日 EQS-Media 公告未披露 | 本工作台核查 Repsol 11 月 12 日 FID 公告仅公开总投资 EUR 400M 与补贴 EUR 104M，设备价与 COD 仍未公布。 |
-| 模块配置与 150 MW | 公告称供应 150 MW scalum® 模块 | 本工作台推断标准 scalum® 单元为 20 MW，150 MW 装机需采用 8 模块降额运行或定制组合。 |
-| 分诊标签 Nova | 入库摘要标注涉及 Nova 并归入分布式计算 | 本工作台核查 Nova 为 Enagás Renovable 词干子串误匹配，项目属工业绿氢基建，与算力设施无直接关联。 |
+| --- | --- | --- |
+| 金额与 COD | 12 月 11 日 EQS-Media 公告未披露 | 本工作台核查 Repsol 11 月 12 日公告仅披露总投资 EUR 400M 与补贴 EUR 104M，设备价与 COD 仍未公开。 |
+| 模块配比 | 公告称供应 150 MW scalum® 模块 | 本工作台推断标准单元 20 MW，150 MW 需 8 模块降额或定制组合，原文未明示台数。 |
+| 标签 Nova | 初筛曾归入分布式计算并标 Nova | 本工作台核查 Nova 系 Enagás Renovable 子串误匹配，本项目属工业绿氢基建，与算力无关。 |
 
 ---
 

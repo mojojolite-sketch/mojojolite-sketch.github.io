@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 19 | 9 | 13 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 20 | 10 | 14 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 50 | 56 | 33 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 10 | 19 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 29 | 16 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 31 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -38,6 +38,7 @@
 | Nuvve Holding Corp. | [Official IR](https://investors.nuvve.com/) | [查看档案](companies/Nuvve%20Holding%20Corp..md) |
 | Office of the Comptroller of the Currency (OCC) | [Official Website](https://www.occ.gov/) | [查看档案](labs/Office%20of%20the%20Comptroller%20of%20the%20Currency%20%28OCC%29.md) |
 | PostQuantum | [website](https://postquantum.com/) | [查看档案](labs/PostQuantum.md) |
+| PVA TePla AG | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=AG%2C+PVA) | [查看档案](people/PVA%20TePla%20AG.md) |
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
 | Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [查看档案](people/Sources%20Podcast.md) |
@@ -72,6 +73,7 @@
 | Micky Malka | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Micky%20Malka.md) |
 | Noah (@antibearthesis) | [x](https://x.com/antibearthesis) | [How to master the game of money](https://x.com/antibearthesis/status/2130369758831034744) | 1 | 1 | 2 | 个人股票研究与投资作者 Noah (@antibearthesis) | [查看档案](people/Noah%20%28%40antibearthesis%29.md) |
 | Palmer Luckey | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Palmer%20Luckey.md) |
+| PVA TePla AG | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=AG%2C+PVA) | [PVA TePla AG: PVA TePla expects EBITDA for 20…](https://www.eqs-news.com/news/ad-hoc/pva-tepla-ag-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/22552629-f50b-4ede-97ca-6ed64941819c_en) | 1 | 1 | 0 | — | [查看档案](people/PVA%20TePla%20AG.md) |
 | Sandeep S. Aujla | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sandeep%20S.%20Aujla.md) |
 | Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [Kalshi investor responds to sports betting cr…](https://www.youtube.com/shorts/v990kdjcW3M) | 1 | 1 | 0 | — | [查看档案](people/Sources%20Podcast.md) |
 | Stanley Druckenmiller | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Stanley%20Druckenmiller.md) |
@@ -90,7 +92,7 @@
 | Akamai | [Official Website](https://www.akamai.com/) | [Akamai Form 8-K Exhibit 99.1 Press Release (C…](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) +2 | 1 | 3 | 2 | — | [查看档案](companies/Akamai.md) |
 | Amazon Press Center | [web](https://press.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K Exhibit 99.2: Prici…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm) | 1 | 1 | 2 | — | [查看档案](companies/Amazon%20Press%20Center.md) |
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/) | [Amazon.com, Inc. Form 8-K: Completion of \$13.…](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) +1 | 1 | 2 | 2 | Amazon.com, Inc. 官方定价公告 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
-| Anthropic | [Web](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [web\_search\_only](https://www.anthropic.com/) | [Anthropic, PBC · SEC Form S-1/A Amendment No.…](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) +1 | 3 | 2 | 9 | — | [查看档案](companies/Anthropic.md) |
 | Ares Capital Corporation | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ares%20Capital%20Corporation.md) |
 | AV Securities, Inc. | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/AV%20Securities%2C%20Inc..md) |
 | Bell Rock Capital Management | [Official Register](https://register.fca.org.uk/s/firm?id=001b000000NMkTPAA1) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) +1 | 1 | 2 | 2 | — | [查看档案](companies/Bell%20Rock%20Capital%20Management.md) |
@@ -180,7 +182,7 @@
 | 公益社団法人 中部圏不動産流通機構（中部レインズ） | [Official Site](https://www.chubu-reins.or.jp/) | [中部圏市場動向－＜静岡県＞（統計資料 2026年12月14日更新）](https://www.chubu-reins.or.jp/pref_report?key=shizuoka) | 1 | 1 | 0 | — | [查看档案](labs/%E5%85%AC%E7%9B%8A%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%20%E4%B8%AD%E9%83%A8%E5%9C%8F%E4%B8%8D%E5%8B%95%E7%94%A3%E6%B5%81%E9%80%9A%E6%A9%9F%E6%A7%8B%EF%BC%88%E4%B8%AD%E9%83%A8%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%BA%EF%BC%89.md) |
 | 出入国在留管理庁 (Immigration Services Agency of Japan) | [Official Site](https://www.moj.go.jp/) | [永住許可に関するガイドライン（令和８年１０月１日改定）｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html) | 1 | 1 | 0 | — | [查看档案](labs/%E5%87%BA%E5%85%A5%E5%9B%BD%E5%9C%A8%E7%95%99%E7%AE%A1%E7%90%86%E5%BA%81%20%28Immigration%20Services%20Agency%20of%20Japan%29.md) |
 | 厚生労働省 (MHLW) | [Official Site](https://www.mhlw.go.jp/) | [全ての都道府県で地域別最低賃金の改定額が答申されました（令和8年度地域別最低賃金）](https://www.mhlw.go.jp/stf/newpage_75950.html) | 1 | 1 | 2 | 日本厚生劳动省官方发布主站 | [查看档案](labs/%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%20%28MHLW%29.md) |
-| 日本銀行 (Bank of Japan) | [official\_website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +5 | 3 | 6 | 4 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
+| 日本銀行 (Bank of Japan) | [official\_website](https://www.boj.or.jp/) | [Financial System Report (October 2026) — Offi…](https://www.boj.or.jp/en/research/brp/fsr/fsr261023.htm) +7 | 5 | 8 | 4 | — | [查看档案](labs/%E6%97%A5%E6%9C%AC%E9%8A%80%E8%A1%8C%20%28Bank%20of%20Japan%29.md) |
 
 
 待补账号入口：NBER (National Bureau of Economic Research)、SEC EDGAR (Duquesne Family Office LLC)、Xometry, Inc.。

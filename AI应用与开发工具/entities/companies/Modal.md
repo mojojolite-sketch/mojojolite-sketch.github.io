@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；2026年10月完成 Accel 领投 7.5 亿美元 D 轮融资，估值 157.5 亿美元，ARR 突破 10 亿美元。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - Official Site（Modal）：[机构／作者主页](https://modal.com/) · 登记对象 `digest-publisher-a464761d5c69211d439b0c9b` — 自研 Rust 容器运行时与极速文件系统的 Serverless AI 基础设施独角兽，提供秒起万级并发的 Modal Sandboxes；2026年10月完成 Accel 领投 7.5 亿美元 D 轮融资，估值 157.5 亿美元，ARR 突破 10 亿美元。
+  - Official Site（Modal）：[机构／作者主页](https://modal.com/) · 登记对象 `digest-publisher-a464761d5c69211d439b0c9b`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

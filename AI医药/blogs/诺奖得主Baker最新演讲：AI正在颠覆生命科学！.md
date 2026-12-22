@@ -30,9 +30,10 @@ origin_domain: "other"
 > 用户关注点（TG）：因为我没有background knowledge，所以先不给comment了哈
 
 ## 观点
-- 观点：2024 年诺贝尔化学奖得主 David Baker 在英国皇家学会克鲁尼讲座与 RFD4-Proteina 预印本中展示了蛋白质设计的第三代范式跃迁：从解耦式骨架与序列拼装，迈向统一潜空间全原子建模与测试时推理，使零样本命中率与设计速度同步提升 5 至 10 倍，并在开关细胞因子、肿瘤前药、阿尔茨海默病诊断及人工手性酶五大场景拿出实验级验证。
-- 定义：RFD4-Proteina 是华盛顿大学 IPD 与英伟达联合推出的第三代生成框架，在统一潜空间内联合建模序列、全原子坐标与小分子配体，并引入测试时潜空间推理以降低湿实验试错成本。
-- 背景与归属：本文整理自 David Baker（UW IPD / HHMI）2026 年 11 月 3–4 日的皇家学会克鲁尼讲座、2026 年 10 月 RFD4-Proteina 预印本及 AI 制药同业融资与临床进展，归属 AI 医药赛道。
+
+- 观点：==从头蛋白设计已跨入全原子潜在推理时代，湿实验转向动态开关与手性催化==；预印本成药仍受毒性与放大制约。
+- 定义：All-Atom（全原子）设计指同步生成序列、重原子三维坐标与配体构象，直接面向特定生化 Function（功能）。
+- 背景与归属：David Baker（华盛顿大学 IPD 主任）2026 年 11 月皇家学会 Croonian Lecture（克鲁尼恩讲座）及 RFD4-Proteina 预印本。
 
 <!-- primary-visual-gallery:begin -->
 ![原站原图](assets/auto_web_cd3ffd75_fig1.webp)
@@ -51,25 +52,38 @@ origin_domain: "other"
 ![原站图表 · Ligase design: reaction, theozyme, success rates, designs, and conversion](assets/auto_web_cd3ffd75_fig14.webp)
 <!-- primary-visual-gallery:end -->
 
-## 三代范式跃迁
-- 第一代（物理能量函数）：以 Rosetta 为代表，依赖物理力场采样与搜索，实验命中率普遍低于 0.1%–1%，高度依赖海量筛选。
-- 第二代（解耦神经网络）：以 AlphaFold2、RFdiffusion、ProteinMPNN 与 RFAA 为主干，分别解决结构预测、骨架生成与序列反折叠，各模块解耦导致小分子配体与复杂催化位点协同受限。
-- 第三代（统一全原子推理）：RFdiffusion2、PLACER 与 RFD4-Proteina 将序列、侧链全原子与配体塞入同一潜空间，并叠加测试时计算（test-time latent reasoning），在复杂结合与催化任务上实现 5–10 倍提速与零样本活性突破。
+## 命题界定、主旨定义与操作框架
 
-## 五大前沿湿实验案例
-- 开关细胞因子 sIL-2（Nature 2025）：加入 10 µM 触发肽可在数分钟内解离激活信号，5 分钟脉冲刺激即可让 T 细胞 3 天存活率提升 2.0 倍。
-- 蛋白酶激活 IL-21 前药 Prokine（bioRxiv 2026-09）：在胰腺导管腺癌（PDAC）模型中将肿瘤体积压至 0–30 mm³（对照组 650 mm³，p<0.0001），且小鼠体重维持 0% 至 +3%（未屏蔽组骤降 18%–20%）。
-- AD Tau pT231 识别蛋白（bioRxiv 2026-10）：亲和力低于 100 nM、选择性超 100 倍，在 6 例阿尔茨海默病与 6 例健康人脑样本点杂交中实现零背景区分。
-- 来那卡帕韦手性酰胺连接酶：与 Anthony Green 团队合作，以 `CYS-HIS-ASP` 加 `GLN` 催化口袋实现 67 个零样本设计中 4 个具活性，52 号变体在 55 M 水相中 16 小时达成 79% (S) 对 8.8% (R)（9:1 手性选择比）。
-- 分子机器延伸：同步披露偶氮苯光控铰链（365/450 nm 波长切换）及非 CRISPR 体系的从头设计 DNA 核酸酶。
+David Baker 将从头蛋白设计分为三代：第一代 Rosetta（1998–2020）基于物理能量函数采样，湿实验命中率仅 <0.1%–1%；第二代进入解耦神经网络学习，借助 AlphaFold2 预测结构、以 SE(3) 刚体帧 Diffusion（扩散模型，逐步去噪生成三维构象）工具 RFdiffusion 生成骨架 Backbone（蛋白质主链骨架），再由 ProteinMPNN 在 1 秒内反推序列，并以 RoseTTAFold All-Atom（RFAA）纳入小分子与核酸。
 
-## 商业化竞品坐标
-- 头部药企与上市新锐：Xaira 融资超 \$1.0B；Generate:Biomedicines（GENB）完成 \$400M IPO 且 GB-0895 推进至 III 期；Icosavax 被阿斯利康 \$1.1B 收购（IVX-A12 进入 III 期）。
-- 新兴平台与开源生态：Chai Discovery 完成 \$400M C 轮、估值 \$3.8B（湿实验命中率约 20%）；此外 Cradle（\$73M B 轮）、开源 Boltz（较传统 FEP 快 1,000 倍）、Outpace（\$144M，OPB-101 进入 I 期）与 Monod 同步卡位细分管线。
+2026 年第三代（RFdiffusion2、PLACER 与 RFD4-Proteina）打破“先骨架后序列”割裂，在潜在空间引入测试时推理，使全原子生成速度与零样本成功率提升 5–10 倍：
+
+骨架与序列解耦设计 → 统一全原子潜在推理（RFD4-Proteina） → 直接生成含配体与催化几何的功能蛋白
+
+## 五组湿实验验证与突破
+
+- 可切换 IL-2（白细胞介素-2，调控 T 细胞增殖的免疫细胞因子）sIL-2（Nature 2025，DOI: 10.1038/s41586-025-09549-z）：10 µM 触发肽 cs201A 数分钟促解离，5 分钟脉冲使人 T 细胞 3 天存活率升 2.0 倍且不失控增殖。
+- 蛋白酶激活 IL-21（白细胞介素-21，强抗肿瘤但全身毒性高的细胞因子）前药 Prokine（bioRxiv 2026-09）：PDAC 小鼠肿瘤压至 0–30 mm³（对照 650 mm³，p<0.0001），体重 0% 至 +3%（未掩蔽组掉重 18%–20%）。
+- 病理 Tau pT231 Readers（阅读器蛋白，识别翻译后修饰位点的分子探针，bioRxiv 2026-10）：SPR 与 ITC（等温滴定量热法，测定结合热与亲和力的金标准技术）亲和力 <100 nM、选择性 >100 倍，在 6 例 AD 与 6 例健康人脑斑点杂交零背景区分。
+- Lenacapavir 手性酰胺连接酶：CYS-HIS-ASP 与 GLN 口袋 4/67 零样本命中，变体 #52 在 55 M 水中 16 小时获 79% (S) 对 8.8% (R)（9:1）。
+- 分子机器：365/450 nm 偶氮苯光驱铰链，及非 CRISPR 从头 DNA 切割核酸酶。
+
+## 商业化转化与临床矩阵
+
+| 机构 / 企业 | 融资或估值口径 | 代表技术与进展 |
+| --- | --- | --- |
+| Generate:Biomedicines（GENB） | \$400M IPO | GB-0895 进三期临床 |
+| Icosavax（阿斯利康收购） | \$1.1B 收购价 | 疫苗 IVX-A12 进三期 |
+| Xaira / Chai / Cradle | >\$1.0B / \$400M C轮(\$3.8B) / \$73M B轮 | Chai 零样本命中约 20% |
+| Outpace / Monod / Boltz | \$144M / \$25M+ / MIT Jameel Clinic 开源 | OPB-101 一期；Boltz 较 FEP 快 1,000 倍 |
+
+MIT Jameel Clinic（麻省理工学院人工智能健康诊所）开源的 Boltz 正拉平早期筛选门槛，==行业护城河已后移至临床安全窗与商业化 CMC 放大能力==。
 
 ## 交叉核查与口径边界
-- 论文与催化参数缺口：本工作台核查确认，Prokine、Tau pT231 与 RFD4-Proteina 截至当前均为预印本状态，尚未经同行评审期刊正式刊出；来那卡帕韦人工酶的 kcat/KM 动力学常数及克级放大收率尚未公开。
-- 转化周期提示：本工作台推断，第三代模型显著压缩了分子发现前端耗时，但临床安全窗与 CMC 工艺放大仍是决定商业估值的最终门槛。
+
+- 本工作台核查：sIL-2 已发 Nature（2025），但 Prokine、Tau pT231 Readers 与 RFD4-Proteina 均属预印本，尚未同行评审。
+- 本工作台核查：Lenacapavir 连接酶未披露催化效率 kcat/KM 及克级收率，距工业替代尚远。
+- 本工作台推断：全原子模型压缩了临床前发现周期，但人体免疫原性与量产一致性仍待三期临床验证。
 
 ---
 

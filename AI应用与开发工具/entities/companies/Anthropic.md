@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Anthropic 开源项目 Rattle 发布主体入口 Claude 官方入口
+- 定位与说明：Claude 官方入口
 - 关联账号与官方入口：
+  - GitHub（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1`
   - Official Site（Anthropic）：[机构／作者主页](https://claude.com/) · 登记对象 `digest-publisher-8b508401560d90364161320c` — Claude 官方入口
-  - Web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
-  - github（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1` — Anthropic 开源项目 Rattle 发布主体入口
+  - web\_search\_only（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -53,7 +53,7 @@
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Akamai Technologies, Inc.](../companies/Akamai.md) · 7 年 \$11.6B 专用 CPU 集群 + Agent 沙盒（human_certified/verified）
-- ← [Amazon Web Services (AWS)](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Amazon%20Web%20Services%20%28AWS%29.md) · 供应 / 服务 · \$110.0B（rule_verified/verified）
+- ← [Amazon Web Services (AWS)](../companies/Amazon%20Web%20Services%20%28AWS%29.md) · 供应 / 服务 · \$110.0B（rule_verified/verified）
 - ← [Google Cloud](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Google%20Cloud.md) · 供应 / 服务 · \>=\$121.3B cloud/TPU commitment（rule_verified/verified）
 - ← [AMD](../companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - ← [Dario Amodei](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Dario%20Amodei.md) · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
@@ -72,6 +72,19 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.
+
+2026-12-21 · 来源：OnePWR Solutions · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-base-action) · [本地原件](../../../../raw/7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b) · 固定版本 `digest-material-7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b@1`
+
+> anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.
+
+关联一手材料：
+
+- anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action) · [本地原件](../../../../raw/7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b) · 版本 `digest-material-7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b@1`
+  > anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action. — 原文提取
 
 ### [Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)
 
@@ -172,6 +185,7 @@
 - `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 - `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
 
+- 《anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.》：GitHub 仓库更新：This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action. (Stars: 1109, Language: TypeScript)
 - [《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)：已完整抓取 anthropics/rattle 官方仓库 README.md 一手全文。项目包含 rattle/（类 Rust 依赖类型语言、编译器与自托管后端）、antt/（笛卡尔立方类型论证明助手）与 x86-model/（Lean 与 AnTT 下的 x86/Linux 形式化模型），采用 Apache-2.0 协议作为研究预览开源。仓库明确披露多项信任边界与已知漏洞，禁止用于生产部署或不可信代码验证；文中提及的广义黎曼猜想 Lean 证明（1.4 GB AnTT 证明项）尚未经过学术同行评审。
 - [《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)：基于 The Pragmatic Engineer 官方播客与通讯原站（2026-11-25，Gergely Orosz 专访 Anthropic Claude Platform 工程负责人 Katelyn Lesse，取回 Substack 官方 109 分钟完整英文逐字稿 2,114 段与节目笔记），并交叉检索核对 Anthropic 工程博客《Migrating our Messages API to Rust》（2026-11-25）、《Scaling Managed Agents with stable interfaces》（2026-04-08）、《Redesigning source control at Anthropic》（2026-10-13）及 Katelyn Lesse 个人技术博客（2026-09/10）一手原文。
 - [《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)：已从 SEC EDGAR（CIK 0001086222）完整抓回 Akamai 2026-11-05 Q3 2026 业绩新闻稿原件（Form 8-K Exhibit 99.1，42,116 字符）并同步核验 2026-11-06 Form 10-Q（0001086222-26-000100）、2026-10-27 Akamai Inference & Agent Sandbox 发布公告与 2026-11-09 循环信贷修订及 \$2.2B（含绿鞋 \$2.5B）可转债 8-K；同时按 SEC Q3 2026 一手财报横向对账 Cloudflare (NET)、Fastly (FSLY) 与 Arista Networks (ANET)。立足 AI 应用与开发工具赛道，以纯 CPU Agent 运行时与 Spin Wasm 沙盒机制前置，再行复核分部财报、\$19.9B RPO、Anthropic \$11.6B 合约与重资产融资压力。

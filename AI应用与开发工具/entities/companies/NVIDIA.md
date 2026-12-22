@@ -104,6 +104,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.
+
+2026-12-19 · 来源：NVIDIA · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/NVIDIA/NeMo-Retriever) · [本地原件](../../../../raw/cd7b212444e8602358ce4bc612958ebc1900f1821d72818c0c93d345d70060e0) · 固定版本 `digest-material-cd7b212444e8602358ce4bc612958ebc1900f1821d72818c0c93d345d70060e0@1`
+
+> NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice.
+
+> 【信源巡检核心摘要】 GitHub 仓库更新：NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice.
+
+关联一手材料：
+
+- NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.（NVIDIA）· [原站](https://github.com/NVIDIA/NeMo-Retriever) · [本地原件](../../../../raw/cd7b212444e8602358ce4bc612958ebc1900f1821d72818c0c93d345d70060e0) · 版本 `digest-material-cd7b212444e8602358ce4bc612958ebc1900f1821d72818c0c93d345d70060e0@1`
+  > NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. — 原文提取
+
 ### Run Any Inference Engine in Its Own Container with a More Modular Dynamo
 
 2026-12-18 · 来源：NVIDIA · 状态：已整理
@@ -217,6 +232,7 @@
 - `pending_verification`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Snowflake)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
 - `pending_verification`：实体关系入库跳过 (Auto Ontology --partners\_with--\> Databricks)：谓词 'partners\_with' 不允许 from 实体类型 'product'（仅允许 \['company', 'organization', 'business', 'person'\]）（关联：[《NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界》](../../blogs/NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md)）
 
+- 《NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.》：GitHub 仓库更新：NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images t…
 - 《Run Any Inference Engine in Its Own Container with a More Modular Dynamo》：An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on... An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more token…
 - 《NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.》：GitHub 仓库更新：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (Stars: 90, Language: Python)
 - 《NVIDIA/aslo — Agentic System Level Optimizer: AI agents that iteratively optimize CPU/GPU software, profiling and benchmarking each candidate in containers.》：GitHub 仓库更新：Agentic System Level Optimizer: AI agents that iteratively optimize CPU/GPU software, profiling and benchmarking each candidate in containers. (Stars: 3, Language: Python)

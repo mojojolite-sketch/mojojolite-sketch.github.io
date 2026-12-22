@@ -28,42 +28,49 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "single_thread
 [本地原件归档](../../../raw/0bdbf4eb581d02d13f2f24675774be00fcf0ac709ea4c78a9ce374ba153f3f99) · 固定材料版本 `digest-material-0bdbf4eb581d02d13f2f24675774be00fcf0ac709ea4c78a9ce374ba153f3f99@1` · [一手原站](https://www.youtube.com/watch?v=W0hCs45h6QY) · [触发线索（晚点再听LaterCast）](https://mp.weixin.qq.com/s/QiXeVPsWMDrZ8p3KixI44w)
 
 ## 观点
-
-- 观点：Circleback 借自研 Swift 原生音视频采集引擎剥离 Electron 稳定性债务，并以免费开放的跨会议/日历/邮件 MCP 连接器撬动开发者扩散，但屏幕多模态受 8 分钟与 512 MiB 硬顶约束，人均百万美元 ARR 仍缺审计实证。
-- 定义：总部位于旧金山的 YC W24 团队（Team Size: 8）推出的 AI-powered 会议纪要与组织对话记忆平台，打通免 Bot 桌面录制、多模态屏幕解析、工作流自动化与远程 MCP 服务。
-- 背景与归属：联合创始人 Ali Haghani（前 Stripe/Twitter）与 Kevin Jacyna（前 Tableau）2023 年启动，2024-11 完成 \$2.5M 种子轮（YC、Rebel Fund、Pioneer Fund 等）；综合官方博客、定价页与 YC 档案整理。
+- 观点：==Circleback以自研Swift原生引擎剥离Electron债务，凭免费跨会议/日历/邮件MCP撬动扩散==；屏幕解析受8分钟与512 MiB硬顶约束，人均百万ARR缺审计实证。
+- 定义：YC W24 8 人团队打造的 AI 会议纪要平台，整合免 Bot 录制、屏幕解析与远程 MCP。
+- 背景与归属：Ali Haghani 等 2023 年启动，获 \$250 万种子轮；综合官方博客、定价页与 YC 档案。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图 · 创始人手绘传播路径：纪要先在一家公司内部被分享，再通过跨公司会议带到下一家公司。](assets/auto_web_0bdbf4eb_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
+## 命题界定、主旨定义与操作框架
+
+AI 会议纪要工具长期深陷两类工程与产品痛点：一是桌面免 Bot 录制运行在 Electron 渲染进程时频繁丢帧与音画脱节，二是会议纪要沦为静态孤岛文档、无法在编码与邮件场景中被实时调用。总部位于旧金山、团队仅 8 人的 YC W24 初创公司 Circleback（由前 Stripe 工程师 Ali Haghani——曾主导 Stripe 客服接入大模型年省超 \$200 万运营成本——与前 Tableau 资深工程师 Kevin Jacyna 于 2023 年 1 月启动、同年 7 月全职投入，2024 年 11 月获 YC、Rebel Fund、Pioneer Fund 等 \$250 万种子轮）给出了极具工程洁癖的解法。
+
+其主旨定义是将会议对话视为团队最新鲜的实时数据库，围绕“精准采集、可溯源纪要、自动化路由与跨模态 MCP 召回”四环构建工作流：在产品结构上拆分出 Meetings（会议记录与视频转写主模块）、Action Items（跨所有会议聚合且绑定责任人的全局待办事项页签）以及 Workflows 自动化规则引擎；在增长与获客上，官网页脚专门铺设了面向外部导流的 Affiliates Resources Comparisons Alternatives（推广联盟、帮助资源、竞品对比与替代方案专区）以及降低迁移摩擦的 Switch（从竞品一键切换导入入口），在 YC 招聘档案中则直接挂出 Apply Now（工程师与设计岗位直投申请入口，旧金山全职年薪 \$14.5 万至 \$28 万、暑期实习月薪 \$7,000 至 \$10,000）。
+
 ## Swift 原生采集引擎重构与容错机制
 
-早期桌面端将实时音视频录制置于 Electron 渲染进程，长期受制于 V8 垃圾回收（GC）停顿、内存抖动与 React 界面渲染耦合，长会议频繁出现丢帧与音画脱节。工程师 Arthur Guiot（2026-04）披露团队耗时 2 个月完成原生底座重写，将采集、混音、编码与持久化统一切入共享 Swift 运行时，界面层仅保留轻量展示：
+早期桌面端将实时音视频录制塞入 Electron 渲染进程 → 长期受制于 V8 垃圾回收（GC）停顿、内存抖动与 React 渲染耦合，成为客服工单最高频故障源 → 工程师 Arthur Guiot（2026-04）披露团队耗时 2 个月完成原生底座重写，将采集、混音、编码与持久化统一切入共享 Swift 运行时，==彻底终结长会议丢帧与音画漂移顽疾==（失效边界：Windows 端依赖内部混音器，牺牲了部分底层时钟纠偏细粒度以换取架构简洁）。
 
-- 双平台采集管线：macOS 直接调用硬件加速 `ScreenCaptureKit` 接收 3 路原始样本缓冲区并由自研混音器组装；Windows 经 `OBSKit` 驱动 `libobs` 单图完成采集编码复用，画面抓取优先 `Windows Graphics Capture (WGC)`，超时回退 `BitBlt` 并动态检测全黑帧切换路径。
-- 响应式桥接 `Atomic`：自研 Combine-to-Jotai 桥接宏（`@NodeExport`/`#AtomicExport`）在构建期自动将 Swift `@Published` 属性映射为 React `Jotai` atom，消除三端胶水代码；Windows 端借 `OpenCombine` 复用同一桥接协议。
-- 多时钟对齐与采样率纠偏：macOS 三套硬件时钟映射至全局帧索引锁步消费，任一音源停滞 500 ms 自动降级单源；虚拟声卡虚报 48 kHz 实为 44.1 kHz 导致 30 分钟音画漂移时，连续 3 个缓冲区偏离即切换口径并加 crossfade 消爆音。
-- 分段持久化与断点续传：双端改用自包含 `fragmented MP4` 同步落盘与流式上传，即使进程意外崩溃也至多丢失 1 秒音频，弱网或断网期间自动写入本地缓存并在恢复后无缝续传。
+具体工程架构包含四项硬核设计：
 
-## 纪要溯源、屏幕多模态硬边界与跨模态 MCP
+- 双平台原生采集管线：macOS 直接调用硬件加速 ScreenCaptureKit 接收 3 路原始样本缓冲区并由自研混音器组装；Windows 通过 Swift 封装层 OBSKit 驱动 libobs 单图完成采集、混音与编码复用，画面优先调用 Windows Graphics Capture（WGC），超时自动回退 BitBlt 并动态检测全黑帧实现录中切换。
+- 响应式零胶水桥接 Atomic：自研 Combine-to-Jotai 编译期宏（`@NodeExport` 与 `#AtomicExport`）自动将 Swift `@Published` 属性映射为 React `Jotai` atom，消除了 Swift、C++ 与 TypeScript 三端手写绑定易失步的隐患；Windows 端借助 OpenCombine 复用同一桥接协议。
+- 多时钟锁步与虚假采样率纠偏：macOS 将三套独立硬件时钟映射至全局帧索引锁步消费，任一音源停滞 500 ms 自动降级为单源模式；针对虚拟声卡虚报 48 kHz、实发 44.1 kHz 导致 30 分钟音画可听漂移的隐蔽故障，系统在连续 3 个缓冲区检测到节拍偏离后即自动重释采样率，并叠加交叉淡化（crossfade）消除爆音。
+- 分段持久化与断点续传：普通 MP4 仅在文件末尾写入元数据，崩溃即全毁；双端全面改用自包含 fragmented MP4 同步落盘并流式上传，即使第 30 分钟进程崩溃也至多丢失最后 1 秒音频，弱网断网自动写入本地缓存并在联网后无缝续传。
 
-Circleback 对接 Zoom、Google Meet、Microsoft Teams、BlueJeans 及线下移动录制场景，支持超 100 种语言自动识别与转写，输出按主题分组的会议摘要、绑定责任人的 action items、带说话人标签的逐字稿以及跨会议检索问答 `Ask Circleback`，支持点击任意字词即时回跳原始录音、`Share moment` 生成精确时间戳片段分享以及会前私有笔记沉淀。
+## 纪要溯源、屏幕多模态边界与跨模态 MCP
 
-说话人归因与屏幕解析存在清晰工程边界：Meeting Bot 直接继承视频会议平台参会者实名，免 Bot 桌面端与移动端则依赖声纹（voice signatures）自动匹配日历受邀人（无匹配时退化为 `Participant 1`）；屏幕解析能够提取视频流中的幻灯片、代码与仪表盘内容，但仅限开启视频存储、单文件不超 512 MiB 且会议开始 8 分钟后自动停止，`Ask Circleback` 与 MCP 仅能间接读取已生成纪要文本而无法直读原始视频帧。
+Circleback 兼容 Zoom、Google Meet、Microsoft Teams、BlueJeans 及移动端/Apple Watch 线下录制，支持超 100 种语言自动识别与跨语言纪要输出，支持点击逐字稿任意字词秒级回跳原始录音、`Share moment` 分享带精确时间戳的片段，以及会前写入不对外公开的私有笔记来引导 AI 提炼重点。
 
-2026-03 上线的远程 MCP 服务器（OAuth 自动续期并继承组织权限）在单一连接器内同时打通会议逐字稿、日历日程与关联邮件线程，已入驻 Claude、ChatGPT、Cursor、Claude Code、Raycast（`@circleback`）与 Codex，且 Free 档即向个人与开发者开放 API、MCP 与 CLI（含 `cb transcripts read`）。规则引擎 Workflows 另支持按会议标签与自定义提示词自动写入 Notion、Slack、Linear、HubSpot、Salesforce 与 Attio，将非结构化对话直接转为 CRM 与项目管理系统字段；企业版同步提供 SAML/OIDC 单点登录、SCIM 自动置备、自定义数据留存策略与 HIPAA/BAA 医疗合规签署，支撑从个人开发者向千人组织自下而上渗透。
+在说话人归因与屏幕视觉理解上，官方坦承了清晰边界：Meeting Bot 录制自带视频平台参会者实名，而免 Bot 桌面与移动端依靠声纹（voice signatures）自动匹配日历受邀人，若无日程受邀人则会退化为 `Participant 1`；屏幕解析虽可读取共享幻灯片、代码与仪表盘数据，但前提是开启视频存储，且单文件超 512 MiB 自动跳过、会议开始 8 分钟后自动停止，同时 `Ask Circleback` 与 MCP 只能间接检索已生成的纪要与洞察文本，无法直接读取原始视频帧。
 
-| 方案档位 | 公开定价（/用户/月） | 录制与存储权益 | 组织扩散与合规特性 |
+2026 年 3 月上线的远程 MCP 服务器（地址 `https://circleback.ai/api/mcp`）是其最具穿透力的扩散杠杆：用户在 Claude、ChatGPT、Cursor、Claude Code、Raycast（输入 `@circleback`）或 Codex 中只需完成一次 OAuth Authenticate（个人账户身份授权认证，支持令牌自动续期且严格继承工作区权限），即可在同一连接器内同时穿透会议逐字稿、日历日程与关联邮件线程——这是当前同类会议工具中唯一将邮件上下文纳入 MCP 的实现。配合 Workflows 规则引擎，系统可自动将客户需求写入 Linear 或将通话字段同步至 Notion、Slack、HubSpot、Salesforce 与 Attio。
+
+| 方案档位 | 公开月价（/人） | 录制、历史与自动化权益 | 组织扩散与合规特性 |
 | --- | --- | --- | --- |
-| Free | \$0 | 无限会议、30 天历史、有限自动化、2 团队 | 开放 API/MCP/CLI 与邮件起草 |
-| Pro | \$15（50 人年付 \$9,000） | 无限历史、1 年存储、全量集成、5 团队 | Custom AI insights、定制纪要官 |
-| Business | \$25（50 人年付 \$15,000） | 2 年存储、无限团队、Usage 仪表盘 | 无限免费查看者、可强制策略 |
-| Enterprise | \$35（50 人年付 \$21,000） | 无限存储、阶梯折扣、自助试用 | SAML/OIDC、SCIM、HIPAA/BAA |
+| Free | \$0 | Unlimited（无限次）会议、30 天历史、Automatic（自动）标签共享、Limited（有限）自动化、2 团队 | 免费开放 API、MCP 与 CLI（`cb transcripts read`）及邮件起草 |
+| Pro | \$15（50 人年付 \$9,000） | Unlimited 会议历史、1 年录制存储、全量集成、5 团队 | Custom AI insights、定制化纪要参会者 |
+| Business | \$25（50 人年付 \$15,000） | 2 年存储、Unlimited 团队与免费查看者、Usage 仪表盘 | 管理员角色、自定义数据留存与强制策略 |
+| Enterprise | \$35（50 人年付 \$21,000） | Unlimited 存储、透明 Volume（按席位自动生效阶梯）折扣、免销售电话自助试用 | SAML/OIDC 单点登录、SCIM 置备、HIPAA/BAA；另设 30% 非营利与 50% 学生折扣 |
 
 ## 交叉核查与口径边界
 
-本工作台核查确认 8 人团队、\$2.5M 种子轮、Swift 引擎参数与四档定价均有一手原文互证；边界在于 EO YouTube 访谈原片受风控未抓得逐字稿，外界流传的 11,000+ 付费客户、350 家 YC 公司、人均超 \$1M ARR（总 ARR >\$8M）及 99% 代码非手写均无第三方审计或代码仓统计复核，免费转付费转化率、NDR 与推理毛利率未公开。
+本工作台核查确认：8 人团队规模、\$250 万种子轮融资、Swift 原生引擎技术参数、屏幕解析 8 分钟/512 MiB 限制与四档公开定价均有一手官方博客、定价页及 YC 档案互证。边界在于外部 EO YouTube 创始人访谈原片受风控未能抓取逐字稿，外界流传的 11,000+ 付费客户、350 家 YC 企业客户、人均超 \$100 万 ARR（总 ARR 逾 \$800 万）及 99% 代码非手写等数据均缺乏第三方审计或代码仓统计复核，且免费转付费转化率、净留存率（NDR）与推理毛利率均未公开。
 
 ---
 

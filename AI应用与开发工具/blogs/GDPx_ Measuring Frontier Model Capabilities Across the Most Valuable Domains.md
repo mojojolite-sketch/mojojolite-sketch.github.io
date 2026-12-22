@@ -28,24 +28,33 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 [本地原件归档](../../../raw/0c8fea001bbce89e1e9f4b52e53b827ff235b1392ed468ba3777b16590e1338d) · 固定材料版本 `digest-material-0c8fea001bbce89e1e9f4b52e53b827ff235b1392ed468ba3777b16590e1338d@1` · [一手原站](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities)
 
 ## 观点
+- 观点：==GDPx v1.0 将榜首通过率拉回 12.0%，划清研发辅助与零容错自主交付边界==。
+- 定义：拆解 11 域评测机制、确定性验证器与模型单位成本前沿。
+- 背景与归属：SemiAnalysis（2026-11-02）发布，全量数据绑定机构订阅。
 
-- 观点：SemiAnalysis 发布 GDPx v1.0 基准，以 11 个高价值领域 206 项长达 8 小时的原生执行底座（Native Harness）任务将榜首前沿模型一次通过率拉回 12.0%，揭示研发辅助已跨过可用拐点而零容错金融与法律自主交付仍近归零。
-- 定义：本篇拆解 GDPx 的评测机制、确定性验证器设计、模型成本帕累托前沿，并与 Mercor APEX-Agents 及 Anthropic 企业留存数据做跨库交叉印证。
-- 背景与归属：原稿由 SemiAnalysis（Max Kan、Andrew Megalaa、Dylan Patel）于 2026 年 11 月 2 日发布，公开门户托管于 gdpx.semianalysis.com，经本工作台交叉核查。
+## 命题界定、主旨定义与操作框架
+传统基准饱和在 80%–90%，SemiAnalysis 推出 GDPx（高经济回报长程智能体工程基准，接棒偏主观的 OpenAI GDPval），剔除低回报部门，联合 LatchBio、Datacurve 等 14 家伙伴构建 206 项高 ROI 任务。
 
-## 评测架构与原生执行底座榜单实测
+其 Architecture 覆盖 11 域：Chip Design（芯片架构设计）、Cybersecurity（网络攻防）、Biology（生信实验）、Finance、Legal、Quant Trading（量化研发，简称 Trading（量化交易））、RSI、含 CAD/PCB 的 Hardware Design（硬件设计）、Materials Science（材料仿真）、Alignment 与 Software Engineering。评测设 Execution Limits（单任务 8 小时上限），放开原生 Harnesses（Claude Code、Antigravity、Codex），以确定性验证器与企业真值混合判分，取 3 次等权 pass@1。
 
-- 11 大高价值域与混合判分：相比覆盖全行业且依赖主观评审的 OpenAI GDPval，GDPx 剔除低回报部门。
-- 11 大高价值域补充：聚焦 Chip Design、Cybersecurity、Biology（合作方 LatchBio）、Finance、Legal、Quantitative Trading、RSI、Hardware Design（CAD/CAM/PCB）、Materials Science、Alignment 与 Software Engineering（合作方 Datacurve 等 14 家机构）。
-- 11 大高价值域补充：采用确定性程序验证器、企业真值与结构化量表混合判分，每题 3 次独立尝试取等权 pass@1。
-- 原生底座放开与成本分化：允许 Anthropic 用 Claude Code、Google 用 Antigravity、OpenAI 用 Codex 参评（其余用 OpenCode）。
-- 原生底座放开与成延伸：榜首 Claude Opus 5.5 达 12.0%（单任务 \$51.41、约 54.8 万输出 token，领跑量化交易与芯片硬件），Gemini 4 Carbon 以 10.9% 紧随（仅 \$16.29、约 59.4 万 token。
-- 原生底座放开与成补充：领跑生物与软件工程），GPT-6 Astra 达 9.6%（\$53.99，领跑 RSI 与材料），Muse Wonder Full 凭宽松安全护栏达 9.0% 领跑网安，GPT 6.1 Sol 以 \$9.80（8.4%）占据低成本前沿。
-- 12% 低分归因与经济账：本工作台核查确认，低分源于长程零容错门槛（如 4,000 份文件数据室审阅致 Finance 与 Legal 初期近 0%）及安全分类器误拒答（Safety Classifier Sandbagging）；按 12% 通过率粗暴重跑 Opus 5.5，有效交付成本达约 \$428/任务，唯有引入人机协同 Harness（对应 Anthropic ~900% NRR）与沙盒验证器方能跑通商业回报。
+## 榜单实测与低分归因
+
+|模型|pass@1|API成本|领跑赛道|
+|---|---|---|---|
+|#1 Claude Opus 5.5|12.0%|\$51.41|Quant Trading、Hardware Design、Chip Design|
+|#2 Gemini 4 Carbon|10.9%|\$16.29|Biology、Software Engineering（不足Opus三分之一）|
+|#3 OpenAI GPT-6 Astra|9.6%|\$53.99|RSI、Materials Science|
+|#4 Muse Wonder Full|9.0%|未披露|凭宽松护栏领跑Cybersecurity|
+|#6 OpenAI GPT 6.1 Sol|8.4%|\$9.80|低成本前沿；GLM 5.3为2.7%|
+
+低分源于两重瓶颈：4,000 份私募数据室等零容错任务 → Finance 与 Legal 近 0%；安全分类器误拒答 → 压低 Opus 5.5 与 GPT-6 Astra 敏感赛道分数。
+
+按 12% 重跑 Opus 5.5 → ==有效交付成本飙至约 \$428，须靠人机协同底座（Anthropic ~900% NRR）破局==。
 
 ## 交叉核查与口径边界
-
-- 跨库互证与商业利益：本工作台核查对比 Mercor APEX-Agents（480 项跨软件仿真任务最高 Pass@1 为 24.0%），两者共同确认多小时跨应用任务独立交付率卡在 10%–25% 区间；同时 SemiAnalysis 将 206 题全量剖面锁定于付费机构订阅，存在强化重算力与工具链选型研报价值的商业激励。
+- 本工作台核查：对照 Mercor APEX-Agents（480 项最高 24.0%），印证多小时自主交付卡在 10%–25%。
+- 本工作台核查：206 题全量剖面锁定于付费订阅，存在强化工具链选型研报价值的激励。
+- 本工作台推断：GPT-6 与 Opus 在高合规岗位近零自主率表明，短期仍以专家把关辅助为主。
 
 ![SemiAnalysis GDPx v1.0（11 域 206 项 8 小时原生 Harness 任务）：前沿模型 pass@1 通过率与单任务推理成本对比](assets/gdpx_v1_models_cost_pareto.svg)
 

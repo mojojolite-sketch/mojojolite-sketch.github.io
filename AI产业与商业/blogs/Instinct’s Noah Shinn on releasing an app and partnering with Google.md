@@ -28,24 +28,23 @@ origin_domain: "press"
 
 ## 观点
 
-- 观点：Instinct 赶在 12-14 WhatsApp 封杀前打通 Google Messages RCS、Telegram/Signal 与独立 App，以==自研小模型每季 10 倍降本 + 商户 20%–30% 抽成==撑起免费模式，但面临底座排他与中立性张力。
-- 定义：Instinct（Spear Street Technology）是云端虚拟机与电话个人 AI 助手，靠原生短信入口跨应用代办订餐、差旅与日程。
-- 背景与归属：Sources（Alex Heath，2026-12-10）专访 CEO Noah Shinn；利益披露：Heath 任投资方 Sound Ventures 合伙人并附专属邀请链接。
+- 观点：==Instinct 借 RCS/Telegram/Signal 占位并靠小模型降本加抽成撑起免费模式==；中立性承压。
+- 定义：云端虚拟机与电话个人 AI 助手，经短信代办订餐、差旅与日程。
+- 背景与归属：Sources（Alex Heath，2026-12-10）专访 Noah Shinn；利益披露：投资方合伙人。
 
-## 一、全渠道短信占位与邀请制增长
+## 命题界定、主旨定义与操作框架
 
-- 补齐双端默认短信：原覆 iMessage/SMS/WhatsApp，2026-12-10 联手 Google 以 RCS for Business 进驻 Google Messages（美区日均超 10 亿条），同步上线 Telegram/Signal 保持跨端记忆连续 → 对冲 Meta 12-14 封禁 WhatsApp 通用助手 API（仅 EEA/巴西/土耳其因反垄断豁免，护航自研 Muse）。
-- 独立 App 与高意图邀请制：新推 iOS/Android App 定位重度用户实验界面（分频道、实时生成比价表单）；成立 10 个月估值 \$100 亿（C 轮 \$10 亿，Sequoia/Benchmark/Coatue）仍坚持 \$0 买量与 5–10 人限量邀请，触达数百万 MAU，绑卡均时由 15 天缩至 2 天。
+Sources 是一档深耕 Silicon Valley（硅谷科技产业圈）的访谈节目，长期对话科技公司 CEOs（首席执行官，近期嘉宾涵括 AWS CEO 云计算掌门及 Google CEO Sundar Pichai 谈 Google Gemini 谷歌多模态模型布局）。本期围绕成立 10 个月估值 \$100 亿（C 轮 \$10 亿）的个人助手 Instinct，拆解其在 WhatsApp 封杀倒计时前的渠道突围与免费商业闭环。
 
-## 二、单位经济模型与商业张力
-
-- 10 倍降本与抽成变现：自研「Instinct 模型」将单步思考 Token 从 2,000–20,000 压至 ~200，宣称单客成本每 3 月降 10 倍；承诺消费端免费，靠 DoorDash/Fandango/Zocdoc 及旅行（占交易近 50%，抽成最高 30%，其余商户 20%–30%）创收，长期拟建需求侧竞价撮合市场。
-- 竞争与防注入：采用内容防火墙隔离网页提示词注入；直面 Meta Muse、ChatGPT Dots、Gemini Tasks 与 Claude Duet 贴身围剿。
+- 渠道卡位因果流：Meta 拟于 12 月 14 日封禁 WhatsApp 通用助手 API → Instinct 以 RCS 进驻 Google Messages（日均超 10 亿条），同步上线 Telegram、Signal（加密通讯）与独立 App → ==保持跨端记忆连续，\$0 买量达数百万 MAU，绑卡缩至 2 天==（失效边界：直面 ChatGPT Dots 与 Gemini Tasks）。
+- 单位经济因果流：通用大模型推理成本高企难撑消费端免费 → 自研「Instinct 模型」将单步思考 Token 从 2,000–20,000 压至约 200（宣称单客成本每季降 10 倍），靠 DoorDash/Fandango/Zocdoc 与旅行（占交易近 50%、最高抽 30%，其余 20%–30%）变现 → ==以内容防火墙隔离提示词注入，并拟建需求侧竞价撮合市场==（失效边界：缺乏第三方审计账单）。
 
 ## 交叉核查与口径边界
 
-- 订阅墙与单方口径（本工作台核查）：63 分钟完整访谈在订阅墙后，「年化交易额超 \$10 亿」与「每季降本 10 倍」属创始人单方口径，缺审计账单。
-- 结构性张力（本工作台推断）：20%–30% 高返佣与「绝对中立推荐」存在内生冲突；且 Uber 单季 3.2 亿单仅约 500 客用代理下单，支付风控与平台排他仍待验证。
+| 核查项 | 原文口径 | 一手实证/边界 |
+| --- | --- | --- |
+| 订阅墙与单方数字 | 宣称年化交易超 \$10 亿、每季降本 10 倍 | 本工作台核查 63 分钟完整访谈在订阅墙后，上述指标属创始人单方口径，缺审计验证。 |
+| 商业中立张力 | 承诺消费端免费且高抽成 20%–30% | 本工作台推断高返佣与中立推荐存在内生冲突，且 Uber 单季 3.2 亿单仅约 500 客用代理下单。 |
 
 ---
 

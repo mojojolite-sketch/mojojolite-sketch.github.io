@@ -28,13 +28,20 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 [本地原件归档](../../../raw/98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df) · 固定材料版本 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001697500)
 
 ## 观点
-- 观点：Q3 SEC Form 10-Q 揭示表后供电两路径：Solaris Energy Infrastructure 营收 \$341.09M（+104.5%，Power Solutions \$284.2M 占 83%、在运 1 GW、Backlog >\$16B）却单季烧 \$547.2M CapEx、债 \$2.40B；FTAI Power 造 Mod-1 Turbines 锁单 >2.5 GW 并收 \$234M 预付款。
-- 定义：表后供电（BTM）指数据中心现场部署燃气发电直供。
-- 背景与归属：基于 SEI 与 FTAI SEC 10-Q（CIK 0001697500），归属分布式计算催化。
 
-## 交叉核查与口径边界
-- 核查：本工作台核查确认，SEI 10 月再发 \$1.25B 7.0% 债，孟菲斯 135 天冻结令与 Southaven 空气许可博弈抬高合规成本。
-- 边界：本工作台推断，FTAI 模块池快换（~2 天）效率更优，但受限于全球退役 CFM56 存量。
+- 观点：==表后供电：Solaris举债，FTAI轻资本==。
+- 定义：Energy Infrastructure与Mod-1 Turbines（航改燃机）。
+- 背景与归属：SEI(NYSE,CIK 0001697500)/FTAI(NASDAQ) SEC 10-Q。
+
+## 触发起因与主体业务锚定
+
+重资产买机 → Solaris Q3 CapEx \$547.2M、债\$2.40B → ==10月发\$1.25B 7%债==
+2天快换 → FTAI Power锁>2.5GW → ==预收\$234M滚动==
+
+| 主体 | Q3实绩 | 边界 |
+| --- | --- | --- |
+| Solaris Energy Infrastructure | \$341.09M(+104.5% YoY)，Power Solutions \$284.2M(83%)，1GW/Backlog>\$16B | 本工作台核查：孟菲斯冻结令与Southaven许可推高合规成本 |
+| FTAI Power(Mod-1) | >100台Mod-1 Turbines，>2.5GW，预收\$234M | 本工作台推断：受制退役CFM56存量 |
 
 ---
 

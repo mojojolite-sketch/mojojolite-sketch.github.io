@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：官方发布主体
+- 定位与说明：—
 - 关联账号与官方入口：
-  - web（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — 官方发布主体
+  - web（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -45,6 +45,19 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+
+2026-12-21 · 来源：OpenAI · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://openai.com/index/introducing-gpt-6-2-cyber) · [本地原件](../../../../raw/9bb33fe69eb9a02b52ae5b1323bdf1326ce6199549b3d310f08ef7006b747da1) · 固定版本 `digest-material-9bb33fe69eb9a02b52ae5b1323bdf1326ce6199549b3d310f08ef7006b747da1@1`
+
+> 【信源巡检核心摘要】 Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+
+关联一手材料：
+
+- Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak（OpenAI）· [原站](https://openai.com/index/introducing-gpt-6-2-cyber) · [本地原件](../../../../raw/9bb33fe69eb9a02b52ae5b1323bdf1326ce6199549b3d310f08ef7006b747da1) · 版本 `digest-material-9bb33fe69eb9a02b52ae5b1323bdf1326ce6199549b3d310f08ef7006b747da1@1`
+  > 【信源巡检核心摘要】 Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. — 原文提取
 
 ### Qodo reviews code 1.5x as fast with 50% fewer tokens
 
@@ -137,6 +150,7 @@
 - `pending_verification`：OpenAI 自述硬件团队自 2 月起 token 用量增长 23 倍（10 月 1–22 日中位数达 212M tokens/人/日）、BenchCAD 2.0 得分（0.875 vs 0.594）、「newer internal model」具体代号与对数纵轴相对成本比例，以及与 Chip Ganassi Racing、Mazda 的研发效率提升量化指标均未公开基准测试集或第三方审计报告。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
 - `pending_verification`：触发 PDF 中包含硬件团队 Codex 日均用量柱状图与 Mazda 车头气流仿真可视化图像，本次文本核查已核对正文、引语及图注标签，未取得原始仿真 CFD 网格参数与历史月份逐日原始数据表。 [线索](https://openai.com/index/accelerating-engineering-for-the-physical-world/)（关联：[《加速推动物理世界工程发展(1)》](../../blogs/%E5%8A%A0%E9%80%9F%E6%8E%A8%E5%8A%A8%E7%89%A9%E7%90%86%E4%B8%96%E7%95%8C%E5%B7%A5%E7%A8%8B%E5%8F%91%E5%B1%95%281%29.md)）
 
+- 《Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak》：Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
 - 《Qodo reviews code 1.5x as fast with 50% fewer tokens》：GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
 - 《Market beyond your means》：Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 《How we built Intelligent UI in ChatGPT》：Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.

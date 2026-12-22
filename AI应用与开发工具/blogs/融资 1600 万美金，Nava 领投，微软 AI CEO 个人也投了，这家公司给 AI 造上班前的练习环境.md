@@ -28,41 +28,46 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 [本地原件归档](../../../raw/c5d2431bca7283ea03f3fcce3c68859cb44a3d9ebf85b09f125291694a80e008) · 固定材料版本 `digest-material-c5d2431bca7283ea03f3fcce3c68859cb44a3d9ebf85b09f125291694a80e008@1` · [一手原站](https://www.prnewswire.com/news-releases/plato-raises-16-million-to-build-the-training-grounds-for-ais-next-leap-into-real-work-302921832.html)
 
 ## 观点
+- 观点：==Plato 获 \$16M A 轮，以 210 个可重置企业仿真沙盒与过程验证器切入智能体强化学习==；两套基准暴露前沿模型长程作业高失败代价。
+- 定义：拆解 Plato 企业软件克隆定位、Computer Work Val v1.0 与 Web Clone Bench 评测结果。
+- 背景与归属：综合 2026-10-28 PR Newswire 通稿及 Plato 官网报告（`CEO` Robert Farlow、`CTO` Pranav Putta 发布）。
 
-- 观点：旧金山初创公司 Plato 完成 \$1,600 万美元 A 轮融资，通过构建 210 个高保真企业软件克隆沙盒与过程级强化学习验证器，解决智能体在真实业务流中试错成本高与奖赏作弊难题，但尚缺第三方复现其后训练增益。
-- 定义：本篇交叉拆解 Plato 融资公告、自研基准 Computer Work Val v1.0（300 题）与 Web Clone Bench（9 个无源码复刻任务），评估前沿模型在真实企业长程作业中的能力上限与失败代价。
-- 背景与归属：素材综合 2026 年 10 月 28 日 PR Newswire 融资通稿及 Plato 官网两项研究报告，由 CEO Robert Farlow（前 Yutori）与 CTO Pranav Putta（前 MultiOn）联合创立，经本工作台核查整理。
+## 触发起因与主体业务锚定
+模型从问答转向多步软件执行时，直连生产系统面临资金流出与数据篡改风险，而终态合成环境易诱发奖赏作弊。2025 年创立于旧金山的仿真数据实验室 Plato 于 2026-10-28 完成 \$16M A 轮融资（累计 \$19M），Nava Ventures（前沿基建风投，`Founder` Freddie Martignetti 入董）领投，Gradient Ventures、Transpose Platform 与微软 AI CEO Mustafa Suleyman 跟投。两位创始人均深耕电脑操作模型训练（前 Yutori 与 MultiOn）。
 
-<!-- primary-visual-gallery:begin -->
-![原论文 p.1 · 融资 1600 万美金，Nava 领投，微软 AI CEO 个人也投了，这家公](assets/auto_pdf_c5d2431b_p1.webp)
-![原论文 p.8 · 附页图表 p.8](assets/auto_pdf_c5d2431b_p8.webp)
-![原论文 p.10 · 点一下，帮你活过第一夜。](assets/auto_pdf_c5d2431b_p10.webp)
-<!-- primary-visual-gallery:end -->
+可重置仿真环境叠加过程级验证 → 阻断线上试错风险与奖赏作弊 → ==按真实业务约束对智能体执行强化学习==（如采购超预算即便下单成功仍判失败）。融资将扩建 210 款软件克隆库，覆盖 Gmail、Excel、Salesforce `CRM`、`Stripe`、Odoo、Jira、OpenEMR、Bots `EDI`（电子数据交换系统，用于标准化单据传输）与 `CARE`（开源医疗院务仿真应用）。美国在职专家须经 3 年经验初筛、面试、造题培训、3 小时试做与双专家终审五道关卡。
 
-## 融资背景与企业仿真数据实验室定位
+## Computer Work Val v1.0：真实岗位通过率与失败代价
 
-- 资本阵容与累计募资：本轮 \$16M A 轮由 Nava Ventures 领投（创始人 Freddie Martignetti 加入董事会），种子轮领投方 Gradient Ventures、Transpose Platform 及微软 AI 首席执行官 Mustafa Suleyman 个人跟投，累计融资达 \$19M。
-- 替代生产环境直连试错：直接将代理接入企业线上系统易造成真实资金流出或数据篡改；Plato 提供可重置仿真工作区，覆盖客服、人力、财务、会计与医疗行政，并将过程合规写入验证器（例如采购超预算即便下单成功也判失败）。
-- 210 个仿真应用与五步专家准入：环境涵盖 Gmail、Excel、Salesforce、Stripe、Odoo 全模块、Jira、Zendesk、Shopify 与 OpenEMR 等 210 款应用克隆；美国高数字劳动成本职业的在职专家须经 3 年经验初筛、面试、造题培训、3 小时试做与双专家终审五道关卡。
+![Plato 完成 1,600 万美元 A 轮融资：以 210…：平均 pass@1对比](assets/auto_c5d2431b_bar.svg)
 
-## Computer Work Val v1.0：前沿模型通过率与高昂失败代价
+基准含 300 项跨 10 行业、36 岗位任务：财务会计 75 题（25%，含 FP&A `Analyst`（财务预算分析专员）与 Staff `Accountant`（专职结账会计））、工程设计 64 题（21%，含 `Engineer` 与 `CAD`）、法务合规 42 题（14%）及医疗行政 28 题（9%，含 Quality `Manager`）。案例 `Juniper Bean`（跨 Excel、Gmail、`Stripe` 与 Mercury 编损益表的测试场景）中，`Stripe` 混杂 `USD` 与加元，未折算直接汇总会高估营收 \$3,180 并直发 CFO。
 
-- 行业任务分布与对账陷阱：300 项跨 10 行业、36 岗位任务中，财务会计占 75 题（25%）、工程设计 64 题（21%）、法务合规 42 题（14%）；典型案例 Juniper Bean 要求跨 Excel、Gmail、Stripe 与 Mercury 编制损益表，若未折算加元流水直接汇总会高估营收 \$3,180 并直发首席财务官。
-- 模型成绩与失败后果分级：在高推理档位下，平均 pass@1 依次为 Gemini 4 Argon（58.5%）、Claude Opus 5.5（52.5%）、GPT-6 Astra（43.1%）、Grok 4.7（39.9%）与 Muse Wonder（39.6%）；各模型 62% 至 70% 的失败被作者评定为造成实际经济损失（Costly），6% 至 14% 属严重后果（Severe）。
-- 逆转成本与发现延迟：超过半数失败（53% 至 65%）需要团队投入实质精力方能挽回，9% 至 21% 的错误直至很晚甚至永不被察觉，凸显企业部署中仅看单步成功率的盲区。
+| 高推理档位模型 | 平均 pass@1 | 实际损失（Costly） | 严重后果（Severe） | 需实质精力挽回 | 延迟或永未发现 |
+| --- | --- | --- | --- | --- | --- |
+| Gemini 4 Argon | 58.5% | 70% | 8% | 65% | 9% |
+| `Claude Opus` 5.5 | 52.5% | 69% | 6% | 56% | 17% |
+| `GPT-6 Astra` | 43.1% | 66% | 10% | 54% | 20% |
+| Grok 4.7 | 39.9% | 62% | 14% | 55% | 21% |
+| Muse `Wonder`（自研推理系列） | 39.6% | 66% | 6% | 53% | 15% |
 
-## Web Clone Bench：无源码应用复刻暴露长程探索短板
+多软件协同误差 → 叠加 53%–65% 需实质精力挽回与 9%–21% 隐蔽延迟 → ==单步准确率无法衡量企业级部署风险==，解释了实验室为何为真实仿真环境付费。
 
-- 任务设定与防抄袭规则：评测提供 9 个运行中参考 Web 实例（无书面规格书与源码）及独占沙箱（8 核 CPU、16 GB 内存、8 小时墙钟时限），要求代理从零探索、规划并复刻，严禁复制编译产物否则直接取消资格。
-- 头部模型得分与高昂算力账单：Claude Opus 5.5 在 xhigh 档位以 34.2% 夺冠，但单次平均耗时 5 小时 36 分、消耗 10,305 步、成本达 \$652.07；第二名 GPT-6 Astra（max 档）录得 17.5%（耗时 6 小时 20 分、成本 \$207.27）。
-- 其余梯队性价比分化：Claude Fable 5.1（high）得分 13.3%（\$272.24），GPT-6.1 Sol（max）得分 12.6% 但单次仅需 \$25.35，Gemini 4 Argon（medium）为 8.6%（\$88.50），凸显当前前沿模型在无规格书长程探索中的效率瓶颈。
+## Web Clone Bench：无源码复刻暴露长程探索短板
+WCB 提供 9 个运行中参考 Web 应用（无规格书与源码）及独占沙箱（8 核、16 GB 内存、8 小时上限）。提示词以 `JOB`（任务声明块 `YOUR JOB`）、`BUILD`（防抄袭禁令 `BUILD IT YOURSELF`，拷贝编译产物取消资格）、`GRADING`（视觉与行为双评）及 `CONTRACT`（冷启动契约 `THE CONTRACT`，通过 `build.sh`/`start.sh` 绑定 `PORT`（服务监听端口 3000）与 0.0.0.0）设限，并配 `TOOLS`（`agent-browser` `CLI`、`scb-build`、`scb-serve`、`submit`）。无规格长程 `Exploration`（主动点击探测隐蔽状态与迭代验证的探索策略）直接拉开分数：
 
-- 企业部署的容错经济账：综合两套基准可见，即便最高推理档位的前沿模型在真实企业多软件协同任务中也仅能跨过五成多通过率，且多数失败伴随高逆转成本与长发现延迟，这解释了为何前沿实验室愿意为可重置仿真环境与过程级验证器支付溢价。
+| 最优档位模型 | 综合得分 | 均耗成本 | 均耗时 | 步数 | 行为特征 |
+| --- | --- | --- | --- | --- | --- |
+| `Claude Opus` 5.5（xhigh） | 34.2% | \$652.07 | 5h 36m | 10,305 | 第 2 分改码、第 8 分构建、第 13 分核验，并行 5 类工具 |
+| `GPT-6 Astra`（max） | 17.5% | \$207.27 | 6h 20m | 1,290 | 长程规划稳健，开销低于 Opus |
+| Claude Fable 5.1（high） | 13.3% | \$272.24 | 2h 13m | 2,768 | 复杂交互完整度受限 |
+| `GPT-6`.1 Sol（max） | 12.6% | \$25.35 | 6h 40m | 793 | 低成本前沿，性价比突出 |
+| Gemini 4 Argon（medium） | 8.6% | \$88.50 | 3h 47m | 未披露 | 站点间表现分化 |
+| Grok 4.7（low） | 2.8% | \$18.32 | 26m | 532 | 前 15 分只读不建，并行 1.4 类工具 |
 
 ## 交叉核查与口径边界
-
-- 自研榜单与商业透明度缺口：本工作台核查确认，两套基准成绩、失败代价分级与防作弊验证均由 Plato 第一方发布，尚未见独立实验室盲测复现；公司亦未披露 A 轮估值、客户合约金额及按轨迹收费的定价细则。
-- 后训练增益待证：本工作台推断，高保真企业克隆沙盒确实切中智能体从对话迈向生产作业的痛点，但其相对低成本合成环境带来的真实强化学习提分幅度，仍需客户侧公开消融数据佐证。
+- 本工作台核查：两套基准、失败分级与防作弊均由 Plato 第一方发布，缺独立实验室盲测复现；通稿未披露投后估值、合约额与按轨迹定价。
+- 本工作台推断：高保真企业克隆沙盒切中生产作业痛点，但相对低成本合成环境的实际强化学习提分幅度，仍待客户侧公开消融数据佐证。
 
 ---
 

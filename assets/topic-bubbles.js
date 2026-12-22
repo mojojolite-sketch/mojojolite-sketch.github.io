@@ -550,7 +550,7 @@
         nbrSet.add(edgeObj.toId);
       }
 
-      bubbleSvg.querySelectorAll('.topic-bubble-group').forEach(function (g) {
+      bubbleSvg.querySelectorAll('.topic-bubble-group, .topic-wash-g').forEach(function (g) {
         var gid = g.getAttribute('data-tid');
         var isSel = Boolean(selectedTopicId && gid === selectedTopicId);
         var isNbr = Boolean((selectedTopicId || edgeObj) && nbrSet.has(gid));
@@ -591,6 +591,7 @@
         dot.classList.toggle('is-edge-lit', isLit);
         dot.classList.toggle('is-dimmed', inEndpoint && !isLit);
       });
+      syncTbBoil();
     }
 
     function notifyTopicSelection(bk) {
@@ -831,9 +832,43 @@
     bubbleSvg.setAttribute('viewBox', '0 0 960 ' + totalSvgH);
 
     var NS = 'http://www.w3.org/2000/svg';
+    var TB_WASH_PALETTE = ['#248a7a', '#2c54aa', '#da8e22', '#d44434', '#3d6b7d', '#8f5c34'];
+    var TB_INK_PALETTE = ['#176b5e', '#20428d', '#b56f0e', '#b83324', '#2e5768', '#704422'];
+    var reducedMotion = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var tbBoilTimer = null;
+    var tbBoilFrame = 0;
+
+    function mkSvg(tag, attrs) {
+      var n = document.createElementNS(NS, tag);
+      if (attrs) Object.keys(attrs).forEach(function (k) { n.setAttribute(k, String(attrs[k])); });
+      return n;
+    }
+
     bubbleSvg.innerHTML = '';
+    var tbDefs = mkSvg('defs');
+    var tbWf = mkSvg('filter', { id: 'tb-yuasa-wash', filterUnits: 'userSpaceOnUse', x: '-40', y: '-40', width: '1040', height: String(totalSvgH + 80) });
+    tbWf.appendChild(mkSvg('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.018', numOctaves: '3', seed: '6', result: 'n' }));
+    tbWf.appendChild(mkSvg('feDisplacementMap', { in: 'SourceGraphic', in2: 'n', scale: '16', xChannelSelector: 'R', yChannelSelector: 'G', result: 'd' }));
+    tbWf.appendChild(mkSvg('feGaussianBlur', { in: 'd', stdDeviation: '1.8' }));
+    tbDefs.appendChild(tbWf);
+
+    var tbEdgeRest = mkSvg('filter', { id: 'tb-yuasa-edge-rest', filterUnits: 'userSpaceOnUse', x: '-40', y: '-40', width: '1040', height: String(totalSvgH + 80) });
+    tbEdgeRest.appendChild(mkSvg('feTurbulence', { type: 'turbulence', baseFrequency: '0.030', numOctaves: '2', seed: '7', result: 'en' }));
+    tbEdgeRest.appendChild(mkSvg('feDisplacementMap', { in: 'SourceGraphic', in2: 'en', scale: '1.9', xChannelSelector: 'R', yChannelSelector: 'G' }));
+    tbDefs.appendChild(tbEdgeRest);
+
+    [2, 11, 29].forEach(function (seed, fi) {
+      var bf = mkSvg('filter', { id: 'tb-yuasa-boil-' + fi, filterUnits: 'userSpaceOnUse', x: '-40', y: '-40', width: '1040', height: String(totalSvgH + 80) });
+      bf.appendChild(mkSvg('feTurbulence', { type: 'turbulence', baseFrequency: '0.032', numOctaves: '2', seed: String(seed), result: 'tn' }));
+      bf.appendChild(mkSvg('feDisplacementMap', { in: 'SourceGraphic', in2: 'tn', scale: '2.2', xChannelSelector: 'R', yChannelSelector: 'G' }));
+      tbDefs.appendChild(bf);
+    });
+    bubbleSvg.appendChild(tbDefs);
+
+    var washesLayer = mkSvg('g', { id: 'topic-washes-layer', filter: 'url(#tb-yuasa-wash)', 'pointer-events': 'none' });
     var edgesLayer = document.createElementNS(NS, 'g');
     edgesLayer.setAttribute('id', 'topic-edges-layer');
+    edgesLayer.setAttribute('filter', 'url(#tb-yuasa-edge-rest)');
     var bubblesLayer = document.createElementNS(NS, 'g');
     bubblesLayer.setAttribute('id', 'topic-bubbles-layer');
     var badgesLayer = document.createElementNS(NS, 'g');
@@ -843,7 +878,42 @@
     hoverRaysLayer.setAttribute('class', 'topic-hover-rays-layer');
     hoverRaysLayer.setAttribute('pointer-events', 'none');
 
+    function syncTbBoil() {
+      var raysActive = bubbleSvg.classList.contains('has-dot-hover');
+      var edgesActive = Boolean(edgesLayer.querySelector('.topic-edge-g.is-lit, .topic-edge-g.is-selected'));
+      if (reducedMotion || (!raysActive && !edgesActive)) {
+        if (tbBoilTimer) { clearInterval(tbBoilTimer); tbBoilTimer = null; }
+        hoverRaysLayer.removeAttribute('filter');
+        edgesLayer.setAttribute('filter', 'url(#tb-yuasa-edge-rest)');
+        return;
+      }
+      var fUrl = 'url(#tb-yuasa-boil-' + tbBoilFrame + ')';
+      if (raysActive) hoverRaysLayer.setAttribute('filter', fUrl);
+      else hoverRaysLayer.removeAttribute('filter');
+      if (edgesActive) edgesLayer.setAttribute('filter', fUrl);
+      else edgesLayer.setAttribute('filter', 'url(#tb-yuasa-edge-rest)');
+      if (tbBoilTimer) return;
+      tbBoilTimer = setInterval(function () {
+        var rAct = bubbleSvg.classList.contains('has-dot-hover');
+        var eAct = Boolean(edgesLayer.querySelector('.topic-edge-g.is-lit, .topic-edge-g.is-selected'));
+        if (!rAct && !eAct) {
+          clearInterval(tbBoilTimer);
+          tbBoilTimer = null;
+          hoverRaysLayer.removeAttribute('filter');
+          edgesLayer.setAttribute('filter', 'url(#tb-yuasa-edge-rest)');
+          return;
+        }
+        tbBoilFrame = (tbBoilFrame + 1) % 3;
+        var nextUrl = 'url(#tb-yuasa-boil-' + tbBoilFrame + ')';
+        if (rAct) hoverRaysLayer.setAttribute('filter', nextUrl);
+        else hoverRaysLayer.removeAttribute('filter');
+        if (eAct) edgesLayer.setAttribute('filter', nextUrl);
+        else edgesLayer.setAttribute('filter', 'url(#tb-yuasa-edge-rest)');
+      }, 165);
+    }
+
     var bubbleGroupById = new Map();
+    var washGroupById = new Map();
     var dotEntriesByFile = new Map();
     var dotEntriesByFileAndBucket = new Map();
 
@@ -854,6 +924,7 @@
       bubbleSvg.querySelectorAll('.is-hover-src, .is-hover-target-dot').forEach(function (el) {
         el.classList.remove('is-hover-src', 'is-hover-target-dot');
       });
+      syncTbBoil();
     }
 
     function showDotHoverRays(b, srcDotEl, dx, dy, srcBucketId) {
@@ -865,6 +936,8 @@
       srcDotEl.classList.add('is-hover-src');
       var srcGrp = bubbleGroupById.get(srcBucketId);
       if (srcGrp) srcGrp.classList.add('is-hover-target');
+      var srcWash = washGroupById.get(srcBucketId);
+      if (srcWash) srcWash.classList.add('is-hover-target');
 
       var citedMap = citeTargetsByFile.get(b.rawFile);
       var rayIdx = 0;
@@ -877,6 +950,8 @@
         if (!targetNode) return;
         var tGrp = bubbleGroupById.get(lk.bucketId);
         if (tGrp) tGrp.classList.add('is-hover-target');
+        var tWash = washGroupById.get(lk.bucketId);
+        if (tWash) tWash.classList.add('is-hover-target');
 
         var hasCooccur = Array.isArray(lk.kinds) && lk.kinds.indexOf('cooccur') >= 0;
         var hasCite = Array.isArray(lk.kinds) && lk.kinds.indexOf('cite') >= 0;
@@ -922,6 +997,11 @@
         var qxR = Math.max(18, Math.min(942, mxR + nxR * bend));
         var qyR = Math.max(18, Math.min(totalSvgH - 18, myR + nyR * bend));
         var rayD = 'M ' + dx.toFixed(1) + ' ' + dy.toFixed(1) + ' Q ' + qxR.toFixed(1) + ' ' + qyR.toFixed(1) + ' ' + ex.toFixed(1) + ' ' + ey.toFixed(1);
+
+        var glowPath = document.createElementNS(NS, 'path');
+        glowPath.setAttribute('class', 'topic-hover-ray-glow ' + clsSuffix);
+        glowPath.setAttribute('d', rayD);
+        hoverRaysLayer.appendChild(glowPath);
 
         var rayPath = document.createElementNS(NS, 'path');
         rayPath.setAttribute('class', 'topic-hover-ray ' + clsSuffix);
@@ -992,6 +1072,17 @@
         rayIdx++;
       });
 
+      if (rayIdx > 0) {
+        var rSize = 7.5, rb = 2.6;
+        hoverRaysLayer.appendChild(mkSvg('path', {
+          'class': 'topic-hover-reticle',
+          d: 'M ' + (dx - rSize) + ' ' + (dy - rSize + rb) + ' V ' + (dy - rSize) + ' H ' + (dx - rSize + rb)
+            + ' M ' + (dx + rSize - rb) + ' ' + (dy - rSize) + ' H ' + (dx + rSize) + ' V ' + (dy - rSize + rb)
+            + ' M ' + (dx - rSize) + ' ' + (dy + rSize - rb) + ' V ' + (dy + rSize) + ' H ' + (dx - rSize + rb)
+            + ' M ' + (dx + rSize - rb) + ' ' + (dy + rSize) + ' H ' + (dx + rSize) + ' V ' + (dy + rSize - rb),
+        }));
+        syncTbBoil();
+      }
       return rayIdx > 0 ? { dx: sumUx / rayIdx, dy: sumUy / rayIdx, rays: rayInfos } : null;
     }
 
@@ -1285,13 +1376,35 @@
       var hit = document.createElementNS(NS, 'path');
       hit.setAttribute('class', 'topic-edge-hit');
       hit.setAttribute('d', pathD);
+      var glow = document.createElementNS(NS, 'path');
+      glow.setAttribute('class', 'topic-edge-glow');
+      glow.setAttribute('d', pathD);
       var vis = document.createElementNS(NS, 'path');
       vis.setAttribute('class', 'topic-edge-path');
       vis.setAttribute('d', pathD);
       vis.style.strokeWidth = sw.toFixed(2) + 'px';
       vis.style.strokeOpacity = baseOp.toFixed(2);
+      var endA = document.createElementNS(NS, 'circle');
+      endA.setAttribute('class', 'topic-edge-end');
+      endA.setAttribute('cx', sx.toFixed(1));
+      endA.setAttribute('cy', sy.toFixed(1));
+      endA.setAttribute('r', '3.4');
+      var endB = document.createElementNS(NS, 'circle');
+      endB.setAttribute('class', 'topic-edge-end');
+      endB.setAttribute('cx', ex.toFixed(1));
+      endB.setAttribute('cy', ey.toFixed(1));
+      endB.setAttribute('r', '3.4');
+      var fleck = document.createElementNS(NS, 'circle');
+      fleck.setAttribute('class', 'topic-edge-fleck');
+      fleck.setAttribute('cx', (ex + nx * 6 * signBias).toFixed(1));
+      fleck.setAttribute('cy', (ey + ny * 6 * signBias).toFixed(1));
+      fleck.setAttribute('r', '1.45');
       eg.appendChild(hit);
+      eg.appendChild(glow);
       eg.appendChild(vis);
+      eg.appendChild(endA);
+      eg.appendChild(endB);
+      eg.appendChild(fleck);
 
       var badgeTxt = String(e.totalLinks);
       var bw = Math.max(22, badgeTxt.length * 8 + 12);
@@ -1367,6 +1480,7 @@
           if (!selectedTopicId && !selectedTopicEdgeId) {
             eg.classList.add('is-lit');
             bgG.classList.add('is-lit');
+            syncTbBoil();
           }
         });
         el.addEventListener('mouseleave', function () {
@@ -1374,6 +1488,7 @@
           if (!selectedTopicId && !selectedTopicEdgeId) {
             eg.classList.remove('is-lit');
             bgG.classList.remove('is-lit');
+            syncTbBoil();
           }
         });
       });
@@ -1382,14 +1497,38 @@
       badgesLayer.appendChild(bgG);
     });
 
-    laidOut.forEach(function (item) {
+    laidOut.forEach(function (item, bIdx) {
       var bk = item.bk;
       var r = item.r;
       var cx = item.cx;
       var cy = item.cy;
+      var washColor = bk.isFallback ? '#7a827d' : TB_WASH_PALETTE[bIdx % TB_WASH_PALETTE.length];
+      var inkColor = bk.isFallback ? '#5d6560' : TB_INK_PALETTE[bIdx % TB_INK_PALETTE.length];
+
+      // Organic tilted mineral watercolor wash pool underneath each topic cluster
+      var wg = mkSvg('g', { 'class': 'topic-wash-g' + (bk.isFallback ? ' is-fallback' : ''), 'data-tid': bk.id });
+      var tilt = ((bIdx % 2 === 0 ? 1 : -1) * (8 + (bIdx % 4) * 5));
+      wg.appendChild(mkSvg('ellipse', {
+        'class': 'topic-wash-outer',
+        cx: cx.toFixed(1), cy: cy.toFixed(1),
+        rx: (r * 1.18).toFixed(1), ry: (r * 0.99).toFixed(1),
+        transform: 'rotate(' + tilt + ' ' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ')',
+        fill: washColor,
+      }));
+      wg.appendChild(mkSvg('ellipse', {
+        'class': 'topic-wash-inner',
+        cx: (cx + (bIdx % 2 === 0 ? -4 : 4)).toFixed(1), cy: (cy + (bIdx % 3 === 0 ? 3 : -3)).toFixed(1),
+        rx: (r * 0.78).toFixed(1), ry: (r * 0.68).toFixed(1),
+        transform: 'rotate(' + (-tilt * 0.7) + ' ' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ')',
+        fill: washColor,
+      }));
+      washesLayer.appendChild(wg);
+      washGroupById.set(bk.id, wg);
+
       var g = document.createElementNS(NS, 'g');
       g.setAttribute('class', 'topic-bubble-group' + (bk.isFallback ? ' is-fallback' : ''));
       g.setAttribute('data-tid', bk.id);
+      g.style.setProperty('--tb-ink', inkColor);
       bubbleGroupById.set(bk.id, g);
 
       var circle = document.createElementNS(NS, 'circle');
@@ -1410,12 +1549,14 @@
           var hit = el.getAttribute('data-from') === bk.id || el.getAttribute('data-to') === bk.id;
           el.classList.toggle('is-lit', hit);
         });
+        syncTbBoil();
       });
       g.addEventListener('mouseleave', function () {
         if (selectedTopicId || selectedTopicEdgeId) return;
         bubbleSvg.querySelectorAll('.topic-edge-g, .topic-edge-badge-g').forEach(function (el) {
           el.classList.remove('is-lit');
         });
+        syncTbBoil();
       });
 
       var nDots = bk.blogs.length;
@@ -1534,8 +1675,13 @@
             onOpenBlog(b.rawFile, b);
           } else if (mode === 'portal') {
             var href = resolveArticleHref(b);
-            if (href && href !== '#' && typeof root.location !== 'undefined') {
-              root.location.href = href;
+            var win = typeof window !== 'undefined' ? window : (typeof globalThis !== 'undefined' ? globalThis : null);
+            if (href && href !== '#' && win && win.location) {
+              if ((ev.metaKey || ev.ctrlKey) && typeof win.open === 'function') {
+                win.open(href, '_blank', 'noopener');
+              } else {
+                win.location.href = href;
+              }
             }
           }
         });
@@ -1581,6 +1727,7 @@
       bubblesLayer.appendChild(g);
     });
 
+    bubbleSvg.appendChild(washesLayer);
     bubbleSvg.appendChild(edgesLayer);
     bubbleSvg.appendChild(bubblesLayer);
     bubbleSvg.appendChild(badgesLayer);

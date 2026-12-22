@@ -147,7 +147,7 @@
 
 关联文章：[《Bending Spoons（NASDAQ: BSP）IPO 与 AI 并购机器拆解：Spooners 密度、Alt-Spooner 千亿 Token 与 8.6%–9.6% 高息债考验》](../../blogs/%E9%9D%A0%E4%B9%B0%E4%B9%B0%E4%B9%B0%E5%81%9A%E5%88%B0%E5%B9%B4%E6%94%B6%E5%85%A5%2040%20%E4%BA%BF%E7%BE%8E%E9%87%91%EF%BC%8CBending%20Spoons%20%E6%80%8E%E4%B9%88%E7%94%A8%20AI%20%E7%AE%A1%E6%9B%B4%E5%A4%9A%E5%85%AC%E5%8F%B8.md)
 
-> 追查结论摘要：观点：Bending Spoons 借不足 0.04% 录用率的 Spooners 团队、AI 参与超 90% 的 PR 管线与 25%/65% IRR 纪律实现高盈利并购复利，但切入 Airtable 与 Miro 等重企业 SaaS 且债息升至 8.625%–9.625%，存量内生增速仅 3%。
+> 追查结论摘要：观点：Bending Spoons 借 \<0.04% 录用率的 Spooners 团队与 AI 研发管线实现高盈利并购复利，但切入重企业 SaaS 且债息升至 8.625%–9.625%，存量内生增速仅 3%。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

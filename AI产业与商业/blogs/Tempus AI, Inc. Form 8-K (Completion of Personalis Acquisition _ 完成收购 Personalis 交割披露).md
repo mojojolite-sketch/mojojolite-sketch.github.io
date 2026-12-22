@@ -27,30 +27,12 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/90943931084e4984b104420ad9aad832a1c7fe2afffa442105d6ae60f71071a4) · 固定材料版本 `digest-material-90943931084e4984b104420ad9aad832a1c7fe2afffa442105d6ae60f71071a4@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481d8k.htm) · [触发线索（SEC EDGAR (Tempus AI, Inc.)）](https://www.sec.gov/Archives/edgar/data/1717115/000119312526308469/d124162dex991.htm)
 
 ## 观点
+- 观点：==Tempus AI以\$16.25/股完成Personalis收购卡位\$200亿MRD赛道==；未披露合并毛利指引。
+- 定义：精密医疗并购交割速览。
+- 背景与归属：据SEC 8-K，属AI产业与商业。
 
-- 观点：Tempus AI 以约 USD 600M 现金加 USD 900M 股票完成收购 Personalis，借助 Ares Capital 债务工具控制稀释，将肿瘤知情 MRD 检测并入自身 AI 肿瘤平台。
-- 定义：Form 8-K 交割披露确认 Personalis 退市并转为 Tempus AI 全资子公司，NeXT Personal 液态活检接入 Tempus 多模态数据与商业网络。
-- 背景与归属：SEC EDGAR 上 Tempus AI 官方 Form 8-K（Item 2.01 与 Exhibit 99.1），属收购方法定披露，未给出并表毛利与协同指引。
-
-## 交易对价、融资与退市治理
-
-2026-11-30 Tempus AI（NASDAQ: TEM）完成收购 Personalis（原 NASDAQ: PSNL），12-01 提交 Form 8-K。交易定价每股 USD 16.25（较前日收盘溢价 6%、较 30 日 VWAP 溢价 28%），扣除既有持股与权证后净企业价值约 USD 1.5B（含既有权益约 USD 1.7B）。交割时行使现金选择权并引入债务覆盖约 40% 净对价：
-
-| 项 | 规模 | 条款 |
-| --- | --- | --- |
-| 现金对价 | 约 USD 600M | 覆盖 36,923,077 股，每股 USD 16.25 |
-| 股票对价 | 约 USD 900M | 每股换 0.2445 股 Tempus Class A（参考价 USD 66.47） |
-| 债务融资 | USD 500M | Ares Capital（USD 385M 定贷 + USD 115M 循环贷），11-30 全额提取 |
-
-Personalis 股东以 79,309,965 票批准合并；交割后退市更名 Personalis, LLC，原董监高辞任，价内期权折算/承接、价外注销，ESPP 于 10-30 终止。
-
-## MRD 商业基线与医保覆盖
-
-Tempus 估算美国 MRD 空间达 USD 20B（2026 年新增癌症约 210 万例）。Personalis 2026 Q2 总营收同比增 30% 至 USD 22.4M，临床营收增 442% 至 USD 2.6M，检测量增 199%，开单医生超 1,400 名；2026 年 5 月新增免疫治疗与乳腺癌两项 Medicare 覆盖后累计达 4 项。
-
-## 交叉核查与口径边界
-
-本工作台核查显示：原文 SEC 链接指向 7 月签约稿（d124162dex991.htm），交割 8-K 为 d165481d8k.htm；USD 1.5B 为扣除既有权益净值（含既有权益 USD 1.7B）；Medicare 已达 4 项（非签约稿 3 项）；两份 8-K 均未提及 Akamai，关联属实体噪音。
+## 触发起因与主体业务锚定
+2026-11-30，Tempus AI（TEM，简称Tempus，精密医疗平台）完成肿瘤活检商Personalis（原PSNL）并购（Personalis Acquisition，即本次收购）：\$16.25/股（溢价6%/30日VWAP+28%），净EV约\$15亿（含原股\$17亿），由\$6亿现金、\$9亿股（0.2445股TEM）及Ares \$5亿债支付 → 并表美\$200亿MRD（Q2营收+30%至\$2,240万，临床+442%）。本工作台核查，原链为7月ex99.1且Akamai属噪声，交割据8-K，无合并利润指引。
 
 ---
 

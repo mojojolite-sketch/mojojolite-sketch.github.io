@@ -29,7 +29,7 @@
 
 - 这篇文章好好
 
-> 导读要点：观点：Tesla FSD V15 的 Reality View 属于以 UVE 特征为条件的车端扩散视频生成，与 2025 年公开的生成式高斯泼溅（GGS）及神经世界模拟器分属不同技术管线。
+> 导读要点：观点：Tesla FSD V15 的 Reality View 属以 UVE 特征为条件的车端 1B 扩散视频生成，与 GGS 及神经世界模拟器分属独立管线。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

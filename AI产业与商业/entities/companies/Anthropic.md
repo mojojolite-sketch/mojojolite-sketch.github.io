@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - web\_search\_only（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -46,7 +46,7 @@
 - ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
 - ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
-- ← [OnePWR Solutions](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
+- ← [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
 - ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
@@ -56,7 +56,7 @@
 - ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - ← [Dario Amodei](../people/Dario%20Amodei.md) · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
 - ← [Micron](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Micron.md) · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
-- → [OnePWR Solutions](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
+- → [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
 - ← [SpaceX](../companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
 - ← Avital Balwit · 任职 / 隶属（rule_verified/verified）
@@ -183,7 +183,7 @@
 
 关联文章：[《Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% 毛利与 9,009 亿美元租约穿透》](../../blogs/Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md)
 
-> 追查结论摘要：观点：Anthropic 以 \$1.25 万亿–\$1.40 万亿估值推进最高 \$643.5 亿 IPO（叠加 \$260 亿上游供应商私募），在需求侧属企业智能体从编程向知识工作扩散的换挡中继，但在资本与信贷侧构成一级市场算力狂热与二线高杠杆机房扩张的阶段性高潮。
+> 追查结论摘要：观点：Anthropic 拟以 \$1.25T–\$1.40T 估值推进最高 \$643.5 亿 IPO 并配 \$260 亿上游私募，需求属企业扩散中继，信贷侧构成算力扩张分水岭。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

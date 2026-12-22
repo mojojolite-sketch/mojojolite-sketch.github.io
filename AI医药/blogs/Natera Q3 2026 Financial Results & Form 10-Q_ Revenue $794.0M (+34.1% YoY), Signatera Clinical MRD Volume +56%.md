@@ -27,13 +27,21 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/f8b7d3b34ef7e40a4f2c3f3a39f81c9c92cda1b16ccd53e37ebfcec6258b1b1b) · 固定材料版本 `digest-material-f8b7d3b34ef7e40a4f2c3f3a39f81c9c92cda1b16ccd53e37ebfcec6258b1b1b@1` · [一手原站](https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/)
 
 ## 观点
-- 观点：Natera Q3（NASDAQ: NTRA）Revenue \$794.0M（+34.1%），总检 109.31 万例（+22%），肿瘤 33.95 万例（+60.9%），Signatera Clinical MRD Volume 316,000 Units（+56%，ASP \$1,290），GAAP 毛利 64.7%（剔 \$32.3M 追补 63.2%），正向现金流。
-- 定义：Signatera 为肿瘤定制探针 MRD 血检，靠 MolDx 医保形成复购杠杆。
-- 背景与归属：基于 Natera SEC 10-Q，归属 AI 医药催化。
 
-## 交叉核查与口径边界
-- 核查：本工作台核查确认，FY26 指引上调至 \$3.005B–\$3.035B，修正摘要误写 \$3.30B–\$3.35B。
-- 边界：本工作台推断，SG&A 环比仅增 1.1% 至 \$333.7M 凸显杠杆，但需剔除追补观察真实毛利。
+- 观点：==Natera Q3 Revenue \$794M(+34.1%)，正现金流==。
+- 定义：Signatera Clinical靠MRD Volume测复发。
+- 背景与归属：Natera SEC 10-Q/Form 10-Q Financial Results。
+
+## 靶点路径与标准疗法（SoC）基线
+
+传统影像随访滞后分子复发；定制探针MRD凭MolDx医保复购：
+MRD渗透 → Signatera量增56% YoY → ==单季营收\$794.0M==
+
+| 指标 | Q3实绩 | 边界 |
+| --- | --- | --- |
+| 检量 | 总109.3万(+22%)/肿瘤33.95万(+60.9%) | Signatera 31.6万，ASP \$1,290 |
+| 毛利 | GAAP 64.7%/SG&A \$333.7M | 本工作台推断：剔\$32.3M追补63.2% |
+| FY26指引 | \$3.005B–\$3.035B | 本工作台核查：纠偏误写\$3.30B–\$3.35B |
 
 ---
 

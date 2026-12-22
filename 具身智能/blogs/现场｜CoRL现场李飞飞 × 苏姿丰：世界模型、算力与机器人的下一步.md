@@ -32,9 +32,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：AMD 拟以约 \$8.2B 全股票收购 World Labs 并在 CoRL 2026 联合定位「云端多 GW 训练—端侧 FPGA/Ryzen AI 推理」路线，以显式三维几何解耦物理引擎并切入 NVIDIA 之外的异构路径，但 ROCm 整合与实时中间件实测尚未落地。
-- 定义：CoRL 2026 全体大会上李飞飞与苏姿丰共同阐释的统一三维空间世界模型 Atlas（1440p 视频/3DGS/碰撞网格）与 AMD 云边异构算力协同架构。
-- 背景与归属：依据 CoRL 2026 议程（2,094 篇投稿、录用 687 篇、录用率 32.8%）、World Labs 技术博客与 AMD 2026-09-28 收购公告核验；发生于交易交割前窗口期，双方具绑定 AMD 算力对抗 NVIDIA 全栈的商业动机。
+- 观点：==AMD 拟以约 \$8.2B 全股票收购 World Labs 并联合主打「云端多 GW 训练—端侧 FPGA/Ryzen AI 推理」异构路线==，以显式三维几何解耦物理引擎对抗 NVIDIA 全栈。
+- 定义：CoRL 2026 全体大会上李飞飞与苏姿丰阐释的统一三维世界模型 Atlas 与 AMD 云边异构算力协同架构。
+- 背景与归属：依据 CoRL 2026 议程、World Labs 博客与 AMD 2026-09-28 收购公告核验，处交易交割前窗口期。
 
 <!-- primary-visual-gallery:begin -->
 ![触发稿配图](assets/auto_web_fcb359fd_fig1.webp)
@@ -49,24 +49,34 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![触发稿配图](assets/auto_web_fcb359fd_fig10.webp)
 <!-- primary-visual-gallery:end -->
 
+## 命题界定、主旨定义与操作框架
+
+2026 年 11 月 11 日，第 10 届机器人学习大会（CoRL 2026，论文集收录于 PMLR 官方会议录 Proceedings，本届收稿 2,094 篇、录用 687 篇、录用率 32.8%）在奥斯汀举行全体大会。斯坦福以人为本人工智能研究所（HAI）联合主任、World Labs 创始人兼首席执行官李飞飞（官方议程写作 CEO Dr. Fei-Fei Li）与超威半导体公司（全称 Advanced Micro Devices, Inc.，简称 Micro Devices 或 AMD）董事长兼首席执行官苏姿丰（CEO Dr. Lisa Su）同台对话。此前 9 月 28 日，AMD 已宣布拟以约 \$8.2B 全股票收购 World Labs（公告标题称 Acquire World Labs），预计 2026 年底交割；届时李飞飞将出任 AMD 执行副总裁（EVP）兼首席科学家（Chief Scientist）向苏姿丰汇报，World Labs 联创 Justin Johnson（计算机视觉与三维重建学者）、Christoph Lassner（神经渲染专家）及 Ben Mildenhall 团队同步并入。
+
+双方在大会上系统回应了具身智能落地的三道基础难题——环境表征（Rendering）、动作后果预测（Planning）与真机长尾数据稀缺（Simulation）——并确立两层操作框架：
+
+- 模型层解耦：以统一三维空间世界模型输出持久几何与碰撞网格，将接触力学交由专用物理仿真引擎求解。
+- 算力层协同：云端以多 GW 级 GPU 集群预训练世界模型，端侧借工业存量嵌入式芯片与低功耗引擎满足实时控制约束。
+
 ## Atlas 空间智能架构与物理仿真分工
 
-1. Marble 至 Atlas 架构演进：World Labs 于 2025 年底推出 Marble，可从单图、多图或文本生成持久可导航 3D 环境并导出 3DGS 与 OpenUSD 碰撞网格。2026-09-01 发布的下一代基础模型 Atlas 采用全模态自回归矫正流扩散 Transformer，以显式 3D 相机位姿为条件，支持文本、多图、视频、深度图与灰盒布局输入，输出 1440p、连贯时长超 60 秒的 RGB 视频帧并重建 3DGS、点云与碰撞网格。Stanford Main Quad 实测展示了重建—生成连续谱（2 图补全柱廊、8 图还原庭院、33 图完整重建并合成航拍视角）。
-2. 独立基准与实时蒸馏边界：在 Rapidata 独立相机控制基准（19 个模型、600 提示词、约 500,000 次人工偏好投票）中，Atlas 以 1469 Elo 居首（高于 Google Gemini Omni Flash v1.2 的 1342 Elo 与 v1.1 的 1246 Elo）。实时蒸馏版 Frameboy 达 15 FPS（单帧 66.7 ms）。World Labs 明确仅输出三维空间几何与可导出碰撞网格，将摩擦锥、布料自碰撞与执行器阻抗等接触动力学交由 Newton、Isaac Lab 与 MuJoCo 求解。
+World Labs 于 2025 年底先推出 Marble，可从单图、多图或文本生成持久可导航 3D 环境并导出 3DGS 与 OpenUSD 碰撞网格。2026 年 9 月 1 日发布的下一代模型 Atlas 采用全模态自回归矫正流扩散 Transformer，以显式 3D 相机位姿为条件，支持文本、多图、视频、景深图与灰盒布局输入，输出 1440p、连贯时长超 60 秒的 RGB 视频并重建 3DGS、点云与碰撞网格。Stanford Main Quad 实测展示了重建—生成连续谱（2 图补全柱廊、8 图还原庭院、33 图完整重建并合成航拍视角）。
 
-## 硬件—模型—系统协同与生态对照
+- 传统视频缺三维一致几何 → Atlas 统一显式相机位姿与扩散生成，接触动力学交由 Newton/Isaac Lab/MuJoCo 求解 → ==Rapidata 独立基准（19 模型、50 万票）以 1469 Elo 居首==（失效边界：领先 Gemini Omni Flash v1.2 1342 Elo，蒸馏版 Frameboy 15 FPS 仍待力控实测）。
 
-约 \$8.2B 全股票收购预计 2026 年底交割，届时李飞飞出任 AMD EVP 兼首席科学家向苏姿丰汇报。双方主张在单一整体模型之外构建分层协同系统：云端由多 GW 级 AMD Instinct GPUs 与 EPYC CPUs 预训练 3D/4D 世界模型，端侧依托工业存量 Xilinx/AMD Versal FPGAs、自适应 SoC 与 Ryzen AI 满足低功耗低延迟约束；AMD 另承诺向高校开放算力配额回应 NAIRR 缺口，李飞飞亦指出将人脑约 20W 推理功耗直接类比数据中心预训练能耗属认知误区。
+## 云边异构算力协同与生态对照
+
+双方强调垂直具身应用不会依赖单一巨型模型，须以云边分层协同应对功耗与延迟约束。AMD 另承诺向高校开放算力配额回应 2019 年以来 NAIRR 公共算力缺口；李飞飞亦提醒，将人脑约 20W 推理功耗直接类比数据中心预训练能耗属认知误区，因生物智能已摊销数十亿年演化能耗。
 
 | 维度 | World Labs + AMD 协同路线 | NVIDIA 机器人全栈生态 |
-| :--- | :--- | :--- |
+| --- | --- | --- |
 | 模型与实时交互 | Marble + Atlas（1440p、1469 Elo）+ Frameboy（15 FPS / 66.7 ms） | Cosmos 世界模型 + GR00T 2 / N1.5 |
 | 物理仿真职责 | 输出几何与碰撞网格，动力学交由 Newton / Isaac Lab / MuJoCo | Isaac Sim / Lab / SimFoundry 一体化闭环 |
 | 云边算力底座 | Instinct GPUs + EPYC（云）；Versal FPGAs / Ryzen AI（端） | 数据中心 GPU（云）；Jetson Thor / Orin（端） |
 
 ## 交叉核查与口径边界
 
-- 本工作台核查：CoRL 2026 官方尚未放出炉边对谈完整录像与逐字稿；Atlas 博客未公开权重及 7 个详尽预测 / 6 个 3DGS 数据集逐表分数；交易尚待监管交割，Atlas 与 ROCm、端侧控制中间件的整合排期与实测功耗延迟未披露。
+- 本工作台核查：CoRL 2026 官方尚未放出炉边对谈完整录像与逐字稿；Atlas 博客未公开权重及 7 个景深预测 / 6 个 3DGS 数据集逐表分数；收购尚待监管交割，Atlas 与 ROCm、端侧控制中间件的整合排期与实测功耗延迟未披露。
 - 本工作台推断：借工业嵌入式存量芯片切入异构替代具差异化，但能否转化为真机优势取决于交割后软件栈落地进度与 15 FPS 蒸馏模型同高频力控策略的耦合表现。
 
 ---

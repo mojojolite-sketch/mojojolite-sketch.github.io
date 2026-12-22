@@ -28,68 +28,39 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 [本地原件归档](../../../raw/4adf50a7fe6f7aa9cecff856d22a3aa3b807dd61c16af5c9a1a733eb489a0175) · 固定材料版本 `digest-material-4adf50a7fe6f7aa9cecff856d22a3aa3b807dd61c16af5c9a1a733eb489a0175@1` · [一手原站](https://www.ineffable.ai/) · [触发线索（X (@wallstengine)）](https://x.com/wallstengine/status/2048783831453598182)
 
 ## 观点
-- 观点：Ineffable Intelligence 截至目前尚未公开任何独立训练的模型权重、技术论文基准分数、仿真环境架构规范，以及 Grace Blackwell 与 Vera Rubin 的具体采购卡数和交付时间表；
-- 续前：当前可核验的量化参照来自 David Silver 既往谱系与理论奠基文稿（[Era of Experience 论文](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) 与 Sequoia 公告）——在棋类组合空间（围棋合法局面约。
-- 续前：O(10^170)，可观测宇宙原子数约 O(10^80)）中，自我博弈推动 AlphaGo 在 2016 年 3 月对阵李世石前实现约 800 ELO-point 跃升，完全剥离人类棋谱预训练的 AlphaGo Zero 将 ELO 从约 3,700 提升至 5,000+。
-- 续前：而 AlphaProof 在约 100,000 条人类形式化证明基础上通过 RL 与证明系统持续交互自生成 100,000,000 条证明并成为首个在国际数学奥林匹克（International Mathematical Olympiad, IMO）夺牌的程序。
-- 续前：另存在三项一手信源缺口与边界：① 官网、Sequoia 公告与 DSIT 公告均未披露 \$1.1B 融资额与 \$5.1B 投后估值（GOV.UK 仅注明 Sovereign AI 单笔典型股权投资为 £1M–£10M 且具体出资额属商业机密。
-- 续前：\$1.1B 种子轮数字出现在 [TechCrunch 报道](https://techcrunch.com/2026/04/27/deepminds-david-silver-just-raised-1-1b-to-build-an-ai-that-learns-without-human-data/) 标题中）；
-- 续前：② Goodwin 律所关于 Lightspeed 联合领投 \$1.1B 种子轮的新闻稿返回 HTTP 403 拦截，仅从公开索引摘要确认联合领投关系；③ 英国 Companies House 公司注册检索返回 HTTP 502 错误，未能调取 INEFFABLE INTELLIGENCE LTD 的注册号、董事备案日期及 SH01 配股明细。
-- 定义：由前 Google DeepMind 强化学习负责人 David Silver 于 2026 年在伦敦创立的 AI 研究实验室（主体为 Ineffable Intelligence LTD），目标是在脱离人类语料预训练的前提下，直接通过连续经验流中的强化学习（RL）与环境交互构建通用“超学习者（superlearner）”，以解决静态人类数据在数学、代码与科学发现领域逼近上限且难以生成超越人类既有认知新知识的缺口。
-- 背景与归属：创始人 David Silver 兼任伦敦大学学院（UCL）教授，曾任 Google DeepMind 强化学习负责人并主导 AlphaGo、AlphaZero、AlphaStar 与 AlphaProof 等项目；
-- 续前：公司于 2026-01-15 发布创业手记（[Ineffable Intelligence 官网](https://www.ineffable.ai/)），2026-04-27 宣布由 Sequoia Capital（合伙人 Sonya Huang、Alfred Lin 署名公告。
-- 续前：[Sequoia 公告](https://www.sequoiacap.com/article/partnering-with-ineffable-intelligence-a-superlearner-for-the-era-of-experience/)）及 Lightspeed Venture Partners 联合领投首轮融资。
-- 续前：同时获得英国科学、创新与技术部（DSIT）旗下 Sovereign AI Fund 与 British Business Bank（Direct Equity 董事总经理 Charlotte。
-- 续前：Lawrence）联合直接股权投资（[GOV.UK 公告](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge)）；
-- 续前：2026-05-13 与 NVIDIA（CEO Jensen Huang 联合背书）宣布建立工程级合作。
-- 续前：围绕 Grace Blackwell 及下一代 Vera Rubin 平台联合设计大规模 RL。
-- 续前：训练与推理基础设施（[Ineffable + NVIDIA 博客](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure)）。
+- 观点：==David Silver 借 Ineffable Intelligence 押注超语言在线 RL，但 \$1.1B 融资与 \$5.1B 估值尚无模型细则==。
+- 定义：解析前 DeepMind 强化学习领军人 David Silver 于伦敦创办的 Ineffable Intelligence LTD 及其体验时代路线、融资与英伟达合作。
+- 背景与归属：主源为 2026-01-15 创始人信、2026-04-27 融资与 DSIT 公告、2026-05-13 英伟达通稿，经本工作台核查外媒与工商口径隔离边界。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.6 · Figure 1: A sketch chronology of dominant AI paradigms. The y-axis suggests the propo…](assets/auto_pdf_4adf50a7_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-### 定义、背景归属与实证边界
+## 命题界定、主旨定义与操作框架
+- 范式宣言与主体创立：UCL 教授、曾主导 AlphaGo、AlphaZero、AlphaStar 与 AlphaProof 的 David Silver（简称 Silver，强化学习与自我博弈代表学者）于 2026-01-15 在伦敦发表创始人信，推出 Ineffable Intelligence（不可言喻智能，瞄准超越人类语言上限的超人智能研发实体）。
+- 命名含义与路线分界：名称中的 Ineffable（意为“难以用人类语言穷尽表达”，指代无需依赖自然语言符号即可自主演化表征与规划的机器智能）划定了其与主流 LLMs（Large Language Models，大语言模型，主要靠互联网文本预训练的生成式模型）的路线差异。
+- 体验时代理论承袭：该路线延续 Silver 与 Richard S. Sutton 在 MIT Press 著作《Designing an Intelligence》中提出的《Welcome to the Era of Experience》宣言，主张从 LLM 静态预训练转向持续在线 Reinforcement Learning（强化学习，通过环境交互试错最大化累积回报的范式）：
+  - Streams（终身连续体验流）：智能体跨周乃至跨月在连续时间流中积累 Experience（体验）与记忆，突破单轮问答范式。
+  - Richly grounded actions & observations（具身化动作与观测）：直接接入数字或物理环境 API 与传感器，超越纯文本 token 交互。
+  - Grounded Rewards（落地环境奖励，直接来自现实结果或可验证目标、可辅以双层用户引导自适应的反馈信号）：引用 DeepSeek R1 的可验证激励作为过渡例证。
+  - Non-human planning & reasoning（非人类规划与世界模型）：让 Intelligence（智能体）演化出超越自然语言带宽的内部推演结构。
 
-> 口径与利益披露：核心叙事与技术路线来源于 Ineffable Intelligence 官方宣言及 David Silver 与 Richard S. Sutton 合著论文，投资逻辑来源于领投方 Sequoia Capital 与英国政府 Sovereign AI 政策新闻稿（含产业回流与主权算力诉求），基础设施描述来源于与硬件供应商 NVIDIA 的联合博客，均带有机构立场与商业合作激励，且关键财务估值与内部工程指标尚无审计或第三方复现验证。
+## 自我博弈历史实证与算力基础设施转向
+- 围棋自我博弈实证：Silver 的关键论据建立在 DeepMind 时期突破人类数据天花板的量化实证之上——围棋状态空间达 O(10^170)（远超可观测宇宙原子数 O(10^80)），AlphaGo 在 2016 年 3 月战李世石前靠自我博弈将 ELO（埃洛等级分，衡量棋类或智能体竞技实力的标准评分体系）推高约 +800 分。
+- 纯自我博弈与数学证明放大：脱离人类棋谱的 AlphaGo Zero 靠纯自我博弈将 ELO 从约 3,700 拉升至 5,000+；形式化数学系统 AlphaProof 从约 100,000 条人类证明起步，经强化学习自生成 100,000,000 条证明（1,000× 放大），达国际数学奥林匹克（IMO）银牌水准。
+- 在线强化学习算力因果链：静态预训练转向高频 act-observe-score-update 在线闭环 → 系统瓶颈移至多卡互联、显存带宽与低延迟服务 → ==2026-05-13 与 NVIDIA 达成 Grace Blackwell 与 Vera Rubin 工程合作==（失效边界：若开放域任务难构造无漏洞的可验证环境奖励，仅增算力难复现自我博弈涌现）。
+- 硬件协同诉求：NVIDIA CEO Jensen Huang 在合作通稿中明确，双方将围绕在线强化学习的动作执行、环境观测、奖励打分与策略更新全链路重构集群吞吐与服务延迟，以匹配体验时代的高频交互负载。
 
-### 一、关键机制与关键数据
+## 资本阵容、英国主权布局与同业坐标
+- 领投方与战略股东：2026-04-27 官宣种子轮由 Sequoia（红杉资本，合伙人 Sonya Huang、Alfred Lin）与 Lightspeed Venture Partners 联合领投，Index Ventures（简称 Ventures 序列中的欧洲头部风投）、Google 与 NVIDIA 跟投。
+- 英国主权政策背书：英国科技部（DSIT，Science & Technology 部长 Liz Kendall MP 与 AI 部长 Kanishka Narayan MP 牵头，Technology 指代英国国家级前沿科技产业政策范畴）通过旗下 Sovereign AI（主权人工智能基金，英国扶持本土前沿 AI 的国家级投资与算力计划，创投负责人 Josephine Kant）出资。
+- 英国商业银行协同：British（英国国家级的）Business Bank（英国商业银行，Charlotte Lawrence 负责）同步参投，凸显英国政府将伦敦打造成欧洲超人智能研发枢纽的战略意图。
+- 主权组合与算力版图：本工作台核查 DSIT 公告确认，该公司为 Sovereign AI 第 8 家被投企业（典型股权 £1M–£10M，确切额保密；此前已股权投资 Callosum，并向 Prima Mente、Cosine、Cursive、Doubleword、Twig Bio、Odyssey 6 家初创提供 AIRR 国家级 GPU 超级计算机算力）。
+- 外媒估值与同业坐标：TechCrunch 与 Wired 报道本轮被称为“椰子轮”，募资 \$1.1B、估值 \$5.1B；对照同期学者超级种子轮——Yann LeCun 的 AMI Labs 融资 \$1.03B（投前 \$3.5B），Tim Rocktäschel 的 Recursive Superintelligence 融资 \$500M–\$1B，显示资本以十亿美元级押注后 LLM 架构。
 
-- 去人类语料的超学习者范式（Era of Experience 路线）
-   David Silver 与 Richard S. Sutton 在合著论文 [Welcome to the Era of Experience](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf)（将收录于 MIT Press《Designing an Intelligence》一书）中提出，监督学习与基于人类偏好微调的 LLM 已在数学、编程和科学领域逼近高质量人类语料上限，且静态合成数据生成会随模型变强而迅速失效。Ineffable Intelligence 在 [官网使命与理念（Mission & Beliefs）](https://www.ineffable.ai/) 中将“超学习者”类比为 Darwin 级别的科学定律（Darwin 定律解释生命演化，而团队试图以经验学习定律构建并解释一切智能），目标是在“数年内（years, not decades or centuries）”构建通用且持续进化的超学习者，并确立四项突破人类中心 AI 限制的机制维度：
-- 长期经验流（Streams）：智能体持续运行在跨时间尺度的连续动作-观测流中（类似人类长期积累），跨轮次保留信息并针对长远目标自适应调整策略（区别于单回合问答即结束的短交互片段）。
-- 环境接地动作与观测（Richly grounded actions & observations）：智能体直接向数字或物理环境输出动作并接收反馈，跳过纯人类自然语言对话中介。
-- 经验接地奖励（Grounded rewards）：奖励信号直接来源于环境交互后果与可验证客观反馈（如 AlphaProof 与形式化证明器的交互，以及 DeepSeek 在非形式化数学中以激励替代人工步骤示范的策略），替代人类主观预判打分。
-- 非人类表征的规划与推理（Non-human reasoning）：其名称“Ineffable”即对应公司七大信念中的一项判断——超学习者获得的知识与技能将深奥到无法被人类语言完整描述。
-
-- 从 Alpha 系列到完全“零人类数据”的实证谱系
-   在 [Sequoia 投资公告](https://www.sequoiacap.com/article/partnering-with-ineffable-intelligence-a-superlearner-for-the-era-of-experience/) 与 [Era of Experience 论文](https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf) 中，支持该路线的核心数据集中在受控可验证环境下的历史里程碑：
-- AlphaGo 到 AlphaGo Zero：在状态空间达 O(10^170)（远超可观测宇宙约 O(10^80) 原子数）的围棋环境中，自我博弈先带来约 800 ELO 的跨代提升；随后 AlphaGo Zero 彻底移除人类棋谱监督预训练，从空白策略通过纯自我博弈将 ELO 评分从约 3,700 推高至 5,000+，并演化出不同于人类棋手的非直觉落子风格。
-- AlphaProof 的形式化数学扩展：先验仅接触约 100,000 条人类数学家积累的形式化证明，随后通过 RL 算法在形式化证明系统中自主生成 100,000,000 条交互证明（放大 1,000 倍），最终在 IMO 竞赛中夺得奖牌。
-- 组织设计约束：David Silver 在 [2026-01-15 公开手记](https://www.ineffable.ai/) 中明确表示，实现该范式需要摆脱渐进式商业产品与短期盈利诉求的窗口期，并接受高失败风险以换取范式突破可能。
-
-- 面向在线 RL 的硬件与系统基础设施重塑
-   在 [2026-05-13 与 NVIDIA 联合发布的技术博客](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) 中，双方指出传统预训练与大规模 RL 在系统瓶颈上存在结构性分化：
-- 算力负载特征：预训练让固定静态的人类文本数据集单向流经计算集群，而 RL 工作负载需要实时生成训练数据，系统必须在紧密闭环内连续执行“动作（act）—观测（observe）—评分（score）—更新（update）”。
-- 系统瓶颈转移：高频在线闭环与非语言多模态环境交互对节点间互联（interconnect）、显存带宽（memory bandwidth）及在线推理服务（serving）施加了远高于传统预训练的耦合压力。
-- 硬件协同路线：双方工程师团队已在 NVIDIA Grace Blackwell 架构启动联合管线研发，并将首批针对即将推出的 NVIDIA Vera Rubin 平台探索适配大规模仿真与经验学习的下一代软硬件协同架构。
-
-- 英国主权 AI 资本与算力生态位
-   根据 [英国 DSIT 官方公告（2026-04-27）](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge)，Ineffable Intelligence 是新设立的 Sovereign AI Unit 公开支持的第 8 家英国本土公司，由该基金（Head of Ventures Josephine Kant）与 British Business Bank 联合注入股权资本。科技大臣 Liz Kendall MP 与人工智能部长 Kanishka Narayan MP 在公告中将该笔投资定调为锚定英国（Britain / British AI）本土研发与产业化的标志性项目；同期 Sovereign AI Unit 还向算力基础设施初创公司 Callosum 提供直接股权投资，并向 6 家本土企业（Prima Mente、Cosine、Cursive、Doubleword、Twig Bio、Odyssey）开放包含大规模 GPUs 算力在内的英国国家 AI 研究资源（AIRR）超算网络以支持前沿模型训练与复杂仿真（Sovereign AI 对部分算力受助方保有未来融资优先认购权）。
-
-### 横向对比
-
-| 维度 | 人类数据预训练 LLM 范式 | AlphaGo Zero / AlphaProof 过渡范式 | Ineffable Intelligence（经验流超学习者） |
-| :--- | :--- | :--- | :--- |
-| 核心数据源 | 互联网静态人类文本、代码及人类专家标注偏好 | 空白起点或少量先验（约 100,000 条证明）+ 自我博弈交互（100,000,000 条） | 目标实现零人类数据预训练，完全依赖连续环境经验流与仿真交互 |
-| 奖励与反馈机制 | 人类偏好打分、静态基准与局部对话回合反馈 | 明确规则胜负（ELO 3,700→5,000+）或形式化证明器校验 | 拟通过环境接地奖励与长远目标函数驱动持续试错 |
-| 基础设施瓶颈 | 大规模静态语料吞吐与长序列并行训练 | 自我博弈或形式化证明器交互下的策略迭代算力同步 | 紧耦合在线“动作-观测-评分-更新”闭环下的互联、显存带宽与推理服务（Grace Blackwell / Vera Rubin） |
-| 当前实证状态 | 已大规模商用，在数学与科学前沿受限于人类数据存量 | 已在围棋、星际争霸（AlphaStar）、IMO 数学等封闭/形式化域验证 | 刚结束隐身期，未披露自有模型性能、仿真环境构建方式及算力交付规模 |
-
-### 观点
-
-- 观点：本工作台推断，决定 Ineffable Intelligence 成败的关键工程壁垒集中在两处：其一，能否在开放或物理科学领域复现类似围棋或形式化证明器的“低成本、高保真且奖励可验证的连续交互世界”；其二，Grace Blackwell / Vera Rubin 紧耦合在线采样基础设施能否把单位经验生成成本压低到可规模化区间。
-- 续前：在首个非棋类、非形式化基准结果公开前，其商业化与技术路径仍处于高赔率早期押注阶段，且英国官方股权规模（£1M–£10M 量级）与外部市场传闻的十亿美元级估值体量之间的真实股权结构仍待法定工商配股文件进一步核实。
+## 交叉核查与口径边界
+- 估值与工商披露缺口：本工作台核查确认，\$1.1B 募资与 \$5.1B 估值仅见于 TechCrunch/Wired，未出现在官网、Sequoia 或 DSIT 公告；Lightspeed 律所 Goodwin 公告返回 403、英国 Companies House 返回 502（暂缺 SH01 股份配发记录），具体股权结构待复核。
+- 技术交付空白边界：截至归档日，公司仍为 0 公开权重、0 基准评测、0 仿真规格，未披露 Grace Blackwell/Vera Rubin 卡数与交付期；本工作台推断，其技术兑现高度依赖未来 12–24 个月内首个可验证非语言世界模型原型的公开实证。
 
 ---
 

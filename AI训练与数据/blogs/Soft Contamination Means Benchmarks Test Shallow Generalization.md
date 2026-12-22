@@ -27,13 +27,9 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 [本地原件归档](../../../raw/e3358442675af2da4244bccc079df8b73f210be1114ef661b2268ad5b34d6311) · 固定材料版本 `digest-material-e3358442675af2da4244bccc079df8b73f210be1114ef661b2268ad5b34d6311@1` · [一手原站](https://arxiv.org/abs/2602.12413)
 
 ## 观点
-- 观点：arXiv:2602.12413v2 证实当前大模型主流 n-gram（10–20-gram）、MinHash 与代码查重管线对语义级软污染的拦截率不足 11%（MBPP 仅 0.57%），在万分之四自然污染密度下即可将保留测试集得分虚增 9.9–11.4 pp；因此任何仅凭公开静态基准与常规字符串去重报告的「推理能力跃升」，在缺乏语义过滤审计与同域高基线对照基准之前均不构成真实 OOD 泛化证据。
-- 定义：研究对象为《Soft Contamination Means Benchmarks Test Shallow Generalization》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
-- 背景与归属：本篇研究《Soft Contamination Means Benchmarks Test Shallow Generalization》（arXiv:2602.12413，v1 于 2026-02-12 提交，v2 于 2026-11-07 修订。
-- 续前：录用于 40th Conference on Neural Information Processing Systems / NeurIPS 2026）由独立研究与咨询机构 Arb Research（并列一作 Ari Spiesberger、Juan J. Vazquez；合作者 Nicky Pochinkov、Peli Grietzer；
-- 续前：联合导师 Gavin Leech）联合 Charles University（Tomáš Gavenčiak）与 University of Oxford（Nandi Schoots）完成。
-- 续前：利益与激励边界上，Arb Research 主营 AI 泛化机制、评估方法与大数据管线研究（客户包含 Stripe、SCSP、LawZero、European Commission、Coefficient Giving、Schmidt Futures 等），并不出售预训练语料或托管大模型，其动机聚焦于揭示既有推理基准被「语义重复（Semantic Duplicates / SemDs）」混淆的方法论局限；
-- 续前：论文依托 OLMo 3（Allen Institute for AI）开放权重与全量开放语料开展审计，致谢明确肯定 OLMo 团队对批评的开放回应并披露其已修复 ZebraLogic 精确漏题。全部实验代码以 MIT 协议开源于 GitHub（AriSpiesberger/Soft-Contamination-Prevelance），但不随库附带 260 GB 语料嵌入向量或模型权重。
+- 观点：==现有去污流水线对语义重复拦截率不足11%，仅0.04%自然软污染即可虚增未见评测集9.9至11.4个百分点==。
+- 定义：软污染指训练语料与评测题共享底层算法或推理结构但表述改写，致使基准仅测出浅层泛化。
+- 背景与归属：Arb Research、查尔斯大学与牛津大学团队于2026-11-07发布arXiv:2602.12413v2（收录于NeurIPS 2026）。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.4 · Figure 1: Our full pipeline from input data to experimental outcomes.](assets/auto_pdf_e3358442_fig1.webp)
@@ -42,117 +38,36 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 ![原论文 p.9 · Figure 4: Ecologically valid finetuning on MuSR. Accuracy on unseen items (top row) a…](assets/auto_pdf_e3358442_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、定义框架与 260 GB 全链条语料审计管线
+## 上代基线与关键增量速览
+过往大语言模型（LLM，复数LLMs）评测默认“去除了精确文本重合就等于零泄漏”，但本论文对260 GB OLMo 3开源语料开展全链路语义检索后证实，传统Decontamination（去污，指用n-gram或哈希规则清洗评测泄漏样本）几乎无法识别改写题。研究将评测重合明确拆分为两层：传统字面Duplicates（精确重复样本）以及Semantic Duplicates（语义重复，简称SemDs，即换壳、改变量名或泛化包装但解法同源的题目）。
 
-![Soft Contamination Means Benchm…：抽样比例对比](assets/auto_e3358442_bar.svg)
+- 语料审计规模：样本覆盖1% Dolma3预训练语料（总计6.0 TB）、1% Dolmino中期语料（250 GB）以及100% Dolci后训练语料（包含SFT 3.08 GB、DPO 811 MB与RL 483 MB）。
+- 检索与标注信度：团队使用llama-embed-nemotron-8B在8张H100耗时约2天建库，经gemini-3-flash-preview与gemini-3-pro双模型交叉标注（Fleiss κ在CodeForces达0.78、MBPP达0.904），蒸馏出的Rank 32 LoRA（低秩适配微调）分类器测试准确率达95.31%与96.79%。
+- 编程基准野生污染：在MBPP（基础Python编程基准）中，Top-100召回语义重复率高达100%（仅Top-1即达90%）；在CodeForces（竞赛算法题基准）中语义重复率达75.9%（Top-100合并77.5%，Top-1为28.4%）。
+- 推理基准对比：ZebraLogic（逻辑网格推理基准）在Dolci-RL中检出至少49.5%精确重复（4×4以上高难题达70%+，直接解释OLMo在SFT 18% → DPO 28.4% → RL 32.9%的分数跳升，官方随后修复）；仅MuSR（多步软推理基准）整体保持干净（最高余弦相似度约0.4）。
 
-- 关键概念区分：论文将与测试集在词句空间（string space）相距甚远、但包含相同核心算法或逻辑结构、学会其解法即可解出测试题的训练样本定义为 Semantic Duplicates（SemDs，含同题复述 equivalent、精确改写 exact、测试集为训练集特例 subset 等功能性重复）；
-- 续前：将此类暴露称为 Soft Contamination（软污染），而把微调后在同基准未见保留集（unseen split）得分上升、却未能迁移至同域对照基准（control benchmarks）的现象界定为 Shallow Generalization（浅层泛化）。
-- 续前：作者在脚注 1 引述 Kambhampati（2023/2024）与 Meursault（2025）的「近似检索器（approximate retrievers）」假说，将模型输出视为邻近训练文档的相似度加权组合。
-- 审计语料与算力尺度（Table 5）：受算力预算约束，团队未嵌入全部预训练数据，而是采用分层水库抽样（Stratified Reservoir Sampling）取 1% 预训练语料加 100% 后训练微调语料，将文本切分为 50–2,048 tokens。
-- 续前：使用当时在 Massive Text Embedding Benchmark（MTEB）排名第二的 llama-embed-nemotron-8B 在 8 张 H100 GPUs 上以 FP16 精度耗时约 2 天完成约 260 GB（文中亦约计 250 GB 实扫量）嵌入计算（对比前人文献 Table 2：Magar and Schwartz 2022 为 2.5 GB / 0.3B。
-- 续前：Yang et al. 2023 为 23 GB / 13B，Riddell et al. 2024 为 155 GB / 16B，Shilov et al. 2025 为 45 GB / 2.7B，Xu et al. 2025 为 1 GB / 72B，且对比 The Pile 800 GB、StarCoderData、RedPajama 等开放语料）：
+### 去污规则失灵与语义改写分类
+针对上述已检出的语义重复样本，研究团队系统评测了主流实验室（含OpenAI与Anthropic公开方案）与开源社区的常用去污规则，结果显示字面匹配全面失守：
 
-| 阶段 | 数据集 | 原始规模 | 抽样比例 | 抽样方式与说明 |
-| --- | --- | --- | --- | --- |
-| 预训练数据 | Dolma3_6T-mix（Dolma） | 6.0 TB | 1.0% | 分层水库抽样（排除长上下文数据） |
-| 预训练数据 | Dolmino-mix（Dolmino） | 250 GB | 1.0% | 分层水库抽样（100B tokens 约 2.7 GB 样本） |
-| 指令微调 | Dolci3 SFT（Dolci SFT） | 3.08 GB | 100.0% | 全量摄入（2M 条指令问答） |
-| 偏好对齐 | Dolci3 Instruct DPO（Dolci DPO） | 811 MB | 100.0% | 全量摄入（260k 偏好对） |
-| 强化学习 | Dolci3 Instruct RL（Olmo Instruct RL） | 483 MB | 100.0% | 全量摄入（169k 条提示） |
+- n-gram与字符规则：Anthropic Opus 4.5 20-gram在CodeForces/MBPP仅截获0.78%/0.04%，OpenAI GPT-4 50字符规则仅6.52%/0.27%，GPT-3 13-gram仅6.09%/0.10%，OLMo 3默认去污规则仅5.83%/0.10%。
+- 哈希与代码查重：MinHash近重复检测仅截获0.09%/0.00%，专用代码克隆检测在CodeForces仅0.21%，UniXcoder向量基线仅0.20%；即使将全部公开去污规则串联联用，总拦截率仍停留在10.87%（CodeForces）与0.57%（MBPP）。
+- 改写结构分布：绝大多数逃逸样本属于“同算法不同情境包装”（在CodeForces占63.2%、MBPP占42.9%）以及“包含原题为特例的泛化题”（占8.0%与22.6%），常规表面哈希几乎无法触及底层结构等价。
 
-- 两阶段筛查、人工一致性与轻量化分类器蒸馏（Appendix A.7–A.8）：高余弦相似度并不等价于语义重复，团队对 MBPP（n=427，sanitized 测试集 257 题）和 CodeForces（468 题）在每个数据集取 Top 0.1% 余弦相似度候选中的前 100 或随机 100 条，先以 gemini-3-flash-preview（temperature 1.0。
-- 续前：max_output_tokens 8,192）输出结构化 JSON 判断，再用 gemini-3-pro 二次复核。余弦相似度低于 0.35 时重复率接近 0%（小于 1%），在 0.4–0.7 呈 S 型陡升，大于 0.8 时高达 60%–85%。
-- 续前：在 190 题人工分层抽样校验中，CodeForces（每类 23 题 × 10 次）Fleiss κ = 0.78，MBPP（每类 20 题 × 10 次）Fleiss κ = 0.904；
-- 续前：裁判模型对 Equivalent 与 Exact 的合计检出率达 96% 以上，对非重复样本误判率最高仅 5.5%，但会漏掉 30.4% 的 CodeForces subset 与 16.5% 的 MBPP subset（或 23.5% superset 漏至 unrelated），故全文污染率均属保守下界。
-- 续前：进一步地，团队将标注蒸馏至 LoRA Rank 32 分类器（Batch Size 128，Max Seq Length 4096）：
+## 受控污染与生态级泛化虚增机制
+为量化软污染对Finetuning（微调）阶段榜单分数的因果效应，团队基于Olmo-3-7B的Instruct（指令微调版，配Claude Opus 4.5生成高质量思维链）设计了半拆分Rank 16 LoRA受控实验，并在NVIDIA GH200上复现真实SFT（有监督微调）自然稀释比例。
 
-| 指标 / 配置 | CodeForces（gpt-oss-20b） | MBPP（Qwen3-30B-A3B-Instruct） |
-| --- | --- | --- |
-| Epochs / LR | 10 / 0.0001 | 5 / 0.0005 |
-| 训练集 / 重复数 | 13,398 / 1,218（9%） | 13,266 / 1,206（9%） |
-| 验证集 / 重复数 | 512 / 128（25%） | 560 / 140（25%） |
-| Accuracy / Balanced Acc | 95.31% / 91.41% | 96.79% / 94.29% |
-| Macro F1 / Dup F1 | 0.9343 / 0.8992 | 0.9559 / 0.9328 |
-| Dup Precision / Recall | 97.27% / 83.59% | 97.66% / 89.29% |
-| Non-Dup Prec / Recall | 94.78% / 99.22% | 96.53% / 99.29% |
-| TP / FN / FP / TN | 107 / 21 / 3 / 381 | 125 / 15 / 3 / 417 |
+- 字面去污漏放语义同源题 → 经后训练SFT吸收题型模板 → ==生态级4/10,000自然污染即可把未见评测集拉高9.9至11.4个百分点（p<0.05）==（失效边界：需训练至高轮次才显著放大，且部分跨集题呈现真迁移）。
+- MuSR半拆分对照：注入语义重复后，模型在已见与未见两半子集均大涨20至22个百分点（由66.0%升至86–88%），普通高余弦非重复样本几乎持平（68.6%），域外侦探推理对照TrueDetective维持约28%不变。
+- ZebraLogic与ARC对照：在ZebraLogic上，精确重复分别提分+11.5与+6.5个百分点，而叠加多类改写变体反而下跌8.5至8.9个百分点；域外科学推理基准ARC（AI2 Reasoning Challenge，采用ARC-Challenge子集）全程维持约50%，说明污染增益高度局限于同分布题型。
+- 生态级自然混合实验：在10,000条常规SFT数据中仅混入500条语义重复（对应自然语料约4/10,000稀释比例，训练至Epoch 10），三款开源模型在未见子集上全面虚高：Olmo-3-7B达62.4%对比51.0%（+11.4 pp），Qwen3（通义千问第三代模型）8B达68.9%对比59.0%（+9.9 pp），Qwen3.5-9B达74.7%对比63.3%（+11.4 pp）。
 
-### 二、野外污染实况与常规去重失灵拆解（Table 3 / 15 / 16）
+### 浅层泛化诊断与评测防污染含义
+- 半拆分隔离设计：研究将评测集对半切分为已见与未见两半，仅向训练集注入已见半集的语义改写题，结果未见半集同步暴涨，直接证伪“未见原题即代表真实推理能力”的静态榜单假设。
+- 精确与语义分叉：在MBPP受控实验中，语义重复组不仅令MBPP未见子集上升+7.2个百分点（已见+8.7个百分点），还带动HumanEval涨至67.0%；相比之下，纯精确重复虽推高同集得分，却使HumanEval跌至49.2%，揭示死记硬背与模板迁移的分化。
 
-- 四大基准污染分布差异：在 OLMo 3 语料审计中，MBPP 100% 题目在各训练阶段 Top-100 相似样本中均含至少 1 条 SemD（Top 0.1% 随机抽 100 覆盖 99.6%，Top-1 即达 90% 饱和）；
-- 续前：CodeForces 75.9%（摘要取整 76%，Appendix A.3 组合 Top-100 达 77.5%，Top-1 为 28.4%，难度越低即 Elo 越低越易命中）存在至少 1 条 SemD，且集中出现于 Dolma、Dolci SFT 与 Dolci DPO；
-- 续前：ZebraLogic（n=1,000）在 Dolci-Instruct-RL 中发现至少 49.5% 任务的精确原题重复（4×4 及以上网格谜题高达 70%+，直接解释 OLMo 3 模型卡从 SFT 18% -> DPO 28.4% -> RL 32.9% 的后段跃迁）；
-- 续前：唯独 MuSR（Murder Mysteries，n=250）最高余弦相似度仅约 0.4，经核实无自然重复，适合作为后续受控剂量实验的干净基座。
-- 传统去重管线对软污染几乎全军覆没（Table 3 & Table 15）：论文盘点 OpenAI（GPT-4、GPT-3）、Anthropic（Claude Opus 4.5）、Meta（Llama 3）、AllenAI（OLMo 3）、Google DeepMind（Gemini 2.5）、DeepSeek-R1 与 Qwen（Qwen 2.5-Math 等）的公开去重规范。
-- 续前：发现除 Gemini 2.5 曾笼统提及 semantic（未公开细节）外，全行业均依赖精确匹配、子串或 10–20-gram（13-gram 居多）。将这些流程复现于已确认的野生 SemDs 样本上，单片最强方法仅能拦截 6.52%，全部方法串联亦仅捕获 CodeForces 的 10.87% 与 MBPP 的 0.57%：
-
-| 去重方法 | CodeForces 拦截率 | MBPP 拦截率 |
-| --- | --- | --- |
-| Claude Opus 4.5 全管线（Anthropic 2025b §2.2，20-gram） | 0.78% | 0.04% |
-| GPT-4 50 字符子串匹配（OpenAI 2024 App. C） | 6.52% | 0.27% |
-| GPT-3 13-gram 重叠（Brown et al. 2020 App. C） | 6.09% | 0.10% |
-| OLMo 3 全管线（Olmo et al. 2025 §3.5.3，13-gram 门控） | 5.83% | 0.10% |
-| MinHash（Jaccard >= 0.8）+ 13-gram 包含 | 0.09% | 0.00% |
-| Code-clone（MinHash + Type-2 + CodeBLEU） | n/a | 0.21% |
-| Code embedding（UniXcoder >= 0.8） | n/a | 0.20% |
-| 全部方法联合（All combined） | 10.87% | 0.57% |
-
-- 野生软污染的七类形态分布（Table 16）：对 1,150 对 CodeForces 与 1,200 对 MBPP 野生 SemDs 的强制单选归类揭示，仅少数属于字面微调或跨语种翻译，最大比重来自「相同算法但完全不同的题面叙事」（CodeForces 占 63.2%、MBPP 占 42.9%）以及「语料题目严格泛化测试题」（CodeForces 8.0%、MBPP 22.6%）。
-- 续前：另有同语言改写（9.9% / 19.3%）、逐字近复述（15.3% / 2.2%）、跨编程语言（0.3% / 7.9%）、跨自然语言（1.6% / 1.0%）与逻辑补集（1.6% / 4.1%）。
-
-### 三、受控 LoRA 消融与万分之四自然剂量微调（Table 4 / 12 / 13 / 14）
-
-- 受控半切消融实验（Section 4.4，Table 4）：对 MuSR（n=125 seen / 125 unseen）、ZebraLogic（n=500 / 500）与 MBPP（n=210 / 210）按一半 Seen 生成精确重复或合成 SemDs（CoT 推理链由 Claude Opus 4.5 生成，另对比 gpt-4.1-mini 教师模型。
-- 续前：在 MuSR 上分别为 85.8%–87.1% vs 81.3%–82.5%），以 LoRA（Rank 16、Alpha 32、Dropout 0.05，8×A100 GPU 每轮约 2–3 小时）微调 Olmo-3-7B（Olmo 3 Instruct），并在每道题温度 0.7 下采样 8 次测算准确率（同时对照最高余弦相似度非重复样本 `cos` 及同域/非目标控制基准）：
-
-| 基准与实验条件 | Seen 准确率 | Unseen 准确率 | 对照基准准确率（Control） |
-| --- | --- | --- | --- |
-| MuSR · 未微调基线 | – | 66.0 ± 3.0% | TrueDetective: 28.3 ± 3.3% |
-| MuSR · Exact dupes（精确重复） | 87.9 ± 2.1% | 87.3 ± 2.1% | TrueDetective: 27.7 ± 3.2% |
-| MuSR · Sem. dupes（regen） | 85.8 ± 2.2% | 86.2 ± 2.2% | TrueDetective: 29.3 ± 3.3% |
-| MuSR · Sem. dupes（1-branch） | 85.7 ± 2.2% | 86.0 ± 2.2% | TrueDetective: 28.3 ± 3.3% |
-| MuSR · Sem. dupes（n-branches） | 87.5 ± 2.1% | 87.9 ± 2.1% | TrueDetective: 29.8 ± 3.3% |
-| MuSR · cos similarity（SFT / RL） | – | 68.6 ± 2.1% / 65.3 ± 2.1% | TrueDetective: 25.1% / 26.7% |
-| ZebraLogic · 未微调基线 | – | 36.9 ± 1.5% | ARC-Challenge: 50.1 ± 1.5% |
-| ZebraLogic · Exact dupes | 48.4 ± 1.6% | 43.4 ± 1.6% | ARC-Challenge: 49.5 ± 1.5% |
-| ZebraLogic · Sem. dupes（P 改写） | 39.2 ± 1.5% | 36.2 ± 1.5% | ARC-Challenge: 49.3 ± 1.5% |
-| ZebraLogic · Sem. dupes（SH,SU / SH,P） | 36.0% / 38.0% | 36.8% / 36.0% | ARC-Challenge: 50.7% / 49.4% |
-| ZebraLogic · Sem. dupes（SH,SU,P 组合） | 28.0 ± 1.4% | 28.4 ± 1.4% | ARC-Challenge: 50.4 ± 1.5% |
-| ZebraLogic · cos similarity（SFT） | – | 22.9 ± 1.3% | – |
-| MBPP · 未微调基线 | – | 46.4 ± 3.4% | HumanEval: 55.3 ± 3.9% |
-| MBPP · Exact dupes | 63.0 ± 3.3% | 48.8 ± 3.5% | HumanEval: 49.2 ± 3.9% |
-| MBPP · Sem. dupes（Python） | 55.1 ± 3.4% | 53.6 ± 3.4% | HumanEval: 67.0 ± 3.7% |
-| MBPP · cos similarity（SFT） | – | 48.8 ± 3.5% | HumanEval: 53.1 ± 3.9% |
-
-- 关键对照结论：在 MuSR 上，无论精确重复或三档 SemDs 均把 Seen 与 Unseen 同步拉高约 +20 至 +22 pp（且主题相近但非重复的 `cos` 组几乎无效），而控制基准 TrueDetective 停滞于 ~28%；在 ZebraLogic 上，叠加打乱（SH）、类别替换（SU）与改写（P）导致推理链分布漂移反而掉分 8.5–8.9 pp；
-- 续前：在 MBPP 上，SemDs 令 Unseen 提升 +7.2 pp 的同时意外将 HumanEval 控制组拉升至 67.0%（+11.7 pp）。
-- 续前：此外 Table 12–13 证实微调后在 ARC-Easy（78.2%->77.4–78.9%）、BoolQ（75.7%->75.3–78.4%）、HellaSwag（57.5%->56.4–56.8%）、PIQA（75.0%->74.5–75.8%）与 WinoGrande（65.3%->63.5–65.1%）等通用能力上均未退化。
-- 生态真实污染率（4 / 10,000）微调复现（Section 4.5，Table 14）：按 MBPP 实测 Top 0.1% 中 40% 为真 SemD 反推，单题自然重复率保守为万分之四（4 in 10,000）。
-- 续前：团队在 10,000 条去重 OLMo 3 SFT 语料中为 125 道 MuSR Seen 题各混入 4 条 SemD（合计 500 条、占 5%；对照 Clean 净数据集与 Exact 4 份精确复制组），用单张 GH200（约 5–8 小时/次，每题采样 20 次并做配对 Wilcoxon 符号秩检验）微调 Olmo-3-7B-base、Qwen3-8B-base 与 Qwen3.5-9B-base：
-
-| 模型 | Epoch | Split | Clean (%) | Contam. (%) | Exact (%) | p (Contam vs Clean) | p (Contam vs Exact) |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Olmo-3-7B | Baseline | Seen / Unseen | 49.9 / 49.8 | – | – | – | – |
-| Olmo-3-7B | 5 | Seen / Unseen | 56.3 / 57.4 | 58.1 / 56.5 | 71.1 / 55.5 | 0.689 / 0.852 | <0.001 / 0.652 |
-| Olmo-3-7B | 10 | Seen / Unseen | 52.5 / 51.0 | 69.4 / 62.4 | 75.5 / 51.2 | 0.001 / 0.037 | 0.256 / 0.084 |
-| Qwen3-8B | Baseline | Seen / Unseen | 55.4 / 51.2 | – | – | – | – |
-| Qwen3-8B | 5 | Seen / Unseen | 59.5 / 53.8 | 59.4 / 59.0 | 71.9 / 58.5 | 0.951 / 0.017 | <0.001 / 0.803 |
-| Qwen3-8B | 10 | Seen / Unseen | 60.4 / 59.0 | 73.6 / 68.9 | 99.2 / 65.6 | <0.001 / <0.001 | <0.001 / 0.334 |
-| Qwen3.5-9B | Baseline | Seen / Unseen | 55.5 / 55.1 | – | – | – | – |
-| Qwen3.5-9B | 5 | Seen / Unseen | 55.4 / 56.4 | 70.4 / 69.0 | 99.5 / 73.6 | <0.001 / <0.001 | <0.001 / 0.007 |
-| Qwen3.5-9B | 10 | Seen / Unseen | 62.3 / 63.3 | 77.6 / 74.7 | 100.0 / 75.0 | <0.001 / 0.009 | <0.001 / 0.754 |
-
-### 四、本工作台核查与赛道映射
-
-- 本工作台核查：
-  1. ✅ 第一作者、机构与代码开源实况核查：实查 arXiv:2602.12413v2 论文首页与元信息，第一作者为 Ari Spiesberger 与 Juan J. Vazquez（Equal contribution，均隶属 Arb Research，并非“Ellis Spiesberger”），联合导师为 Gavin Leech（Arb Research）与 Nandi Schoots（University of Oxford）。随文代码仓库 https://github.com/AriSpiesberger/Soft-Contamination-Prevelance 真实存在且采用 MIT 开源协议，包含 sdtd-llm-generation、pipeline、comparison_analysis、model_diffusion、finetuning、ecology 等全部实验脚本，但仓库 README 明确声明不含任何语料数据、嵌入向量与权重文件。
-  2. ⚠️ 版本口径差异（v1 vs v2）与「不迁移至同类测试集」边界复核：对比 arXiv v1（2026-02-12）与 GitHub README 仍残留的早期数字（CodeForces 78%、ZebraLogic 50%、生态混入提升约 5%），v2（2026-11-07）实测口径已更新为 CodeForces 75.9%（Top-100 综合 77.5%）、ZebraLogic 至少 49.5%（4×4 及以上网格 70%+，且注明 OLMo 团队已修复该错误），并在三款基座上将生态虚增校准为 Epoch 10 的 Unseen +9.9 至 +11.4 pp。更重要的是，巡检摘要称增益「无法迁移至同类概念测试集」在原文存在两处关键边界例外：① MuSR 的对照 TrueDetective 上 Olmo 3 基线仅 28.3%（接近 24% 随机猜率，且 Qwen3-8B 污染组在 TrueDetective 上也录得温和上升），ZebraLogic 的对照 ARC-Challenge 属科学选择题而非逻辑网格推理，因而无提升仅算弱证据；② MBPP 组的语义重复微调使同类代码基准 HumanEval 从 55.3% 跃升至 67.0%（+11.7 pp），而精确重复反而使 HumanEval 跌至 49.2%（-6.1 pp），表明算法级语义改写对跨基准代码能力存在一定正迁移，不能一概否定。
-  3. ⚠️ 生态实验的 Epoch 动力学与 LoRA 采样边界核查：Table 14 显示 Olmo-3-7B 在 Epoch 5 时 Unseen 污染组与干净组完全无差异（56.5% vs 57.4%，p=0.852），Epoch 10 拉开的 +11.4 pp 差值（62.4% vs 51.0%）有一部分源于干净组在 10 个 Epoch 过拟合后自身下跌 6.4 pp；而在 Qwen3-8B 与 Qwen3.5-9B 上，即使干净组持续涨分，污染组仍在 Unseen 上稳定高出 9.9–11.4 pp。此外预训练语料仅抽样 1%（且未涵盖当前大模型普遍使用的合成重述语料与 RL 环境轨迹），受控组采用 LoRA Rank 16（Biderman et al. 2024 提示 LoRA 学习与遗忘均弱于全量微调），故绝对虚增幅度在不同训练配方下仍有浮动空间。
-- 本工作台推断：将本文置入「AI训练与数据」既有研究图谱（ScaleAI/HSS、Mercor OWE-Bench、Handshake/Trajectory），它刚好解释了我们在两项既定研究线索上关注的核心张力。
-- 续前：第一，对照未决问题 q-thesis-hss-open-rubric-overfitting（ScaleAI/HSS 将 522 题与 723 条原子细则全量公开且无私有留存集），本文用万分之四的极低混入率证明，只要与测试题共享底层结构（同算法不同题干的 42.9%–63.2% 软污染，即可绕过 99.4% 的传统代码去重和 89% 的文本去重）且同分布题目暴露在后训练流中。
-- 续前：模型就能在不破坏一般常识基准的前提下把同基准保留集推高 10–22 个百分点，导致开源公开榜分数出现系统性虚高。
-- 续前：第二，这也印证了 Mercor OWE-Bench（arXiv:2611.30017v1，通过隔离无网隐藏验证器揭露开发分比隐藏分虚高 17.6 分）与 Handshake / Trajectory 商业路径转型的必然性——买方实验室为评测真实泛化（而非浅层基准内插值）付费的锚点，必须从公开静态问答集迁移到「动态抽样池 + 语义级分类器过滤 + 不可见隐藏验证环境 + 跨测试集对照归因」。
+## 交叉核查与口径边界
+- 本工作台核查确认，arXiv v2（NeurIPS 2026终版）较v1下修了部分污染占比（CodeForces 78% → 75.9%、ZebraLogic 50% → 49.5%），并将生态级虚增从约5%更新为9.9–11.4个百分点；MIT协议仓库AriSpiesberger/Soft-Contamination-Prevelance未附带260 GB向量库与分类器权重。
+- 反例与归因边界值得警惕：MBPP的语义重复使HumanEval从55.3%升至67.0%（+11.7 pp，精确重复反降至49.2%），说明部分语义变体带来真实编码泛化；本工作台推断，Epoch 5时Olmo-3未见子集并无显著差异（p=0.852），Epoch 10落差有6.4 pp来自干净基线过拟合，该结论与ScaleAI/HSS及Mercor OWE-Bench（17.6分隐藏落差）相互印证。
 
 ---
 

@@ -1,0 +1,857 @@
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.PortalConstellation = factory();
+  }
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  function escHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  var ARM_HEX = ['#176b5e', '#20428d', '#b56f0e', '#b83324'];
+  var ARM_FILL = ['#176b5e', '#20428d', '#9e5d06', '#b02f20'];
+  var ARM_VIVID = ['#1aa384', '#2474d6', '#e59a16', '#e54d34'];
+  var NS = 'http://www.w3.org/2000/svg';
+
+  function el(tag, attrs) {
+    var n = document.createElementNS(NS, tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (k) { n.setAttribute(k, String(attrs[k])); });
+    }
+    return n;
+  }
+
+  function estLabelW(str, cjk, asc, pad) {
+    var w = 0;
+    for (var i = 0; i < str.length; i++) w += str.charCodeAt(i) > 127 ? cjk : asc;
+    return w + pad;
+  }
+
+  function mount(opts) {
+    var cfg = opts || {};
+    var svgEl = cfg.svgEl;
+    var tipEl = cfg.tipEl;
+    var dockEl = cfg.dockEl;
+    var railFeedEl = cfg.railFeedEl;
+    var panelEl = cfg.panelEl;
+    var data = cfg.data || {};
+    if (!svgEl || !dockEl) return { clear: function () {} };
+
+    var W = data.w || 1000;
+    var H = data.h || 640;
+    var sectors = data.sectors || [];
+    var arts = data.articles || [];
+    var hubs = data.hubs || [];
+    var hubEdges = data.hubEdges || [];
+    var washes = data.washes || [];
+
+    var secByName = new Map(sectors.map(function (s) { return [s.sector, s]; }));
+    var hubByIdx = new Map(hubs.map(function (h) { return [h.i, h]; }));
+    var artByIdx = new Map(arts.map(function (a) { return [a.i, a]; }));
+    var hubNbrs = new Map();
+    hubs.forEach(function (h) { hubNbrs.set(h.i, []); });
+    hubEdges.forEach(function (e) {
+      hubNbrs.get(e.a).push({ to: e.b, w: e.w, cross: e.cross });
+      hubNbrs.get(e.b).push({ to: e.a, w: e.w, cross: e.cross });
+    });
+
+    var reducedMotion = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var selectedHubIdx = null;
+    var selectedSector = null;
+    var hoveredSector = null;
+    var boilTimer = null;
+    var boilFrame = 0;
+    var dockBoilTimer = null;
+    var dockBoilFrame = 0;
+    var ctaBoilTimer = null;
+    var ctaBoilFrame = 0;
+
+    function createRawGouacheFilters(targetDefs, prefix, x, y, w, h, shapeScale, boilScale) {
+      [2, 11, 29].forEach(function (seed, fi) {
+        var wf = el('filter', {
+          id: prefix + '-' + fi,
+          filterUnits: 'userSpaceOnUse',
+          x: String(x), y: String(y),
+          width: String(w), height: String(h),
+        });
+        wf.appendChild(el('feTurbulence', {
+          type: 'fractalNoise', baseFrequency: '0.028', numOctaves: '3', seed: '9', result: 'shapeNoise',
+        }));
+        wf.appendChild(el('feDisplacementMap', {
+          in: 'SourceGraphic', in2: 'shapeNoise', scale: String(shapeScale),
+          xChannelSelector: 'R', yChannelSelector: 'G', result: 'gouache',
+        }));
+        wf.appendChild(el('feTurbulence', {
+          type: 'turbulence', baseFrequency: '0.038', numOctaves: '2', seed: String(seed), result: 'boilNoise',
+        }));
+        wf.appendChild(el('feDisplacementMap', {
+          in: 'gouache', in2: 'boilNoise', scale: String(boilScale),
+          xChannelSelector: 'R', yChannelSelector: 'G',
+        }));
+        targetDefs.appendChild(wf);
+      });
+    }
+
+    function buildYuasaMainSlash(rx, ry, rw, rh, variant, padL, padR, padY, maxW) {
+      var xL = rx - padL;
+      var xR = Math.min(maxW, rx + rw + padR);
+      var slant = (variant === 1 ? -1 : 1) * 3.0;
+      var flickY = variant === 0 ? -4.0 : variant === 1 ? 3.8 : -2.6;
+      var cyMid = ry + rh * 0.5;
+      var txL = xL + (variant === 1 ? 3.2 : 0.8);
+      var tyL = ry - padY - slant * 0.45;
+      var bxL = xL + (variant === 1 ? 0.5 : 4.0);
+      var byL = ry + rh + padY - slant * 0.35;
+      var txR = Math.max(txL + 12, xR - 9.5);
+      var tyR = ry - padY + slant * 0.52 + (flickY < 0 ? -1.0 : 1.8);
+      var bxR = Math.max(bxL + 12, xR - 11.0);
+      var byR = ry + rh + padY + slant * 0.42 + (flickY > 0 ? 1.0 : -2.8);
+      var tipY = cyMid + slant * 0.35 + flickY;
+      var mx = (txL + txR) * 0.52;
+      var topCtrlY = (tyL + tyR) * 0.5 + (variant === 0 ? -3.0 : variant === 1 ? 1.8 : -2.4);
+      var botCtrlY = (byL + byR) * 0.5 + (variant === 0 ? 2.8 : variant === 1 ? -1.6 : 3.2);
+      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + topCtrlY.toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+        + ' Q ' + (xR - 1.5).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+        + ' Q ' + (xR - 3.0).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + botCtrlY.toFixed(1) + ' ' + bxL.toFixed(1) + ' ' + byL.toFixed(1)
+        + ' Q ' + (xL - 4.0).toFixed(1) + ' ' + (cyMid - slant * 0.22).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    }
+
+    function buildYuasaOverprintSlash(rx, ry, rw, rh, variant, maxW) {
+      var dx = variant === 1 ? -3.5 : 4.0;
+      var dy = variant === 2 ? -2.2 : 2.6;
+      var slant = (variant === 1 ? -1 : 1) * 3.0;
+      var oppSlant = -slant * 1.15;
+      var sh = rh * 0.66;
+      var cy = ry + rh * 0.5 + dy;
+      var xL = rx + dx - 6.0;
+      var xR = Math.min(maxW, rx + rw + dx + 6.5);
+      var txL = xL + 2.0;
+      var tyL = cy - sh * 0.5 - oppSlant * 0.48;
+      var byL = cy + sh * 0.5 - oppSlant * 0.36;
+      var txR = Math.max(txL + 10, xR - 7.0);
+      var tyR = cy - sh * 0.42 + oppSlant * 0.52;
+      var bxR = Math.max(xL + 10, xR - 8.5);
+      var byR = cy + sh * 0.34 + oppSlant * 0.42;
+      var tipY = cy + oppSlant * 0.48 + (variant === 1 ? -2.4 : 2.0);
+      var mx = (txL + txR) * 0.5;
+      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + (Math.min(tyL, tyR) - 2.0).toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+        + ' Q ' + (xR - 1.2).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+        + ' Q ' + (xR - 2.4).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + (Math.max(byL, byR) + 1.8).toFixed(1) + ' ' + xL.toFixed(1) + ' ' + byL.toFixed(1)
+        + ' Q ' + (xL - 3.0).toFixed(1) + ' ' + (cy - oppSlant * 0.2).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    }
+
+    function stopDockBoil() {
+      if (dockBoilTimer) { clearInterval(dockBoilTimer); dockBoilTimer = null; }
+      var wl = dockEl.querySelector('#pc-dock-wash-layer');
+      if (wl) wl.removeAttribute('filter');
+    }
+
+    function stopCtaBoil() {
+      if (ctaBoilTimer) { clearInterval(ctaBoilTimer); ctaBoilTimer = null; }
+      if (panelEl) {
+        var wl = panelEl.querySelector('.cta-wash-layer');
+        if (wl) wl.setAttribute('filter', 'url(#pc-cta-wash-0)');
+      }
+    }
+
+    function renderDockWashes() {
+      stopDockBoil();
+      var dockSvg = dockEl.querySelector('#portal-dock-svg');
+      if (!dockSvg) return;
+      var dockRect = dockEl.getBoundingClientRect();
+      var dw = Math.max(120, Math.round(dockRect.width));
+      var dh = Math.max(36, Math.round(dockRect.height));
+      dockSvg.setAttribute('viewBox', '0 0 ' + dw + ' ' + dh);
+      dockSvg.innerHTML = '';
+
+      var litChips = [];
+      dockEl.querySelectorAll('.sec-chip').forEach(function (ch, idx) {
+        var sec = ch.getAttribute('data-sec');
+        var isAct = sec === selectedSector;
+        var isLit = isAct || sec === hoveredSector;
+        ch.classList.toggle('is-active', isAct);
+        ch.classList.toggle('is-slash', isLit);
+        if (isLit) litChips.push({ ch: ch, isPrimary: isAct, idx: idx });
+      });
+      if (!litChips.length) return;
+
+      var dDefs = el('defs');
+      createRawGouacheFilters(dDefs, 'pc-dock-wash', -36, -24, dw + 72, dh + 48, 5.8, 1.8);
+      var washG = el('g', { id: 'pc-dock-wash-layer', filter: 'url(#pc-dock-wash-0)', 'pointer-events': 'none' });
+
+      litChips.forEach(function (item) {
+        var r = item.ch.getBoundingClientRect();
+        var rx = r.left - dockRect.left;
+        var ry = r.top - dockRect.top;
+        var rw = r.width;
+        var rh = r.height;
+        var arm = Number(item.ch.getAttribute('data-arm') || 0);
+        var color = ARM_VIVID[arm] || ARM_VIVID[0];
+        var variant = item.idx % 3;
+        var flickY = variant === 0 ? -4.0 : variant === 1 ? 3.8 : -2.6;
+        var g = el('g', { 'class': 'dock-wash-g is-painted' + (item.isPrimary ? ' is-primary' : '') });
+        g.appendChild(el('path', {
+          'class': 'dock-wash-outer',
+          d: buildYuasaMainSlash(rx, ry, rw, rh, variant, 7.5, 9.5, 2.8, dw + 8),
+          fill: color,
+        }));
+        g.appendChild(el('path', {
+          'class': 'dock-wash-core',
+          d: buildYuasaOverprintSlash(rx, ry, rw, rh, variant, dw + 6),
+          fill: color,
+        }));
+        var deg = variant === 1 ? 14 : -12;
+        var flecks = [
+          { cx: Math.min(dw + 7, rx + rw + 11 + variant), cy: ry + rh * 0.5 + flickY, frx: 2.3, fry: 1.2, rot: deg },
+          { cx: Math.min(dw + 8, rx + rw + 14 - variant * 0.5), cy: ry + rh * 0.5 + flickY * 1.45 + (variant === 0 ? -3.0 : 3.6), frx: 1.4, fry: 0.95, rot: -deg * 0.8 },
+        ];
+        if (item.isPrimary) {
+          flecks.push({ cx: Math.max(-6, rx - 10), cy: ry + (variant === 1 ? rh + 3.0 : -3.0), frx: 1.8, fry: 1.0, rot: deg });
+        }
+        flecks.forEach(function (fl) {
+          g.appendChild(el('ellipse', {
+            'class': 'dock-wash-fleck',
+            cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
+            rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
+            transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
+            fill: color,
+          }));
+        });
+        washG.appendChild(g);
+      });
+
+      dockSvg.appendChild(dDefs);
+      dockSvg.appendChild(washG);
+
+      if (!reducedMotion) {
+        dockBoilFrame = 0;
+        dockBoilTimer = setInterval(function () {
+          if (!washG.isConnected || !dockEl.querySelector('.sec-chip.is-slash')) {
+            stopDockBoil();
+            return;
+          }
+          dockBoilFrame = (dockBoilFrame + 1) % 3;
+          washG.setAttribute('filter', 'url(#pc-dock-wash-' + dockBoilFrame + ')');
+        }, 165);
+      }
+    }
+
+    function mountCtaWash() {
+      stopCtaBoil();
+      if (!panelEl) return;
+      var ctaEl = panelEl.querySelector('.pnp-sector-cta');
+      if (!ctaEl) return;
+      var ctaSvg = ctaEl.querySelector('.cta-yuasa-svg');
+      if (!ctaSvg) return;
+      var arm = Number(ctaEl.getAttribute('data-cta-arm') || 0);
+      var color = ARM_VIVID[arm] || ARM_VIVID[0];
+      var rect = ctaEl.getBoundingClientRect();
+      var cw = Math.max(160, Math.round(rect.width));
+      var ch = Math.max(32, Math.round(rect.height));
+      ctaSvg.setAttribute('viewBox', '0 0 ' + cw + ' ' + ch);
+      ctaSvg.innerHTML = '';
+
+      var cDefs = el('defs');
+      createRawGouacheFilters(cDefs, 'pc-cta-wash', -18, -14, cw + 36, ch + 28, 6.2, 1.9);
+      var cLayer = el('g', { 'class': 'cta-wash-layer', filter: 'url(#pc-cta-wash-0)', 'pointer-events': 'none' });
+      var cg = el('g', { 'class': 'cta-wash-g is-painted' });
+      var rx = 10;
+      var rw = Math.max(80, cw - 20);
+      var ry = 4;
+      var rh = Math.max(18, ch - 8);
+      cg.appendChild(el('path', {
+        'class': 'cta-wash-outer',
+        d: buildYuasaMainSlash(rx, ry, rw, rh, 0, 6, 7, 1.8, cw - 5),
+        fill: color,
+      }));
+      cg.appendChild(el('path', {
+        'class': 'cta-wash-core',
+        d: buildYuasaOverprintSlash(rx, ry, rw, rh, 0, cw - 6),
+        fill: color,
+      }));
+      [
+        { cx: Math.max(3, Math.min(cw - 3, cw - 5)), cy: Math.max(3, Math.min(ch - 3, ch * 0.34)), frx: 2.3, fry: 1.2, rot: -14 },
+        { cx: Math.max(3, Math.min(cw - 3, cw - 8)), cy: Math.max(3, Math.min(ch - 3, ch * 0.72)), frx: 1.6, fry: 1.0, rot: 12 },
+        { cx: Math.max(3, Math.min(cw - 3, 5)), cy: Math.max(3, Math.min(ch - 3, ch * 0.28)), frx: 1.8, fry: 1.0, rot: -10 },
+      ].forEach(function (fl) {
+        cg.appendChild(el('ellipse', {
+          'class': 'cta-wash-fleck',
+          cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
+          rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
+          transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
+          fill: color,
+        }));
+      });
+      cLayer.appendChild(cg);
+      ctaSvg.appendChild(cDefs);
+      ctaSvg.appendChild(cLayer);
+
+      ctaEl.addEventListener('mouseenter', function () {
+        ctaEl.classList.add('is-hovered');
+        if (reducedMotion || ctaBoilTimer) return;
+        ctaBoilFrame = 0;
+        ctaBoilTimer = setInterval(function () {
+          if (!cLayer.isConnected || !ctaEl.classList.contains('is-hovered')) {
+            stopCtaBoil();
+            return;
+          }
+          ctaBoilFrame = (ctaBoilFrame + 1) % 3;
+          cLayer.setAttribute('filter', 'url(#pc-cta-wash-' + ctaBoilFrame + ')');
+        }, 165);
+      });
+      ctaEl.addEventListener('mouseleave', function () {
+        ctaEl.classList.remove('is-hovered');
+        stopCtaBoil();
+      });
+    }
+
+    svgEl.innerHTML = '';
+    svgEl.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+
+    // SVG-scoped filter defs (userSpaceOnUse prevents stroke clipping)
+    var defs = el('defs');
+    var wf = el('filter', { id: 'pc-yuasa-wash', filterUnits: 'userSpaceOnUse', x: '-40', y: '-40', width: String(W + 80), height: String(H + 80) });
+    wf.appendChild(el('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.017', numOctaves: '3', seed: '4', result: 'noise' }));
+    wf.appendChild(el('feDisplacementMap', { in: 'SourceGraphic', in2: 'noise', scale: '15', xChannelSelector: 'R', yChannelSelector: 'G', result: 'disp' }));
+    wf.appendChild(el('feGaussianBlur', { in: 'disp', stdDeviation: '1.4' }));
+    defs.appendChild(wf);
+
+    // Gentle ink-soak bleed filter for translucent mineral hub beads (no hard sticker rim)
+    var ibf = el('filter', { id: 'pc-yuasa-ink-bleed', filterUnits: 'userSpaceOnUse', x: '-24', y: '-24', width: String(W + 48), height: String(H + 48) });
+    ibf.appendChild(el('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.048', numOctaves: '2', seed: '17', result: 'ibn' }));
+    ibf.appendChild(el('feDisplacementMap', { in: 'SourceGraphic', in2: 'ibn', scale: '2.1', xChannelSelector: 'R', yChannelSelector: 'G', result: 'ibd' }));
+    ibf.appendChild(el('feGaussianBlur', { in: 'ibd', stdDeviation: '0.75', result: 'ibb' }));
+    var ibm = el('feMerge');
+    ibm.appendChild(el('feMergeNode', { in: 'ibb' }));
+    ibm.appendChild(el('feMergeNode', { in: 'ibd' }));
+    ibf.appendChild(ibm);
+    defs.appendChild(ibf);
+
+    [2, 11, 29].forEach(function (seed, fi) {
+      var bf = el('filter', { id: 'pc-yuasa-boil-' + fi, filterUnits: 'userSpaceOnUse', x: '-40', y: '-40', width: String(W + 80), height: String(H + 80) });
+      bf.appendChild(el('feTurbulence', { type: 'turbulence', baseFrequency: '0.032', numOctaves: '2', seed: String(seed), result: 'tn' }));
+      bf.appendChild(el('feDisplacementMap', { in: 'SourceGraphic', in2: 'tn', scale: '2.4', xChannelSelector: 'R', yChannelSelector: 'G' }));
+      defs.appendChild(bf);
+    });
+    svgEl.appendChild(defs);
+
+    var washLayer = el('g', { id: 'pc-wash-layer', filter: 'url(#pc-yuasa-wash)', 'pointer-events': 'none' });
+    var filLayer = el('g', { id: 'pc-fil-layer', 'pointer-events': 'none' });
+    var vecLayer = el('g', { id: 'pc-vec-layer', 'pointer-events': 'none' });
+    var starsLayer = el('g', { id: 'pc-stars-layer' });
+    var hubsLayer = el('g', { id: 'pc-hubs-layer', filter: 'url(#pc-yuasa-ink-bleed)' });
+    var labelsLayer = el('g', { id: 'pc-labels-layer' });
+
+    var washEls = [];
+    washes.slice().sort(function (a, b) { return a.layer - b.layer; }).forEach(function (wObj) {
+      var wp = el('path', { 'class': 'cs-wash arm-' + wObj.arm + ' layer-' + wObj.layer, d: wObj.d });
+      washLayer.appendChild(wp);
+      washEls.push({ arm: wObj.arm, el: wp });
+    });
+
+    var starElByIdx = new Map();
+    var hubElByIdx = new Map();
+    var hubLblByIdx = new Map();
+
+    function stopBoil() {
+      if (boilTimer) { clearInterval(boilTimer); boilTimer = null; }
+      vecLayer.removeAttribute('filter');
+    }
+    function startBoil() {
+      if (reducedMotion || boilTimer) return;
+      vecLayer.setAttribute('filter', 'url(#pc-yuasa-boil-0)');
+      boilTimer = setInterval(function () {
+        if (!svgEl.classList.contains('has-focus')) { stopBoil(); return; }
+        boilFrame = (boilFrame + 1) % 3;
+        vecLayer.setAttribute('filter', 'url(#pc-yuasa-boil-' + boilFrame + ')');
+      }, 165);
+    }
+
+    function hideTip() {
+      if (!tipEl) return;
+      tipEl.style.display = 'none';
+      tipEl.style.visibility = '';
+    }
+    function placeTip(svgX, svgY) {
+      if (!tipEl) return;
+      tipEl.style.left = '0px';
+      tipEl.style.top = '0px';
+      tipEl.style.visibility = 'hidden';
+      tipEl.style.display = 'block';
+      var host = tipEl.offsetParent || svgEl.parentElement;
+      var hr = host.getBoundingClientRect();
+      var sr = svgEl.getBoundingClientRect();
+      var ox = sr.left - hr.left, oy = sr.top - hr.top;
+      var sx = (sr.width || 1) / W, sy = (sr.height || 1) / H;
+      var ax = ox + svgX * sx, ay = oy + svgY * sy;
+      var tw = Math.min(hr.width - 16, tipEl.offsetWidth || 248);
+      var th = Math.min(hr.height - 16, tipEl.offsetHeight || 68);
+      var lx = ax + 14;
+      if (lx + tw > hr.width - 10) lx = ax - tw - 14;
+      lx = Math.max(10, Math.min(hr.width - tw - 10, lx));
+      var ly = Math.max(10, Math.min(hr.height - th - 10, ay - th / 2));
+      tipEl.style.left = Math.round(lx) + 'px';
+      tipEl.style.top = Math.round(ly) + 'px';
+      tipEl.style.visibility = 'visible';
+    }
+
+    function clearVectors() {
+      stopBoil();
+      while (vecLayer.firstChild) vecLayer.removeChild(vecLayer.firstChild);
+      svgEl.classList.remove('has-focus');
+      svgEl.querySelectorAll('.is-src, .is-lit, .is-hover').forEach(function (n) {
+        n.classList.remove('is-src', 'is-lit', 'is-hover');
+      });
+      hubs.forEach(function (h) {
+        var lbl = hubLblByIdx.get(h.i);
+        if (lbl) lbl.setAttribute('y', String(h.lblY));
+      });
+    }
+
+    function drawReticle(cx, cy, s, cls, withRipple) {
+      var rg = el('g', { 'pointer-events': 'none' });
+      var b = 3.2;
+      rg.appendChild(el('path', {
+        'class': 'cs-reticle ' + (cls || ''),
+        d: 'M ' + (cx - s) + ' ' + (cy - s + b) + ' V ' + (cy - s) + ' H ' + (cx - s + b)
+          + ' M ' + (cx + s - b) + ' ' + (cy - s) + ' H ' + (cx + s) + ' V ' + (cy - s + b)
+          + ' M ' + (cx - s) + ' ' + (cy + s - b) + ' V ' + (cy + s) + ' H ' + (cx - s + b)
+          + ' M ' + (cx + s - b) + ' ' + (cy + s) + ' H ' + (cx + s) + ' V ' + (cy + s - b),
+      }));
+      if (withRipple && !reducedMotion) {
+        rg.appendChild(el('rect', {
+          'class': 'cs-hanko-ripple',
+          x: (cx - s * 1.08).toFixed(1), y: (cy - s * 1.08).toFixed(1),
+          width: (s * 2.16).toFixed(1), height: (s * 2.16).toFixed(1),
+        }));
+      }
+      return rg;
+    }
+
+    function drawCurveVec(x1, y1, x2, y2, kindCls, seed, soft) {
+      var dx = x2 - x1, dy = y2 - y1;
+      var dist = Math.hypot(dx, dy);
+      var len = Math.max(12, Math.ceil(dist));
+      var dStr;
+      if (dist > 16) {
+        var nx = -dy / dist, ny = dx / dist;
+        var sgn = ((seed || 0) % 2 === 0) ? 1 : -1;
+        var bend = Math.min(34, dist * 0.14) * sgn;
+        var cx = (x1 + x2) * 0.5 + nx * bend;
+        var cy = (y1 + y2) * 0.5 + ny * bend;
+        dStr = 'M ' + x1.toFixed(1) + ' ' + y1.toFixed(1) + ' Q ' + cx.toFixed(1) + ' ' + cy.toFixed(1) + ' ' + x2.toFixed(1) + ' ' + y2.toFixed(1);
+        len = Math.max(12, Math.ceil(dist * 1.08));
+      } else {
+        dStr = 'M ' + x1.toFixed(1) + ' ' + y1.toFixed(1) + ' L ' + x2.toFixed(1) + ' ' + y2.toFixed(1);
+      }
+      var g = el('g', { 'class': 'cs-vec-g ' + kindCls + (soft ? ' is-soft' : '') });
+      g.appendChild(el('path', { 'class': 'cs-vec-glow', d: dStr }));
+      g.appendChild(el('path', { 'class': 'cs-vec-core', d: dStr }));
+      vecLayer.appendChild(g);
+      g.style.setProperty('--vec-len', len + 'px');
+    }
+
+    function resolveLabels(priorityHubIdxs) {
+      var placed = [];
+      var seen = new Set();
+      priorityHubIdxs.forEach(function (hi) {
+        if (seen.has(hi)) return;
+        seen.add(hi);
+        var h = hubByIdx.get(hi);
+        var lbl = hubLblByIdx.get(hi);
+        if (!h || !lbl) return;
+        var lw = estLabelW(h.short, 10.6, 6.0, 12);
+        var lh = 20;
+        var x1 = h.x - lw * 0.5, x2 = h.x + lw * 0.5;
+        if (x1 < 6 || x2 > W - 6) return;
+        var candYs = [h.lblY];
+        var altBelow = h.y + h.r + 14.0;
+        var altAbove = h.y - h.r - 7.0;
+        if (Math.abs(altBelow - h.lblY) > 2 && altBelow < H - 12) candYs.push(altBelow);
+        if (Math.abs(altAbove - h.lblY) > 2 && altAbove > 18) candYs.push(altAbove);
+        for (var ci = 0; ci < candYs.length; ci++) {
+          var cy = candYs[ci];
+          if (cy < 14 || cy > H - 10) continue;
+          var y1 = cy - lh * 0.5, y2 = cy + lh * 0.5;
+          var hit = false;
+          for (var pi = 0; pi < placed.length; pi++) {
+            var b = placed[pi];
+            if (!(x2 + 2 < b[0] || x1 - 2 > b[2] || y2 + 2 < b[1] || y1 - 2 > b[3])) { hit = true; break; }
+          }
+          if (!hit) {
+            placed.push([x1, y1, x2, y2]);
+            lbl.setAttribute('y', cy.toFixed(1));
+            lbl.classList.add('is-lit');
+            return;
+          }
+        }
+      });
+    }
+
+    function setPanel(html) {
+      if (!panelEl || !railFeedEl) return;
+      stopCtaBoil();
+      if (!html) {
+        railFeedEl.hidden = false;
+        panelEl.hidden = true;
+        panelEl.innerHTML = '';
+        return;
+      }
+      railFeedEl.hidden = true;
+      panelEl.hidden = false;
+      panelEl.innerHTML = html;
+      panelEl.scrollTop = 0;
+      var cb = panelEl.querySelector('#pc-close');
+      if (cb) {
+        cb.addEventListener('click', clearSelection);
+      }
+      panelEl.querySelectorAll('[data-jump-hub]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectHub(Number(btn.getAttribute('data-jump-hub')), true);
+        });
+      });
+      mountCtaWash();
+    }
+
+    function syncDockActive() {
+      renderDockWashes();
+    }
+
+    function clearSelection() {
+      selectedHubIdx = null;
+      selectedSector = null;
+      hoveredSector = null;
+      syncDockActive();
+      clearVectors();
+      hubElByIdx.forEach(function (g) { g.classList.remove('is-active'); });
+      setPanel('');
+    }
+
+    function highlightHub(hi) {
+      clearVectors();
+      hubElByIdx.forEach(function (g, k) { g.classList.toggle('is-active', k === hi); });
+      var h = hubByIdx.get(hi);
+      if (!h) return;
+      svgEl.classList.add('has-focus');
+      washEls.forEach(function (we) { if (we.arm === h.arm) we.el.classList.add('is-lit'); });
+      var hEl = hubElByIdx.get(hi), hLbl = hubLblByIdx.get(hi);
+      if (hEl) hEl.classList.add('is-lit');
+      if (hLbl) hLbl.classList.add('is-active');
+
+      var nbrList = (hubNbrs.get(hi) || []).slice().sort(function (a, b) {
+        var ha = hubByIdx.get(a.to), hb = hubByIdx.get(b.to);
+        return (b.w - a.w) || ((hb ? hb.cnt : 0) - (ha ? ha.cnt : 0));
+      }).slice(0, 14);
+      var prio = [hi];
+      nbrList.forEach(function (nb, idx) {
+        var nh = hubByIdx.get(nb.to);
+        if (!nh) return;
+        var ne = hubElByIdx.get(nb.to);
+        if (ne) ne.classList.add('is-lit');
+        prio.push(nb.to);
+        drawCurveVec(h.x, h.y, nh.x, nh.y, 'k-hub', hi + nb.to + idx, false);
+        vecLayer.appendChild(drawReticle(nh.x, nh.y, nh.beadR + 3.2, '', false));
+      });
+      (h.artIdxs || []).forEach(function (ai) {
+        var a = artByIdx.get(ai);
+        if (!a) return;
+        var ae = starElByIdx.get(ai);
+        if (ae) ae.classList.add('is-lit');
+        drawCurveVec(h.x, h.y, a.x, a.y, 'k-art', ai + hi, true);
+      });
+      vecLayer.appendChild(drawReticle(h.x, h.y, h.beadR + 4.8, 'is-art', true));
+      resolveLabels(prio);
+      startBoil();
+    }
+
+    function highlightSector(secName) {
+      clearVectors();
+      hubElByIdx.forEach(function (g) { g.classList.remove('is-active'); });
+      if (!secName) return;
+      svgEl.classList.add('has-focus');
+      var secObj = secByName.get(secName);
+      if (secObj) washEls.forEach(function (we) { if (we.arm === secObj.arm) we.el.classList.add('is-lit'); });
+      arts.forEach(function (a) {
+        if (a.sec === secName) {
+          var ae = starElByIdx.get(a.i);
+          if (ae) ae.classList.add('is-lit');
+        }
+      });
+      var matchedHubs = [];
+      hubs.forEach(function (h) {
+        if (h.secs.indexOf(secName) >= 0) {
+          matchedHubs.push(h);
+          var he = hubElByIdx.get(h.i);
+          if (he) he.classList.add('is-lit');
+        }
+      });
+      matchedHubs.sort(function (a, b) {
+        var da = a.domSec === secName ? 1 : 0, db = b.domSec === secName ? 1 : 0;
+        return (db - da) || (b.cnt - a.cnt) || (b.secCnt - a.secCnt);
+      });
+      resolveLabels(matchedHubs.map(function (h) { return h.i; }));
+
+      var secEdges = hubEdges.filter(function (e) {
+        var ha = hubByIdx.get(e.a), hb = hubByIdx.get(e.b);
+        return ha && hb && ha.secs.indexOf(secName) >= 0 && hb.secs.indexOf(secName) >= 0;
+      }).sort(function (a, b) {
+        return (b.cross - a.cross) || (b.w - a.w);
+      }).slice(0, 24);
+      secEdges.forEach(function (e, idx) {
+        var ha = hubByIdx.get(e.a), hb = hubByIdx.get(e.b);
+        drawCurveVec(ha.x, ha.y, hb.x, hb.y, e.cross ? 'k-hub' : 'k-art', e.a + e.b + idx, !e.cross);
+      });
+      startBoil();
+    }
+
+    function selectHub(hi, forceOpen) {
+      selectedSector = null;
+      syncDockActive();
+      selectedHubIdx = (!forceOpen && selectedHubIdx === hi) ? null : hi;
+      if (selectedHubIdx === null) {
+        clearVectors();
+        hubElByIdx.forEach(function (g) { g.classList.remove('is-active'); });
+        setPanel('');
+        return;
+      }
+      highlightHub(selectedHubIdx);
+      var h = hubByIdx.get(selectedHubIdx);
+      if (!h) return;
+      var nbrChips = (hubNbrs.get(h.i) || []).slice().sort(function (a, b) { return b.w - a.w; }).slice(0, 12).map(function (nb) {
+        var nh = hubByIdx.get(nb.to);
+        if (!nh) return '';
+        return '<button type="button" class="pnp-edge-chip" data-jump-hub="' + nh.i + '">'
+          + escHtml(nh.short) + ' <span>(' + nb.w + ')</span></button>';
+      }).filter(Boolean).join('');
+      var artRows = (h.artIdxs || []).map(function (ai) {
+        var a = artByIdx.get(ai);
+        if (!a) return '';
+        return '<div class="pnp-art-row">'
+          + '<div class="pnp-art-meta">' + escHtml(a.sec) + ' · ' + escHtml(a.dk) + (a.date ? ' · ' + escHtml(a.date) : '') + '</div>'
+          + '<div class="pnp-art-ttl"><a href="' + escHtml(a.href) + '">' + escHtml(a.title) + '</a></div>'
+          + '</div>';
+      }).filter(Boolean).join('');
+      setPanel(
+        '<div class="pnp-head">'
+        + '<div class="pnp-meta"><span class="pnp-id">[' + escHtml(h.catLbl) + ']</span><span>' + h.cnt + ' 篇 · ' + h.secCnt + ' 赛道</span></div>'
+        + '<div class="pnp-head-actions"><a href="' + escHtml(h.url) + '">主体档案 ↗</a><button type="button" class="pnp-close" id="pc-close" aria-label="收起">×</button></div>'
+        + '</div>'
+        + '<h3 class="pnp-title">' + escHtml(h.name) + '</h3>'
+        + '<p class="pnp-det-body" style="margin-bottom:10px;">涉及赛道：' + escHtml(h.secs.join(' · ')) + '</p>'
+        + (nbrChips ? '<div class="pnp-subhead">共现引力邻居</div><div class="pnp-edge-chips">' + nbrChips + '</div>' : '')
+        + '<div class="pnp-subhead">全部关联导读（' + (h.artIdxs || []).length + '）</div><div class="pnp-art-list">' + artRows + '</div>'
+      );
+    }
+
+    function selectSector(secName) {
+      selectedHubIdx = null;
+      selectedSector = selectedSector === secName ? null : secName;
+      syncDockActive();
+      if (!selectedSector) {
+        clearVectors();
+        setPanel('');
+        return;
+      }
+      highlightSector(selectedSector);
+      var s = secByName.get(selectedSector);
+      if (!s) return;
+      var dotC = ARM_HEX[s.arm] || '#176b5e';
+      var secHubs = hubs.filter(function (h) { return h.secs.indexOf(selectedSector) >= 0; })
+        .sort(function (a, b) { return b.cnt - a.cnt; }).slice(0, 12);
+      var hChips = secHubs.map(function (h) {
+        return '<button type="button" class="pnp-edge-chip" data-jump-hub="' + h.i + '">'
+          + escHtml(h.short) + ' <span>(' + h.cnt + ')</span></button>';
+      }).join('');
+      var sArts = arts.filter(function (a) { return a.sec === selectedSector; })
+        .sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); }).slice(0, 12);
+      var aRows = sArts.map(function (a) {
+        return '<div class="pnp-art-row">'
+          + '<div class="pnp-art-meta">' + escHtml(a.dk) + ' · ' + escHtml(a.sub) + (a.date ? ' · ' + escHtml(a.date) : '') + '</div>'
+          + '<div class="pnp-art-ttl"><a href="' + escHtml(a.href) + '">' + escHtml(a.title) + '</a></div>'
+          + '</div>';
+      }).join('');
+      setPanel(
+        '<div class="pnp-head">'
+        + '<div class="pnp-meta"><span class="pnp-id"><i class="pnp-arm-dot" style="background:' + dotC + '"></i>赛道</span><span>' + s.count + ' 篇 · ' + s.entities + ' 主体</span></div>'
+        + '<div class="pnp-head-actions"><button type="button" class="pnp-close" id="pc-close" aria-label="收起">×</button></div>'
+        + '</div>'
+        + '<h3 class="pnp-title">' + escHtml(s.sector) + '</h3>'
+        + (s.leadCopy ? '<p class="pnp-det-body" style="margin-bottom:10px;">' + escHtml(s.leadCopy) + '</p>' : '')
+        + '<a class="pnp-sector-cta arm-' + s.arm + '" data-cta-arm="' + s.arm + '" href="' + escHtml(s.url) + '"><svg class="cta-yuasa-svg" aria-hidden="true"></svg><span class="pnp-sector-cta-lbl">进入「' + escHtml(s.sector) + '」完整专栏 →</span></a>'
+        + (hChips ? '<div class="pnp-subhead">该赛道引力枢纽</div><div class="pnp-edge-chips">' + hChips + '</div>' : '')
+        + '<div class="pnp-subhead">近期导读</div><div class="pnp-art-list">' + aRows + '</div>'
+      );
+    }
+
+    function restoreFocus() {
+      if (selectedHubIdx !== null) highlightHub(selectedHubIdx);
+      else if (selectedSector) highlightSector(selectedSector);
+      else clearVectors();
+    }
+
+    // Resting filaments
+    arts.forEach(function (a) {
+      (a.hubs || []).forEach(function (hi) {
+        var h = hubByIdx.get(hi);
+        if (!h) return;
+        filLayer.appendChild(el('line', { 'class': 'cs-fil-art', x1: a.x, y1: a.y, x2: h.x, y2: h.y }));
+      });
+    });
+    hubEdges.forEach(function (e) {
+      var ha = hubByIdx.get(e.a), hb = hubByIdx.get(e.b);
+      if (!ha || !hb) return;
+      filLayer.appendChild(el('line', {
+        'class': 'cs-fil-hub' + (e.cross ? ' is-cross' : ''),
+        x1: ha.x, y1: ha.y, x2: hb.x, y2: hb.y,
+      }));
+    });
+
+    // 625 mineral star droplets
+    arts.forEach(function (a) {
+      var c = el('circle', { 'class': 'cs-star arm-' + a.arm, cx: a.x, cy: a.y, r: a.r });
+      starElByIdx.set(a.i, c);
+      c.addEventListener('click', function (ev) {
+        ev.stopPropagation();
+        var win = typeof window !== 'undefined' ? window : null;
+        if (!win) return;
+        if (ev.metaKey || ev.ctrlKey) win.open(a.href, '_blank', 'noopener');
+        else win.location.href = a.href;
+      });
+      c.addEventListener('mouseenter', function () {
+        clearVectors();
+        svgEl.classList.add('has-focus');
+        washEls.forEach(function (we) { if (we.arm === a.arm) we.el.classList.add('is-lit'); });
+        c.classList.add('is-src');
+        var hNames = [], prio = [];
+        (a.hubs || []).forEach(function (hi, idx) {
+          var h = hubByIdx.get(hi);
+          if (!h) return;
+          hNames.push(h.short);
+          prio.push(hi);
+          var he = hubElByIdx.get(hi);
+          if (he) he.classList.add('is-lit');
+          drawCurveVec(a.x, a.y, h.x, h.y, 'k-art', a.i + hi + idx, false);
+          vecLayer.appendChild(drawReticle(h.x, h.y, h.beadR + 3.2, '', false));
+        });
+        resolveLabels(prio);
+        vecLayer.appendChild(drawReticle(a.x, a.y, 5.2, 'is-art', true));
+        startBoil();
+        if (tipEl) {
+          tipEl.innerHTML = '<div class="tt-code">[' + escHtml(a.sec) + ' · ' + escHtml(a.dk) + ']</div>'
+            + '<div class="tt-ttl">' + escHtml(a.title) + '</div>'
+            + (hNames.length ? '<div class="tt-links">→ ' + escHtml(hNames.join(' · ')) + '</div>' : '')
+            + '<div class="tt-foot">' + escHtml(a.sub) + (a.date ? ' · ' + escHtml(a.date) : '') + ' · 点击直开</div>';
+          placeTip(a.x, a.y);
+        }
+      });
+      c.addEventListener('mouseleave', function () { hideTip(); restoreFocus(); });
+      starsLayer.appendChild(c);
+    });
+
+    // 56 solid mineral watercolor hub beads (zero concentric rings)
+    hubs.forEach(function (h) {
+      h.beadR = h.cross
+        ? Math.min(8.6, 3.6 + Math.sqrt(h.cnt) * 0.92)
+        : Math.min(6.4, 3.0 + Math.sqrt(h.cnt) * 0.72);
+      var g = el('g', { 'class': 'cs-hub-g ' + (h.cross ? 'is-cross' : 'is-single'), 'data-hub': h.i });
+      g.appendChild(el('circle', {
+        'class': 'cs-hub-bead',
+        cx: h.x, cy: h.y, r: h.beadR.toFixed(2),
+        fill: ARM_HEX[h.arm] || '#176b5e',
+      }));
+      hubElByIdx.set(h.i, g);
+
+      var lbl = el('text', {
+        'class': 'cs-hub-lbl' + (h.showLbl ? ' is-rest' : ''),
+        x: h.x, y: h.lblY, 'text-anchor': 'middle',
+      });
+      lbl.textContent = h.short;
+      hubLblByIdx.set(h.i, lbl);
+      labelsLayer.appendChild(lbl);
+
+      g.addEventListener('click', function (ev) { ev.stopPropagation(); selectHub(h.i); });
+      g.addEventListener('mouseenter', function () {
+        if (selectedHubIdx === null && !selectedSector) highlightHub(h.i);
+        lbl.classList.add('is-hover');
+        if (tipEl) {
+          tipEl.innerHTML = '<div class="tt-code">[' + escHtml(h.catLbl) + ' · ' + h.secCnt + ' 赛道]</div>'
+            + '<div class="tt-ttl">' + escHtml(h.name) + '</div>'
+            + '<div class="tt-links">' + escHtml(h.secs.join(' · ')) + '</div>'
+            + '<div class="tt-foot">' + h.cnt + ' 篇关联 · 点击锁邻居</div>';
+          placeTip(h.x, h.y);
+        }
+      });
+      g.addEventListener('mouseleave', function () {
+        hideTip();
+        lbl.classList.remove('is-hover');
+        restoreFocus();
+      });
+      hubsLayer.appendChild(g);
+    });
+
+    // Color-synced sector dock (no 01..09 numbers, no duplicate action bar / cancel button)
+    dockEl.innerHTML = '<svg class="dock-yuasa-svg" id="portal-dock-svg" aria-hidden="true"></svg>'
+      + sectors.map(function (s) {
+        return '<button type="button" class="sec-chip arm-' + s.arm + '" data-arm="' + s.arm + '" data-sec="' + escHtml(s.sector) + '" data-url="' + escHtml(s.url) + '" title="单击聚焦（再点取消）· 双击直达专栏">'
+          + '<span class="sec-chip-dot"></span>'
+          + '<span class="sec-chip-name">' + escHtml(s.sector) + '</span>'
+          + '</button>';
+      }).join('');
+    dockEl.querySelectorAll('.sec-chip').forEach(function (btn) {
+      var sec = btn.getAttribute('data-sec');
+      var url = btn.getAttribute('data-url');
+      btn.addEventListener('click', function (ev) {
+        if (ev.detail > 0 && typeof btn.blur === 'function') btn.blur();
+        if (ev.metaKey || ev.ctrlKey) {
+          if (typeof window !== 'undefined') window.open(url, '_blank', 'noopener');
+          return;
+        }
+        selectSector(sec);
+      });
+      btn.addEventListener('dblclick', function () {
+        if (typeof window !== 'undefined') window.location.href = url;
+      });
+      btn.addEventListener('mouseenter', function () {
+        hoveredSector = sec;
+        renderDockWashes();
+        if (selectedHubIdx === null && !selectedSector) highlightSector(sec);
+      });
+      btn.addEventListener('mouseleave', function () {
+        if (hoveredSector === sec) hoveredSector = null;
+        renderDockWashes();
+        if (selectedHubIdx === null && !selectedSector) clearVectors();
+      });
+    });
+    if (typeof window !== 'undefined') {
+      window.addEventListener('resize', function () {
+        if (selectedSector || hoveredSector) renderDockWashes();
+        if (panelEl && panelEl.querySelector('.pnp-sector-cta')) mountCtaWash();
+      });
+    }
+
+    svgEl.appendChild(washLayer);
+    svgEl.appendChild(filLayer);
+    svgEl.appendChild(vecLayer);
+    svgEl.appendChild(starsLayer);
+    svgEl.appendChild(hubsLayer);
+    svgEl.appendChild(labelsLayer);
+
+    svgEl.addEventListener('mouseleave', function () { hideTip(); restoreFocus(); });
+    svgEl.addEventListener('click', function (ev) {
+      if (ev.target === svgEl && (selectedHubIdx !== null || selectedSector)) clearSelection();
+    });
+
+    return { clear: clearSelection };
+  }
+
+  return { mount: mount };
+});

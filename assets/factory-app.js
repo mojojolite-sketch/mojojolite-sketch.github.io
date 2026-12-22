@@ -41,9 +41,54 @@
     };
     const toneColor = tone => toneColors[tone] || toneColors.accent;
 
+    const yuasaWashColors = {
+      accent: '#1aa384',
+      ochre: '#e59a16',
+      terracotta: '#e54d34',
+      violet: '#6d5bd0',
+      cobalt: '#2474d6',
+    };
+    const washColor = tone => yuasaWashColors[tone] || yuasaWashColors.accent;
+
     let lockedFocus = null;
     let hoverFocus = null;
     let curveRafId = null;
+    let boilTimer = null;
+    let boilFrame = 0;
+
+    function stopBoil() {
+      if (boilTimer !== null) {
+        clearInterval(boilTimer);
+        boilTimer = null;
+      }
+      const washLayer = stSvgEl.querySelector('#wb-st-wash-layer');
+      if (washLayer) washLayer.removeAttribute('filter');
+      const vecLayer = stSvgEl.querySelector('#wb-st-vec-layer');
+      if (vecLayer) vecLayer.removeAttribute('filter');
+    }
+
+    function startBoil(washLayer, vecLayer, reducedMotion) {
+      if (!washLayer) return;
+      if (reducedMotion) {
+        washLayer.setAttribute('filter', 'url(#wb-st-yuasa-wash-0)');
+        return;
+      }
+      if (boilTimer !== null) return;
+      boilFrame = 0;
+      washLayer.setAttribute('filter', 'url(#wb-st-yuasa-wash-0)');
+      if (vecLayer) vecLayer.setAttribute('filter', 'url(#wb-st-yuasa-boil-0)');
+      boilTimer = setInterval(() => {
+        if (!stWrapEl.classList.contains('has-focus') || !washLayer.isConnected) {
+          stopBoil();
+          return;
+        }
+        boilFrame = (boilFrame + 1) % 3;
+        washLayer.setAttribute('filter', `url(#wb-st-yuasa-wash-${boilFrame})`);
+        if (vecLayer && vecLayer.isConnected) {
+          vecLayer.setAttribute('filter', `url(#wb-st-yuasa-boil-${boilFrame})`);
+        }
+      }, 165);
+    }
 
     function parseRoots(el) {
       return String(el.getAttribute('data-roots') || '')
@@ -52,8 +97,62 @@
         .filter(Boolean);
     }
 
-    function drawCurves(pairs) {
+    function buildYuasaMainSlash(rx, ry, rw, rh, variant, isBloom, maxW) {
+      const xL = rx - (isBloom ? 14 : 12);
+      const xR = Math.min(maxW + 12, rx + rw + (isBloom ? 16 : 15));
+      const padY = isBloom ? 4.5 : 3.8;
+      const slant = (variant === 1 ? -1 : 1) * (isBloom ? 4.5 : 3.5);
+      const flickY = variant === 0 ? -5.5 : variant === 1 ? 5.0 : -3.5;
+      const cyMid = ry + rh * 0.5;
+      const txL = xL + (variant === 1 ? 4.5 : 1.0);
+      const tyL = ry - padY - slant * 0.45;
+      const bxL = xL + (variant === 1 ? 0.5 : 5.5);
+      const byL = ry + rh + padY - slant * 0.35;
+      const txR = Math.max(txL + 16, xR - (isBloom ? 13 : 11));
+      const tyR = ry - padY + slant * 0.55 + (flickY < 0 ? -1.5 : 2.5);
+      const bxR = Math.max(bxL + 16, xR - (isBloom ? 15 : 13));
+      const byR = ry + rh + padY + slant * 0.45 + (flickY > 0 ? 1.5 : -3.8);
+      const tipY = cyMid + slant * 0.4 + flickY;
+      const mx = (txL + txR) * 0.52;
+      const topCtrlY = (tyL + tyR) * 0.5 + (variant === 0 ? -4.2 : variant === 1 ? 2.4 : -3.2);
+      const botCtrlY = (byL + byR) * 0.5 + (variant === 0 ? 3.8 : variant === 1 ? -2.2 : 4.2);
+      return `M ${txL.toFixed(1)} ${tyL.toFixed(1)}`
+        + ` Q ${mx.toFixed(1)} ${topCtrlY.toFixed(1)} ${txR.toFixed(1)} ${tyR.toFixed(1)}`
+        + ` Q ${(xR - 2).toFixed(1)} ${(tyR * 0.45 + tipY * 0.55).toFixed(1)} ${xR.toFixed(1)} ${tipY.toFixed(1)}`
+        + ` Q ${(xR - 4).toFixed(1)} ${(tipY * 0.55 + byR * 0.45).toFixed(1)} ${bxR.toFixed(1)} ${byR.toFixed(1)}`
+        + ` Q ${mx.toFixed(1)} ${botCtrlY.toFixed(1)} ${bxL.toFixed(1)} ${byL.toFixed(1)}`
+        + ` Q ${(xL - 5.5).toFixed(1)} ${(cyMid - slant * 0.25).toFixed(1)} ${txL.toFixed(1)} ${tyL.toFixed(1)} Z`;
+    }
+
+    function buildYuasaOverprintSlash(rx, ry, rw, rh, variant, isBloom, maxW) {
+      const dx = variant === 1 ? -5 : 6;
+      const dy = variant === 2 ? -3 : 3.5;
+      const slant = (variant === 1 ? -1 : 1) * (isBloom ? 4.5 : 3.5);
+      const oppSlant = -slant * 1.15;
+      const sh = rh * 0.66;
+      const cy = ry + rh * 0.5 + dy;
+      const xL = rx + dx - (isBloom ? 10 : 8);
+      const xR = Math.min(maxW + 10, rx + rw + dx + (isBloom ? 9 : 8));
+      const txL = xL + 2.5;
+      const tyL = cy - sh * 0.5 - oppSlant * 0.48;
+      const byL = cy + sh * 0.5 - oppSlant * 0.36;
+      const txR = Math.max(txL + 14, xR - 9);
+      const tyR = cy - sh * 0.42 + oppSlant * 0.52;
+      const bxR = Math.max(xL + 14, xR - 11);
+      const byR = cy + sh * 0.34 + oppSlant * 0.42;
+      const tipY = cy + oppSlant * 0.5 + (variant === 1 ? -3.2 : 2.8);
+      const mx = (txL + txR) * 0.5;
+      return `M ${txL.toFixed(1)} ${tyL.toFixed(1)}`
+        + ` Q ${mx.toFixed(1)} ${(Math.min(tyL, tyR) - 2.6).toFixed(1)} ${txR.toFixed(1)} ${tyR.toFixed(1)}`
+        + ` Q ${(xR - 1.5).toFixed(1)} ${(tyR * 0.45 + tipY * 0.55).toFixed(1)} ${xR.toFixed(1)} ${tipY.toFixed(1)}`
+        + ` Q ${(xR - 3).toFixed(1)} ${(tipY * 0.55 + byR * 0.45).toFixed(1)} ${bxR.toFixed(1)} ${byR.toFixed(1)}`
+        + ` Q ${mx.toFixed(1)} ${(Math.max(byL, byR) + 2.4).toFixed(1)} ${xL.toFixed(1)} ${byL.toFixed(1)}`
+        + ` Q ${(xL - 4.0).toFixed(1)} ${(cy - oppSlant * 0.2).toFixed(1)} ${txL.toFixed(1)} ${tyL.toFixed(1)} Z`;
+    }
+
+    function drawCurves(pairs, litCards = []) {
       const NS = 'http://www.w3.org/2000/svg';
+      stopBoil();
       if (curveRafId !== null) {
         cancelAnimationFrame(curveRafId);
         curveRafId = null;
@@ -63,80 +162,304 @@
       const h = Math.max(100, Math.round(wrapRect.height));
       stSvgEl.setAttribute('viewBox', `0 0 ${w} ${h}`);
       stSvgEl.innerHTML = '';
-      if (!pairs.length) return;
+      if (!pairs.length && !litCards.length) return;
 
       const reducedMotion = Boolean(
         window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
       );
-      const bloomCounts = new Map();
-      pairs.forEach(pair => {
-        bloomCounts.set(pair.bloom, (bloomCounts.get(pair.bloom) || 0) + 1);
-      });
-      const bloomSeen = new Map();
-
       const defs = document.createElementNS(NS, 'defs');
-      const frag = document.createDocumentFragment();
-      const drawnItems = [];
 
-      pairs.forEach((pair, idx) => {
-        const bRect = pair.bloom.getBoundingClientRect();
-        const nRect = pair.node.getBoundingClientRect();
-        const countInBloom = bloomCounts.get(pair.bloom) || 1;
-        const idxInBloom = bloomSeen.get(pair.bloom) || 0;
-        bloomSeen.set(pair.bloom, idxInBloom + 1);
-        const spread = (idxInBloom - (countInBloom - 1) * 0.5) * 6;
-        const bx = (bRect.left + bRect.width * 0.5) - wrapRect.left + spread;
-        const by = bRect.bottom - wrapRect.top;
-        const nx = (nRect.left + nRect.width * 0.5) - wrapRect.left;
-        const ny = nRect.top - wrapRect.top;
-        const dy = Math.max(18, ny - by);
-        const nodeTone = toneColor(pair.node.getAttribute('data-tone'));
-
-        const gradId = `wb-st-grad-${idx}`;
-        const grad = document.createElementNS(NS, 'linearGradient');
-        grad.setAttribute('id', gradId);
-        grad.setAttribute('gradientUnits', 'userSpaceOnUse');
-        grad.setAttribute('x1', bx.toFixed(1));
-        grad.setAttribute('y1', by.toFixed(1));
-        grad.setAttribute('x2', nx.toFixed(1));
-        grad.setAttribute('y2', ny.toFixed(1));
-        const s1 = document.createElementNS(NS, 'stop');
-        s1.setAttribute('offset', '0%');
-        s1.setAttribute('stop-color', toneColor(pair.bloom.getAttribute('data-tone')));
-        const s2 = document.createElementNS(NS, 'stop');
-        s2.setAttribute('offset', '100%');
-        s2.setAttribute('stop-color', nodeTone);
-        grad.appendChild(s1);
-        grad.appendChild(s2);
-        defs.appendChild(grad);
-
-        const d = `M ${bx.toFixed(1)} ${by.toFixed(1)} C ${bx.toFixed(1)} ${(by + dy * 0.52).toFixed(1)}, ${nx.toFixed(1)} ${(ny - dy * 0.48).toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`;
-        const path = document.createElementNS(NS, 'path');
-        path.setAttribute('class', 'wb-st-link-path');
-        path.setAttribute('d', d);
-        path.setAttribute('stroke', `url(#${gradId})`);
-        frag.appendChild(path);
-
-        const dot = document.createElementNS(NS, 'circle');
-        dot.setAttribute('class', 'wb-st-link-dot');
-        dot.setAttribute('cx', nx.toFixed(1));
-        dot.setAttribute('cy', ny.toFixed(1));
-        dot.setAttribute('r', '2.0');
-        dot.setAttribute('fill', 'var(--paper)');
-        dot.setAttribute('stroke', nodeTone);
-        dot.setAttribute('stroke-width', '1.1');
-        frag.appendChild(dot);
-
-        drawnItems.push({ path, dot, idx });
+      [2, 11, 29].forEach((seed, fi) => {
+        const wf = document.createElementNS(NS, 'filter');
+        wf.setAttribute('id', `wb-st-yuasa-wash-${fi}`);
+        wf.setAttribute('filterUnits', 'userSpaceOnUse');
+        wf.setAttribute('x', '-56');
+        wf.setAttribute('y', '-44');
+        wf.setAttribute('width', String(w + 112));
+        wf.setAttribute('height', String(h + 88));
+        const sNoise = document.createElementNS(NS, 'feTurbulence');
+        sNoise.setAttribute('type', 'fractalNoise');
+        sNoise.setAttribute('baseFrequency', '0.025');
+        sNoise.setAttribute('numOctaves', '3');
+        sNoise.setAttribute('seed', '9');
+        sNoise.setAttribute('result', 'shapeNoise');
+        const sDisp = document.createElementNS(NS, 'feDisplacementMap');
+        sDisp.setAttribute('in', 'SourceGraphic');
+        sDisp.setAttribute('in2', 'shapeNoise');
+        sDisp.setAttribute('scale', '7.5');
+        sDisp.setAttribute('xChannelSelector', 'R');
+        sDisp.setAttribute('yChannelSelector', 'G');
+        sDisp.setAttribute('result', 'gouache');
+        const bNoise = document.createElementNS(NS, 'feTurbulence');
+        bNoise.setAttribute('type', 'turbulence');
+        bNoise.setAttribute('baseFrequency', '0.036');
+        bNoise.setAttribute('numOctaves', '2');
+        bNoise.setAttribute('seed', String(seed));
+        bNoise.setAttribute('result', 'boilNoise');
+        const bDisp = document.createElementNS(NS, 'feDisplacementMap');
+        bDisp.setAttribute('in', 'gouache');
+        bDisp.setAttribute('in2', 'boilNoise');
+        bDisp.setAttribute('scale', '2.1');
+        bDisp.setAttribute('xChannelSelector', 'R');
+        bDisp.setAttribute('yChannelSelector', 'G');
+        wf.appendChild(sNoise);
+        wf.appendChild(sDisp);
+        wf.appendChild(bNoise);
+        wf.appendChild(bDisp);
+        defs.appendChild(wf);
       });
+
+      const washLayer = document.createElementNS(NS, 'g');
+      washLayer.setAttribute('id', 'wb-st-wash-layer');
+      washLayer.setAttribute('filter', 'url(#wb-st-yuasa-wash-0)');
+      washLayer.setAttribute('pointer-events', 'none');
+      const paintedWashes = [];
+
+      litCards.forEach((card, ci) => {
+        if (!card || !card.el) return;
+        const rect = card.el.getBoundingClientRect();
+        const rx = rect.left - wrapRect.left;
+        const ry = rect.top - wrapRect.top;
+        const rw = rect.width;
+        const rh = rect.height;
+        const toneName = card.el.getAttribute('data-tone');
+        const fillTone = washColor(toneName);
+        const variant = ci % 3;
+        const isBloom = Boolean(card.isBloom);
+        const isPrimary = Boolean(card.isPrimary);
+        const flickY = variant === 0 ? -5.5 : variant === 1 ? 5.0 : -3.5;
+
+        const washG = document.createElementNS(NS, 'g');
+        washG.setAttribute(
+          'class',
+          `wb-st-wash-g${isBloom ? ' is-bloom' : ' is-node'}${isPrimary ? ' is-primary' : ''}`
+        );
+
+        const outerPath = document.createElementNS(NS, 'path');
+        outerPath.setAttribute('class', 'wb-st-wash-outer');
+        outerPath.setAttribute('d', buildYuasaMainSlash(rx, ry, rw, rh, variant, isBloom, w));
+        outerPath.setAttribute('fill', fillTone);
+        washG.appendChild(outerPath);
+
+        const corePath = document.createElementNS(NS, 'path');
+        corePath.setAttribute('class', 'wb-st-wash-core');
+        corePath.setAttribute('d', buildYuasaOverprintSlash(rx, ry, rw, rh, variant, isBloom, w));
+        corePath.setAttribute('fill', fillTone);
+        washG.appendChild(corePath);
+
+        const deg = variant === 1 ? 14 : -12;
+        const flecks = [
+          {
+            cx: Math.min(w + 10, rx + rw + (isBloom ? 20 : 18) + (variant * 1.5)),
+            cy: ry + rh * 0.5 + flickY + (variant === 1 ? 1.8 : -1.2),
+            frx: 2.8,
+            fry: 1.4,
+            rot: deg,
+          },
+          {
+            cx: Math.min(w + 12, rx + rw + (isBloom ? 25 : 22) - variant),
+            cy: ry + rh * 0.5 + flickY * 1.45 + (variant === 0 ? -4.2 : 5.2),
+            frx: 1.7,
+            fry: 1.1,
+            rot: -deg * 0.8,
+          },
+        ];
+        if (isPrimary || isBloom) {
+          flecks.push({
+            cx: Math.max(-10, rx - (isBloom ? 18 : 15)),
+            cy: ry + (variant === 1 ? rh + 4.5 : -4.2),
+            frx: 2.2,
+            fry: 1.2,
+            rot: deg * 0.9,
+          });
+        }
+        flecks.forEach(fl => {
+          const dot = document.createElementNS(NS, 'ellipse');
+          dot.setAttribute('class', 'wb-st-wash-fleck');
+          dot.setAttribute('cx', fl.cx.toFixed(1));
+          dot.setAttribute('cy', fl.cy.toFixed(1));
+          dot.setAttribute('rx', fl.frx.toFixed(1));
+          dot.setAttribute('ry', fl.fry.toFixed(1));
+          dot.setAttribute('transform', `rotate(${fl.rot} ${fl.cx.toFixed(1)} ${fl.cy.toFixed(1)})`);
+          dot.setAttribute('fill', fillTone);
+          washG.appendChild(dot);
+        });
+
+        washLayer.appendChild(washG);
+        paintedWashes.push({
+          washG,
+          delay: isPrimary ? 0 : 75 + Math.min(ci, 5) * 35,
+        });
+      });
+
+      const drawnItems = [];
+      let vecLayer = null;
+
+      if (pairs.length > 0) {
+        const bloomCounts = new Map();
+        pairs.forEach(pair => {
+          bloomCounts.set(pair.bloom, (bloomCounts.get(pair.bloom) || 0) + 1);
+        });
+        const bloomSeen = new Map();
+
+        [2, 11, 29].forEach((seed, fi) => {
+          const bf = document.createElementNS(NS, 'filter');
+          bf.setAttribute('id', `wb-st-yuasa-boil-${fi}`);
+          bf.setAttribute('filterUnits', 'userSpaceOnUse');
+          bf.setAttribute('x', '-32');
+          bf.setAttribute('y', '-32');
+          bf.setAttribute('width', String(w + 64));
+          bf.setAttribute('height', String(h + 64));
+          const turb = document.createElementNS(NS, 'feTurbulence');
+          turb.setAttribute('type', 'turbulence');
+          turb.setAttribute('baseFrequency', '0.032');
+          turb.setAttribute('numOctaves', '2');
+          turb.setAttribute('seed', String(seed));
+          turb.setAttribute('result', 'tn');
+          const disp = document.createElementNS(NS, 'feDisplacementMap');
+          disp.setAttribute('in', 'SourceGraphic');
+          disp.setAttribute('in2', 'tn');
+          disp.setAttribute('scale', '2.3');
+          disp.setAttribute('xChannelSelector', 'R');
+          disp.setAttribute('yChannelSelector', 'G');
+          bf.appendChild(turb);
+          bf.appendChild(disp);
+          defs.appendChild(bf);
+        });
+
+        vecLayer = document.createElementNS(NS, 'g');
+        vecLayer.setAttribute('id', 'wb-st-vec-layer');
+        vecLayer.setAttribute('pointer-events', 'none');
+
+        pairs.forEach((pair, idx) => {
+          const bRect = pair.bloom.getBoundingClientRect();
+          const nRect = pair.node.getBoundingClientRect();
+          const countInBloom = bloomCounts.get(pair.bloom) || 1;
+          const idxInBloom = bloomSeen.get(pair.bloom) || 0;
+          bloomSeen.set(pair.bloom, idxInBloom + 1);
+          const spread = (idxInBloom - (countInBloom - 1) * 0.5) * 10;
+          const bx = (bRect.left + bRect.width * 0.5) - wrapRect.left + spread;
+          const by = bRect.bottom - wrapRect.top;
+          const nx = (nRect.left + nRect.width * 0.5) - wrapRect.left;
+          const ny = nRect.top - wrapRect.top;
+          const dy = Math.max(18, ny - by);
+          const bloomToneName = pair.bloom.getAttribute('data-tone');
+          const nodeToneName = pair.node.getAttribute('data-tone');
+          const bloomTone = toneColor(bloomToneName);
+          const nodeTone = toneColor(nodeToneName);
+          const bloomVivid = washColor(bloomToneName);
+          const nodeVivid = washColor(nodeToneName);
+
+          const gradId = `wb-st-grad-${idx}`;
+          const grad = document.createElementNS(NS, 'linearGradient');
+          grad.setAttribute('id', gradId);
+          grad.setAttribute('gradientUnits', 'userSpaceOnUse');
+          grad.setAttribute('x1', bx.toFixed(1));
+          grad.setAttribute('y1', by.toFixed(1));
+          grad.setAttribute('x2', nx.toFixed(1));
+          grad.setAttribute('y2', ny.toFixed(1));
+          const s1 = document.createElementNS(NS, 'stop');
+          s1.setAttribute('offset', '0%');
+          s1.setAttribute('stop-color', bloomTone);
+          const s2 = document.createElementNS(NS, 'stop');
+          s2.setAttribute('offset', '100%');
+          s2.setAttribute('stop-color', nodeTone);
+          grad.appendChild(s1);
+          grad.appendChild(s2);
+          defs.appendChild(grad);
+
+          const glowGradId = `wb-st-glow-grad-${idx}`;
+          const glowGrad = document.createElementNS(NS, 'linearGradient');
+          glowGrad.setAttribute('id', glowGradId);
+          glowGrad.setAttribute('gradientUnits', 'userSpaceOnUse');
+          glowGrad.setAttribute('x1', bx.toFixed(1));
+          glowGrad.setAttribute('y1', by.toFixed(1));
+          glowGrad.setAttribute('x2', nx.toFixed(1));
+          glowGrad.setAttribute('y2', ny.toFixed(1));
+          const gs1 = document.createElementNS(NS, 'stop');
+          gs1.setAttribute('offset', '0%');
+          gs1.setAttribute('stop-color', bloomVivid);
+          const gs2 = document.createElementNS(NS, 'stop');
+          gs2.setAttribute('offset', '100%');
+          gs2.setAttribute('stop-color', nodeVivid);
+          glowGrad.appendChild(gs1);
+          glowGrad.appendChild(gs2);
+          defs.appendChild(glowGrad);
+
+          const dist = Math.hypot(nx - bx, ny - by);
+          const sgn = idx % 2 === 0 ? 1 : -1;
+          const sway = sgn * Math.min(34, Math.max(12, dist * 0.09));
+          const d = `M ${bx.toFixed(1)} ${by.toFixed(1)} C ${(bx + sway).toFixed(1)} ${(by + dy * 0.50).toFixed(1)}, ${(nx - sway * 0.65).toFixed(1)} ${(ny - dy * 0.46).toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`;
+
+          const vecG = document.createElementNS(NS, 'g');
+          vecG.setAttribute('class', 'wb-st-vec-g');
+
+          const glow = document.createElementNS(NS, 'path');
+          glow.setAttribute('class', 'wb-st-link-glow');
+          glow.setAttribute('d', d);
+          glow.setAttribute('stroke', `url(#${glowGradId})`);
+          vecG.appendChild(glow);
+
+          const path = document.createElementNS(NS, 'path');
+          path.setAttribute('class', 'wb-st-link-path');
+          path.setAttribute('d', d);
+          path.setAttribute('stroke', `url(#${gradId})`);
+          vecG.appendChild(path);
+
+          const srcDot = document.createElementNS(NS, 'circle');
+          srcDot.setAttribute('class', 'wb-st-link-src');
+          srcDot.setAttribute('cx', bx.toFixed(1));
+          srcDot.setAttribute('cy', by.toFixed(1));
+          srcDot.setAttribute('r', '2.6');
+          srcDot.setAttribute('fill', bloomVivid);
+          vecG.appendChild(srcDot);
+
+          const dot = document.createElementNS(NS, 'circle');
+          dot.setAttribute('class', 'wb-st-link-dot');
+          dot.setAttribute('cx', nx.toFixed(1));
+          dot.setAttribute('cy', ny.toFixed(1));
+          dot.setAttribute('r', '4.2');
+          dot.setAttribute('fill', nodeVivid);
+          vecG.appendChild(dot);
+
+          const fleck = document.createElementNS(NS, 'circle');
+          fleck.setAttribute('class', 'wb-st-link-dot');
+          fleck.setAttribute('cx', (nx + sgn * 6.5).toFixed(1));
+          fleck.setAttribute('cy', (ny - 3.5).toFixed(1));
+          fleck.setAttribute('r', '1.5');
+          fleck.setAttribute('fill', nodeVivid);
+          vecG.appendChild(fleck);
+
+          let ripple = null;
+          if (!reducedMotion) {
+            ripple = document.createElementNS(NS, 'circle');
+            ripple.setAttribute('class', 'wb-st-link-ripple');
+            ripple.setAttribute('cx', nx.toFixed(1));
+            ripple.setAttribute('cy', ny.toFixed(1));
+            ripple.setAttribute('r', '4.2');
+            ripple.setAttribute('stroke', nodeVivid);
+            vecG.appendChild(ripple);
+          }
+
+          vecLayer.appendChild(vecG);
+          drawnItems.push({ glow, path, srcDot, dot, fleck, ripple, idx });
+        });
+      }
 
       stSvgEl.appendChild(defs);
-      stSvgEl.appendChild(frag);
+      stSvgEl.appendChild(washLayer);
+      if (vecLayer) stSvgEl.appendChild(vecLayer);
 
       if (reducedMotion) {
-        drawnItems.forEach(({ dot }) => {
-          dot.classList.add('is-drawn');
+        paintedWashes.forEach(({ washG }) => {
+          washG.classList.add('is-painted');
         });
+        drawnItems.forEach(({ srcDot, dot, fleck }) => {
+          srcDot.classList.add('is-drawn');
+          dot.classList.add('is-drawn');
+          fleck.classList.add('is-drawn');
+        });
+        startBoil(washLayer, vecLayer, true);
         return;
       }
 
@@ -158,14 +481,30 @@
 
       curveRafId = requestAnimationFrame(() => {
         curveRafId = null;
-        drawnItems.forEach(({ path, dot, idx }) => {
-          const delay = idx * 35;
+        paintedWashes.forEach(({ washG, delay }) => {
+          washG.style.animationDelay = `${delay}ms`;
+          washG.classList.add('is-painted');
+        });
+        drawnItems.forEach(({ glow, path, srcDot, dot, fleck, ripple, idx }) => {
+          const delay = idx * 40;
           path.style.transitionDelay = `${delay}ms`;
           path.style.strokeDashoffset = '0';
-          dot.style.transitionDelay = `${320 + delay}ms`;
+          glow.style.animationDelay = `${delay}ms`;
+          glow.classList.add('is-blooming');
+          srcDot.style.transitionDelay = `${delay}ms`;
+          srcDot.classList.add('is-drawn');
+          dot.style.transitionDelay = `${210 + delay}ms`;
           dot.classList.add('is-drawn');
+          fleck.style.transitionDelay = `${235 + delay}ms`;
+          fleck.classList.add('is-drawn');
+          if (ripple) {
+            ripple.style.animationDelay = `${200 + delay}ms`;
+            ripple.classList.add('is-rippling');
+          }
         });
       });
+
+      startBoil(washLayer, vecLayer, false);
     }
 
     function applyFocus() {
@@ -179,24 +518,27 @@
 
       if (!active) {
         stWrapEl.classList.remove('has-focus');
-        drawCurves([]);
+        drawCurves([], []);
         return;
       }
 
       stWrapEl.classList.add('has-focus');
       const litEras = new Set();
       const pairs = [];
+      const litCards = [];
 
       if (active.kind === 'bloom') {
         const bloom = bloomBtns.find(b => b.getAttribute('data-bloom-id') === active.id);
         if (bloom) {
           bloom.classList.add('is-lit');
           litEras.add(bloom.getAttribute('data-era'));
+          litCards.push({ el: bloom, isPrimary: true, isBloom: true });
           const rootSet = new Set(parseRoots(bloom));
           nodeBtns.forEach(nd => {
             if (rootSet.has(nd.getAttribute('data-node-id'))) {
               nd.classList.add('is-lit');
               litEras.add(nd.getAttribute('data-era'));
+              litCards.push({ el: nd, isPrimary: false, isBloom: false });
               pairs.push({ bloom, node: nd });
             }
           });
@@ -206,10 +548,12 @@
         if (node) {
           node.classList.add('is-lit');
           litEras.add(node.getAttribute('data-era'));
+          litCards.push({ el: node, isPrimary: true, isBloom: false });
           bloomBtns.forEach(b => {
             if (parseRoots(b).includes(active.id)) {
               b.classList.add('is-lit');
               litEras.add(b.getAttribute('data-era'));
+              litCards.push({ el: b, isPrimary: false, isBloom: true });
               pairs.push({ bloom: b, node });
             }
           });
@@ -220,17 +564,23 @@
           if (c.getAttribute('data-era') === active.id) c.classList.add('is-selected');
         });
         bloomBtns.forEach(b => {
-          if (b.getAttribute('data-era') === active.id) b.classList.add('is-lit');
+          if (b.getAttribute('data-era') === active.id) {
+            b.classList.add('is-lit');
+            litCards.push({ el: b, isPrimary: false, isBloom: true });
+          }
         });
         nodeBtns.forEach(n => {
-          if (n.getAttribute('data-era') === active.id) n.classList.add('is-lit');
+          if (n.getAttribute('data-era') === active.id) {
+            n.classList.add('is-lit');
+            litCards.push({ el: n, isPrimary: false, isBloom: false });
+          }
         });
       }
 
       eraBtns.forEach(h => {
         if (litEras.has(h.getAttribute('data-era'))) h.classList.add('is-lit');
       });
-      drawCurves(pairs);
+      drawCurves(pairs, litCards);
     }
 
     function toggleLock(spec) {

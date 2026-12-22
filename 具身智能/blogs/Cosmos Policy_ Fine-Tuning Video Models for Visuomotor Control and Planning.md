@@ -27,22 +27,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 [本地原件归档](../../../raw/88ec9eecf87c6fe35d1c951d82fda0d2c4f4dd5ad0f43a724a6fab40dc217150) · 固定材料版本 `digest-material-88ec9eecf87c6fe35d1c951d82fda0d2c4f4dd5ad0f43a724a6fab40dc217150@1` · [一手原站](https://arxiv.org/html/2601.16163v1) · [触发线索（Yunhao Ge）](https://arxiv.org/abs/2601.16163v1)
 
 ## 观点
-- 观点：作为直接策略（无规划）时，Cosmos Policy 在 LIBERO 四套仿真基准（Franka Emika Panda 单臂，6,000 次试验，LIBERO-Spatial / LIBERO-Object / LIBERO-Goal / LIBERO-Long 即 LIBERO-10）取得 98.5% 平均成功率 SR（Object 100.0%、Long 97.6%）。
-- 续前：在 RoboCasa 24 项厨房任务（Franka Emika Panda，3,600 次试验）仅用每任务 50 条人类示范（不依赖 MimicGen 1,000 条合成扩增）即取得 67.1% 成功率（超越使用 300 条示范的 FLARE 66.4% 与 GR00T-N1.5 64.1%。
-- 续前：以及 UWM 60.8%、DP-VLA 57.3%、GR00T-N1 + DreamGen 57.6%、GR00T-N1 + DUST 58.5%），在真机双臂 ALOHA（185 条多任务示范、101 次评估）全集（ID+OOD）平均完成分达 93.6（对比 π0.5 为 88.6、OpenVLA-OFT+ 为 62.0）；
-- 续前：叠加 648 条实机回放微调规划模型并启用 Best-of-8 树搜索后，在两项高难度任务上进一步提升 12.5 个百分点。
-- 续前：关键边界在于：ALOHA 分布外（OOD）测试集上 Cosmos Policy（89.3）略低于 π0.5（92.5），25 Hz 实机运行中每执行 2 秒动作块须停顿 0.95 秒作 10 步去噪推理（Best-of-8 规划需 8 张 H100 并行 4.9 秒），全参数微调算力消耗较大（8 至 64 张 H100 跑 48 小时）。
-- 续前：且开源模型权重受 NVIDIA One-Way Noncommercial License (NSCLv1) 约束不可商用。
-- 定义：Cosmos Policy（arXiv:2601.16163，2026-01-22）是一种将预训练视频生成基础模型（NVIDIA Cosmos-Predict2-2B-Video2World）通过单阶段微调转化为统一机器人控制策略与规划器的方法——在不修改原视频扩散 Transformer 架构的前提下。
-- 续前：利用隐空间帧注入（Latent Frame Injection）把机器人本体状态、动作块与未来状态价值直接编码为扩散序列中的隐空间帧，从而在同一套视频去噪目标下联合学出策略、世界模型与价值函数，解决过往视频策略依赖多阶段训练或外挂动作头导致的结构割裂问题。
-- 背景与归属：论文由 [Moo Jin Kim](../entities/people/Moo%20Jin%20Kim.md)（第一与通讯作者，[Stanford University](../entities/labs/Stanford%20University.md) 博士生、OpenVLA 系列一作。
-- 续前：工作完成于 NVIDIA 实习期间）与 [Yihuai Gao](../entities/people/Yihuai%20Gao.md)、[Tsung-Yi Lin](../entities/people/Tsung-Yi%20Lin.md)、[Yen-Chen Lin](../entities/people/Yen-Chen%20Lin.md)。
-- 续前：[Yunhao Ge](../entities/people/Yunhao%20Ge.md)（论文发表时任职于 [NVIDIA](../entities/companies/NVIDIA.md)。
-- 续前：后续联合创立 [Dream Labs](../entities/companies/Dream%20Labs.md)）、[Grace Lam](../entities/people/Grace%20Lam.md)、Percy Liang、[Shuran Song](../entities/people/Shuran%20Song.md)。
-- 续前：[Ming-Yu Liu](../entities/people/Ming-Yu%20Liu.md)（NVIDIA VP of Research）。
-- 续前：[Chelsea Finn](../entities/people/Chelsea%20Finn.md)（[Physical Intelligence](../entities/companies/Physical%20Intelligence.md) 联合创始人、π0.5 共同作者）及 [Jinwei Gu](../entities/people/Jinwei%20Gu.md) 联合发表。
-- 续前：代码托管于 [NVlabs/cosmos-policy](https://github.com/NVlabs/cosmos-policy)（[NVlabs](../entities/labs/NVlabs.md)）。
-- 续前：研究主体与骨干底座均属于 NVIDIA Cosmos 生态，同时由两位核心 VLA 学者（Chelsea Finn 与 Moo Jin Kim）深度参与把关对比基准公平性（ALOHA 对比组统一匹配 8 张 H100 × 48 小时微调预算）。
+- 观点：==Cosmos Policy以零改架构隐帧注入单阶段微调视频扩散模型，LIBERO达98.5%、RoboCasa 50示范达67.1%且ALOHA均分93.6==；OOD略逊π0.5。
+- 定义：Cosmos Policy是将预训练视频生成模型转化为统一策略、世界模型与价值函数的具身控制框架。
+- 背景与归属：NVIDIA与Stanford团队（Moo Jin Kim、Chelsea Finn、Ming-Yu Liu等）于2026-01-22发布arXiv:2601.16163，代码开源但权重限非商用。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: We present Cosmos Policy, a state-of-the-art robot policy fine-tuned from t…](assets/auto_pdf_88ec9eec_fig1.webp)
@@ -53,62 +40,39 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.10 · Figure 7: Model-based planning results. We evaluate the base Cosmos Policy on challe…](assets/auto_pdf_88ec9eec_fig7.webp)
 <!-- primary-visual-gallery:end -->
 
-### 一、隐空间帧注入机制与三项关键工程改造
+## 旧范式痛点与工程基线对照
+现有机器人策略面临两条割裂路径。其一是视觉-语言-动作模型（VLA，如OpenVLA、OpenVLA-OFT、UniVLA即统一视觉语言动作基线、CogVLA即认知链视觉语言动作基线与π0.5），依赖静态图文预训练与外挂动作专家，难以原生捕捉连续物理动态，在毫米级多模态抓取（如两颗糖果间择一）易出现动作均值塌缩。其二是传统Model-Based Planning（基于模型的规划，即先用世界模型推演未来状态再用价值评估选优的范式），从早期Dyna、MBPO到TD-MPC（Hansen团队提出的时序差分模型预测控制）及Dreamer系列（Hafner团队提出的潜空间世界模型家族），再到外挂独立奖励器的SAILOR，均须拆分维护策略、动力学与Value Function（价值函数，估计未来状态回报的标量打分器），导致多阶段训练与架构割裂。
 
-对照 [arXiv:2601.16163v1 HTML 全文](https://arxiv.org/html/2601.16163v1)第 3–4 节与附录 A.1–A.2，Cosmos Policy 能够零架构改动跑通连续高精度控制的关键落在以下四步：
+- 视频策略切入点：Cosmos Policy直接基于NVIDIA开源2B视频生成底座Cosmos-Predict2-2B-Video2World（原版Cosmos-Predict2文图生视频扩散Transformer），在不改动主干结构前提下，经单阶段微调同时产出策略、世界模型与价值估计。
+- 代价转换：新方案用一次单阶段全参微调替代多模块拼接与海量动作预训练（如Bjorck等人的GR00T-N1路线），但将计算代价转移至跨帧扩散推理停顿（单块10步去噪约0.95秒）与高昂微调卡时（8至64张H100跑48小时）。
 
-- ✅ 隐空间帧注入（Latent Frame Injection）与多视角适配：原版 `Cosmos-Predict2-2B-Video2World` 使用 Wan2.1 时空 VAE（将 `(1+T)×H×W×3` 压缩为 `(1+T/4)×H'×W'×16`，其中首帧不做时间压缩），文本条件通过 T5-XXL 嵌入交叉注意力注入、噪声步 `σ` 通过自适应层归一化 AdaLN 注入。
-- 续前：原生仅支持单目首帧 + 文本输入。作者在图像序列前端保留 1 帧全零占位（适配首帧不压缩对齐），将多视角相机图（如 ALOHA 顶视 + 左右腕视 224×224 RGB）各自复制 4 份填入序列以换取独立隐帧，再为本体状态 `s`、动作块 `a`、未来状态与以有限长 MDP 下 Monte Carlo 回报估计的未来价值 `V(s')` 插入全零占位图；
-- 续前：VAE 编码后直接用归一化至 `[-1, +1]` 并空间平铺复制的张量覆写对应隐帧，构成 11 帧隐空间序列 `(s, a, s', V(s'))`。推理提取动作或价值时直接对生成隐体积内的重复副本求均值并反归一化，完全绕开 VAE 解码器，且仅预测 `t+K` 步结果状态，不生成中间视频帧以控制序列长度。
-- ✅ EDM 噪声分布重塑（Appendix A.2.1）：原生 Cosmos-Predict2 采用 `ln(σ) ~ N(1.39, 1.2^2)` 对数正态噪声采样，权重过度集中在低噪声区间，导致高噪声起始去噪阶段的动作全局轨迹误差层层放大。
-- 续前：作者在训练期改为混合分布（70% 原对数正态 + 30% `Uniform[1.0, 85.0]` 强化高噪声去噪），推理期将终末噪声下界从 `σ_min = 0.002` 抬高至 `σ_min = 4`（保持 `σ_max = 80`），避开极低噪声尾步的低信噪比抖动。
-- ✅ 50/25/25 联合批训练与双模型规划（4.2–4.3 节）：不同于传统 VLAs（如 RT-2、OpenVLA、π0.5）依赖静态图文预训练或过往世界模型（Dyna、MBPO、TD-MPC、Dreamer 系列以及外挂 MPPI / 独立奖励模型的 SAILOR 与 Latent Policy Steering、以及 Unitree Unifolm-WMA-0）拆分为独立模块的路线。
-- 续前：Cosmos Policy 基础训练阶段在同一扩散架构内将每批次 50% 样本从成功示范采样以训练带辅助目标的策略 `p(a, s', V(s') | s)`，25% 从含失败轨迹的全量回放集采样训练世界模型 `p(s', V(s') | s, a)`，25% 训练价值函数 `p(V(s') | s, a, s')`。
-- 续前：进入规划阶段时，将收集到的 648 条实机回放数据（505 条基线评测旧轨迹 + 143 条夹链袋补采轨迹）按 90% 世界模型与价值函数（各 45%）+ 10% 策略的配比微调出独立「规划模型」，并遮蔽 `(s, a)` 让价值函数只依赖想象出的 `s'`（对照实验亦测试遮蔽 `s'` 直接预测 Q-value 的无模型 Q-function 变体 `Q(s,a)`）；
-- 续前：推理时采用「双模型部署（Dual Deployment）」——原策略模型并行采样 8 个候选动作块（10 步去噪），规划模型对每个候选自回归想象 3 个未来状态（5 步去噪）× 5 个价值估计（5 步去噪），用「多数派均值（majority mean）」抗双峰离群点选优执行。
+## 隐空间帧注入与联合规划机制
+作者提出Latent Frame Injection（隐空间帧注入）以完成Incorporating New Modalities（引入新模态，即将非图像机器人本体状态、动作块与价值标量统一塞入视频隐空间序列）。原版Wan2.1时空VAE将视频压缩为16通道隐帧（首帧不做时间压缩），文本经T5-XXL交叉注意力注入，噪声步经AdaLN注入。
 
-### ✅ 三大基准实测成绩与 OOD 细项反差（表 1–表 3）
-- LIBERO 仿真（6,000 次试验，chunk `K=16`）：LIBERO-Spatial 98.1%、LIBERO-Object 100.0%、LIBERO-Goal 98.2%、LIBERO-Long 97.6%（总均分 98.5%）。
-- 续前：高于 CogVLA 97.4%、OpenVLA-OFT 97.1%、[π0.5](%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md) 96.9%、UniVLA 95.2%、π0 94.2%。
-- 续前：Video Policy 94.0%（Long）、Dita 92.3%、UVA 90.0%（Long）与 Diffusion Policy 72.4%。
-- RoboCasa 仿真（24 任务、3,600 次试验，含未见物体与 2 套未见厨房风格）：Cosmos Policy 仅用每任务 50 条人类遥操示范即达 67.1%。
-- 续前：超越使用 300 条示范的 [GR00T-N1.5](GR00T%20N1%20%26%20N1.5_%20An%20Open%20Foundation%20Model%20for%20Generalist%20Humanoid%20Robots%20%28arXiv_2503.14734%29.md) + HAMLET（66.4%）、FLARE（66.4%）、Video Policy（66.0%）。
-- 续前：GR00T-N1.5（64.1%）、π0（62.5%）、使用 1,000 条示范的 UWM（60.8%）、GR00T-N1 + DUST（58.5%）、GR00T-N1 + DreamGen（57.6%，300+10k 合成）、DP-VLA（57.3%，3,000 条）及使用 50 条示范的 UVA（50.0%）。
-- ALOHA 真机双臂（ViperX 300 S、25 Hz、4 项任务共 185 条示范、101 次评估，按阶段 0–100 计分）：全集（ID+OOD）均分 Cosmos Policy 93.6 > π0.5 88.6 > π0 77.9 > OpenVLA-OFT+ 62.0 > Diffusion Policy 33.6。
-- 续前：但按表 3 拆开分布内与分布外可见明显分化：分布内（ID）Cosmos Policy 以 96.3 大幅领先 π0.5 的 87.8（尤其毫米级「装糖进夹链袋」86.0 vs 56.0）；
-- 续前：而在分布外（OOD）条件下 π0.5 反超至 92.5 vs Cosmos Policy 89.3（`put candies in bowl` 未见橙色小碗等场景下 π0.5 得 90.0，Cosmos Policy 跌至 74.0），反映静态图文 VLM 预训练在未见物体视觉泛化上仍具结构优势，而视频模型在多模态抓握精确度（avoiding OpenVLA-OFT+ 的两颗糖果间取均值塌缩）上更强。
+- 序列排布与隐帧覆写：图像前端置1帧全零占位对齐首帧，将多视角224×224 RGB图（如ALOHA顶视与双腕视）各复制4份换取独立隐帧，再为本体状态s、动作块a、未来态s'与蒙特卡洛价值V(s')插入占位。
+- 零解码动作提取：VAE编码后直接用归一化至[-1,+1]并空间平铺的张量覆写对应隐帧，构成11帧隐序列(s,a,s',V(s'))；推理时对生成隐体积副本求均值反归一化，完全绕过VAE解码器且只预测t+K步结果态。
+- EDM噪声调度重塑：原版Cosmos-Predict2对数正态噪声采样ln(σ)~N(1.39,1.2²)过度偏重低噪声区，导致高噪声起始去噪误差放大；作者改为70%原分布加30% Uniform[1.0,85.0]混合训练，推理终末下界由σ_min=0.002抬至σ_min=4（σ_max=80），显著抑制低信噪比抖动。
+- 50/25/25联合批训练：基础训练每批50%成功示范学策略p(a,s',V(s')|s)、25%含失败回放学世界模型p(s',V(s')|s,a)、25%学价值Function p(V(s')|s,a,s')。
+- 双模型规划部署：收集648条实机回放（505条旧评测加143条夹链袋补采），按90%世界模型与价值（各45%）加10%策略微调独立规划模型；推理时原策略并行采8个候选块（10步去噪），规划模型对每候选想象3个未来态×5个价值估计（各5步），取多数派均值选优。
 
-### ✅ 消融实验定位真正有效变量（表 4–表 5）
-- 视频预训练先验与辅助未来状态预测缺一不可：在 LIBERO 上去掉辅助损失降至 97.0%（-1.5%），从零随机初始化训练降至 94.6%（-3.9%，Long 任务暴跌至 88.6%），在 ALOHA 叠衬衫上从零训练从 99.5 跌至 80.8 且动作剧烈抖动被迫中止测试；
-- 续前：在 RoboCasa（表 5）中，若把联合目标中的「未来状态 `s'` 与价值 `V(s')` 辅助预测」全部剥离，仅训练纯动作条件策略 `π(a|s)`，成功率会从 67.1% 断崖暴跌 22.7 个百分点至 44.4%——直接证明迫使视频模型同时预测未来状态 `s'` 是激活其物理时空先验的核心杠杆。
-- 1 步去噪极速折衷可用：在 RoboCasa 上将推理去噪从 5 步压缩至 1 步，单 chunk 推理延迟从 0.61 秒骤降至 0.16 秒（提速近 4 倍），成功率仅微降 0.7 个百分点至 66.4%（仍与 FLARE / HAMLET 持平）。
-- 模型规划优于无模型 Q 函数：在两项高难度 ALOHA 任务上，利用 648 条回放微调出的 `V(s')` 世界模型规划比直接策略平均高 12.5 分，且显著高于遮蔽未来状态图像直接预测 `Q(s,a)` 的无模型变体（避免有限回放样本下对高维状态动作的过拟合）。
+- 仅训纯动作策略导致视频物理先验失效 → 强制联合预测未来状态s'与价值V(s') → ==RoboCasa 50示范成功率由44.4%跃升22.7个百分点至67.1%==（失效边界：1步极速去噪虽把延迟从0.61秒压至0.16秒，但微降0.7个百分点）。
+- 单靠直接策略在长程高难任务易累积误差 → 叠加热回放微调规划模型与Best-of-8树搜索 → ==两项高难ALOHA任务再涨12.5个百分点且优于无模型Q函数==（失效边界：需8张H100并行耗时4.9秒）。
 
-### ⚠️ 工程延迟、算力成本与商用许可红线（核自 [GitHub README](https://raw.githubusercontent.com/NVlabs/cosmos-policy/main/README.md) 与 [Hugging Face 模型卡](https://huggingface.co/nvidia/Cosmos-Policy-ALOHA-Predict2-2B/raw/main/README.md)）
-- 本工作台核查：直接策略推理显存门槛极低（LIBERO 需 6.8 GB VRAM、RoboCasa 需 8.9 GB VRAM、ALOHA 需 6.0 GB VRAM，规划串行最低 10.0 GB VRAM），但直接策略单块延迟仍达 0.61 秒（5 步）至 0.95 秒（10 步），导致真机每执行 2 秒开环动作必须静止等待 0.95 秒。
-- 续前：而 Best-of-8 模型规划需 8 张 H100 并行耗时 4.9 秒，明确无法胜任高速动态接抛或双足全身运控。微调训练方面，论文分别动用 64× H100 × 48h（LIBERO）、32× H100 × 48h（RoboCasa）与 8× H100 × 48h（ALOHA）全参数更新 2B 底座。
-- 续前：更为关键的是，虽然 `NVlabs/cosmos-policy` 代码库采用 Apache-2.0，但 Hugging Face 公开的 4 套模型权重全部绑定 NVIDIA One-Way Noncommercial License (NSCLv1)，明确禁止任何商业用途。
+## 三大基准对比与消融实证
+在Comparing（横向对照）多类策略与世界模型的Evaluations（系统评测）中，Cosmos Policy在少样本与高精度操作上优势突出，但在未见物体语义泛化上呈现清晰分化：
 
-### 三、横向架构对比（视频驱动 WAM vs 传统 VLA）
+| 评测基准与样本条件 | Cosmos Policy（本文） | 主要对比基线成绩 | 关键分化与边界 |
+| --- | --- | --- | --- |
+| LIBERO 4套件（6,000试验，K=16） | 均分98.5%（Object 100.0%、Long 97.6%） | CogVLA 97.4%、OpenVLA-OFT 97.1%、π0.5 96.9%、UniVLA 95.2% | 去辅助损失降1.5%，从零训练降3.9% |
+| RoboCasa / Robocasa 24任务（3,600试验） | 仅50条人类示范达67.1% | FLARE 66.4%(300条)、GR00T-N1.5 64.1%(300条)、UWM 60.8%(1k条) | 剥离s'与V(s')辅助预测暴跌至44.4% |
+| ALOHA双臂真机（185示范、101评估） | 全集93.6（ID 96.3 / OOD 89.3） | π0.5全集88.6（ID 87.8 / OOD 92.5）、OpenVLA-OFT+ 62.0 | 毫米级夹链袋86.0胜π0.5(56.0)，未见小碗74.0负90.0 |
 
-- 跨主体与同业对照：将 Cosmos Policy 与 NVIDIA 后续演进的。
-- 续前：[GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)（2026-11）。
-- 续前：同期 VLA 代表 [π0.5](%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md) 及独立世界模型规划代表 FLARE 对照如下：
+- 显存与延迟细项：直接策略推理显存门槛较低（LIBERO 6.8 GB、RoboCasa 8.9 GB、ALOHA 6.0 GB，规划串行最低10.0 GB），但25 Hz真机每执行2秒动作块须停顿0.95秒等待10步去噪，尚难胜任高速接抛或双足动态运控。
+- 预训练先验不可替代：在ALOHA叠衬衫任务中，跳过视频预训练从零初始化导致得分由99.5跌至80.8并出现剧烈抖动被迫中止，验证视频时空先验对平滑轨迹生成的决定作用。
 
-| 对照维度 | Cosmos Policy (本文 · 2026-01) | [GR00T 2 / Turbo](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) (NVIDIA GEAR · 2026-11) | [π0.5](%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md) (Physical Intelligence · 2025-04) | FLARE (NVIDIA 等 · 2025-05) |
-| :--- | :--- | :--- | :--- | :--- |
-| 预训练骨干与先验来源 | Cosmos-Predict2-2B (Wan2.1 VAE 视频生成) | Cosmos-Predict2.5-2B (Wan2.2 VAE + 40.27万h人类视频) | 3B 级 VLM (静态图文语义 + 跨本体 VLA 预训练) | 视觉—语言—动作底座 + 隐式未来特征头 |
-| 动作与世界模型融合方式 | 零改架构隐帧注入，单阶段联合去噪 `(s,a,s',V)` | 统一序列掩码流匹配 (X-Adapt + DreamDojo/Zero 演进) | 独立流匹配动作专家 (Action Expert) | 外挂可学习未来 token 预测隐式特征 |
-| 核心强项与代表分值 | RoboCasa 50 示范达 67.1%；ALOHA 全集 93.6；ID 毫米级抓取强 | 端侧 Jetson Thor 124 ms 闭环，打通大规模人类无标签视频 | ALOHA OOD 均分 92.5 反超本文 (89.3)，语义/新物体泛化强 | RoboCasa 300 示范 66.4% |
-| 关键短板与许可约束 | 开环 chunk 停顿 0.95 s；OOD 弱于 π0.5；权重限非商用 NSCLv1 | 依赖重度预筛选可学任务池；核心代码与权重待完全释放 | 高精度多模态抓握易塌缩（夹链袋 61.5 vs 本文 85.4） | 需额外设计未来特征对齐与多阶段训练 |
-
-### 观点与可反驳条件
-
-- 观点：Cosmos Policy 是视频世界模型迈向统一机器人策略（WAM）进程中工程简洁度最高的转折点——它通过「隐空间帧覆写 + 高噪声混合调度 + 强制未来状态辅助监督」三项轻量设计，证明 2B 视频扩散底座不必经历多阶段训练或外挂逆动力学模块，就能在少样本（RoboCasa 50 条）与毫米级高精度真机任务上超越经过海量动作预训练的 π0.5 与 OpenVLA-OFT+；
-- 续前：但它同时暴露了早期视频策略的两个硬天花板：其一为跨帧扩散去噪带来的动作块停顿（0.95 秒）与规划高昂算力（8× H100 4.9 秒）限制了高频动态部署，其二为静态语义与未见物体 OOD 泛化仍略逊于 VLM 底座 VLA（89.3 vs 92.5）。
-- 续前：这也直接解释了为何 NVIDIA 后续在 2026-11 的 GR00T 2 中必须引入 Wan 2.2 压缩与 40 万小时人类视频重构端侧 124 ms 闭环。
-- 推翻条件：若截至 2027-06-30，基于纯视频扩散隐帧注入范式（无 VLM 语义预训练底座、且不依赖外挂流匹配动作专家）的公开策略在 1 步去噪/端侧单卡（如 Jetson Thor）下将实机推理延迟压低至 150 ms 以内且在多物体未见 OOD 基准上连续超越同量级 VLM-VLA 基线 5 个百分点以上。
-- 续前：同时 NVIDIA 开放基于 Cosmos-Predict2/2.5 商用级机器人策略权重（解除 NSCLv1 限制），则本文关于「视频隐帧策略在端侧实时性与 OOD 语义泛化上需混合 VLM/高速流匹配重构」的判断应予修正。
+## 交叉核查与口径边界
+- 本工作台核查确认，一作Moo Jin Kim（前OpenVLA一作）与Chelsea Finn（π0.5作者）共同把关ALOHA 8×H100×48h公平微调预算，但OOD测试（89.3对比π0.5的92.5）暴露纯视频底座在未见物体视觉语义泛化上仍弱于VLM底座。
+- 开源许可存在硬红线：NVlabs/cosmos-policy的OSS（开源软件）代码仓为Apache-2.0，但Hugging Face公开的4套模型权重全部绑定NVIDIA One-Way Noncommercial License（NSCLv1），严格禁止商业使用；本工作台推断，这也解释了NVIDIA后续GR00T 2转向Wan 2.2与端侧124 ms闭环重构。
 
 ---
 

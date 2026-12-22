@@ -8,293 +8,50 @@ const CHART_BY_KEY = Object.fromEntries(PORTAL_CHARTS.map(c => [c.key, c]));
 const qInput = document.getElementById('archive-q');
 const resultsEl = document.getElementById('archive-results');
 const clearBtn = document.getElementById('archive-clear');
-let activeKind = 'recommended';
+let activeKind = 'blog';
 let activeEntityRole = 'all';
 let activeEntitySort = 'weight';
 let activeChartSector = 'all';
+const BLOG_PAGE_STEP = 10;
+const BLOG_LOAD_INCREMENT = 20;
+const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const BLOG_ITEMS = ARCHIVE.filter(item => item.kind === 'blog');
+const BLOG_DATE_COUNTS = new Map();
+let BLOG_UNDATED_COUNT = 0;
+for (const item of BLOG_ITEMS) {
+  const d = String(item.date || '').trim();
+  if (ISO_DATE_RE.test(d)) {
+    BLOG_DATE_COUNTS.set(d, (BLOG_DATE_COUNTS.get(d) || 0) + 1);
+  } else {
+    BLOG_UNDATED_COUNT += 1;
+  }
+}
+const BLOG_ISO_DATES = [...BLOG_DATE_COUNTS.keys()].sort((a, b) => b.localeCompare(a));
+const RECENT_BLOG_DATES = BLOG_ISO_DATES.slice(0, 5);
 let chartsPageSize = 12;
-let blogPageSize = 120;
+let blogPageSize = BLOG_PAGE_STEP;
+let activeBlogDate = 'all';
 
 const escHtml = RWCommon.escHtml;
 
-(function initSectorStage() {
-  const stageEl = document.getElementById('sector-stage-panel');
-  const tabs = [...document.querySelectorAll('.index-rail .idx-tab[data-sec-idx]')];
-  if (!stageEl || !tabs.length || !PORTAL_SECTORS.length) return;
-  const INIT_SEC_IDX = Number(document.getElementById('portal-sectors-data')?.dataset.defaultSectorIdx || 0);
-
-  function setPortalRailInspect(isInspecting) {
-    const railFeedEl = document.getElementById('portal-rail-feed');
-    const panelEl = document.getElementById('portal-node-panel');
-    const on = Boolean(isInspecting);
-    if (railFeedEl) railFeedEl.hidden = on;
-    if (panelEl) {
-      panelEl.hidden = !on;
-      if (!on) panelEl.innerHTML = '';
-    }
+(function initPortalConstellation() {
+  const svgEl = document.getElementById('portal-constellation-svg');
+  const dataEl = document.getElementById('portal-constellation-data');
+  if (!svgEl || !dataEl || !window.PortalConstellation) return;
+  let constellationData = {};
+  try {
+    constellationData = JSON.parse(dataEl.textContent || '{}');
+  } catch (_e) {
+    return;
   }
-
-  function bindPortalMap(secIdx) {
-    const s = PORTAL_SECTORS[secIdx];
-    const layoutEl = document.getElementById('portal-stage-layout');
-    const viewport = document.getElementById('portal-svg-viewport');
-    const svgStage = document.getElementById('portal-svg-stage');
-    const panelEl = document.getElementById('portal-node-panel');
-    const bubbleEl = document.getElementById('portal-topic-bubbles-svg');
-    setPortalRailInspect(false);
-    if (s && bubbleEl && window.TopicBubbles && s.topicLandscape && (s.topicLandscape.buckets || []).length > 0) {
-      window.TopicBubbles.mount({
-        mode: 'portal',
-        sectorUrl: s.url,
-        topicLandscape: s.topicLandscape,
-        svgEl: bubbleEl,
-        propStripEl: null,
-        drawerEl: panelEl,
-        tooltipEl: document.getElementById('portal-topic-tooltip'),
-        onInspectChange: function (state) {
-          setPortalRailInspect(Boolean(state));
-        },
-      });
-      return;
-    }
-    if (!s || !viewport || !svgStage) return;
-    const graph = s.graph || { nodes: {}, hubIds: [], categoryMeta: {} };
-    const nodesMap = graph.nodes || {};
-    const catMeta = graph.categoryMeta || {};
-    let scale = 1, panX = 0, panY = 0, dragging = false, startX = 0, startY = 0, moved = false, curNodeId = null;
-
-    const resetZoomBtn = stageEl.querySelector('[data-map-zoom="reset"]');
-    function syncZoomReset() {
-      if (!resetZoomBtn) return;
-      const dirty = Math.abs(scale - 1) > 0.001 || panX !== 0 || panY !== 0 || Boolean(curNodeId);
-      resetZoomBtn.style.display = dirty ? '' : 'none';
-    }
-    function applyTransform() {
-      svgStage.style.transform = 'translate(' + panX + 'px,' + panY + 'px) scale(' + scale + ')';
-      syncZoomReset();
-    }
-    function applyHighlight(nodeId) {
-      const nd = nodeId ? nodesMap[nodeId] : null;
-      const neighbors = new Set();
-      if (nd) {
-        (nd.incoming || []).forEach(x => neighbors.add(x.from));
-        (nd.outgoing || []).forEach(x => neighbors.add(x.to));
-      }
-      svgStage.querySelectorAll('.pele-node[data-id]').forEach(el => {
-        const id = el.getAttribute('data-id');
-        const info = nodesMap[id];
-        el.classList.toggle('hub-node', Boolean(info && info.isHub));
-        el.classList.toggle('selected', id === nodeId);
-        el.classList.toggle('neighbor', Boolean(nodeId && id !== nodeId && neighbors.has(id)));
-        el.classList.toggle('dimmed', Boolean(nodeId && id !== nodeId && !neighbors.has(id)));
-      });
-    }
-    function renderNodePanel(nodeId) {
-      if (!panelEl) return;
-      const nd = nodeId ? nodesMap[nodeId] : null;
-      if (!nd) {
-        curNodeId = null;
-        applyHighlight(null);
-        setPortalRailInspect(false);
-        syncZoomReset();
-        return;
-      }
-      curNodeId = nodeId;
-      applyHighlight(nodeId);
-      syncZoomReset();
-      const cat = catMeta[nd.category] || { label: '核心节点' };
-      const detHtml = (nd.details || []).map(d =>
-        '<div class="pnp-det-item"><div class="pnp-det-head">' + escHtml(d.heading) + '</div><p class="pnp-det-body">' + escHtml(d.text) + '</p></div>'
-      ).join('') || '<p class="pnp-det-body">该节点详情可跳转至赛道完整图谱查看。</p>';
-
-      let relHtml = '';
-      if ((nd.incoming || []).length) {
-        relHtml += '<div class="pnp-subhead">上游输入</div><div class="pnp-rel-list">' + nd.incoming.map(inc => {
-          const t = nodesMap[inc.from];
-          return '<button type="button" class="pnp-jump" data-portal-jump-node="' + escHtml(inc.from) + '"><span>' + escHtml(inc.from) + (t ? ' · ' + escHtml(t.title) : '') + '</span><span class="pnp-jump-rel">' + escHtml(inc.rel) + '</span></button>';
-        }).join('') + '</div>';
-      }
-      if ((nd.outgoing || []).length) {
-        relHtml += '<div class="pnp-subhead">下游传导</div><div class="pnp-rel-list">' + nd.outgoing.map(out => {
-          const t = nodesMap[out.to];
-          return '<button type="button" class="pnp-jump" data-portal-jump-node="' + escHtml(out.to) + '"><span>' + escHtml(out.to) + (t ? ' · ' + escHtml(t.title) : '') + '</span><span class="pnp-jump-rel">' + escHtml(out.rel) + '</span></button>';
-        }).join('') + '</div>';
-      }
-      if ((nd.articles || []).length) {
-        relHtml += '<div class="pnp-subhead">关联导读</div><div class="pnp-links" style="margin-bottom:8px;">' + nd.articles.map(a =>
-          '<a href="' + escHtml(a.url) + '">' + escHtml(a.title) + '</a>'
-        ).join('') + '</div>';
-      }
-      if ((nd.entities || []).length) {
-        relHtml += '<div class="pnp-subhead">关联主体</div><div class="pnp-links">' + nd.entities.map(e =>
-          '<a href="' + escHtml(e.url) + '">' + escHtml(e.name) + '</a>'
-        ).join('') + '</div>';
-      }
-
-      panelEl.innerHTML =
-        '<div class="pnp-head">'
-        + '<div class="pnp-meta"><span class="pnp-id">' + escHtml(nd.id) + '</span><span>' + escHtml(cat.label || '核心节点') + '</span>'
-        + (nd.isHub ? '<span class="pnp-hub">互联中枢 (' + nd.inDeg + '入 · ' + nd.outDeg + '出)</span>' : '')
-        + '</div>'
-        + '<div class="pnp-head-actions"><a href="' + escHtml(s.url) + '#node=' + encodeURIComponent(nd.id) + '">在赛道中查看 ↗</a>'
-        + '<button type="button" class="pnp-close" data-pnp-close>收起 ×</button></div>'
-        + '</div>'
-        + '<h3 class="pnp-title">' + escHtml(nd.title) + '</h3>'
-        + '<div class="pnp-grid"><div>' + detHtml + '</div><div>' + relHtml + '</div></div>';
-      setPortalRailInspect(true);
-      panelEl.querySelectorAll('[data-portal-jump-node]').forEach(btn => {
-        btn.addEventListener('click', () => renderNodePanel(btn.getAttribute('data-portal-jump-node')));
-      });
-      panelEl.querySelector('[data-pnp-close]')?.addEventListener('click', () => renderNodePanel(null));
-    }
-
-    svgStage.querySelectorAll('.pele-node[data-id]').forEach(el => {
-      const id = el.getAttribute('data-id');
-      if (!nodesMap[id]) return;
-      if (nodesMap[id].isHub) el.classList.add('hub-node');
-      el.setAttribute('role', 'button');
-      el.setAttribute('tabindex', '0');
-      el.addEventListener('click', ev => {
-        ev.stopPropagation();
-        renderNodePanel(curNodeId === id ? null : id);
-      });
-      el.addEventListener('keydown', ev => {
-        if (ev.key === 'Enter' || ev.key === ' ') {
-          ev.preventDefault();
-          renderNodePanel(curNodeId === id ? null : id);
-        }
-      });
-    });
-
-    viewport.addEventListener('wheel', ev => {
-      if (!(ev.ctrlKey || ev.metaKey)) return;
-      ev.preventDefault();
-      scale = Math.min(2.4, Math.max(0.7, scale * (ev.deltaY < 0 ? 1.12 : 0.89)));
-      applyTransform();
-    }, { passive: false });
-
-    viewport.addEventListener('pointerdown', ev => {
-      if (ev.target.closest('.pele-node')) return;
-      dragging = true;
-      moved = false;
-      startX = ev.clientX - panX;
-      startY = ev.clientY - panY;
-      viewport.classList.add('dragging');
-      try { viewport.setPointerCapture(ev.pointerId); } catch (_e) {}
-    });
-    viewport.addEventListener('pointermove', ev => {
-      if (!dragging) return;
-      const nx = ev.clientX - startX;
-      const ny = ev.clientY - startY;
-      if (Math.abs(nx - panX) > 3 || Math.abs(ny - panY) > 3) moved = true;
-      panX = nx; panY = ny;
-      applyTransform();
-    });
-    function endDrag(ev) {
-      if (!dragging) return;
-      dragging = false;
-      viewport.classList.remove('dragging');
-      try { viewport.releasePointerCapture(ev.pointerId); } catch (_e) {}
-      if (!moved && !ev.target.closest('.pele-node') && curNodeId) renderNodePanel(null);
-    }
-    viewport.addEventListener('pointerup', endDrag);
-    viewport.addEventListener('pointercancel', endDrag);
-
-    stageEl.querySelectorAll('[data-map-zoom]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const act = btn.getAttribute('data-map-zoom');
-        if (act === '+') scale = Math.min(2.4, scale * 1.2);
-        else if (act === '-') scale = Math.max(0.7, scale / 1.2);
-        else { scale = 1; panX = 0; panY = 0; renderNodePanel(null); }
-        applyTransform();
-      });
-    });
-    syncZoomReset();
-  }
-
-  function renderStage(idx) {
-    const s = PORTAL_SECTORS[idx];
-    if (!s) return;
-    const stats = [(s.metricCount ?? s.nodes) + ' ' + (s.metricUnit || '节点')];
-    if (s.entities > 0) stats.push(s.entities + ' 主体');
-    if (s.blogs > 0) stats.push(s.blogs + ' 篇');
-    const tlBuckets = (s.topicLandscape && s.topicLandscape.buckets) || [];
-    let diagHtml = '';
-    if (s.svgMarkup || s.svgSrc) {
-      const plateInner = s.svgMarkup
-        ? s.svgMarkup
-        : '<img src="' + escHtml(s.svgSrc) + '" alt="' + escHtml(s.sector) + ' 逻辑演变图谱" loading="eager">';
-      diagHtml = '<div class="plate-stage-layout" id="portal-stage-layout">'
-        + '<div class="plate-mat">'
-        + '<div class="plate-sheet" id="portal-map-sheet">'
-        + '<div class="plate-viewport" id="portal-svg-viewport">'
-        + '<div class="plate-svg-stage" id="portal-svg-stage">' + plateInner + '</div>'
-        + '</div></div>'
-        + '<div class="plate-specimen">'
-        + '<span>' + escHtml(s.sector) + ' · ' + escHtml(stats.join(' · ')) + '</span>'
-        + '<div class="stage-ctrl-group">'
-        + '<button type="button" class="stage-ctrl-btn" data-map-zoom="-" aria-label="缩小图谱">−</button>'
-        + '<button type="button" class="stage-ctrl-btn" data-map-zoom="+" aria-label="放大图谱">+</button>'
-        + '<button type="button" class="stage-ctrl-btn" data-map-zoom="reset" style="display:none;">重置</button>'
-        + '<a href="' + escHtml(s.mapUrl) + '">完整图谱 ↗</a>'
-        + '</div></div>'
-        + '</div>'
-        + '</div>';
-    } else if (tlBuckets.length > 0) {
-      diagHtml = '<div class="plate-stage-layout is-bubbles-layout" id="portal-stage-layout">'
-        + '<div class="plate-mat">'
-        + '<div class="plate-sheet is-bubbles" id="portal-map-sheet">'
-        + '<div class="plate-viewport is-bubbles" id="portal-svg-viewport">'
-        + '<svg id="portal-topic-bubbles-svg" viewBox="0 0 960 540" role="img" aria-label="' + escHtml(s.sector) + ' 资料主题分布气泡图"></svg>'
-        + '<div class="landscape-tooltip" id="portal-topic-tooltip"></div>'
-        + '</div></div>'
-        + '<div class="plate-specimen">'
-        + '<div class="topic-legend-bar" style="padding:0;gap:4px 12px;">'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-hard"></span>硬证据（披露/论文/工程）</span>'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-secondary"></span>访谈/研报</span>'
-        + '<span class="topic-legend-item"><span class="topic-legend-dot is-news"></span>市场动态</span>'
-        + '</div>'
-        + '</div>'
-        + '</div>'
-        + '</div>';
-    } else {
-      diagHtml = '<p class="muted" style="margin:6px 0 0;font-size:13.5px;">' + escHtml(stats.join(' · ')) + ' · 主题气泡与关系网见 <a href="' + escHtml(s.mapUrl) + '">' + escHtml(s.sector) + '研究工作台 ↗</a></p>';
-    }
-    stageEl.setAttribute('aria-labelledby', 'sec-tab-' + idx);
-    stageEl.innerHTML =
-      '<div class="stage-head">'
-      + '<div class="stage-title-wrap">'
-      + '<h2 class="stage-title"><a href="' + escHtml(s.url) + '">' + escHtml(s.sector) + '</a></h2>'
-      + '<p class="stage-thesis">' + escHtml(s.leadCopy) + '</p>'
-      + '</div>'
-      + '<a class="btn-primary stage-cta" href="' + escHtml(s.url) + '">进入赛道</a>'
-      + '</div>'
-      + diagHtml;
-
-    tabs.forEach((t, i) => {
-      const active = i === idx;
-      t.classList.toggle('is-active', active);
-      t.setAttribute('aria-selected', active ? 'true' : 'false');
-    });
-    bindPortalMap(idx);
-  }
-  tabs.forEach((tab, idx) => {
-    tab.addEventListener('click', () => renderStage(idx));
-    tab.addEventListener('keydown', ev => {
-      if (ev.key === 'ArrowRight') {
-        ev.preventDefault();
-        const next = (idx + 1) % tabs.length;
-        tabs[next].focus();
-        renderStage(next);
-      } else if (ev.key === 'ArrowLeft') {
-        ev.preventDefault();
-        const prev = (idx - 1 + tabs.length) % tabs.length;
-        tabs[prev].focus();
-        renderStage(prev);
-      }
-    });
+  window.PortalConstellation.mount({
+    svgEl,
+    tipEl: document.getElementById('portal-constellation-tip'),
+    dockEl: document.getElementById('sector-dock'),
+    railFeedEl: document.getElementById('portal-rail-feed'),
+    panelEl: document.getElementById('portal-node-panel'),
+    data: constellationData,
   });
-  bindPortalMap(INIT_SEC_IDX);
 })();
 
 function fmtSummary(s, maxLen = 96) {
@@ -304,10 +61,12 @@ function fmtSummary(s, maxLen = 96) {
 }
 
 function rowHtml(item, summary, showSec = true) {
+  const rawDate = String(item.date || '').trim();
+  const dateStr = rawDate && rawDate !== '日期未披露' ? rawDate : '';
   return `
     <tr>
       <td class="r-badge">${escHtml(item.badge)}</td>
-      ${showSec ? `<td class="r-sec">${escHtml(item.sector)}</td>` : ''}
+      ${showSec ? `<td class="r-sec">${escHtml(item.sector)}${dateStr ? `<span class="r-date">${escHtml(dateStr)}</span>` : ''}</td>` : ''}
       <td>
         <a class="r-title" href="${escHtml(item.url)}">${escHtml(item.title)}</a>
         ${summary ? '<span class="r-sum">' + escHtml(summary) + '</span>' : ''}
@@ -367,13 +126,9 @@ function renderPortalLivingPlate(c) {
 function renderArchive() {
   const q = qInput ? qInput.value.trim().toLowerCase() : '';
   const hasActiveArchiveFilter = Boolean(q)
+    || (activeKind === 'blog' && activeBlogDate !== 'all')
     || (activeKind === 'charts' && activeChartSector !== 'all')
     || (activeKind === 'entity' && (activeEntityRole !== 'all' || activeEntitySort !== 'weight'));
-  if (!q && activeKind === 'recommended') {
-    clearBtn.style.display = 'none';
-    resultsEl.innerHTML = '<table class="res-table"><tbody>' + RECS.map(item => rowHtml(item, item.summary, false)).join('') + '</tbody></table>';
-    return;
-  }
   clearBtn.style.display = hasActiveArchiveFilter ? 'inline-block' : 'none';
 
   if (activeKind === 'charts') {
@@ -491,30 +246,127 @@ function renderArchive() {
     return;
   }
 
+  if (activeKind === 'blog') {
+    const qMatched = BLOG_ITEMS.filter(item =>
+      !q || (item.title + ' ' + item.summary + ' ' + item.sector + ' ' + item.badge + ' ' + (item.date || '')).toLowerCase().includes(q)
+    );
+    const qDateCounts = new Map();
+    let qUndatedCount = 0;
+    for (const item of qMatched) {
+      const d = String(item.date || '').trim();
+      if (ISO_DATE_RE.test(d)) {
+        qDateCounts.set(d, (qDateCounts.get(d) || 0) + 1);
+      } else {
+        qUndatedCount += 1;
+      }
+    }
+    const curDateIdx = BLOG_ISO_DATES.indexOf(activeBlogDate);
+    const prevDisabled = !BLOG_ISO_DATES.length
+      || activeBlogDate === 'undated'
+      || curDateIdx >= BLOG_ISO_DATES.length - 1;
+    const nextDisabled = !BLOG_ISO_DATES.length
+      || activeBlogDate === 'all'
+      || activeBlogDate === 'undated'
+      || curDateIdx <= 0;
+    const chipsHtml = RECENT_BLOG_DATES.map(d => {
+      const cnt = qDateCounts.get(d) || 0;
+      const shortD = d.slice(5);
+      return `<button type="button" class="ent-role-btn${activeBlogDate === d ? ' is-active' : ''}" data-bdate="${escHtml(d)}">${escHtml(shortD)} (${cnt})</button>`;
+    }).join('');
+    const selectOptsHtml = `<option value="all"${activeBlogDate === 'all' ? ' selected' : ''}>全部日期 (${qMatched.length})</option>`
+      + BLOG_ISO_DATES.map(d => {
+          const cnt = qDateCounts.get(d) || 0;
+          return `<option value="${escHtml(d)}"${activeBlogDate === d ? ' selected' : ''}>${escHtml(d)} (${cnt})</option>`;
+        }).join('')
+      + (BLOG_UNDATED_COUNT > 0
+          ? `<option value="undated"${activeBlogDate === 'undated' ? ' selected' : ''}>日期未披露 (${qUndatedCount})</option>`
+          : '');
+    const barHtml = '<div class="ent-bar blog-date-bar">'
+      + '<div class="ent-subpills">'
+      + `<button type="button" class="ent-role-btn${activeBlogDate === 'all' ? ' is-active' : ''}" data-bdate="all">全部 (${qMatched.length})</button>`
+      + chipsHtml
+      + '</div>'
+      + '<div class="blog-date-nav">'
+      + `<button type="button" class="ent-role-btn blog-date-step" id="blog-date-prev"${prevDisabled ? ' disabled' : ''}>‹ 前一天</button>`
+      + `<select id="blog-date-select" class="blog-date-select" aria-label="按日期筛选导读">${selectOptsHtml}</select>`
+      + `<button type="button" class="ent-role-btn blog-date-step" id="blog-date-next"${nextDisabled ? ' disabled' : ''}>后一天 ›</button>`
+      + '</div></div>';
+    const filtered = activeBlogDate === 'all'
+      ? qMatched
+      : activeBlogDate === 'undated'
+        ? qMatched.filter(item => !ISO_DATE_RE.test(String(item.date || '').trim()))
+        : qMatched.filter(item => String(item.date || '').trim() === activeBlogDate);
+    let bodyHtml = '';
+    if (!filtered.length) {
+      bodyHtml = '<p class="archive-empty-note">该日期或筛选条件下暂无导读。可切换日期或点击「全部」。</p>';
+    } else {
+      const cap = blogPageSize;
+      const moreBlogsHtml = filtered.length > cap
+        ? `<div class="charts-more-bar"><button type="button" class="ent-role-btn" id="blogs-load-more">展开更多导读（已显示 ${cap} / 共 ${filtered.length} 条） ↓</button></div>`
+        : '';
+      bodyHtml = '<table class="res-table"><tbody>'
+        + filtered.slice(0, cap).map(item => rowHtml(item, fmtSummary(item.summary, 96))).join('')
+        + '</tbody></table>'
+        + moreBlogsHtml;
+    }
+    resultsEl.innerHTML = barHtml + bodyHtml;
+    resultsEl.querySelectorAll('[data-bdate]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeBlogDate = btn.getAttribute('data-bdate') || 'all';
+        blogPageSize = BLOG_PAGE_STEP;
+        renderArchive();
+      });
+    });
+    resultsEl.querySelector('#blog-date-select')?.addEventListener('change', (ev) => {
+      activeBlogDate = ev.target.value || 'all';
+      blogPageSize = BLOG_PAGE_STEP;
+      renderArchive();
+    });
+    resultsEl.querySelector('#blog-date-prev')?.addEventListener('click', () => {
+      if (!BLOG_ISO_DATES.length || activeBlogDate === 'undated') return;
+      if (activeBlogDate === 'all') {
+        activeBlogDate = BLOG_ISO_DATES[0];
+      } else {
+        const idx = BLOG_ISO_DATES.indexOf(activeBlogDate);
+        if (idx >= 0 && idx < BLOG_ISO_DATES.length - 1) activeBlogDate = BLOG_ISO_DATES[idx + 1];
+      }
+      blogPageSize = BLOG_PAGE_STEP;
+      renderArchive();
+    });
+    resultsEl.querySelector('#blog-date-next')?.addEventListener('click', () => {
+      const idx = BLOG_ISO_DATES.indexOf(activeBlogDate);
+      if (idx > 0) {
+        activeBlogDate = BLOG_ISO_DATES[idx - 1];
+        blogPageSize = BLOG_PAGE_STEP;
+        renderArchive();
+      }
+    });
+    resultsEl.querySelector('#blogs-load-more')?.addEventListener('click', () => {
+      blogPageSize += BLOG_LOAD_INCREMENT;
+      renderArchive();
+    });
+    return;
+  }
+
   const filtered = ARCHIVE.filter(item => {
     if (item.kind === 'deep_dive') return false;
-    const kMatch = activeKind === 'blog' ? item.kind === 'blog' : true;
     const qMatch = !q || (item.title + ' ' + item.summary + ' ' + item.sector + ' ' + item.badge).toLowerCase().includes(q);
-    return kMatch && qMatch;
+    return qMatch;
   });
   if (filtered.length === 0) {
     resultsEl.innerHTML = '<p class="archive-empty-note">没有匹配条目。换一个公司、人物或技术关键词再试。</p>';
     return;
   }
-  const cap = activeKind === 'blog' ? blogPageSize : 80;
-  const moreBlogsHtml = (activeKind === 'blog' && filtered.length > cap)
-    ? `<div class="charts-more-bar"><button type="button" class="ent-role-btn" id="blogs-load-more">展开更多导读（已显示 ${cap} / 共 ${filtered.length} 条） ↓</button></div>`
-    : (filtered.length > cap ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>` : '');
+  const cap = 80;
+  const moreHtml = filtered.length > cap
+    ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>`
+    : '';
   resultsEl.innerHTML = '<table class="res-table"><tbody>' + filtered.slice(0, cap).map(item => rowHtml(item, fmtSummary(item.summary, 96))).join('') + '</tbody></table>'
-    + moreBlogsHtml;
-  resultsEl.querySelector('#blogs-load-more')?.addEventListener('click', () => {
-    blogPageSize += 120;
-    renderArchive();
-  });
+    + moreHtml;
 }
 
 qInput?.addEventListener('input', () => {
-  blogPageSize = 120;
+  blogPageSize = BLOG_PAGE_STEP;
   chartsPageSize = 12;
   renderArchive();
 });
@@ -522,14 +374,15 @@ for (const btn of document.querySelectorAll('#archive-pills button[data-kind]'))
   btn.addEventListener('click', () => {
     const k = btn.getAttribute('data-kind');
     if (k === 'clear') {
-      activeKind = 'recommended';
+      activeKind = 'blog';
       activeEntityRole = 'all';
       activeEntitySort = 'weight';
       activeChartSector = 'all';
+      activeBlogDate = 'all';
       chartsPageSize = 12;
-      blogPageSize = 120;
+      blogPageSize = BLOG_PAGE_STEP;
       if (qInput) qInput.value = '';
-      document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'recommended'));
+      document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'blog'));
       renderArchive();
       return;
     }

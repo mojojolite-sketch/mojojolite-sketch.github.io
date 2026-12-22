@@ -27,6 +27,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Airtable founder on why AI changes the rules of business
+
+2026-12-21 · 来源：Sources (Alex Heath) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/shorts/nXfPca0RoO0) · [本地原件](../../../../raw/db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902) · 固定版本 `digest-material-db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902@1`
+
+> 【信源巡检核心摘要】 Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.
+
+关联一手材料：
+
+- Airtable founder on why AI changes the rules of business（Sources (Alex Heath)）· [原站](https://www.youtube.com/shorts/nXfPca0RoO0) · [本地原件](../../../../raw/db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902) · 版本 `digest-material-db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902@1`
+  > 【信源巡检核心摘要】 Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury. — 原文提取
+
 ### Patrick and John Collison on OpenRouter and the future of Stripe
 
 2026-12-16 · 来源：Sources (Alex Heath) · 状态：已整理
@@ -226,6 +239,7 @@
 - `not_disclosed`：Robinhood 尚未公开披露 Robinhood Agents 生成的交易量占平台总零售交易量的实际比例，也未公布面向散户的交易所近端托管（co-location）上线时间表与费率结构。 [线索](https://sources.news/p/robinhood-ceo-ai-trading)（关联：[《Robinhood’s CEO on letting AI trade your money（Robinhood CEO 谈 AI 代理交易与散户私募股权开放）》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
 - `unavailable`：一手获取失败：Robinhood’s CEO on letting AI trade your money (ValueError) [线索](https://www.youtube.com/watch?v=rkTMQ3oHzFE)（关联：[《Robinhood’s CEO on letting AI trade your money（Robinhood CEO 谈 AI 代理交易与散户私募股权开放）》](../../blogs/Robinhood%20CEO%20was%20surprised%20by%20how%20good%20the%20DMV%20is.md)）
 
+- 《Airtable founder on why AI changes the rules of business》：Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.
 - 《Patrick and John Collison on OpenRouter and the future of Stripe》：The way Stripe CEO Patrick Collison sees it, businesses increasingly have to manage two flows. One is the flow of money. The other is what he calls “the flow of intelligence.” Stripe would like to handle both. For my last Sources podcast of the year, I went to…
 - [《Instinct’s Noah Shinn on releasing an app and partnering with Google》](../../blogs/Instinct%E2%80%99s%20Noah%20Shinn%20on%20releasing%20an%20app%20and%20partnering%20with%20Google.md)：已确认 origin\_url 即为 Sources 官网一手访谈发布页（2026年12月10日刊出，含 1小时02分50秒视频播客与导读通讯）。因正文与完整音视频设有免费订阅登录墙，本工作台通过公开导语、Apple Podcasts 节目摘要、同日完整访谈要点复盘及 Bloomberg、TechCrunch、Engadget、Android Authority 同期报道完成交叉核验，并特别核实作者 Alex Heath 所在机构 Sound Ventures 为 Instinct 投资方的利益关联，以及 Meta 自 12月14日起在多数国家限制 WhatsApp 接入的渠道背景。
 - [《Can another AI startup repeat Anthropic’s rise?》](../../blogs/Can%20another%20AI%20startup%20repeat%20Anthropic%E2%80%99s%20rise_.md)：已穿透 YouTube Short (8o2k23FXeVQ) 对应《Sources》母节目官网完整逐字稿（sources.news/p/sequoia-alfred-lin-ai-investing，2026-12-04），完整核实 00:12:13–00:17:44 与 00:54:22–01:00:59 原话并联动库内 Anthropic S-1/A 财务数据进行边界核查；YouTube Short 原页面受反爬认证拦截无法直接拉取切片字幕，保留 unavailable 缺口。

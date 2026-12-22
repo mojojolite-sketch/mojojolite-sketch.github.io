@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 ## 观点
 
-- 观点：VideoDB 工程师 Om Gate 通过逐帧解剖 LeRobot 3、RLDS 与 Foxglove MCAP 三大主流机器人数据格式指出，现有容器普遍隐含终止帧标签噪声与时间戳对齐陷阱，且在迈向 100 万小时预训练规模时会触发严重的存储膨胀与随机读取 I/O 放大。
-- 定义：本文基于 RoboPeek 可视化工具的实测拆解，对比 Parquet+MP4、TFRecord 与 MCAP 三类底层封装在数据结构、边缘语义与大规模训练吞吐上的工程权衡。
-- 背景与归属：内容源自 VideoDB 工程师 Om Gate 的技术深潜文章，实测样本涵盖 Hugging Face armnet/armnetbench_v01_lerobot_so101、furniture_bench_dataset_raw 与 Voxel51 GR00T 数据集。
+- 观点：==机器人数据格式的隐蔽陷阱正污染模仿学习，百万小时语料下传统封装遭遇十倍存储膨胀与解码瓶颈==；工程端须清洗终局脏帧并转向定长分片存储。
+- 定义：本文拆解具身智能三大开源容器：LeRobot 3.0、RLDS（强化学习数据集标准）与 MCAP（多模态日志格式）。
+- 背景与归属：出自 VideoDB 工程师 Om Gate 2026 年 10 月 26 日实测，基于 RoboPeek（可视化工具）与 Python 脚本读取原件。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.2 · 数据组成](assets/auto_pdf_acae2ea3_p2.webp)
@@ -39,24 +39,40 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 ![原论文 p.6 · e p i s o d e \_ i n d e x](assets/auto_pdf_acae2ea3_p6.webp)
 <!-- primary-visual-gallery:end -->
 
-## 三大主流数据容器的底层语义陷阱
+## 命题界定、主旨定义与操作框架
 
-- LeRobot 3 封装与标签冲突：在 armnet/armnetbench_v01_lerobot_so101（20 fps）样本中，LeRobot 3 采用 Parquet 存状态动作、共享 MP4 存视频及 meta/episodes/chunk-000 存索引。
-- LeRobot 延伸：Ep1 对应帧索引 510–930（25.5s 起至 31.5s，时长 6.0s），尾帧出现 next.done=True 与 success_class=failure 并存，易误导未过滤失败轨迹的模仿学习训练。
-- RLDS 尾帧冗余动作：在 furniture_bench_dataset_raw（共 1,016 个 TFRecord 分片，首个分片 00000-of-01016 重 63 MB 含 3 条轨迹）中，Ep0 共 438 步，Step 437 同时标记 is_last=True 与 is_terminal=True，但仍携带残余虚拟 Action 与 Reward，下游 DataLoader 若未显式截断会引入脏梯度。
-- Foxglove MCAP 异频对齐陷阱：基于 mcap==1.5.0 拆解 Voxel51 GR00T 样本 episode.fo.mcap（3.3 MB），MCAP 通过 Channel、Schema 及双时间戳（log_time 与 publish_time）原生记录异频传感器流，但若在训练对齐时对缺失动作帧简单补零（zero-filling），会凭空捏造错误控制指令。
+具身智能语料迈向百万小时后，封装格式直接决定梯度纯净度与吞吐成本。Om Gate 在脚本中固定三个常量锚点——REPO（仓库路径标识）、REV（版本哈希或分支标记）与 SHARD（分布式单分片编号），对三种主流格式各抽样一个公开数据集逐字节验证。
 
-## 百万小时预训练规模下的架构瓶颈
+## 三大主流格式的字节级结构与隐蔽陷阱
 
-- 静态帧压缩膨胀：RLDS 等传统方案若以逐帧 JPEG 图像存储，在百万小时量级会产生约 10 倍存储膨胀；参考 Generalist 实践，从 100 PB 原始体量切至 AV1 视频编码可压降至 10 PB，视频压缩已成为大规模预训练刚需。
-- 长 GOP 视频随机读取放大：LeRobot 3 将多条轨迹拼接为共享长 GOP（Group of Pictures）MP4 文件，虽节省磁盘空间，但在分布式训练随机采样单帧时会触发 5–10 倍解码 I/O 放大，拖慢 GPU 喂料吞吐。
-- 元数据与演进方向：随着轨迹数迈向千万级，单体 Parquet/JSON 清单会出现显著内存膨胀（manifest memory bloat）；文章指出行业正转向 Lance 或 Parquet 结合固定短 GOP（fixed-GOP）分片编码，以平衡压缩率与随机访问延迟。
+三种格式在接入模仿学习加载器时均埋藏边界陷阱：
+
+| 格式 | 抽样与体量 | 底层存储 | 实测暴露的隐蔽陷阱 |
+| --- | --- | --- | --- |
+| LeRobot 3.0 | ArmnetBench（SO-101，20 fps） | Parquet + 共享 MP4 + 索引 | 失败轨迹留在正常序列，训练时脏策略泄漏 |
+| RLDS（TFDS） | Furniture Bench（1,016 分片，63 MB） | TensorFlow TFRecord 嵌 JPEG | 终局帧带虚拟动作奖励，未截断注入脏梯度 |
+| Foxglove MCAP | NVIDIA GR00T（3.3 MB，mcap==1.5.0） | Channel + Schema + 纳秒时间戳 | 无内置成败字段，缺失动作补零伪造静止指令 |
+
+先看 LeRobot 3.0。样本为 ArmnetBench（机械臂开源基准，REPO `armnet/armnetbench_v01_lerobot_so101`，20 fps），`data/` 用 Parquet 存状态步长，共享 MP4 拼多段视频，`meta/episodes/chunk-000` 管映射。第 1 段轨迹（421 步，索引 510–930）前置视频始于 25.5 秒，第 120 步对应索引 630 与 31.5 秒；末帧第 420 步标 `next.done=True`、`next.reward=0` 与 `success_class=failure`，未按成败过滤即混入失败动作。
+
+再看依托 TensorFlow Datasets（简称 TFDS，TensorFlow 生态标准数据集框架）的 RLDS。样本为 Furniture Bench（家具组装基准，REPO `lerobot-raw/furniture_bench_dataset_raw`，1,016 分片，SHARD `00000-of-01016` 63 MB、3 段轨迹），底层以 TFRecord（TensorFlow 原生二进制序列格式）逐帧存 JPEG 字节。第 0 段轨迹（438 步，`assemble one_leg`）末帧第 437 步已标 `is_last=True` 与 `is_terminal=True`，仍带虚拟动作与奖励。==若加载器未显式截断 RLDS 终局帧，虚拟填充动作会直接向策略网络注入脏梯度==。
+
+最后看 Foxglove MCAP。样本为 Voxel51 整理的 NVIDIA GR00T（NVIDIA 人形机器人基础模型生态）样例 `episode.fo.mcap`（3.3 MB），按 Channel、Schema 与纳秒 `log_time`/`publish_time` 记录传感流，缺内置成败字段；缺失动作帧若简单补零，会凭空伪造静止指令。
+
+## 百万小时量级的扩展瓶颈与演进方向
+
+数据放大至百万小时后，传统封装在存储与吞吐端迅速撞墙：
+
+- 逐帧 JPEG 引发约 10 倍存储膨胀：Generalist 级语料逐帧存达 100 PB，转码 AV1 可压至 10 PB。
+- 长关键帧间隔（long-GOP）共享 MP4 造成 5 至 10 倍随机解码放大：随机采样迫使反复从远端关键帧解码 → GPU 等待供数 → 算力利用率骤降。
+- 清单内存爆炸：轨迹破千万级后，集中式元数据极易撑爆单机内存。
+
+逐帧编码推高存储账单 → 长 GOP 视频拖垮随机读取 → 行业正转向 Lance 或 Parquet 配合定长关键帧（fixed-GOP）分片架构。
 
 ## 交叉核查与口径边界
 
-- 样本覆盖范围：本工作台核查确认，上述字节级拆解精准定位了三大格式的真实工程坑点，但每个格式仅基于单个公开数据集样本实测，部分细节（如 next.done 与成功标记约定）受具体采集方脚本规范影响。
-- 商业立场提示：作者所属的 VideoDB 主营视频数据基础设施，其强调长 GOP 解码与视频流索引痛点与其产品方向高度契合。
-- 本工作台推断：随着具身预训练数据从千小时跨入十万至百万小时级，数据格式竞争正从“便于单机回放”转向“分布式随机抽样带宽效率与清洗可观测性”。
+- 本工作台核查：原文对三种格式仅各抽样一个开源仓库，各采集团队在成败标记与帧率对齐上的约定差异大，单一样本脏帧不可等同于格式硬伤。
+- 本工作台推断：作者隶属视频基建厂商 VideoDB，重点剖析 JPEG 膨胀与长 GOP 解码瓶颈契合其定位；对低频关节状态为主的轻视觉任务，视频 I/O 放大权重会减弱。
 
 ---
 

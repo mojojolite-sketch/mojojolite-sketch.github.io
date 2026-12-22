@@ -27,10 +27,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 [本地原件归档](../../../raw/c655ee480949beb605b317e6064d77c2034e15ad87e49c707459d5409e71efac) · 固定材料版本 `digest-material-c655ee480949beb605b317e6064d77c2034e15ad87e49c707459d5409e71efac@1` · [一手原站](https://x.com/David_yc607/status/2128110702141534404)
 
 ## 观点
-
-- 观点：下一代自动驾驶的竞争落脚于车端算力与带宽约束下的隐空间动态预测、几何先验锚定与不确定性校准，不在于形式上抛弃 BEV/Occupancy 或单看车机画面逼真度。
-- 定义：Universal Vision Encoder（UVE）是 [Tesla](../entities/companies/Tesla.md) FSD V15 部署的 18 Hz 共享视觉主干；本篇综述拆解 BEV、Occupancy、End-to-End、UVE 与世界模型的层级分工及中美路线。
-- 背景与归属：独立技术作者 [David Chang](../entities/people/David%20Chang.md)（`@David_yc607`）2026-12-02 长文，本工作台穿透核查了 [Elon Musk](../entities/people/Elon%20Musk.md) 原帖与小米、小鹏、引望、理想的一手披露。
+- 观点：==下一代自动驾驶胜负落脚于车端算力带宽约束下的隐空间动态预测、几何先验锚定与不确定性校准==，单看抛弃 BEV 形式或车机画面逼真度均易误判。
+- 定义：拆解 Tesla FSD V15 的 18 Hz 共享视觉主干 UVE、Reality View 工程边界及中美世界模型路线。
+- 背景与归属：独立作者 David Chang（2026-12-02 长文），结合 Elon Musk 原帖与中美车企 arXiv 一手论文核查。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Figure 1: We propose BEVFormer, a paradigm for autonomous driving that applies both T…](assets/auto_pdf_c655ee48_fig1.webp)
@@ -39,39 +38,38 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 ![原论文 p.11 · Figure 4: Visualization results of BEVFormer on nuScenes val set. We show the 3D bbo…](assets/auto_pdf_c655ee48_fig4.webp)
 <!-- primary-visual-gallery:end -->
 
-## 架构正交拆解：BEV、Occupancy 与 UVE 的层级分工
+## 命题界定、主旨定义与操作框架
+2026 年 11 月 21 日，Tesla 面向北美 AI4（HW4）推送 FSD（Supervised）v15.0.1（软件版本 2026.38.6.11），主打 25 倍安全关键场景改善与车机端实景渲染 Tesla Reality View；次日 Elon Musk 公开了底层架构账本。围绕行业热议的“UVE 是否终结了 BEV”，本文建立了一套正交分层坐标系，指出 BEV、Occupancy、End-to-End、UVE 与 World Model 分属不同抽象层，不存在单向替代：
+- BEV（鸟瞰图）：将多目摄像头图像投影至统一地平面网格。以 ECCV 2022 经典论文 BEVFormer（arXiv:2203.17270）为例，其借空间交叉注意力与时序自注意力生成统一特征张量，在 nuScenes test 拿到 56.9% NDS（较前高提升 9.0 分，媲美激光雷达基线），本身已是承载语义、几何与时序的隐表征，可绕过检测框直连规划。
+- Occupancy 与 Occupancy Flow：转向三维空间占用与运动流预测，弥补目标框难以刻画散落货物、异形特种车的短板。
+- End-to-End（端到端）：如 CVPR 2023 论文 UniAD（arXiv:2212.10156），以规划为最终目标，用统一查询接口串联感知、跟踪、预测与规划，消除模块化人工接口的误差累积。
+- UVE（Universal Vision Encoder，通用视觉编码器）与 World Model（世界模型）：UVE 充当跨 FSD、Robotaxi 与 Optimus 的共享视觉主干；World Model 则在动作条件下推演未来环境状态。
 
-原文指出，BEV、Occupancy、End-to-End、UVE 与 World Model 分属不同抽象层级，不存在单向取代关系。BEV 将多目图像投影至统一地平面网格；Occupancy 与 Occupancy Flow 弥补目标检测框难以刻画散落货物、特种车等异形障碍物的短板，转向空间三维占用与运动预测；End-to-End（如 CVPR 2023 最佳论文 UniAD）消除感知、跟踪、预测与规划间的人工接口误差累积；UVE 充当多任务共享视觉主干；World Model 刻画环境在动作条件下的状态演化。
+作者倾向认为 UVE 内部采用混合隐表征（Hybrid Latent）：驾驶决策依赖距离、速度与可通行空间几何约束，Reality View 需要纹理与光影连续性。FSD V15 用数百万互联网视频预训练升级编码器可补充遮挡与交互先验，但因缺乏传感器标定与控制反馈，仍须与车队时空动作数据互补。
 
-以 ECCV 2022 的 BEVFormer（`arXiv:2203.17270`，nuScenes test 56.9% NDS）为例，其经 Spatial Cross-Attention 与 Temporal Self-Attention 生成张量 `F_BEV ∈ R^(H × W × C)`，本身就是承载语义、几何与时序的隐表征，可绕过检测框直连规划网络。对于 UVE 内部组织，作者倾向 Hybrid Latent：驾驶需要距离、速度与可通行空间几何约束，而 Reality View 需要纹理与光影连续性。整体演进主轴是从早期人工压缩损失走向通用与可预测世界表征，互联网视频预训练（Tesla FSD V15 使用数百万互联网视频升级编码器）可补充遮挡与交互先验，但缺少传感器标定与控制反馈，仍须与车队时空动作数据互补。
+## 车端边界：Reality View 证明了什么与云车耦合路径
+对照 Elon Musk 2026 年 11 月 22 日原帖，Tesla 早在去年便拥有近像素级云端世界模型用于合成数据；车端则是其大幅精简版——18 Hz UVE 输出共享视觉特征，分叉供给 3B 参数驾驶动作模型与约 1B 参数独立渲染扩散模型（Conditional MeanFlow）。渲染分支把上一帧画面加噪后结合 UVE 特征去噪，每次输出 8 帧 @ 36 fps 视频块，占 1/2 颗 AI4 SoC TRIP 引擎（分摊 4 个周期；团队计划沿扩散 Transformer 各层交错注入新 UVE 特征以压降约 35% 延迟）。
 
-## 车端边界：Reality View 证明了什么，没证明什么
+3B 驾驶模型与 1B 渲染模型参数和输出空间独立 → 渲染画面混合了 UVE 特征、历史帧与生成先验 → ==画面逼真度不等于几何精度，视觉可解码也不等于决策语义==（失效边界：网友已观测到 Reality View 红绿灯变化相对实景存在分组生成滞后）。
 
-对照 Elon Musk 公开账本，Tesla FSD V15 的 18 Hz UVE 输出共享特征，分叉供给 3B 参数驾驶模型与 1B 参数独立渲染模型（Conditional MeanFlow / Diffusion）；生成分支结合历史画面去噪，每次输出 8 帧 @ 36 fps，约占 1/2 颗 AI4 SoC TRIP 引擎。渲染画面实际混合了 UVE 观测特征、历史生成帧与渲染网络自身学得的世界先验。
+据此可确立三条工程判据：第一，生成模型可凭先验补全树皮与积水倒影，却无法证明 UVE 编码了积水深浅与路面摩擦系数；第二，尽管高管 Ashok Elluswamy 强调 Reality View 用于展示转向箭头与泊车意图、Phil Duan 称 25 倍安全提升需聚合数百万英里方能感知，但发行说明仍保留 Supervised 法律免责边界；第三，半颗 TRIP 依赖上游已算完的 UVE 特征，车端芯片竞争正从标称 TOPS 转向实际有效吞吐、SRAM/带宽利用率与端到端延迟。
 
-由此引出两条工程边界：
+云端世界模型赋能车端则分化出四条耦合路径：合成数据（生成长尾高危样本，最成熟）、知识蒸馏（云端向车端迁移，Tesla 尚未披露实证）、联合训练（同步服务未来状态预测与动作反馈）与隐空间世界模型（直接在隐空间做动作条件推演，跳过无关像素重建）。
 
-- 画面逼真度不等于几何精度：生成模型可靠先验补全树皮或积水倒影，却无法证明 UVE 编码了积水深度与路面摩擦系数。
-- 视觉可解码不等于决策语义：3B 驾驶模型与 1B 渲染模型参数与输出空间独立，网友已观测到 Reality View 红绿灯变化相对实景存在分组生成滞后，难以作为透视驾驶策略大脑的直接窗口。
-- 算力指标重心迁移：半颗 TRIP 依赖上游已算完的 UVE 特征，车端芯片竞争正从标称 TOPS 转向实际有效吞吐、SRAM/带宽利用率与端到端延迟。
-
-云端世界模型与车端编码器存在四种耦合路径：合成数据（生成长尾高危样本，最成熟）、知识蒸馏（云端向车端迁移，Tesla 尚未披露实证）、联合训练（同时服务未来状态预测与动作反馈）与隐空间世界模型（在隐空间直接按 `z(t+1) = f(z(t), a(t))` 推演，跳过无关像素重建）。
-
-## 中美物理世界建模路线对照与一手实证
-
+## 中美物理世界建模路线一手对照
 | 主体与体系 | 一手依据 | 技术机制与表征 | 公开量化指标与工程边界 |
 | --- | --- | --- | --- |
-| [Tesla](../entities/companies/Tesla.md) FSD V15 | 官方 X（2026-11） | 18 Hz UVE 分叉供给 3B 驾驶与 1B 条件均值流渲染 | 8 帧 @ 36 fps，占半颗 AI4 TRIP；宣称安全接管改善 25x 但缺基线与总里程 |
-| [Xiaomi EV](../entities/companies/Xiaomi%20EV.md) + HUST | `arXiv:2611.01677` / `2512.23421` | DriveLaW（2B Video DiT + 133M 规划器）；WM 2.0（VTA+GLA+WorldRec 2.0） | 1,260 万片段；NAVSIM 89.1 PDMS、FID 4.6；PAI-Bench-G 78.0、闭环碰撞率 0.4% |
-| [XPeng](../entities/companies/XPeng.md) PWM | `arXiv:2605.24892` / `2606.28758` | X-Mind 以 BEV+交规草图经 DC-AE 将 12 帧压为 96 Token | 28 万小时数据；1.1x 基线耗时降 6s ADE 至 0.1765/1.1849，远快于 3DGS（19.0x） |
-| CASIA + [Yinwang Intelligent Technology](../entities/companies/Yinwang%20Intelligent%20Technology.md) | `arXiv:2603.11041`（ICML 2026） | DynVLA 经 Dynamics Tokenizer 解耦自车与环境动态，保留 BEV 监督 | NAVSIM 与 Bench2Drive 优于文本/图像 CoT；论文模型独立于 ADS 量产包 |
-| [Li Auto](../entities/companies/Li%20Auto.md) MindVLA-o1 | GTC 2026 演讲（2026-03） | 原生 3D ViT + 前馈 3DGS + 隐空间世界模型 + VLA-MoE | 宣称支持 500 米以上 3D 感知并跳过逐像素生成；暂无公开论文与评测表 |
+| Tesla FSD V15 | 官方 X 与发行说明（2026-11） | 18 Hz UVE 分叉供给 3B 驾驶与 1B 条件均值流渲染 | 8 帧 @ 36 fps，占半颗 AI4 TRIP，拟降延迟 35%；宣称安全改善 25x 但缺基线与总里程 |
+| 小米汽车 + 华科 | arXiv:2512.23421 / 2611.01677 | DriveLaW（2B Video DiT + 133M 扩散规划器）；WM 2.0（VTA + 多视角 RoPE + WorldRec 2.0 单次前馈 3DGS + GLA） | 1260 万片段；DriveLaW 超越前高 33.3% FID / 1.8% FVD，NAVSIM 89.1 PDMS、FID 4.6；WM 2.0 PAI-Bench-G 78.0、闭环碰撞率 0.4% |
+| 小鹏汽车 PWM | arXiv:2605.24892 / 2606.28758 | X-Foresight 长时域分块自回归；X-Mind 以 BEV 加交规草图经 DC-AE 将 12 帧压为 96 Token，块扩散折叠进单次前向 | 28 万小时数据；1.1x 基线耗时降 6s ADE 至 0.1765/1.1849，远快于 3DGS（19.0x） |
+| 中科院自动化所 + 引望 | arXiv:2603.11041（ICML 2026） | DynVLA 借 Dynamics Tokenizer 解耦自车与环境动态，先生成 Dynamics CoT 再出动作，保留 BEV 监督 | NAVSIM 与 Bench2Drive 稳定优于文本 CoT 与图像 CoT；论文模型独立于量产 ADS 包 |
+| 理想 MindVLA-o1 | GTC 2026 演讲（2026-03） | 原生 3D ViT + 前馈 3DGS + 隐空间世界模型 + VLA-MoE | 宣称支持 500 米以上 3D 感知并跳过逐像素生成；截至 2026-12 无公开论文与评测表 |
 
-可反驳条件：若截至 2027-06-30，Tesla 实测证实 UVE 已完全舍弃显式几何监督且无动作条件推演下接管里程反超同代几何约束架构 2 倍以上，或上述国内隐空间世界模型均未落地任何量产车端 OTA 链路，则需修正上述判断。
+长时域像素生成吃光车端算力 → 国内各家转向隐空间压缩或动力学分词 → ==以 1.1x 近零额外延迟把未来推演装进车端==（失效边界：多数国内方案尚停留在离线或仿真基准，车端 OTA 实测缺位）。可反驳条件：若截至 2027-06-30，Tesla 实测证实 UVE 完全放弃显式几何监督且接管里程反超同代几何约束架构 2 倍以上，或国内隐空间世界模型均未落地任何量产 OTA，则需修正上述判断。
 
 ## 交叉核查与口径边界
-
-本工作台核查确认 Elon Musk 原帖 18 Hz/3B/1B/半颗 TRIP 参数与原帖一致，并对两处口径纠偏：一是原帖将 DynVLA 笼统归为华为团队，实为中科院自动化所与 [Huawei](../entities/companies/Huawei.md) 车 BU 独立实体引望联合署名；二是理想 MindVLA-o1 截至 2026-12 仅有发布会宣言而无公开论文，不可与开源论文基准直接等价。Tesla 未公开 UVE 隐空间结构与车队接管统计，国内方案多停留在离线或仿真基准。
+- 署名与证据纠偏：本工作台核查确认，DynVLA 实为中科院自动化所与华为车 BU 独立实体引望联合署名；理想 MindVLA-o1 截至 2026-12 仅有演讲宣言而无公开论文，不可与 arXiv 开源基准直接等价；Tesla 亦未公开 UVE 隐空间结构与车队接管分母。
+- 抓取页元数据说明：本工作台核查 arXiv 抓取文本含 UTC（世界协调时）、DOI（数字对象标识）及侧边插件词（Explorer、Litmaps、CatalyzeX、GotitPub、ScienceCast、Replicate 与 Influence Flower 简称 Flower），均属站点固定工具栏，非论文正文。
 
 ---
 

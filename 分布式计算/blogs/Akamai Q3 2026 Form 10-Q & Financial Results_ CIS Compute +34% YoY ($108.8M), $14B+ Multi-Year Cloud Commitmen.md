@@ -28,13 +28,20 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 [本地原件归档](../../../raw/6324dc80b405193cee7b9563d9e7ac7da7b1e3b2420838919ecedb6d6ce07ff7) · 固定材料版本 `digest-material-6324dc80b405193cee7b9563d9e7ac7da7b1e3b2420838919ecedb6d6ce07ff7@1` · [一手原站](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results)
 
 ## 观点
-- 观点：Akamai Technologies（AKAM）2026 Q3 营收 \$1,122.0M（+6%，CIS Cloud Infrastructure Services \$108.8M/+34%），年内新签超 \$14B Cloud Commitments（含 Anthropic \$11.6B）推升 RPO 至 \$19.9B，Q4 CapEx Surge 达 \$2.45B–\$2.65B 迫发 \$2.2B 可转债。
-- 定义：RPO 为法定剩余履约义务，35%（约 \$6.97B）未来 24 个月确认。
-- 背景与归属：基于 Akamai SEC 10-Q 与 8-K，归属分布式计算催化。
 
-## 交叉核查与口径边界
-- 核查：本工作台核查确认，Anthropic 大单 Q3 收入 \$0（2027 Q2 末起计费），Q4 约 \$30M CIS 收入顺延至 2027 年。
-- 边界：本工作台推断，Q4 自由现金流转负至约 -\$2.0B 与 \$9.84B 可转债将挤压 2027 年 GAAP 与 EBITDA 利润率。
+- 观点：==Akamai 签\$14B大单，扩产迫发\$2.2B债==。
+- 定义：CIS（Cloud Infrastructure Services）承接Cloud Commitments。
+- 背景与归属：Akamai Technologies SEC 10-Q/8-K。
+
+## 触发起因与主体业务锚定
+
+AI算力外溢促Akamai年内签超\$14B合同（Anthropic占\$11.6B），RPO \$19.9B（35%于24月确认），但建网引发CapEx Surge（资本开支骤增）：
+大单锁能 → Q4 CapEx \$2.45B–\$2.65B迫发债 → ==Q4 FCF转负至约-\$2.0B==
+
+| 项目 | 量化口径 | 边界与核查 |
+| --- | --- | --- |
+| 营收/CIS | \$1,122.0M(+6% YoY)/\$108.8M(+34%) | 本工作台核查：Anthropic Q3营收\$0，2027Q2末计费；Q4 \$30M顺延 |
+| 盈利/债 | OPM 25%/Adj EBITDA \$435M | 本工作台推断：\$9.84B债与折旧挤压2027 GAAP与EBITDA率 |
 
 ---
 

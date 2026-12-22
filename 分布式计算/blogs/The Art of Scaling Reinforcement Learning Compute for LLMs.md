@@ -27,9 +27,9 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 [本地原件归档](../../../raw/dac6bf1d5815041f29a42158638e66268ca9d7f2395600045528cd18782e5f68) · 固定材料版本 `digest-material-dac6bf1d5815041f29a42158638e66268ca9d7f2395600045528cd18782e5f68@1` · [一手原站](https://arxiv.org/abs/2510.13786)
 
 ## 观点
-- 观点：Meta 等机构提出 ScaleRL 框架，以四参数 Sigmoid 曲线区分决定 RL 渐近上限与仅改善算力效率的工程杠杆，证实先经 1.6 万至 5 万 GPU 小时试跑锁定 CISPO 与 FP32 输出头配方，再扩至 10 万 GPU 小时可避免万卡集群在低上限配置上空烧算力。
-- 定义：ScaleRL（arXiv:2510.13786，ICLR 2026）是面向大语言模型可验证推理强化学习（RLVR）的规模化计算预测与训练配方体系。
-- 背景与归属：一作 Devvrit Khatri（UT Austin / Meta），联合 Meta Superintelligence Labs、Google、Harvard 等学者完成，实验基于 Meta 集群与 Llama 系列底座（含 8B 稠密与 17B×16 Llama-4-Scout MoE），出处见 arXiv（https://arxiv.org/abs/2510.13786）。
+- 观点：==ScaleRL以Sigmoid剥离RL上限与效率，小试跑可测10万GPU小时长训==。
+- 定义：ScaleRL是LLM可验证推理强化学习算力缩放配方。
+- 背景与归属：Meta、Google（DeepMind）、UT Austin与Harvard团队（Khatri、Bansal、Agarwal）发ICLR 2026。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.3 · Figure 2 ScaleRL is more scalable than prevalent RL methods. We fit sigmoid curves (E…](assets/auto_pdf_dac6bf1d_fig2.webp)
@@ -44,18 +44,18 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 ![原论文 p.12 · Figure 11 ScaleRL scales predictably on math and code. We report both the code and m…](assets/auto_pdf_dac6bf1d_fig11.webp)
 <!-- primary-visual-gallery:end -->
 
-## Sigmoid 缩放曲线与两类工程杠杆剥离
-- 与预训练无界幂律不同，RL 准确率受限于 0 至 1 区间，论文采用四参数 Sigmoid 拟合算力 C 与奖励关系（渐近上限 A、基线 R_0、半程算力中点 C_mid、爬坡指数 B），用 16,000–50,000 GPU 小时试跑成功预测 10 万 GPU 小时 8B 稠密模型与 5 万 GPU 小时 17B×16 MoE 长训表现。
-- 决定上限 A 的三项关键配方：CISPO 对重要性采样权重截断并加 stop-gradient，避免 PPO/GRPO/DAPO 硬裁剪清零探索梯度；强制 LM 输出头 logits 保持 FP32 而非 BF16，防止长链策略比值指数放大舍入漂移；生成长度由 14k 放宽至 32k tokens 虽抬高 C_mid 但解锁更高上限。
-- 仅改善效率 C_mid 的两类设计：PipelineRL 允许在线 rollout 与梯度训练异步重叠（控制有限滞后如 k=8 步热更新），在不压低上限前提下消除同步气泡；Prompt 级损失聚合、批级优势归一化、零方差过滤与 No-Positive-Resampling（剔除通过率 ≥0.9 题目）则把采样槽位集中到高信息熵样本。
+## 旧范式痛点与工程基线对照
+传统大语言模型强化学习面临两大盲区：其一，预训练遵循无界幂律，但RL准确率受限于0至1区间，直接外推易误判收益；其二，PPO、GRPO与DAPO的硬裁剪会清零探索梯度，BF16（16位脑浮点）输出头logits在长链推理下产生策略比值舍入漂移，且同步采样存在严重长尾气泡，令万卡集群在低上限配置上空烧算力。
 
-## 集群基础设施对账与算力资本边界
-- 本工作台核查认为，PipelineRL 与此前收录的 Google 集群 Goodput 及 QwenGyre 超长程瓶颈形成直接印证：可控滞后步数下的流式离策略几乎免费收回了同步长尾空转损失。
-- 按市场 H100/B200 综合租约 \$2–\$3/GPU·h 测算，单次 10 万 GPU 小时运行成本约 \$20 万–\$30 万，整套 40 万 GPU 小时消融超 \$100 万；本工作台推断，17B×16 MoE 叠加流式权重热更新后的 All-to-All 互联压力，将是分布式 RL 集群下一阶段硬瓶颈。
+- 四参数Sigmoid拟合：论文（ICLR 2026，国际表征学习大会，arXiv:2510.13786）用算力C拟合奖励，拆出Asymptotic Performance Ceiling（渐近性能上限A，简称Asymptotic Ceiling）、基线R_0（零训练起始分）、半程中点C_mid（达半数增益算力）与指数B。
+- 跨尺度外推Findings（实证发现）：在8B稠密模型与17B×16 Llama-4-Scout MoE上，仅用16,000–50,000 GPU-hours（GPU小时，单卡运行1小时算力）即精准预测10万与5万GPU小时长训曲线。
+- 上限配方 vs 效率配方：CISPO（截断重要性采样权重并加stop-gradient）叠加FP32输出头logits、并将生成长度从14k扩至32k tokens，是抬高上限A的决定因素；而PipelineRL异步流式更新（控制滞后k=8步热更新）、Prompt级损失聚合、批级优势归一化、零方差过滤与No-Positive-Resampling（剔除通过率>=0.9样本）则专注压缩C_mid，在不降上限前提下消除同步空转。
+
+- 低上限配置盲目扩卡空烧算力 → 先用小规模试跑锁定CISPO+FP32+32k上限配方再叠加PipelineRL → ==在单次\$20万–\$30万成本内避开低上限陷阱（40万GPU小时总消融超\$100万）==（失效边界：按\$2–\$3/GPU·h估测，17B×16 MoE流式热更新受限于All-to-All互联）。
 
 ## 交叉核查与口径边界
-- 本工作台核查确认，ScaleRL 实验全部聚焦单轮数学与代码可验证推理（RLVR，14k–32k tokens），不可直接外推至多轮外部沙盒工具交互或非可验证开放智能体。
-- 面对分钟至小时级外置沙盒长尾（如 QwenGyre 场景），PipelineRL 能否维持 k=8 步离策略滞后上限尚缺乏实测验证。
+- 本工作台核查确认，原始PDF全文受限未能提取逐消融的AIME（美国数学邀请赛）与AIME/LiveCodeBench完整通过率明细表及集群互联参数；且ScaleRL全量实验局限于单轮可验证推理（14k–32k tokens）。
+- 本工作台推断，面对分钟至小时级外置沙盒长尾（如多轮代码智能体），PipelineRL能否守住k=8步离策略滞后上限仍待实测。
 
 ---
 

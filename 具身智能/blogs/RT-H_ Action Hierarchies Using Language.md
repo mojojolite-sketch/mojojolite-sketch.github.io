@@ -27,19 +27,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 [本地原件归档](../../../raw/84a5425857072cb7c09545b1a2716d8e3bb67d092b715e8c0132d1e0af551fcc) · 固定材料版本 `digest-material-84a5425857072cb7c09545b1a2716d8e3bb67d092b715e8c0132d1e0af551fcc@1` · [一手原站](https://arxiv.org/abs/2403.01823v2)
 
 ## 观点
-- 观点：RT-H 的持久历史贡献不在其 55B PaLI-X 模型架构或 256 桶离散动作，而在于它确立了「高层语义—中层可执行原子语言—底层高频连续动作」的分层接口思想，并首次实证在低维可解释接口上做人类纠偏的样本效率碾压底层 VR 遥操作（63% vs 13%）；
-- 续前：但在 2026 年的 S2→S1 分工下，S2 与 S1 之间的沟通媒介已经从 RT-H 的以本体为中心的直角坐标文本动词（move arm forward），演进为像素空间提示（WAM API / 轨迹关键点）、潜空间世界模型预测（WAM / MAWAM）与长程文本状态日志（MEM），纯文本运动词汇表本身已成为历史过渡态。
-- 定义：RT-H（Action Hierarchies Using Language）是 Google DeepMind Robotics 与 Stanford University 在扁平自回归 VLA（RT-2，55B PaLI-X）遭遇跨任务泛化与遥操作纠偏瓶颈后提出的分层具身架构（对应 2024→2026 具身智能 S2→S1 演化谱系）。
-- 续前：通过「中间动作抽象层 + 9 维本体自动标注动词 + 在线语言纠偏」与双层查询分解，将“抓可乐罐”与“倒杯子”等异构高层语义任务压缩进共享的低层运动空间。
-- 背景与归属：口径与利益披露：一手来源为 [arXiv:2403.01823v2 (HTML 全文)](https://arxiv.org/html/2403.01823v2) · [arXiv 摘要页](https://arxiv.org/abs/2403.01823v2) · [RT-H 官方项目主页](https://rt-hierarchy.github.io/)；
-- 续前：由 Google DeepMind Robotics 与 Stanford University 联合团队（Suneel Belkhale、Tianli Ding、Ted Xiao、Pierre Sermanet、Quan Vuong、Jonathan Tompson、Yevgen Chebotar、Debidatta Dwibedi、Dorsa Sadigh）于 2024-03-04 UTC 提交 v1。
-- 续前：2024-06-01 UTC 修订 v2（Mar / Jun 2024；DOI 10.48550/arXiv.2403.01823，DataCite），学科归类为 cs.RO / Robotics 与 cs.AI（Artificial Intelligence）。
-- 续前：页面提供 PDF、HTML、TeX 源码与 BibTeX。
-- 续前：但 Google DeepMind 未在 Code / Hugging Face Spaces / Replicate / DagsHub / CatalyzeX / ScienceCast 等区域开放模型权重或数据集（引用演化可通过 Litmaps、Connected Papers、Google Scholar、Semantic Scholar、CORE、SciX。
-- 续前：Smart Citations Explorer 检索）；作为承接 RT-2（55B PaLI-X）的路线研究，实验全部基于内部专用移动操作器与自有 100K Kitchen+Diverse 数据集，部分图注与定量对比服务于论证「语言动作中间层优于扁平 VLA 与遥操作纠偏」。
-
-- Empirical 关键结果与实证边界：在 8 项高难度真机操作基准上，RT-H 平均成功率较扁平 RT-2 提升 15 个百分点（40% vs 25%），且每任务仅需 30 条键盘或语音纠偏示范即可将成功率推升至 63%（较暴跌至 13% 的遥操作基线 RT-2-IWR 高出 50 个百分点）；
-- 续前：但以 2026 年 WAM / GR00T 2 / π0.7 + MEM 的演进视角审视，其「9 维离散规则动词 + 55B 自回归词表双查询」范式存在工程天花板——语言短语无法传递力矩、速度与多分钟状态记忆，异步单步缓存也难以承接 50–1,000 Hz 的接触密集控制闭环。
+- 观点：==RT-H以语言动作作VLA分层接口，8项高难任务达40%（超RT-2 15 pp），加30条语言纠偏跃至63%==；难传力控与长程记忆。
+- 定义：RT-H（Action Hierarchies Using Language）是插入中层原子语言动作与在线语言纠偏的分层VLA架构。
+- 背景与归属：Google DeepMind与Stanford（Belkhale、Sadigh等）发arXiv:2403.01823v2，权重未开源。
 
 <!-- primary-visual-gallery:begin -->
 ![原论文 p.1 · Fig. 1: Given a task in language like “close the pistachio jar” and an image of the s…](assets/auto_pdf_84a54258_fig1.webp)
@@ -50,50 +40,39 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 ![原论文 p.12 · Fig. 8: We show the generalization capabilities of RT-H with completely unseen tasks…](assets/auto_pdf_84a54258_fig8.webp)
 <!-- primary-visual-gallery:end -->
 
----
+## 旧范式痛点与工程基线对照
+在RT-1到RT-2（55B PaLI-X）的扁平视觉-语言模型（VLM，复数VLMs）动作范式中，策略直接把高层任务指令与图像映射为256桶离散6-DoF动作。当训练Dataset（数据集）从语义相近的Kitchen（70K示范、6类任务、542种指令）扩充至含开闭开心果罐、抽纸巾、倒燕麦等24+异构任务的Diverse（30K示范，合计D+K 100K）时，高层任务描述毫无重叠，扁平RT-2出现严重数据共享失效（8项测试仅4项非零，均值25%）。更棘手的是，传统基于VR手柄的在线干预重加权基线（IWR，即Intervention Weighted Regression，对应RT-2-IWR）在少量新示范上微调会剧烈偏移底层动作分布，导致策略崩溃至13%。
 
-### 一、演化谱系定位：为什么 2024 年的 RT-H 是 VLA 分层化的关键转折点？
+- 分层切入点：DeepMind与Stanford在Imitation Learning（模仿学习）框架下提出基于语言的Action Hierarchies（动作层级结构，简称Hierarchies），将异构高层任务先分解为跨任务共享的中层Language Motions（细粒度可执行语言动作，如move arm forward、rotate arm right、close gripper），再解码底层连续动作。
+- 代价转换：新架构用语言拓扑结构打通跨任务样本共享与低成本纠偏，但在55B PaLI-X上跑两次前向带来算力墙，被迫采用异步单步缓存妥协。
 
-在 RT-1（2022）到 RT-2（2023）的早期 VLA 范式中，模型直接把「高层任务指令 + 当前图像」映射为 256 桶离散化的末端 6-DoF 增量与夹爪动作（即扁平映射 π(a | o, g)）。当训练池从语义相近的 Kitchen 70K 示范（6 类任务、542 条指令）扩展到包含开闭开心果罐、抽纸巾、燕麦倒碗等 24+ 类异构任务的 Diverse 30K 示范（合计 Diverse+Kitchen 100K）时，高层任务描述彼此毫无语义重叠，扁平 RT-2 出现严重数据共享失效（8 项核心测试任务仅 4 项非零成功率，均值 25%）。RT-H 提出的三项设计直接塑造了后续两代分层具身模型（π0.5 语义子任务、GR00T 2 WAM API、π0.7 MEM 长期语言日志）：
+## 双层查询分解、自动词表与语言纠偏机制
+RT-H通过三项简洁设计打通从感知到纠偏的工程闭环：
 
-### 显式双层查询分解（Language Motion Query π_h → Action Query π_l）
-- 先由 π_h(z | o, g)（Prompt：What skill should the robot do to [task]?）预测细粒度语言动作 z（如 move arm forward、rotate arm right、close gripper）。
-- 续前：再将 z 塞入 55B PaLI-X Encoder（冻结 22B ViT）作为条件输入给 π_l(a | o, g, z)（Prompt：What action should the robot do to [task], with current skill: [motion]?）解码 256 桶动作 token。
-- ⚠️ 为何拆成两次查询而非单次自回归 RT-H-Joint？（本工作台核查）：Table I 离线验证集 MSE 显示，RT-H 在 Kitchen 上为 24.9（RT-H-Joint 28.22、RT-2 30.2），在 D+K 上为 23.6（RT-H-Joint 25.44、RT-2 27.7）；
-- 续前：把语言动作 z 送入 Encoder 双向交互比放在 Decoder 单向自回归能降低约 20% 动作 MSE（而若使用真值标注 RT-H (GT)，MSE 可再降约 40% 至 17.8–17.9，暴露出 π_h 自身预测误差仍是主要瓶颈）。
+- 显式双层查询（π_h → π_l）：高层π_h(z|o,g)先预测语言动作z，再送入55B PaLI-X的Encoder（编码器，冻结22B ViT）与图像双向交互，由底层π_l(a|o,g,z)解码256桶动作。
+- 离线MSE对照（Table I）：相比单次自回归变体RT-H-Joint（语言与动作同解码器串行输出，Kitchen 28.22 / D+K 25.44）与扁平RT-2（30.2 / 27.7），双查询RT-H将MSE压低约20%至24.9与23.6；喂入真值动作更降至17.8–17.9，暴露π_h预测误差仍是瓶颈。
+- 零人工本体自动词表：团队放弃易漂移的人工切片标注，直接读取9维本体动作增量（3D平移+3D旋转+2D底盘+1D夹爪），滤除微动作后按幅值排序组合，零人工生成超2,500种语言短语（高频活跃约256种）。
+- 升维语言Corrections（在线纠偏）：操作员无需VR手柄，仅凭键盘或语音给出Intervention（实时语言干预，如move arm up）喂入π_l；微调仅用30条/任务的Correction Data（上采样50:1，50%预训练+23%动作+23%语言+4%纠偏配比）更新π_h并锁死π_l，即RT-H-Intervene变体，防污染解码器。
 
-### 零人工标注的本体感知自动词表（Automated Proprioception Labeling）
-- 团队发现人工离线标注细粒度动作极易因相机视角错觉和切分边界不一致引入噪声，转而直接读取 9 维动作增量（3D 末端位置 + 3D 旋转角 + 2D 底盘移动 + 1D 夹爪），过滤低于阈值的微动作并按幅值排序组合，零人工成本自动生成超过 2,500 种组合语言动作（实际高频活跃约 256 种）。
+- 异构任务语义割裂且VR遥操作微调崩盘 → 插入9维自动语言动作中间层并锁死底层仅修高层π_h → ==8项高难任务基础成功率由25%升至40%，加30条语言纠偏跃升至63%==（失效边界：若同步微调底层动作头则降至49%，且受限于π_l在分布外场景的物理精度上限）。
 
-### 纠偏从「遥操作动作空间」升维至「语言动作空间」
-- 人类操作员无需戴 VR 手柄抢夺底层 6-DoF 控制权，只需键盘热键或语音把预测错误改写为 move arm up 等短语直接喂给 π_l；随后仅更新 π_h（将纠正样本上采样 50:1，以 50% 预训练 + 23% 示范动作 + 23% 示范语言 + 4% 纠偏语言混合微调），即可避免污染底层动作解码器。
+## 真机定量实证与 2026 演进边界
+在D+K 100K数据集与55B PaLI-X底座上，论文围绕8项高难任务（每任务10局，共80局/方法）与分布外新场景/新物体开展实测：
 
----
+| 评测维度与对比基线 | 论文实测定量结果 | 口径与机制核查 |
+| --- | --- | --- |
+| D+K 8项高难真机基准 | RT-H均值40%胜RT-2(25%)，6/8任务非零（RT-2仅4/8，RT-H-Joint 8/8） | 精密开闭罐初始成功率仍偏低，且每任务10局置信区间较宽 |
+| 语言拓扑消融（RT-H-Cluster / OneHot） | 替换为256类K-Means动作聚类（RT-H-Cluster）整体略逊但开闭罐略胜；OneHot大幅滑坡 | 语言保留动作语义邻近性助迁移；聚类在极细轨迹更锐利 |
+| 在线Correction微调（30条/任务） | RT-H-Intervene升至63%（开闭罐+60%–70%）；连带微调底层约49%；RT-2-IWR跌至13% | 锁死π_l只修π_h防止分布偏移与零动作退化，是干净的工程杠杆 |
+| 分布外泛化（纯Kitchen训，50局） | 新场景高RT-2 8–12个百分点；未见新物体（梨/椰子水/奥利奥）均值65%胜55% | 底层运动描述词跨外观不变，充当抗视觉干扰几何正则 |
 
-### 二、真机定量实证与消融拆解（D+K 100K 数据集，PaLI-X 55B 底座）
+- 算力墙与表达天花板：为防55B双查询令控制频率腰斩，RT-H采用异步查询（用上一帧z_t解码a_t并预判z_{t+1}），在速度突变或碰撞边界易生1步滞后；Table III（表III）显示同一条move arm forward在不同任务伴随显著非主轴方差（x轴旋转标准差10.9），说明直角坐标文本动词无法传达夹持力、阻抗与接触刚度。
+- 新物体与多步细节：在Table II未见新物体评测（50局）中，RT-H在抓取（70%对比60%）与移动（60%对比50%）两类子任务均稳定领先RT-2，并在7/8高难任务上推进至更深阶段；但纯单步窗口缺乏短期抗遮挡记忆，原论文Section VI亦指出需在顶层叠加长程任务规划器方可支撑跨分钟作业。
+- 2026演进定位：RT-H确立了S2→S1分层接口思想，启发了π0.5语义子任务、GR00T 2像素提示与π0.7长程记忆，但纯文本运动词表已成历史过渡态——当代端侧系统已演进至像素空间提示（如GR00T 2 WAM API在YAM将成功率从40%拉至92%，配Jetson Thor 124 ms块控制与VFlash 537M扩散并行草稿）、潜空间视频预测（MAWAM）及多分钟操作日志（π0.7 MEM补齐15分钟记忆）。
 
-| 评测维度与对比基线 | 论文实测定量结果 | 本工作台口径与局限核查 |
-| :--- | :--- | :--- |
-| D+K 8 项高难任务真机基准（每任务 10 局 = 80 局/方法） | RT-H 平均成功率 40%，超过扁平 RT-2（25%）+15 个百分点；RT-H 在 6/8 任务取得非零成功率（RT-2 仅 4/8，RT-H-Joint 为 8/8），且在 7/8 任务阶段推进更深 | ⚠️ 绝对成功率偏低（本工作台核查）：即便作为最强基础模型，RT-H 在开/关开心果罐等精密任务上原始成功率仍低，需靠人类在线纠偏或阶段后训补足，且每任务仅测 10 局，95% Wilson 置信区间较宽 |
-| 语言空间 vs 离散簇 / 独热编码消融（RT-H-Cluster / RT-H-OneHot） | 把语言短语替换为 256 类 K-Means 动作聚类（RT-H-Cluster）整体略逊于 RT-H，但在极精密的开闭罐子任务上略胜；替换为无结构整数 ID（RT-H-OneHot）成功率大幅滑坡 | ✅ 语言拓扑结构价值核查：OneHot 抹掉了 move arm forward 与 move arm forward and left 的语义邻近性导致数据无法跨任务迁移；而 Cluster 在特定精细轨迹上更锐利，反向预告了后来「连续隐空间原语」对粗糙文本动词的替代 |
-| 在线纠偏微调样本效率（每任务仅 30 条成功纠偏轨迹） | RT-H-Intervene 将 8 任务均分从 40% 拉升至 63%（+23 pp），在开/关开心果罐上提升 60%–70%；同步微调动作头 RT-H-InterveneAction 仅升至约 49%（+9 pp）；遥操作基线 RT-2-IWR 反从 25% 跌至 13%（差 50 pp） | ✅ 策略退化机理核查（本工作台核查）：少量 VR 遥操作会剧烈偏移原策略动作分布导致崩溃，而 RT-H-InterveneAction 把模型自产的次优纠偏动作喂回 π_l 也会诱发零动作退化；锁住 π_l 只修 π_h 是 RT-H 最干净的工程贡献 |
-| 分布外泛化（纯 Kitchen 训练，新场景 & Table II 新物体 50 局） | 新场景（新建筑/光照/地板/背景）平均高出 RT-2 8–12 个百分点；未见新物体（梨、椰子水、奥利奥）均值 65% vs RT-2 55%（pick 70% vs 60%，move 60% vs 50%） | ✅ 泛化机制核查：底层运动描述词跨背景与跨物体外观保持不变，相当于为大模型提供了一层抗视觉干扰的几何正则瓶颈 |
-
----
-
-### 55B 双查询自回归算力墙与异步预测错位
-- 为避免在 PaLI-X 55B 上串行跑两次前向导致控制频率腰斩，RT-H 采用「异步查询（Asynchronous Querying）」——用上一帧预测的 z_t 解码 a_t，同时批量预判 z_{t+1}。
-- 续前：这一妥协在速度剧变或突发碰撞边界极易产生 1 步语义滞后；当代端侧 System-1 模型（如 GR00T 2 Turbo 2B 在 Jetson Thor 达 124 ms 规划 1.6 s 动作块、VFlash 537M 扩散草稿器并行解码）已将底层控制彻底脱离自回归文本词表。
-
-### 纯运动学直角坐标动词的表达天花板（无力控、无物体坐标系、无视觉未来）
-- Table III 统计显示同一条 move arm forward 在不同任务中伴随显著非主轴方差（如绕 x 轴旋转标准差 10.9），说明 RT-H 高度依赖 π_l 看图「脑补」精确位姿与抓握时机；
-- 续前：在缺乏触力觉闭环的富接触装配或非刚体操作中，纯靠离散 256 桶空间语言指令无法传达阻抗、夹持力与接触刚度——对比 GR00T 2 的 WAM API 直接在图像像素上画 2D 空间框/箭头（what-and-where 在 YAM 上把成功率从 40% 提至 92%），以及 MAWAM 通过未来帧视频 token 对齐物理演化，文字运动指令在空间精度上明显粗糙。
-
-### 无状态单步窗口 vs 多尺度长程记忆（π0.7 MEM）
-- RT-H 每步只看当前图像观测并输出当前瞬间运动短语，论文 Section VI 虽设想增加「长程任务规划层」，但本身既无短期时序抗遮挡编码、也无分钟级事件日志；这一缺口直到 Physical Intelligence 在 π0.7（MEM，arXiv:2603.03596）中才用「短期高频视频编码 + 长期百 Token 级文本操作日志」补齐 15 分钟连续作业记忆。
-
-### 失败模式暴露的底层依赖悖论
-- 论文 Section V-C 坦承当 π_l 本身在分布外场景过度冲出碗沿或夹爪闭合后状态变化微弱时，会出现 close gripper 死循环或「语言纠偏比遥操作更慢」的退化——换言之，语言层纠偏上限被底层连续动作策略的物理精度硬锁死。
+## 交叉核查与口径边界
+- 本工作台核查确认，Google DeepMind未在开源社区释放RT-H权重或100K私有数据，且Section V-C坦承当底层π_l在分布外冲出碗沿或状态变化微弱时，会陷入close gripper死循环或“语言纠偏慢于遥操作”的退化。
+- 本工作台推断，语言层纠偏的最终上限被底层连续动作策略的物理精度硬锁死，无法替代50–1,000 Hz高频力控与闭环视觉重规划。
 
 ---
 

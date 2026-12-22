@@ -14,6 +14,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Airtable founder on why AI changes the rules of business
+
+2026-12-21 · 来源：Sources (Alex Heath) · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/shorts/nXfPca0RoO0) · [本地原件](../../../../raw/db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902) · 固定版本 `digest-material-db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902@1`
+
+> 【信源巡检核心摘要】 Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.
+
+关联一手材料：
+
+- Airtable founder on why AI changes the rules of business（Sources (Alex Heath)）· [原站](https://www.youtube.com/shorts/nXfPca0RoO0) · [本地原件](../../../../raw/db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902) · 版本 `digest-material-db51d877b49444e9fb2d15af2e409a4712b51e88846f889ba4113b2074c08902@1`
+  > 【信源巡检核心摘要】 Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury. — 原文提取
+
 ### [Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)
 
 2026-12-06 · 来源：Sources (Alex Heath) · 状态：有来源缺口
@@ -95,6 +108,7 @@
 - `unavailable`：YouTube Short（https://www.youtube.com/shorts/yxndxNh5Rek）与完整访谈视频（https://www.youtube.com/watch?v=wOkZQD\_2wTY）受 YouTube 反爬/IP 限制无法直接提取字幕逐字稿，且 Sources 原站（https://sources.news/p/marc-benioff-ai-boom-saaspocalypse）全文逐字稿位于 Substack 付费订阅墙后；当前已抓取原站免费亮点全文并结合公开播客章节索引（含 00:41:28 TIME 段落）交叉核验 [线索](https://www.youtube.com/shorts/yxndxNh5Rek)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 - `not_disclosed`：Marc Benioff 未披露 TIME 杂志每日 AI 代理读取次数与人类独立访客的精确绝对值、代理读取广告的 CPM 计费标准或广告主 ROI 归因，亦未披露 Salesforce 所持 Anthropic 股权在最新一轮下的账面公允价值 [线索](https://sources.news/p/marc-benioff-ai-boom-saaspocalypse)（关联：[《TIME magazine owner Marc Benioff says more AI agents are reading it than humans》](../../blogs/TIME%20magazine%20owner%20Marc%20Benioff%20says%20more%20AI%20agents%20are%20reading%20it%20than%20humans.md)）
 
+- 《Airtable founder on why AI changes the rules of business》：Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.
 - [《Tobi Lütke calls Zuckerberg “one of the best entrepreneurs”》](../../blogs/Tobi%20L%C3%BCtke%20calls%20Zuckerberg%20%E2%80%9Cone%20of%20the%20best%20entrepreneurs%E2%80%9D.md)：已穿透 YouTube Short (5yCDe6W4dPo) 对应母节目《Tobi Lütke on the AI agent revolution and future of Shopify》（sources.news，2026-10-28），经官方 96,737 字符 Substack VTT 逐字稿核实 Lütke 对 Mark Zuckerberg 创始人治权、Llama 开源规范、Meta 70,000 人规模对比、2% 美国家庭 AI 付费率及 Shopify 内部 Reflexive AI 与 Dell GB300 本地化部署细节，并与库内既有同源拆解完成交叉区隔。
 - [《Sequoia’s Alfred Lin on the possibility of \$30 trillion companies》](../../blogs/Sequoia%E2%80%99s%20Alfred%20Lin%20on%20the%20possibility%20of%20%2430%20trillion%20companies.md)：已穿透 YouTube Short (g64ujmUW7PM) 对应母节目《Sequoia’s Alfred Lin on the state of AI investing》（sources.news，2026-12-04），取回官方页面笔记与 1h09m41s 完整 Substack VTT 逐字稿，核实 Alfred Lin 对未来十年 \$30T–\$60T 公司标尺、OpenAI/Anthropic 双押注决策、Sequoia of Tomorrow 精简与关停 London/Scouts 计划、Jensen Huang 复任请愿及 Noam Brown 扑克策略类比。
 - [《Shopify CEO on what MrBeast teaches kids about business》](../../blogs/Shopify%20CEO%20on%20what%20MrBeast%20teaches%20kids%20about%20business.md)：已穿透 YouTube Short (0Qli9nyVVpQ) 对应的真实母节目《Tobi Lütke on the AI agent revolution and future of Shopify》（sources.news，2026-10-28），并在官方 Substack VTT 全文逐字稿中核实 Tobi Lütke 关于 Shopify 独立站年轻化开店潮、MrBeast 内容中的资本复投教育效应及美国与欧洲早期 AI 采纳率分化的完整表述。

@@ -29,61 +29,55 @@ origin_domain: "other"
 > 用户关注点（TG）：whoop有没有发paper介绍他们的算法？以及团队关于健康/免疫力的研究，找到之后收录到工作台
 
 ## 观点
-- 观点：WHOOP 的学术论文体系本质上是「商业黑盒外围的循证护城河」——它通过大量发表睡眠/心率金标准对照、新冠呼吸率预警与百万级队列文章确立科学可信度，但核心产品壁垒（PPG 滤波、四阶段睡眠权重、Recovery 与 Strain 商业公式）从未开源；
-- 续前：实证上，WHOOP 适合追踪「个人长期夜间 RHR/HRV 基准偏移与行为规律性」，但不具备单晚精细睡眠分期（尤其深睡高估 +31.5 min、清醒漏检近六成）或无临床验证血压诊断的替代价值。
-- 定义：研究对象为《WHOOP 算法公开度、Healthspan 白皮书与第三方金标准验证（Sleep、HRV 与血压合规边界）》所涉核心产品、交易或技术方案，正文拆解其结构路径与关键指标。
-- 背景与归属：WHOOP 官方研究由内部 Performance Science / Research, Algorithms & Data 团队（SVP Emily R. Capodilupo、David M. Presby、Gregory J. Grosicki、Torey Lee 等）主导或资助。
-- 续前：早期的三篇核心验证研究（Miller et al., J Sports Sci 2020；Bellenger et al., Sensors 2021；
-- 续前：Miller et al., Biosensors 2021 与 Sensors 2022）均由澳大利亚 Central Queensland University（CQUniversity）睡眠实验室执行，第一作者 Dean J. Miller 的研究岗位直接由 WHOOP Inc. 赞助（部分数据采集后签署资助，论文 COI 明确披露）。
-- 续前：与之对照，2025 年发表的两项最新对照研究——比利时 University of Antwerp 团队（Schyvens et al., Sleep Advances 2025）与美国 Ohio State University / 空军研究实验室（Dial et al., Physiological Reports 2025）——均无 WHOOP 资助与利益冲突声明。
+- 观点：==WHOOP以商业黑盒叠加外围循证论文建立壁垒：夜间RHR/HRV趋势可用，但独立PSG显示WHOOP 4.0深睡高估+31.49分钟且清醒漏检近六成==。
+- 定义：本文系统核查WHOOP算法公开分层、WHOOP Healthspan（健康寿命模型）数学架构、第三方PSG/ECG金标准误差与FDA监管边界。
+- 背景与归属：综合WHOOP官方科研团队、CQUniversity赞助研究及安特卫普大学、俄亥俄州立大学/AFRL两项无资助独立研究与FDA公告。
 
-- 主要结论：WHOOP 从未开源其商业核心指标（四阶段睡眠分期分类器、PPG 原始脉冲滤波、Recovery 恢复度 0–100% 权重与 Day Strain 0–21 心血管负荷公式），但在「可拆解建模方法」与「金标准临床对照」两层公开发表了大量同行评审论文与白皮书：其一。
-- 续前：2025 年 9 月修订版 Healthspan 白皮书（与 Buck Institute 合作）完整披露了 WHOOP Age 与 Pace of Aging 的 Gompertz 全因死亡率转换公式（t = 10 * ln(HR)）及结构方程模型（SEM）去共线性修正；其二，2020 年 PLOS ONE 论文公开了基于 21 天滞后中位数基线的 COVID-19 夜间呼吸率 GBDT 五特征预警算法；
-- 续前：其三，2020–2025 年第三方实验室（CQUniversity、University of Antwerp、Ohio State/AFRL）的多项 PSG 与 ECG 对照试验证明，WHOOP 在夜间安静状态下 RHR/HRV 具备可用趋势精度（WHOOP 3.0 夜间 HRV ICC = 0.99，WHOOP 4.0 夜间 HRV CCC = 0.94、MAPE = 8.17%）。
-- 续前：但四阶段睡眠分期精度有限（WHOOP 4.0 独立 PSG κ = 0.37，深睡被系统性高估 +31.49 min），且 2025 年 7 月 Blood Pressure Insights 因宣称「medical-grade insights」收到 FDA 警告信。
+## 旧范式痛点与工程基线对照
+消费级可穿戴设备在长寿与健康（Health / HEALTH）追踪中长期面临“营销宣称高于临床精度”的工程瓶颈。腕部光电体积描记（PPG）极易受佩戴松动与运动伪影干扰，且主流厂商普遍将底层信号处理与商业打分封装为不透明黑盒。对照同期基线，早期腕带仅能输出基础步数与静态Heart Rate（心率，单位bpm），缺乏对Physiological（生理）恢复与长期Longevity（长寿）风险的统一度量；而竞品中，Oura Gen 3/4在指环端夜间静息心率与HRV一致性上已逼近心电金标准，Apple Watch S8与Fitbit Sense在多导睡眠（PSG）四阶段分期一致性上也分别达到κ=0.53与0.42。
 
-交叉档案：[WHOOP 健康与免疫力、呼吸率预警与衰老队列导读](WHOOP%20%E5%9B%A2%E9%98%9F%E5%81%A5%E5%BA%B7%E4%B8%8E%E5%85%8D%E7%96%AB%E5%8A%9B%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%A4%9C%E9%97%B4%E5%91%BC%E5%90%B8%E7%8E%87%E6%84%9F%E6%9F%93%E9%A2%84%E8%AD%A6%EF%BC%88COVID-19%EF%BC%89%E3%80%81%E7%96%AB%E8%8B%97%E5%85%8D%E7%96%AB%E5%8F%8D%E5%BA%94%E4%B8%8E%E8%A1%B0%E8%80%81%E9%98%9F%E5%88%97.md)
+- WHOOP的切入点与公开分层：WHOOP采取“底层传感与商业评分完全闭源、衍生医学与长寿模型半公开”的策略。其PPG抗运动伪影滤波、四阶段睡眠（Wake/Light/SWS/REM）神经网络权重、Recovery（0–100%恢复分）加权系数及Day Strain（0–21心血管负荷与心率储备换算函数）从未公开源码或参数表，论文中仅以proprietary algorithms一笔带过。
+- 半公开建模层：在衍生应用层，WHOOP借同行评审Studies（临床与流行病学研究）及白皮书公开了统计框架——含2020年PLOS ONE 21天滞后基线COVID-19呼吸率GBDT五特征预警（阈值0.3）、2024年BMJ Open（NCT05809362）耶鲁房颤WARN方案，及2025年9月Buck Institute联合Healthspan（HEALTHSPAN）白皮书。
+- 透明度代价转换：用户虽能验证高层流行病学方程，却无法审计底层PPG与睡眠分期误差向衰老评分的级联传导。
 
-- 续前：· [WHOOP 公司研究主稿](../whoop/research.md)
-
-### 1. 口径与利益披露及算法公开度分层
-
-- 本工作台核查（算法开源 vs 黑盒边界）：✅ 已核查全文确认，WHOOP 在公开文献中采取「底层传感与商业评分闭源、衍生医学/长寿模型半公开」策略：
-  1. 完全闭源黑盒：PPG 脉搏波抗运动伪影滤波器、四阶段睡眠（Wake/Light/SWS/REM）神经网络/机器学习分类权重、Recovery（0–100% 绿黄红恢复分）中 HRV/RHR/睡眠/呼吸率的精确加权系数、以及 Day Strain（0–21 对数心血管负荷）与 Heart Rate Reserve 换算函数，均未在任何论文中公开源码或参数表；现有论文仅用「proprietary algorithms」一笔带过。
-  2. 公开统计/特征架构：2025 年 9 月修订版 Healthspan 白皮书公开了 WHOOP Age 与 Pace of Aging 的流行病学转换方程；2020 年 PLOS ONE 公开了呼吸率感染检测的 5 个特征工程定义及 GBDT 分类阈值（0.3）；2024 年 BMJ Open（NCT05809362）公开了心房颤动预警算法 WARN 的临床验证方案。
-
-### 2. 关键算法建模与第三方金标准（PSG / ECG）实测对照
-
+## 第三方金标准（PSG / ECG）实测对照与赞助落差
 ![WHOOP 睡眠分期、心率/HRV 金标准对照及透明度边界（2020–2025）](assets/whoop_validation_benchmark.svg)
 
-### 2.1 睡眠分期与夜间心率/HRV：赞助实验室 vs 独立第三方落差
+梳理2020至2025年六项金标准对照实验可见，赞助实验室与无利益冲突独立实验室的结论存在显著分化：
 
-| 研究与年份 | 机构与资助归属 | 硬件与金标准对照 | 实测关键指标与误差 | 本工作台复核与边界标注 |
+| 研究与年份 | 机构与资助归属 | 硬件与金标准对照 | 实测关键Metrics（量化指标）与Values（实测值） | 复核与口径边界 |
 | --- | --- | --- | --- | --- |
-| Miller et al., J Sports Sci 2020 (PMID 32713257) | CQUniversity（早期研究组） | WHOOP 2.0 vs PSG（12 名成人，86 晚，人工输入就寝时间） | 两阶段（睡/醒）一致率 89%、睡眠敏感度 95%、清醒特异度 51%、κ = 0.49；四阶段一致率 64%、κ = 0.47（Light 62%、SWS 68%、REM 70%）；TST 偏差 +8.2 +/- 32.9 min | ⚠️ 人工输入就寝时间高估了真实自由生活下的自动入睡判定表现。 |
-| Bellenger et al., Sensors 2021 & Erratum 2022 (PMC8160717) | Univ. of South Australia + CQUniversity（WHOOP 资助 Miller 岗位） | WHOOP PPG vs ECG（15 次采样，Ln RMSSD） | HR 偏差 <= 0.39 +/- 0.38%、LoA <= 1.56%（低于 CV 10–11%）；Ln RMSSD 偏差 1.66 +/- 1.80%、LoA +/- 5.93% | ⚠️ Ln RMSSD 的 LoA（+/- 5.93%）已接近或超过自身日常 CV（3–13%）与 SWC（1.5–6.5%），单次读数需结合个人基线解释。 |
-| Miller et al., Biosensors 2021 (PMC8226553) | CQUniversity（WHOOP 资助 Miller 岗位） | WHOOP 3.0（自动 vs 手动）vs Actical vs PSG（6 人，54 晚） | 自动检测两阶段一致率 86%、睡眠敏感度 90%、清醒特异度 60%、四阶段一致率 63%；自动模式低估 SWS 15.5 min | ⚠️ 样本仅 6 名健康年轻人（23.0 +/- 2.2 岁），无法覆盖中老年、失眠或心律失常患者。 |
-| Miller et al., Sensors 2022 (PMC9412437) | CQUniversity（实验室受 WHOOP 经费与设备支持） | WHOOP 3.0 vs Apple Watch S6 / Garmin 245 / Polar / Oura Gen 2 / Somfit vs PSG & ECG（53 名成人，单晚） | WHOOP 3.0 两阶段 86%（κ = 0.44，清醒敏感度 56%）、四阶段 60%（κ = 0.44，Light 58%、Deep 62%、REM 66%）；夜间 HR 偏差 -0.3 +/- 1.0 bpm（ICC = 0.99）、HRV RMSSD 偏差 -4.5 +/- 3.9 ms（ICC = 0.99） | ✅ 与 Oura Gen 2（两阶段 89% κ = 0.51，四阶段 61% κ = 0.43，HRV ICC = 0.63）相比，WHOOP 3.0 在该实验室内夜间 HRV 相关性显著占优；⚠️ 但该研究在 SWS 窗口对齐方面天然契合 WHOOP 定义。 |
-| Schyvens et al., Sleep Advances 2025 (PMC12038347) | University of Antwerp（无 WHOOP 资助） | WHOOP 4.0（n=40）vs Fitbit Sense / Charge 5 / Apple Watch S8 / Garmin / Withings vs PSG（总 n=62，平均 46.0 岁） | WHOOP 4.0 四阶段 κ = 0.37 +/- 0.16（低于 Apple Watch S8 的 0.53 与 Fitbit Sense 的 0.42）；睡眠敏感度 93.58%、清醒特异度 40.13%；TST 高估 +24.46 min（p = 0.010）、Deep（N3）高估 +31.49 min（PSG 60.59 vs WHOOP 92.08 min，p < 0.001）、REM +15.28 min、Light -28.54 min、Wake -24.50 min | ✅ 独立大龄样本（均龄 46 岁，BMI 28.8）首次暴露 WHOOP 4.0 显著高估深睡（约 52%）且漏检约 60% 夜间清醒时间（Wake 识别率 40.13%）。 |
-| Dial et al., Physiol Rep 2025 (PMC12367097) | Ohio State Univ. & AFRL（无利益冲突） | WHOOP 4.0 vs Oura Gen 3 / Gen 4 vs Garmin Fenix 6 / Polar vs ECG（13 人，536 晚） | RHR：Oura Gen 4（CCC = 0.98, MAPE = 1.94%）与 Gen 3（CCC = 0.97, MAPE = 1.67%）优于 WHOOP 4.0（CCC = 0.91, MAPE = 3.00%）；HRV：Oura Gen 4（CCC = 0.99, MAPE = 5.96%）优于 WHOOP 4.0（CCC = 0.94, MAPE = 8.17%） | ⚠️ WHOOP 随后在 Physiol Rep 2025（Grosicki & Presby, PMC12701519）发表学术辩护，指出 Dial 2025 用整晚 ECG 均值对照 WHOOP 仅在末段慢波睡眠（SWS）采样的口径差异；❌ 本工作台推断：即便口径不同，日常用户更常遭遇佩戴松动与运动伪影，抗阻训练中 Støve 2022（PMID 36803578, n=29）已实测 WHOOP 3.0 在坐姿划船与波比跳时与 Polar H10 相关度降至 rho > 0.383。 |
+| Miller et al., J Sports Sci 2020 (PMID 32713257) | CQUniversity（早期合作组） | WHOOP 2.0 vs PSG（12人，86晚，手工录入就寝） | 两阶段一致率89%（κ=0.49，睡敏95%/醒特51%）；四阶段64%（κ=0.47，Light 62%/SWS 68%/REM 70%）；TST偏差+8.2±32.9 min | 手工录入就寝时间高估了自由生活自动入睡判定 |
+| Bellenger et al., Sensors 2021 (PMC8160717) | 南澳大学+CQUniversity（WHOOP资助） | WHOOP PPG vs ECG（15次采样，Ln RMSSD） | HR偏差<=0.39±0.38%、LoA<=1.56%；Ln RMSSD偏差1.66±1.80%、LoA±5.93% | Ln RMSSD的LoA接近自身日常CV（3–13%）与SWC（1.5–6.5%） |
+| Miller et al., Biosensors 2021 (PMC8226553) | CQUniversity（WHOOP资助） | WHOOP 3.0（自动 vs 手动）vs PSG（6人，54晚） | 自动两阶段86%（睡敏90%/醒特60%）、四阶段63%；自动模式低估SWS 15.5 min | 样本仅6名健康青年（23.0±2.2岁），缺中老年与失眠患者 |
+| Miller et al., Sensors 2022 (PMC9412437) | CQUniversity（受WHOOP资助） | WHOOP 3.0 vs Apple S6/Oura Gen 2等 vs PSG/ECG（53人） | 两阶段86%（κ=0.44，醒敏56%）、四阶段60%（κ=0.44）；夜间HR偏差-0.3±1.0 bpm（ICC=0.99）、HRV偏差-4.5±3.9 ms（ICC=0.99） | 夜间HRV相关性优于Oura Gen 2（ICC=0.63），但SWS采样窗契合WHOOP口径 |
+| Schyvens et al., Sleep Advances 2025 (PMC12038347) | 安特卫普大学（无WHOOP资助） | WHOOP 4.0（n=40）vs Apple S8/Fitbit等 vs PSG（总n=62，均龄46岁） | 四阶段κ=0.37±0.16（低于Apple S8 0.53、Fitbit 0.42）；睡敏93.58%、醒特40.13%；TST +24.46 min、N3深睡+31.49 min（92.08 vs 60.59）、REM +15.28、Light -28.54、Wake -24.50 | 独立大龄样本（BMI 28.8）暴露深睡高估约52%且漏检约60%夜间清醒 |
+| Dial et al., Physiol Rep 2025 (PMC12367097) | 俄亥俄州立大学&AFRL（无资助） | WHOOP 4.0 vs Oura Gen 3/4/Garmin vs ECG（13人，536晚） | RHR：Oura Gen 4（CCC=0.98, MAPE 1.94%）优于WHOOP 4.0（CCC=0.91, MAPE 3.00%）；HRV：Oura Gen 4（CCC=0.99, MAPE 5.96%）优于WHOOP 4.0（CCC=0.94, MAPE 8.17%） | WHOOP辩称自身仅采末段慢波睡眠（PMC12701519），但自由生活仍受佩戴与伪影制约 |
 
-### 2.2 Healthspan 白皮书（2025-09 修订）：WHOOP Age 与 Pace of Aging 建模拆解
+- 腕部PPG抗运动伪影局限加单晚分期分类器闭源 → 在无资助大龄队列与动态训练场景下误差放大 → ==WHOOP 4.0独立PSG四阶段κ仅0.37、深睡高估+31.49分钟，抗阻相关度跌至0.383==（失效边界：夜间安静状态下个人长期RHR/HRV基准偏移仍具较高趋势参考性）。
 
-- 数学模型与 9 项输入：WHOOP 联合 Buck Institute for Research on Aging（CEO Eric Verdin 撰写序言）于 2025 年发布、2025-09-04 修订的白皮书（42 页，101 篇参考文献）披露。
-- 续前：WHOOP Age 将长寿研究中的「全因死亡率风险比（Hazard Ratio, HR）」依据 Gompertz 死亡率定律（20–25 岁后死亡风险每 8–10 年翻倍，即每年上升约 10%）转化为「有效年龄差（Effective Age Delta）」：t = ln(eb) / ln(ec) = ln(HR) / 0.1 = 10 * ln(HR)。
-- 续前：模型横跨睡眠（Sleep Consistency >= 70%、Sleep Duration 7–9 小时）、运动（每日步数年轻成人 8,000 / 60 岁以上 5,600、HR Zone 1–3 每周 70–100 分钟、Zone 4–5 每周 7–10 分钟、力量训练 >= 40 分钟/周且在 2 小时封顶）与体能（VO2 Max、夜间 RHR 男性 < 60 bpm / 女性 < 64 bpm。
-- 续前：手工或体脂秤输入的瘦体重比例 Lean Body Mass 30 岁基准男性 >= 80% / 女性 >= 67%）共 9 项指标。WHOOP Age 使用过去 6 个月滚动窗口，Pace of Aging（-1.0x 至 3.0x）则将最近 30 天均值向未来 6 个月外推。
-- 协方差去重与内部问卷验证：为避免 VO2 Max 与 RHR 等高相关指标被重复加减年龄，团队基于会员真实协方差矩阵构建结构方程模型（SEM）计算调整系数。
-- 续前：2025 年春季在 Digital WHOOP Labs 开展的横断面问卷（Health History Questionnaire，主观健康评分共 N = 23,112）显示：自评健康为 poor（n = 120）者平均 WHOOP Age Delta 为 +5.96 岁，fair（n = 1,056）为 +3.86 岁，good（n = 6,435）为 +0.47 岁。
-- 续前：very good（n = 11,179）为 -2.83 岁，excellent（n = 4,322）为 -5.05 岁（p < 0.0001）；慢病分层中，无慢病者（n = 18,266）均值 -2.49 岁，2 型糖尿病（n = 109）为 +3.75 岁，2 种及以上慢病（n = 322）为 +3.79 岁（p < 0.001）。
-- ✅ 本工作台核查（Healthspan 模型局限）：白皮书第 37–38 页坦承三项根本约束——其一，所有 HR 源自观察性流行病学文献而非干预性因果 RCT；其二，模型未纳入营养饮食、社交连接与心理健康；其三，WHOOP Age 是风险比映射而非剩余寿命预测（引用 Pang & Hanley 2021）。
-- 续前：此外，Pace of Aging 仅基于 30 天窗口，短期高强度训练周期、跨时区差旅或急性感染即可引起指标剧烈波动，不宜误读为细胞衰老速度在数周内发生实质逆转。
+## Healthspan 白皮书与 WHOOP Age 数学架构
+2025年9月4日修订版Healthspan白皮书（与Buck Institute合作，CEO Eric Verdin作序，42页、101篇文献）首次完整披露了WHOOP Age（生物学等效年龄评估指标）与Pace of Aging（衰老速率指标，范围-1.0x至3.0x）的推导机制。
 
-### 3. 赛道横向对比与 FDA 监管合规边界
+- Gompertz死亡率映射方程：基于Gompertz定律（20–25岁后人类全因死亡率MORTALITY / Mortality每8–10年翻倍，即每年上升约10%），模型将流行病学文献中的全因死亡RISK（相对风险比，Hazard Ratio即HR）直接换算为有效AGE（年龄差，Effective Age Delta）：t = ln(HR) / 0.1 = 10 × ln(HR)。
+- 睡眠与运动Behavior（行为）输入：覆盖睡眠（规律度>=70%、时长7–9小时）与Exercise（运动，含年轻成人日步数8,000或60岁以上5,600、HR Zone 1–3每周70–100分钟、Zone 4–5每周7–10分钟、力量训练>=40分钟/周且2小时封顶，能耗常以代谢当量MET即静息耗氧倍数映射）。
+- 体能Function（生理功能）输入：纳入VO2 MAX（最大摄氧量）、夜间静息心率RATE（男性<60 bpm/女性<64 bpm）以及手工或体脂秤录入的瘦体重比例（30岁基准男性>=80%/女性>=67%）。
+- 窗口设计与SEM去共线性：WHOOP Age采用过去6个月滚动窗口，Pace of Aging则把最近30天均值向未来6个月外推；为防止VO2 Max与RHR等高相关变量重复加减年龄，团队基于会员真实协方差矩阵构建结构方程模型（SEM）进行权重修正。
+- 自评健康分层（Digital WHOOP Labs，N=23,112）：自评poor（n=120）均值WHOOP Age Delta为+5.96岁，fair（n=1,056）+3.86岁，good（n=6,435）+0.47岁，very good（n=11,179）-2.83岁，excellent（n=4,322）-5.05岁（p<0.0001）。
+- 慢病分层对照：无慢病者（n=18,266）均值-2.49岁，2型糖尿病（n=109）+3.75岁，2种及以上慢病（n=322）+3.79岁（p<0.001）。
 
-- 穿戴设备算法透明与监管分水岭（2025–2026）：
-  1. 医疗软件（SaMD）红线：2025-07-14 FDA 向 WHOOP 发出正式警告信（MARCS-CMS 709755），指出 WHOOP 5.0 / WHOOP MG 推出的「Blood Pressure Insights（BPI）」无袖带血压估算功能因在官网使用「medical-grade health & performance insights」措辞、使用绿黄橙三色阈值并将该功能绑定在含 ECG 医疗功能的最高订阅档，构成未获 510(k) 许可的二类医疗器械（同期 Aktiia G0 K250415 与 Apple 高血压通知 K250507 均走了 FDA 510(k) 通道）。直至 2026-01-06 FDA 修订《General Wellness: Policy for Low Risk Devices》（Docket FDA-2014-N-1039），明确光学血压监测若仅展示相对个人基线的健康信息且删除「medical-grade」临床声明，可落入通用健康豁免范围（Karow, JMIR 2026, PMC12822547）。
-  2. 临床心律验证路径：在房颤（AFib）监测领域，WHOOP 与 Yale School of Medicine 合作在 BMJ Open（2024, NCT05809362）发表了 WARN 算法 7 天穿戴对照 BioTel ePatch 心电贴片的前瞻性协议，走规范临床验证路线；而在 2026 年 10 月发表于 Sleep Medicine 的 World Sleep Society 消费级睡眠追踪器标准化规范（PMID 42869703）中，学术界正式确立了「允许前端算法保持商业闭源、但强制后端输出统一语义、元数据与质量置信标志」的行业妥协范式。
+- 观察性流行病学HR静态换算叠加30天短窗外推 → 短期高强度训练、差旅或感染即触发指标剧烈波动 → ==WHOOP Age仅反映行为与体能对死亡风险的统计映射，不可等同于剩余寿命预测或细胞衰老逆转==（失效边界：白皮书第37–38页明确未纳入饮食营养、社交连接与心理健康）。
+
+## FDA 监管红线与行业合规演进
+2025至2026年，无袖带血压与消费级睡眠追踪器成为医疗软件（SaMD）监管分水岭，对WHOOP商业化产生直接Impact（合规与产品冲击）：
+
+- 2025-07-14 FDA警告信（MARCS-CMS 709755）：针对WHOOP 5.0 / MG推出的Blood Pressure Insights（BPI）无袖带血压估算，FDA认定官网“medical-grade”表述、三色阈值及绑定ECG高阶订阅档构成未获510(k)许可的二类医疗器械（同期Aktiia G0 K250415与Apple K250507均走510(k)）。
+- 2026-01-06通用健康豁免修订：FDA更新《General Wellness: Policy for Low Risk Devices》（Docket FDA-2014-N-1039），明确光学血压监测若仅展示相对个人基线的健康趋势并删除“medical-grade”临床宣称，可落入低风险豁免范围（Karow, JMIR 2026, PMC12822547）。
+- 睡眠追踪器行业妥协范式：2026年10月《Sleep Medicine》发布的World Sleep Society标准化规范（PMID 42869703）正式确立“允许前端算法维持商业闭源，但强制后端输出统一语义、元数据与质量置信标志”的行业共识。
+
+## 交叉核查与口径边界
+- 本工作台核查确认，早期CQUniversity三篇高分验证论文的一作Dean J. Miller岗位由WHOOP资助（论文COI明确披露），而2025年两项无资助独立研究（安特卫普大学、俄亥俄州立/AFRL）均录得更低的四阶段睡眠κ值与更高的HRV误差；抗阻训练动态场景下Støve 2022（n=29）亦证实划船与波比跳时心率相关度显著下滑。
+- 本工作台推断，WHOOP的真实价值落在“个人长期夜间RHR/HRV基线偏移与行为规律性监控”，若将其单晚深睡分钟数、30天Pace of Aging波动或未经510(k)认证的光学血压读数视作临床诊断依据，均构成明显的越界误用。
 
 ---
 

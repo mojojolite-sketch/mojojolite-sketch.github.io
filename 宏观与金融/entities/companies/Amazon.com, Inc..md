@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - → [Anthropic](../companies/Anthropic.md) · 投资 / 领投（human_certified/verified）
-- → [OpenAI](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/OpenAI.md) · 投资 / 领投（human_certified/verified）
+- → [OpenAI](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/OpenAI.md) · 投资 / 领投（human_certified/verified）
 - ← Karthika Shankar · 任职 / 隶属 · Recruiting Operations Leader (12+ years)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Kelin Yu](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Kelin%20Yu.md) · 任职 / 隶属（rule_verified/verified）
 - → [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 投资 / 领投（rule_verified/verified）

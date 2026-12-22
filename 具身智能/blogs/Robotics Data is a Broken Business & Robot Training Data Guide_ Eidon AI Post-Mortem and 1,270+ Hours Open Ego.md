@@ -27,35 +27,33 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083) · 固定材料版本 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083@1` · [一手原站](https://bycrux.com/insights/robotics-data-is-a-broken-business)
 
 ## 观点
-- 观点：Eidon AI 于 2024 年起步多模态数据、2025 年初转向机器人领域（构建全身臂追踪 + 第一视角视频平台及初代 Eidon hand），关停时将全量采集的 1,270+ 小时配对家庭第一视角视频与 7 点上肢 IMU 追踪数据集（`eidon-ai/tracker-pov` 与 `eidon-ai/tracker-pov-imu`）以 CC-BY-4.0 协议开源至 Hugging Face。
-- 续前：证据边界在于：该案例直接证伪的是「低精度众包穿戴原始数据掮客」商业路径，仍需与「高精力控工业遥操作硬件/高良率传感同步工具链/中立物理仿真评测体系」的技术壁垒区分开来。
-- 定义：去中心化具身数采公司 Eidon AI 在运营两年多后于 2026-09-22 宣布停摆并开源全部资产，其联合创始人 Sam Padilla 的复盘指出纯第三方独立售卖原始具身采集数据难以跑通商业模式。该模式面临三重结构性约束：全球付得起百万美元级数据合同的前沿实验室大客户仅约 20 家、穿戴硬件制造与跨国运维及非标重定向格式定制持续吞噬毛利、客户真机车队商业部署后自动回流高价值同分布长尾数据将替代第三方外包数采。
-- 背景与归属：场景与利益相关标注：本文作者 Sam Padilla（`@theSamPadilla`，前 Google Cloud Web3 创始团队成员）与前 DeepMind 研究员 Peter Toth（CEO）联合创立 Eidon AI（曾获 Framework Ventures 领投、cyber·Fund 参投 350 万美元种子轮）。
-- 续前：在 2026-09-22 官号 `@eidon_ai` 关停公司并开源全部数据后撰写本复盘，46 天后发布续篇《[The State of Robotics Data In 2027](The%20State%20of%20Robotics%20Data%20In%202027.md)》，此后转型创立应用级 AI 与数据撮合公司 By Crux（`bycrux.com`）。
-- 续前：相比仍在融资路演的在业数采创始人（如 PrismaX 等 DePIN 数采项目），其停摆后复盘脱离了募资吹捧激励，属于可信度极高的「负面证伪一手史料」。
 
-### 硬件与众包采集管线还原（Crowdsourced Capture Pipeline：头戴第一视角 + 7 点上肢 IMU 穿戴套件与初代 Eidon hand）
-- Eidon AI（法人 Solidic Labs Inc.，Co-founder & Head of Product 为 Sam Padilla，CEO 为前 DeepMind 研究员 Peter Toth，Seed Backing 获 Framework Ventures 领投、cyber·Fund 参投 \$3.5M）2025 年初由早期多模态数据转型切入机器人赛道。
-- 续前：构建全臂追踪、第一视角视频平台及初代 Eidon hand，试图用去中心化众包激励网络解决具身智能的物理交互数据匮乏：向全球家庭贡献者寄送自研头戴式第一视角相机、追踪手套与 7 点上肢惯性测量单元（7-Point IMU Harness），采集做饭、清洁、叠衣等非结构化家务操作；
-- ✅ 物理与工程瓶颈复核（Extreme Upfront Physical Friction & Shifting Customer Specs，本工作台核查）：本工作台核查确认，与本工作台追踪的 复旦/地平线 Ego4WAM、通研院/Sharpa UVTA 视触觉外骨骼 及 UMI-Live 相比。
-- 续前：众包寄送轻量化 IMU + 头戴相机面临两个致命物理折损：一是缺乏毫米级末端 6-DoF 绝对位姿（SLAM 在家庭纹理缺失墙面易漂移，7 点 IMU 积分存在累积漂移）与指尖接触力反馈，且不同下游实验室要求截然不同的 URDF 关节角重定向格式（Shifting Customer Specs）。
-- 续前：导致「录制时长（Recorded Hours）$\neq$ 可训练有效时长（Usable Training Hours）」；二是前置硬件制造资本开支（Upfront CapEx）、硬件损坏率、跨国海关延误与逐条人工清洗把本应轻资产的众包网络变成了重运营苦力活。
+- 观点：==纯第三方众包卖具身原始数据是Broken Business，受困20家买家池、硬件摩擦与内置消亡期==；关停开源1,270+小时。
+- 定义：Eidon AI停摆复盘及开源1,270+小时家庭视频加7点IMU语料。
+- 背景与归属：Co-founder Sam Padilla停摆后撰写，脱离募资激励。
 
-### ⚠️ 商业模式对比复核：狭窄买家池（Tiny Enterprise Buyer Pool）与内置消亡期（Temporary Safety Drivers，本工作台推断）
-- 本工作台推断，对比本工作台「AI训练与数据」赛道中的 Scale AI、Mercor 与 Trajectory，纯第三方具身原始数采在供需两端同时遭遇挤压（Tiny Enterprise Buyer Pool 仅约 20 家前沿实验室如 Physical Intelligence、Figure、Skild AI、Generalist AI、Tesla、1X）：
+## 命题界定、主旨定义与操作框架
 
-| 维度 | LLM 后训练/专家数据商（Scale / Mercor / Trajectory） | 第三方独立具身数采商（Eidon AI / 众包 DePIN 数采） | 全栈具身基模自建数据管线（Generalist / $\pi$ / Skild） |
-| :--- | :--- | :--- | :--- |
-| 有效大买家数量 | 数百家（基座大厂 + 金融/医疗/法律海量垂直企业） | 仅 ~20 家融资过亿的前沿机器人实验室 | 内部自用，无需外部商务定制拉锯 |
-| 交付格式标准化 | 极高（纯文本/代码 JSONL、Docker 评测镜像） | 极低（相机内参、IMU 频率、灵巧手自由度各异） | 与自家模型架构（如 GEN-1.5 / $\pi_{0.7}$）原生紧耦合 |
-| 边际交付成本 | 纯软件分发，一次构建多客复用 | 重物理摩擦（硬件制造、寄送损耗、标定漂移清洗） | 前期重资产自采，后期靠部署车队（Fleet Flywheel）零边际回流 |
-| 终局生命周期 | 随企业持续后训练（Continual Post-Training）长期存在 | 临时拐杖（Safety Drivers），车队起量后即被抛弃 | 数据飞轮随商业工位扩张呈复利正反馈 |
+2026-09-22，运营逾两年的去中心化Embodied AI数采公司Eidon AI（官号EIDON，注册实体Solidic Labs Inc，简称Labs Inc即其美国注册法人主体）宣布停摆，并将1,270+至1,500+小时配对家庭第一视角视频与7点上肢IMU Corpus语料以CC-BY-4（创作共用署名4.0宽松开源许可协议）开源至Hugging Face。该公司由Sam Padilla与前DeepMind研究员Peter Toth联合创立，曾获Framework Ventures（专注Web3与去中心化基础设施的领投风投机构）领投、cyber·Fund参投的\$3.5M种子Backing融资，早期经Discord（贡献者测试与反馈的即时社区平台）动员全球家庭采集员并自研初代Eidon hand与Capture Pipeline（头戴相机、追踪手套加7点上肢IMU的穿戴式众包采集管线）。
 
-### 观点
-- 观点：Sam Padilla 与 `@eidon_ai` 对 Eidon AI 关停的复盘精准印证了本工作台「概念历程五步」对早期错误路径的否定——脱离特定执行器闭环与下游部署场景、单纯靠众包卖「非标穿戴原始视频/IMU 小时数」的独立具身数据掮客模式在单位经济模型上不成立；
-- 续前：具身数据层的真正生存空间仅存在于两处：一是具备高良率硬件同步壁垒的新一代传感硬件与中立物理评测工具链（参见 [Maxinsights《Beyond 1M Hours》](Beyond%201M%20Hours_%20The%20Data%20Scaling%20Laws%20of%20Physical%20AI.md) 与。
+Padilla复盘指出，纯第三方兜售具身原始数据是结构性Broken Business（商业模式难以闭环的破产生意），卡死在三重约束：
 
-[micro1 评测](micro1%20%E5%8F%8C%E8%87%82%E4%BB%BF%E7%9C%9F%E8%AF%84%E6%B5%8B%EF%BC%9A800%20%E6%AC%A1%E8%AF%95%E9%AA%8C%E4%BB%85%E5%AE%8C%E6%88%90%2011%20%E6%AC%A1%EF%BC%8C213%20%E6%AC%A1%E2%80%9C%E5%AE%8C%E6%88%90%E2%80%9D%E5%85%A8%E6%98%AF%E8%AF%AF%E6%8A%A5.md)），二是稀缺商业现场准入网络与绑定高复用末端硬件的闭环部署数据回流。
+- 狭窄买家池：不同于企业SaaS或LLM后训练，全球付得起百万美元级数据合同的Enterprise Buyer Pool（具备采购预算的机构买家池）仅约20家Frontier Labs（融资过亿的前沿具身模型实验室，如Physical Intelligence、Figure、Skild AI、Generalist AI、Tesla、1X）。
+- 极重物理摩擦与非标需求：前置硬件CapEx、跨国寄送损毁、标定漂移清洗，叠加各实验室互不兼容的Customer Specs（涵盖原始IMU流到特定URDF重定向格式的定制交付规范），彻底摧毁跨客户毛利复用率，导致录制小时远不等于可用训练小时。
+- 内置消亡期：第三方数采商自带Expiration Date（商业生命周期到期日），沦为临时安全员——一旦全栈实验室部署商业车队，真机自动回流高价值同分布长尾数据，纯外包数采即被去中介化。
+
+约20家买家池叠加非标定制硬件摩擦 → 跨客毛利归零且面临真机车队回流替代 → ==Eidon AI两年烧完\$3.5M后关停并开源1,270+小时语料==（失效边界：该证伪针对低精度众包数据掮客，不涵盖高良率硬同步传感与中立评测工具）。
+
+| 维度 | LLM后训练数据商 | 第三方独立具身数采（Eidon AI） | 全栈基模自建管线 |
+| --- | --- | --- | --- |
+| 有效大买家 | 数百家大厂与垂直企业 | 仅约20家前沿实验室 | 内部自用免定制拉锯 |
+| 交付标准化 | 极高（文本/代码JSONL） | 极低（内参/IMU/URDF各异） | 与自家基模原生紧耦合 |
+| 终局生命周期 | 随持续后训练长期存在 | 车队起量后即被替代 | 随商业工位扩张复利回流 |
+
+## 交叉核查与口径边界
+
+- 本工作台核查（物理折损）：家庭无纹理墙面易致轻量化SLAM与7点IMU积分漂移且缺指尖力反馈，证实其“录制时长不等于可用时长”的判断成立。
+- 本工作台推断（生存空间分化）：独立具身数据商若想存活，须转向高良率硬同步传感/中立物理评测工具链，或绑定高复用末端硬件切入闭环现场部署回流。
 
 ---
 
