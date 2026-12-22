@@ -78,12 +78,12 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 - Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation · NVIDIA · [原站](https://blogs.nvidia.com/blog/practice-makes-precise-at-corl-nvidia-and-partners-reveal-how-robots-rehearse-delicate-work-in-simulation/) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/d273e5e1d465d065256ddd61e2eba32e967ef39631581e6a9e8eda97ed85da59)
   材料版本 `digest-material-d273e5e1d465d065256ddd61e2eba32e967ef39631581e6a9e8eda97ed85da59@1`；获取方式 `web_search_verified_primary`。
-  > Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation  Source URL: — 原文提取
+  > Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation Source URL: — 原文提取
   > Warp renderer), and kit-less visualizers, plus agent-assisted environment setup and reinforced post-training pipelines. Integrating Newton into Isaac Lab 3.0 RL pipelines delivers up to 2.5x higher simulation/training throughput — 原文提取
 - isaac-sim/IsaacLab (Isaac Lab 3.0.0 Open-Source GitHub Repository) · NVIDIA · [原站](https://github.com/isaac-sim/IsaacLab) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/86e124c8d79ff7f340d711146a9124da7b6a1ba298e9b6d0fe67c2cc1844805a)
   材料版本 `digest-material-86e124c8d79ff7f340d711146a9124da7b6a1ba298e9b6d0fe67c2cc1844805a@1`；获取方式 `http_full_text_snapshot`。
-  > GitHub Repository Snapshot: isaac-sim/IsaacLab (Isaac Lab 3.0.0)  Repository URL: https://github.com/isaac-sim/IsaacLab Documentation Homepage: https://isaac-sim.github.io/IsaacLab Paper Reference: — 原文提取
-  > rendering, and visualization backends:   - Physics selectors: physics=newton\_mjwarp, physics=ovphysx, physics=isaacsim\_physx (plus Newton VBD, MPM, coupled solvers, experimental Kamino)   - Renderer selectors: — 原文提取
+  > GitHub Repository Snapshot: isaac-sim/IsaacLab (Isaac Lab 3.0.0) Repository URL: https://github.com/isaac-sim/IsaacLab Documentation Homepage: https://isaac-sim.github.io/IsaacLab Paper Reference: — 原文提取
+  > rendering, and visualization backends: - Physics selectors: physics=newton\_mjwarp, physics=ovphysx, physics=isaacsim\_physx (plus Newton VBD, MPM, coupled solvers, experimental Kamino) - Renderer selectors: — 原文提取
 - newton-physics/newton (Linux Foundation GPU Physics Engine GitHub Repository) · Newton Physics · [原站](https://github.com/newton-physics/newton) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/3d7c19796e7170f59471044589135b360f0b0e0476b842f63c85c781c8bdb1ef)
   材料版本 `digest-material-3d7c19796e7170f59471044589135b360f0b0e0476b842f63c85c781c8bdb1ef@1`；获取方式 `http_full_text_snapshot`。
   > Architecture & Technical Requirements: - GPU-accelerated physics simulation engine built upon NVIDIA Warp (replacing deprecated warp.sim) and integrating MuJoCo Warp as its primary backend. — 原文提取

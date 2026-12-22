@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - web\_search\_only（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -46,7 +46,7 @@
 - ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
 - ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
-- ← [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
+- ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
 - ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
@@ -56,7 +56,7 @@
 - ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - ← [Dario Amodei](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Dario%20Amodei.md) · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
 - ← [Micron](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Micron.md) · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
-- → [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
+- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
 - ← [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
 - ← Avital Balwit · 任职 / 隶属（rule_verified/verified）
@@ -70,6 +70,16 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### How to evaluate new models: four best practices from six teams
+
+2026-12-17 · 来源：Anthropic · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/how-teams-evaluate-new-models) · [本地原件](../../../../raw/29548995bfe7ccd4a0fceb03bbe664ef08b70ba2e241af04953da3fe7220cd1b) · 固定版本 `digest-material-29548995bfe7ccd4a0fceb03bbe664ef08b70ba2e241af04953da3fe7220cd1b@1`
+
+关联一手材料：
+
+- How to evaluate new models: four best practices from six teams（Anthropic）· [原站](https://claude.com/resources/articles/how-teams-evaluate-new-models) · [本地原件](../../../../raw/29548995bfe7ccd4a0fceb03bbe664ef08b70ba2e241af04953da3fe7220cd1b) · 版本 `digest-material-29548995bfe7ccd4a0fceb03bbe664ef08b70ba2e241af04953da3fe7220cd1b@1`
 
 ### [OpenAI’s Mark Chen: The Future Is Models Aligning Models（OpenAI 首席研究官 Mark Chen：未来是模型对齐模型）](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)
 

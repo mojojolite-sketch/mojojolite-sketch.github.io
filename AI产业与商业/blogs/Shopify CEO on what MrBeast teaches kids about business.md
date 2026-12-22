@@ -83,7 +83,7 @@ Lütke 给出的主旨定义直指互联网商业底层：当平台背负庞大�
 - Tobi Lütke on the AI agent revolution and future of Shopify · Sources (Alex Heath) · [原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [主体档案：Shopify](../entities/companies/Shopify.md) / [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1)
   材料版本 `digest-material-da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1@1`；获取方式 `tg_approved_full_text`。
   > # Tobi Lütke on the AI agent revolution and future of Shopify Canonical URL: https://sources.news/p/tobi-lutke-shopify-ai-agents Published: 2026-10-28T15:52:12.817Z Subtitle: Shopify’s CEO on where agent commerce is headed, sci-fi becoming reality, and his GPU wine cellar. — 原文提取
-  > === Article & Episode Notes === I brought a long list of questions to my conversation with Shopify co-founder and CEO Tobi Lütke . Within minutes, I was setting them aside. — 原文提取
+  > = Article & Episode Notes = I brought a long list of questions to my conversation with Shopify co-founder and CEO Tobi Lütke . Within minutes, I was setting them aside. — 原文提取
 - Shopify CEO on what MrBeast teaches kids about business · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/0Qli9nyVVpQ) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194)
   材料版本 `digest-material-e7985e1b8bd669b756f8ddd04e54b83fdb45a5da95216f656f7a747b4613b194@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show's premier sponsors: Granola, Atlassian, and Mercury. — 原文提取

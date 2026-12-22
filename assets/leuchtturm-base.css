@@ -3281,3 +3281,51 @@ details.ent-src-details > ul.md-ul {
     opacity: 1;
   }
 }
+
+/* Topbar 3-Icon Yuasa Gouache Ink Dab (static active + live 6fps hover) */
+@keyframes rwYuasaIconStamp {
+  0% { opacity: 0; transform: scale(0.58) rotate(-14deg); }
+  65% { opacity: 1; transform: scale(1.05) rotate(2deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+.topbar-nav a > svg:not(.topbar-yuasa-cur-svg) {
+  position: relative;
+  z-index: 2;
+}
+.topbar-nav a.is-yuasa-current::after {
+  display: none;
+}
+.topbar-nav a > svg.topbar-yuasa-cur-svg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 42px;
+  height: 36px;
+  max-width: none;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0;
+  overflow: visible;
+  mix-blend-mode: multiply;
+  transition: opacity 140ms ease;
+}
+.topbar-nav a.is-yuasa-icon-hover > svg.topbar-yuasa-cur-svg {
+  opacity: 0;
+}
+.topbar-cur-outer { opacity: 0.24; }
+.topbar-cur-core { opacity: 0.21; }
+.topbar-cur-fleck { opacity: 0.40; }
+.rw-yl-g.is-icon {
+  transform-origin: center;
+}
+.rw-yl-g.is-icon.is-painted {
+  animation: rwYuasaIconStamp 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.rw-yl-g.is-icon .rw-yl-outer { opacity: 0.28; }
+.rw-yl-g.is-icon .rw-yl-core { opacity: 0.25; }
+.rw-yl-g.is-icon .rw-yl-fleck { opacity: 0.48; }
+.is-yuasa-icon-hover,
+.is-yuasa-icon-hover:hover {
+  color: #121514 !important;
+  text-decoration: none !important;
+}

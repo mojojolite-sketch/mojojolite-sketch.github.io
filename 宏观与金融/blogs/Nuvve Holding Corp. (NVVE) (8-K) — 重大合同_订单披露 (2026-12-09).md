@@ -77,7 +77,7 @@ origin_domain: "sec"
   > Purchase and Sale of Future Receipts Agreement 1 Tellus Agreement; Excluded Receivables. “Tellus” means Tellus Power Green, a California corporation. — 原文提取
 - Nuvve Holding Corp. Form 8-K Cover Filing (Items 1.01, 2.03, 9.01, Filed 2026-12-09) · Nuvve Holding Corp. (SEC CIK 0001836875) · [原站](https://www.sec.gov/Archives/edgar/data/1836875/000183687526000100/nvve-20261125.htm) · [主体档案：Nuvve Holding Corp.](../entities/companies/Nuvve%20Holding%20Corp..md) · [本地原件](../../../raw/9d3c15142e617f06266dd56826bbb107a700fd0130f5b3fd5cc9759c711dd14b)
   材料版本 `digest-material-9d3c15142e617f06266dd56826bbb107a700fd0130f5b3fd5cc9759c711dd14b@1`；获取方式 `sec_edgar_full_text`。
-  > FORM  8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported):  November 25, 2026 NUVVE HOLDING CORP. — 原文提取
+  > FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): November 25, 2026 NUVVE HOLDING CORP. — 原文提取
   > Creation of a Direct Financial Obligation or an Obligation Under an Off-Balance Sheet Arrangement of a Registrant. — 原文提取
 
 归属与范围：Nuvve Holding Corp. (OTCQB: NVVE, CIK 0001836875) 于 2026-12-09 提交 Form 8-K（报告事件日 2026-11-25，收款生效日 2026-12-04；Items 1.01, 2.03, 9.01）。交易实质为未来营收预售融资协议（Merchant Cash Advance），向 E Advance Services LLC（服务代理 Advance Syndicate Services）以 \$500,000 购买价（扣减 4% 即 \$20,000 初始费后净募资 \$480,000）预售 \$700,000 未来营收权益，约定每周通过 Wells Fargo 账户 ACH 扣划 \$15,220（约 46 周，名义提取比例 10%），同时将 Tellus Power Green 校车/学区项目应收款及 Tellus Collection Account 列入 Excluded Receivables 隔离，并由 CEO Gregory Poilasne 提供个人履约担保（Personal Guaranty）。

@@ -108,15 +108,15 @@ LEAP 将控制原语的抽象层级改写为「可行集 ⊇ 语义指令 ⊇ �
 - LEAP: Lean as Policy for Verifiable Robot Control (arXiv:2611.36564v1) · MMLab@NTU（S-Lab） · [原站](https://arxiv.org/abs/2611.36564) · [主体档案：MMLab@NTU（S-Lab）](../entities/labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) / [主体档案：Weichen Fan](../entities/people/Weichen%20Fan.md) / [主体档案：Ziwei Liu](../entities/people/Ziwei%20Liu.md) · [本地原件](../../../raw/38a14e253abc4495fdf4001d0e8de25178934d0c099e50bc7aa2f03f662b20af)
   材料版本 `digest-material-38a14e253abc4495fdf4001d0e8de25178934d0c099e50bc7aa2f03f662b20af@1`；获取方式 `http_full_text`。
   > 1LEAP defines all valid actions, picks one, and verifies it before execution. (a) VLA models, Code-as-Policies (CaP) and human teleoperators each output a single trajectory q ( t ) , whose validity is found only by running it. — 原文提取
-  > Abstract 1  Introduction 2  Related Work Vision-language-action models. Language-model agents for robot control. Code as policy. Constraints, planning, and formal methods. — 原文提取
+  > Abstract 1 Introduction 2 Related Work Vision-language-action models. Language-model agents for robot control. Code as policy. Constraints, planning, and formal methods. — 原文提取
 - LEAP: Lean as Policy for Verifiable Robot Control — Project Page · MMLab@NTU（S-Lab） · [原站](https://lean-as-policy.github.io/) · [主体档案：MMLab@NTU（S-Lab）](../entities/labs/MMLab%40NTU%EF%BC%88S-Lab%EF%BC%89.md) · [本地原件](../../../raw/8a8926b44f041fa876ccb391627131a3dc7545c66d92e41c5ebc4002f3202ba5)
   材料版本 `digest-material-8a8926b44f041fa876ccb391627131a3dc7545c66d92e41c5ebc4002f3202ba5@1`；获取方式 `http_full_text`。
   > for Verifiable Robot Control. Define all valid actions in Lean, pick one, verify it, then run it once. — 原文提取
   > Baseball. Ball into the bowl, then the bowl onto the plate. — 原文提取
 - WeichenFan/LEAP: Official Repository of LEAP · Weichen Fan / MMLab@NTU（S-Lab） · [原站](https://github.com/WeichenFan/LEAP) · [主体档案：Weichen Fan](../entities/people/Weichen%20Fan.md) · [本地原件](../../../raw/4083c3df84302d191e086c54b2505fa87e1e08f1822c792d2a6f92ee87c879b5)
   材料版本 `digest-material-4083c3df84302d191e086c54b2505fa87e1e08f1822c792d2a6f92ee87c879b5@1`；获取方式 `http_full_text`。
-  > \*\*LEAP defines all valid actions, picks one, and verifies it before the robot moves.\*\* Vision-language-action models, code-as-policy agents and human teleoperators each produce a single trajectory, and whether it was right is found only by running it. — 原文提取
-  > - \*\*Actions as a set, not a guess.\*\* Goal, physics and embodiment constraints describe every valid way to do the   task, such as a rim, handle or side grasp of a mug, without committing to one. — 原文提取
+  > LEAP defines all valid actions, picks one, and verifies it before the robot moves. Vision-language-action models, code-as-policy agents and human teleoperators each produce a single trajectory, and whether it was right is found only by running it. — 原文提取
+  > - Actions as a set, not a guess. Goal, physics and embodiment constraints describe every valid way to do the task, such as a rim, handle or side grasp of a mug, without committing to one. — 原文提取
 
 归属与范围：已由触发线索 SourceMind 公众号编译稿穿透至一手 arXiv 论文（2611.36564v1，2026-11-26 提交）、官方项目页 lean-as-policy.github.io 及 GitHub 仓库 WeichenFan/LEAP；核实核心源码目前处于 Code coming soon 尚未开源状态，并记录各评测集协议差异与定性演示边界。
 

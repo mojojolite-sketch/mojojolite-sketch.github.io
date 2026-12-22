@@ -61,12 +61,12 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 - Baseten’s CEO on why every company will want to own its AI · Sources (Alex Heath) · [原站](https://sources.news/p/basetens-ceo-every-company-own-ai) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/2fe073eae91daf9a5bf872339e774b3bbd369a790c4d0a3e597e5feb9f71162d)
   材料版本 `digest-material-2fe073eae91daf9a5bf872339e774b3bbd369a790c4d0a3e597e5feb9f71162d@1`；获取方式 `substack_official_transcript`。
-  > === Article & Episode Highlights === Lately, I’ve been spending a lot of time thinking about the AI inference market and how big it could get. — 原文提取
-  > === Full Podcast Transcript (48m16s) === \[00:00\] Alex Heath: Tuan, for people who don't know what AI inference is beyond it's how you serve the models, I'm really curious to hear you explain it because it feels like the most exciting, frenetic part of the AI stack right now. — 原文提取
+  > = Article & Episode Highlights = Lately, I’ve been spending a lot of time thinking about the AI inference market and how big it could get. — 原文提取
+  > = Full Podcast Transcript (48m16s) = \[00:00\] Alex Heath: Tuan, for people who don't know what AI inference is beyond it's how you serve the models, I'm really curious to hear you explain it because it feels like the most exciting, frenetic part of the AI stack right now. — 原文提取
 - Baseten CEO on why AI agents will go mainstream · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/OqkdcoOfSJg) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/02196ecc5368503e96c1e9d908416ba2c1c2713658ecbf23006ca7d338821713)
   材料版本 `digest-material-02196ecc5368503e96c1e9d908416ba2c1c2713658ecbf23006ca7d338821713@1`；获取方式 `youtube_short_transcript`。
-  > \*\*Speaker 1 (man in glasses):\*\* \[00:00\] Do you think that billions of people are eventually using agents with virtual machines? — 原文提取
-  > \*\*Speaker 2 (man in blue LA cap):\*\* \[00:06\] You know, we've been—we've been trying to solve this "do work for me" problem for so many years. — 原文提取
+  > Speaker 1 (man in glasses): \[00:00\] Do you think that billions of people are eventually using agents with virtual machines? — 原文提取
+  > Speaker 2 (man in blue LA cap): \[00:06\] You know, we've been—we've been trying to solve this "do work for me" problem for so many years. — 原文提取
 
 归属与范围：已针对 YouTube Short 切片 OqkdcoOfSJg（2026-12-11）完成上游穿透：核实其剪辑自 Alex Heath《Sources》第 3 期 48m16s 完整专访（2026-09-15，sources.news/p/basetens-ceo-every-company-own-ai），并补齐官方完整逐字稿与切片原声文本；拆解 Baseten 三层技术栈（20 云/9 区域异构算力、高可靠推理运行时、RL 后训练与 Blaxel 沙盒）、40 倍年增 Token 量（日均 40–50 万亿 Token）与 10 倍年增营收口径。
 

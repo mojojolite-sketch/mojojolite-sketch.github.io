@@ -115,25 +115,27 @@
 - 8 Ways to Extend Tool Life（Xometry, Inc. Investor Relations / SEC EDGAR (CIK 0001657573) / Siemens AG Official Releases）· [原站](https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/) · [本地原件](../../../../raw/55c36e513e80a1d99abc458225ee6b4ff5699063fe978e378acc33698b765045) · 版本 `digest-material-55c36e513e80a1d99abc458225ee6b4ff5699063fe978e378acc33698b765045@1`
   > 【信源巡检核心摘要】 Extending tool life can be beneficial for manufacturers in terms of cost and profitability. Learn how you can do it too. — 原文提取
 
-### Tackling Drill Bits Part 02: Chipped Lips and Damaged Points
+### [Xometry CNC 钻削指南（第 2 篇）：断柄舌、钻尖受损与孔壁粗糙排查（更新于 2026-12-21）](../../blogs/Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md)
 
-2023-01-02 · 来源：Xometry 26Q3 财报 / SEC 10-Q · 状态：已整理
+2023-01-02 · 来源：Xometry Resources · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/) · [本地原件](../../../../raw/5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015) · 固定版本 `digest-material-5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015@1`
+[单篇导读（blogs/）](../../blogs/Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md) · [微信原件](../../../../raw/5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015) · 固定版本 `digest-material-5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015@1`
 
 > 【信源巡检核心摘要】 In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more.
 
 关联一手材料：
 
-- Tackling Drill Bits Part 02: Chipped Lips and Damaged Points（Xometry, Inc. Investor Relations / SEC EDGAR (CIK 0001657573) / Siemens AG Official Releases）· [原站](https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/) · [本地原件](../../../../raw/5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015) · 版本 `digest-material-5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015@1`
-  > 【信源巡检核心摘要】 In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more. — 原文提取
+- Tackling Drill Bits Part 02: Chipped Lips and Damaged Points（Xometry Resources）· [原站](https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/) · [本地原件](../../../../raw/ba5dff1f381476484b84f7b40e5c19b6f489028fc56443778ca993b298044d8f) · 版本 `digest-material-ba5dff1f381476484b84f7b40e5c19b6f489028fc56443778ca993b298044d8f@1`
+  > In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more. — 原文提取
 
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 📌 归属范围与核验边界
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `not_disclosed`：原文属于工艺科普与即时报价引流文章，未披露具体材料对应的切削速度、进给量、刀具寿命或孔壁粗糙度（Ra）量化对照表，亦不包含任何 Xometry 经营业绩或订单披露。（关联：[《Xometry CNC 钻削指南（第 2 篇）：断柄舌、钻尖受损与孔壁粗糙排查（更新于 2026-12-21）》](../../blogs/Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md)）
 
 - 《How to Prevent Ridges, Tool Gouges, and Scratches When Machining》：While minor tool marks may be unavoidable, significant surface defects like ridges, tool gouges, and scratches can be prevented. Let’s take a look at how these surface defects are formed and what steps can be taken to prevent them from occurring on machined pa…
 - 《How to Avoid Poor Surface Finishes on Machined Parts》：Scrapping parts due to poor surface finish is an outcome no manufacturer ever wants. Let’s take a look at some tips, tools, and processes that can help limit the number of visible tool marks and to ensure excellent as-machined surface quality, every time.
 - 《8 Ways to Extend Tool Life》：Extending tool life can be beneficial for manufacturers in terms of cost and profitability. Learn how you can do it too.
-- 《Tackling Drill Bits Part 02: Chipped Lips and Damaged Points》：In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more.
+- [《Xometry CNC 钻削指南（第 2 篇）：断柄舌、钻尖受损与孔壁粗糙排查（更新于 2026-12-21）》](../../blogs/Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md)：已离线读取本地网页快照（743,574 bytes / 4,853 字），确认原文系 2023-01-02 发布的机加工教程（2026-12-21 更新），不含公司财报或重大合同信息。

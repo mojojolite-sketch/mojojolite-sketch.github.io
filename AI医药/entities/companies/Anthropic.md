@@ -5,7 +5,7 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - web\_search\_only（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -46,7 +46,7 @@
 - ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
 - ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
-- ← [OnePWR Solutions](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
+- ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
 - ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
@@ -56,7 +56,7 @@
 - ← [AMD](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - ← [Dario Amodei](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Dario%20Amodei.md) · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
 - ← [Micron](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Micron.md) · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
-- → [OnePWR Solutions](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
+- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
 - ← [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
 - ← Avital Balwit · 任职 / 隶属（rule_verified/verified）
@@ -71,22 +71,25 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### anthropics/via-align — Fast search and alignment of protein structures.
+### [Anthropic 开源 via-align：C++ 蛋白质结构快速检索与 Z-score 比对研究工具](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md)
 
-2026-12-16 · 来源：Anthropic, PBC · 状态：已整理
+2026-12-16 · 来源：Anthropic, PBC（GitHub） · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/via-align) · [本地原件](../../../../raw/319e8ebf06de2505a71b7640f9c18e5a76621e418a38e16364bf66e20219ddf9) · 固定版本 `digest-material-319e8ebf06de2505a71b7640f9c18e5a76621e418a38e16364bf66e20219ddf9@1`
+[单篇导读（blogs/）](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md) · [微信原件](../../../../raw/319e8ebf06de2505a71b7640f9c18e5a76621e418a38e16364bf66e20219ddf9) · 固定版本 `digest-material-319e8ebf06de2505a71b7640f9c18e5a76621e418a38e16364bf66e20219ddf9@1`
 
 > anthropics/via-align — Fast search and alignment of protein structures.
 
 关联一手材料：
 
-- anthropics/via-align — Fast search and alignment of protein structures.（Anthropic, PBC）· [原站](https://github.com/anthropics/via-align) · [本地原件](../../../../raw/319e8ebf06de2505a71b7640f9c18e5a76621e418a38e16364bf66e20219ddf9) · 版本 `digest-material-319e8ebf06de2505a71b7640f9c18e5a76621e418a38e16364bf66e20219ddf9@1`
-  > anthropics/via-align — Fast search and alignment of protein structures. — 原文提取
+- anthropics/via-align — Fast search and alignment of protein structures.（Anthropic, PBC（GitHub））· [原站](https://github.com/anthropics/via-align) · [本地原件](../../../../raw/a465f20b2164943dbefb11d42fbd51fbad92e1f35309253aec0e6045f9aa1150) · 版本 `digest-material-a465f20b2164943dbefb11d42fbd51fbad92e1f35309253aec0e6045f9aa1150@1`
+  > \> Research artifact. Not maintained and not accepting contributions. — 原文提取
 
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 📌 归属范围与核验边界
+### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- 《anthropics/via-align — Fast search and alignment of protein structures.》：GitHub 仓库更新：Fast search and alignment of protein structures. (Stars: 71, Language: C++)
+- `not_disclosed`：仓库明确标注为不再维护的研究产物（Research artifact），未在首页摘录完整的 macOS 适配状态及与 Foldseek/TM-align 等外部基线的全面速度—召回率对比表。（关联：[《Anthropic 开源 via-align：C++ 蛋白质结构快速检索与 Z-score 比对研究工具》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md)）
+- `unverified_claim`：实体关系入库跳过 (Anthropic --produces--\> via-align)：relationship.status 非法: 'deprecated'（关联：[《Anthropic 开源 via-align：C++ 蛋白质结构快速检索与 Z-score 比对研究工具》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md)）
+
+- [《Anthropic 开源 via-align：C++ 蛋白质结构快速检索与 Z-score 比对研究工具》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md)：已离线读取本地 GitHub README 快照（26,099 bytes），核对编译要求、命令行过滤参数、RMSD/Z-score 示例与 TED 参考库说明；仓库标注为不再维护的研究产物。

@@ -85,7 +85,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
   > ss a project","description":"Share the problem, current baseline, expected outcome and timeline.","href":"/contact"\},\{"tag":"中文","title":"返回中文首页","description":"查看完整中文站点。 — 原文提取
 - Muchen Data 公开数据集平台（94 组数据集列表与 Terminal Bench Science 锂电池样题） · Muchen AI（沐晨科技） · [原站](https://data.muchenai.com/) · [主体档案：Muchen AI（沐晨科技）](../entities/companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) · [本地原件](../../../raw/6ac17a9fb903450c6f0ffe8e9717d1a82e6db6568ab701ab331539cc8c307b6f)
   材料版本 `digest-material-6ac17a9fb903450c6f0ffe8e9717d1a82e6db6568ab701ab331539cc8c307b6f@1`；获取方式 `http_full_text`。
-  > \[\{"id":96,"title":"Terminal Bench Science","description":"# TB Science 风格原创样题产品说明\\n\\n## 题目定位\\n\\n\*\*题目名称：\*\* \`thermal-ecm-transfer\`（多循环温度依赖电池等效电路辨识）  \\n\*\*形式：\*\* 可在 Harbor 中运行的原创科学计算终端任务。 — 原文提取
+  > \[\{"id":96,"title":"Terminal Bench Science","description":"# TB Science 风格原创样题产品说明\\n\\n## 题目定位\\n\\n题目名称： thermal-ecm-transfer（多循环温度依赖电池等效电路辨识） \\n形式： 可在 Harbor 中运行的原创科学计算终端任务。 — 原文提取
 - 沐晨数据合作门户（企业/机构数据资产采买方向与参考定价） · Muchen AI（沐晨科技） · [原站](https://cooperation.muchenai.com/) · [主体档案：Muchen AI（沐晨科技）](../entities/companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) · [本地原件](../../../raw/81c331c42646dc82cb6d442087450a626dc909705d038a685a2d4b1fa2b22466)
   材料版本 `digest-material-81c331c42646dc82cb6d442087450a626dc909705d038a685a2d4b1fa2b22466@1`；获取方式 `http_full_text`。
   > \{"\_说明":"本文件控制前台页面文案。修改后刷新页面即生效，无需重启。price 留空时卡片不显示参考价格（当前价格按 2026-11-24 刘总要求与参照站点保持一致）；company 下的主体名称、备案号、联系邮箱上线前必须由业务和法务确认。 — 原文提取

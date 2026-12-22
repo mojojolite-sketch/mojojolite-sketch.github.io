@@ -93,8 +93,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 - Machenta 即时机器人学习（Instant Robot Learning） · ImChong (Robotics\_Notebooks) · [原站](https://github.com/ImChong/Robotics_Notebooks/blob/main/wiki/entities/machenta-instant-robot-learning.md) · [主体档案：ImChong](../entities/people/ImChong.md) · [本地原件](../../../raw/368575a065316594de8aa6ffca6d759629300e579453602231823af47640aba2)
   材料版本 `digest-material-368575a065316594de8aa6ffca6d759629300e579453602231823af47640aba2@1`；获取方式 `http_full_text`。
-  > Machenta 的 \*\*即时机器人学习\*\*将单次示范作为任务条件，结合实时图像生成动作；公司称模型仅在仿真中训练，新任务部署时不再进行任务专属训练。 — 原文提取
-  > 任务切换若必须重复采集大量示范并微调策略，会抬高部署与换线成本。Machenta 的方向是把任务适应从\*\*任务专属权重训练\*\*转为\*\*用真实示范作推理上下文\*\*：展示一次，再由同一预训练模型根据实时视觉执行。此处的「即时」是\*\*新任务部署时不做额外训练\*\*，不等于整个基础模型不需要训练，也不保证所有新任务都能一次成功。 — 原文提取
+  > Machenta 的 即时机器人学习将单次示范作为任务条件，结合实时图像生成动作；公司称模型仅在仿真中训练，新任务部署时不再进行任务专属训练。 — 原文提取
+  > 任务切换若必须重复采集大量示范并微调策略，会抬高部署与换线成本。Machenta 的方向是把任务适应从任务专属权重训练转为用真实示范作推理上下文：展示一次，再由同一预训练模型根据实时视觉执行。此处的「即时」是新任务部署时不做额外训练，不等于整个基础模型不需要训练，也不保证所有新任务都能一次成功。 — 原文提取
 - Introducing Instant Robot Learning | Machenta · Machenta · [原站](https://machenta.com/blog/instant-robot-learning) · [主体档案：Machenta](../entities/companies/Machenta.md) · [NotebookLM](https://notebook.google.com/notebook/cac99041-d3b9-449e-a192-12bb4b1ad391) · [Drive](https://drive.google.com/file/d/1b8Q5zc_YQQFAQDmF3FThj4mcv1ZOMWqZ/view?usp=drivesdk)
   材料版本 `digest-material-80508e12068285913bd81f99bd4cc99d50a141517eaf28cd88795c629747ea45@5`；获取方式 `notebooklm_indexed_text`。
   > without a single pixel of real-world training data. — 原文提取

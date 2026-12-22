@@ -67,7 +67,7 @@ origin_domain: "sec"
 
 ## 原文摘录与一手信源存证
 
-> Akamai Technologies, Inc. Form 8-K (Closing of \$2.5B 1.00% Convertible Senior Notes)  一手发布主体：Akamai Technologies,
+> Akamai Technologies, Inc. Form 8-K (Closing of \$2.5B 1.00% Convertible Senior Notes) 一手发布主体：Akamai Technologies,
 > — 原文摘录，文字段落 1；证据 `digest-material-cb173a3693b8ec1a22f4212c2ed3d7874796878d7b0458316da45ca873647ba0-excerpt-1@1`
 
 > Form 8-K reporting the closing of Akamai's private offering of \$2.5 billion aggregate principal amount of 1.00% Convertible Senior Notes due 2028 and 2031 (including full initial purchasers' option), to fund debt maturities and
@@ -77,16 +77,16 @@ origin_domain: "sec"
 
 - Akamai Technologies, Inc. Form 8-K (Closing of \$2.5B 1.00% Convertible Senior Notes, Nov 12, 2026) · Akamai Technologies, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm) · [主体档案：Akamai](../entities/companies/Akamai.md) · [本地原件](../../../raw/b0772b6d02b79d2f8cd73e78bf3247bb3512715e80681996396e900a21b9fce0)
   材料版本 `digest-material-b0772b6d02b79d2f8cd73e78bf3247bb3512715e80681996396e900a21b9fce0@1`；获取方式 `sec_edgar_html`。
-  > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
-  > Akamai used approximately \$284.4 million of the net proceeds from the offering of the Notes to pay the cost of the privately-negotiated convertible note hedge transactions described below (after such cost was partially offset by the proceeds to Akamai from the sale of warrants pursuant to the warrant transactions described below). — 原文提取
+  > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
+  > Akamai used approximately \$284.4 million of the net proceeds from the offering of the Notes to pay the cost of the privately-negotiated convertible note hedge transactions described below (after such cost was partially offset by the proceeds to Akamai from the sale of warrants pursuant to the warrant transactions described below). — 原文提取
 - Akamai Form 8-K Exhibit 99.1 Press Release (Closing of \$2.5B Offering, Nov 12, 2026) · Akamai Technologies, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145dex991.htm) · [主体档案：Akamai](../entities/companies/Akamai.md) · [本地原件](../../../raw/0f81c0058339d9059e04c6da990d227de9bbcaa2b0019ae698f58b8e67fe9c51)
   材料版本 `digest-material-0f81c0058339d9059e04c6da990d227de9bbcaa2b0019ae698f58b8e67fe9c51@1`；获取方式 `sec_edgar_html`。
-  > commitments, address our outstanding debt maturities, and prudently fund the continued expansion of our Cloud Infrastructure Services business while maintaining a disciplined approach to capital allocation.” — 原文提取
+  > commitments, address our outstanding debt maturities, and prudently fund the continued expansion of our Cloud Infrastructure Services business while maintaining a disciplined approach to capital allocation.” — 原文提取
   > and cash from operations beginning in 2027, with further improvement expected in 2028. — 原文提取
 - Akamai Technologies, Inc. Form 8-K (Credit Agreement Amendment No. 4 & Notes Launch, Nov 9, 2026) · Akamai Technologies, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526452631/d137487d8k.htm) · [主体档案：Akamai](../entities/companies/Akamai.md) · [本地原件](../../../raw/e25934379ce022af001d270e9ee10e663aa7eb165b699d749ce8fc8a6c44bf17)
   材料版本 `digest-material-e25934379ce022af001d270e9ee10e663aa7eb165b699d749ce8fc8a6c44bf17@1`；获取方式 `sec_edgar_html`。
-  > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
-  > On November 5, 2026, Akamai Technologies, Inc. (“Akamai”) entered into an Amendment No. — 原文提取
+  > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
+  > On November 5, 2026, Akamai Technologies, Inc. (“Akamai”) entered into an Amendment No. — 原文提取
 
 归属与范围：已通过 SEC EDGAR CIK 0001086222 核查并归档 2026-11-12 Form 8-K（0001193125-26-458699/d58145d8k.htm）全文、Exhibit 99.1 新闻稿及 2026-11-09 关联循环信贷第 4 号修订案 8-K，完成 \$2.5B 满额绿鞋交割条款、\$2,459.7M 净募资、\$284.4M 对冲成本与 ~4.71% 含对冲等效资金成本核算；脱敏版 Exhibit 10.2 未披露权证行权价，已登记 not\_disclosed 缺口。
 

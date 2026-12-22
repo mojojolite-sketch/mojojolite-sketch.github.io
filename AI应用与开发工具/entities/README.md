@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 90 | 68 | 56 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 125 | 250 | 98 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 124 | 250 | 98 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -26,7 +26,7 @@
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [查看档案](people/Alec%20Flowers.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | Anthropic | [Official Site](https://claude.com/) | [查看档案](companies/Anthropic.md) |
-| Anthropic | [GitHub](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | Arjun Shukla | [GitHub](https://github.com/arjun988) | [查看档案](people/Arjun%20Shukla.md) |
 | BeyondMath | [LinkedIn](https://www.linkedin.com/company/beyondmath/) | [查看档案](companies/BeyondMath.md) |
 | BeyondMath | [X (Twitter)](https://x.com/BeyondMathLtd) | [查看档案](companies/BeyondMath.md) |
@@ -218,7 +218,7 @@
 | Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [Amazon and Instinct partner to make agentic s…](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) | 1 | 1 | 0 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/AMD.md) |
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
-| Anthropic | [GitHub](https://github.com/anthropics)、[web\_search\_only](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +9 | 6 | 10 | 12 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics)、[web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +19 | 16 | 20 | 20 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | AspenTech | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AspenTech.md) |
 | AVEVA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AVEVA.md) |
@@ -285,7 +285,6 @@
 | NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +8 | 7 | 9 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Ollama | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ollama.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [The path to an AI-native SDLC: where and how …](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) +10 | 11 | 11 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +6 | 7 | 7 | 3 | — | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
 | OSIsoft | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OSIsoft.md) |

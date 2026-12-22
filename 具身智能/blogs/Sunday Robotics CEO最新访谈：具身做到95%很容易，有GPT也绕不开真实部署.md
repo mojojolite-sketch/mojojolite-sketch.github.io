@@ -69,7 +69,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 - Why the Future of Robotics Starts With Laundry | Tony Zhao, Sunday Robotics · South Park Commons · [原站](https://www.youtube.com/watch?v=15veevmbVAM) · [主体档案：Sunday Robotics](../entities/companies/Sunday%20Robotics.md) / [主体档案：South Park Commons](../entities/funds/South%20Park%20Commons.md) / [主体档案：Tony Z. Zhao](../entities/people/Tony%20Z.%20Zhao.md) · [本地原件](../../../raw/a1f73119701b928f497c759e33b5e70bb3035b18ba9afa92f974cbbe824640f9)
   材料版本 `digest-material-a1f73119701b928f497c759e33b5e70bb3035b18ba9afa92f974cbbe824640f9@1`；获取方式 `gemini_youtube_transcript`。
   > Title: Why the Future of Robotics Starts With Laundry | Tony Zhao, Sunday Robotics Channel: South Park Commons (https://www.youtube.com/@southparkcommons) Video URL: https://www.youtube.com/watch?v=15veevmbVAM Published At: 2026-12-10 Host: Finn Meeks (General Partner, South Park Commons) Guest: Tony Z. — 原文提取
-  > \*\*\[00:00\] Tony Zhao:\*\* The hardest thing about robotics is the last millimeter and the last 1%. — 原文提取
+  > \[00:00\] Tony Zhao: The hardest thing about robotics is the last millimeter and the last 1%. — 原文提取
 - ACT-2 Preview: Generalizing Reliability · Sunday Robotics · [原站](https://www.sunday.ai/blog/act-2-preview) · [主体档案：Sunday Robotics](../entities/companies/Sunday%20Robotics.md) · [本地原件](../../../raw/75b122a64fbc959ee052876827d7e9cd59c8230f3adf44bdee8553db23d6b081)
   材料版本 `digest-material-75b122a64fbc959ee052876827d7e9cd59c8230f3adf44bdee8553db23d6b081@1`；获取方式 `http_full_text`。
   > In 1903, the Wright brothers’ first flight lasted twelve seconds. It proved powered flight was possible, decades before flying became safe and commonplace. — 原文提取

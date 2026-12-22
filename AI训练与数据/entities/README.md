@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 77 | 36 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 46 | 65 | 35 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 45 | 65 | 35 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -155,7 +155,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @smc90 (X) | [X](https://x.com/smc90) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](companies/%40smc90%20%28X%29.md) |
-| Anthropic | [web\_search\_only](https://www.anthropic.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) | 1 | 1 | 2 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [web](https://www.anthropic.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | — | [查看档案](companies/Anthropic.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
 | Baseten (X) | [X](https://x.com/baseten) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) | 2 | 1 | 4 | 发布推理引擎、RL 训练及开放模型基准动态。 | [查看档案](companies/Baseten%20%28X%29.md) |
@@ -163,7 +163,7 @@
 | DC-Bench Project | [GitHub Pages](https://dc-bench-memory.github.io/) | [DC-Bench: Does Agent Memory Keep What Decisio…](https://arxiv.org/abs/2612.01503v1) | 1 | 1 | 2 | — | [查看档案](companies/DC-Bench%20Project.md) |
 | dc-bench-memory | [Hugging Face](https://huggingface.co/dc-bench-memory) | [DC-Bench: Does Agent Memory Keep What Decisio…](https://arxiv.org/abs/2612.01503v1) | 1 | 1 | 2 | — | [查看档案](companies/dc-bench-memory.md) |
 | deepseek-ai | [Hugging Face](https://huggingface.co/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) | 1 | 1 | 1 | — | [查看档案](companies/deepseek-ai.md) |
-| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/)、[github](https://github.com/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) +2 | 2 | 3 | 1 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/)、[github](https://github.com/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) +2 | 2 | 3 | 2 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/)、[X](https://x.com/DiscoLoopAI) | [Our Seed Round — Discovery Loop](https://www.discoveryloop.com/blog/our-seed-round/) +2 | 1 | 3 | 2 | Continuous Exploration Discovery Loop 官方 X 账号 | [查看档案](companies/Discovery%20Loop.md) |
 | Elorian | [机构官网](https://elorian.ai/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | — | [查看档案](companies/Elorian.md) |
 | facebook (AI at Meta) | [Hugging Face](https://huggingface.co/facebook) | [facebook/universal-brain-base](https://huggingface.co/facebook/universal-brain-base) | 1 | 1 | 3 | — | [查看档案](companies/facebook%20%28AI%20at%20Meta%29.md) |
@@ -182,10 +182,9 @@
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | GitHub 官方组织入口 | [查看档案](companies/Mercor%20Intelligence.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [A benchmark map of the US economy \| Mercor](https://www.mercor.com/research/labor-index/benchmark-map/) +2 | 3 | 3 | 1 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Protecting the American data moat](https://www.micro1.ai/blog/protecting-the-american-data-moat) +1 | 1 | 2 | 4 | — | [查看档案](companies/micro1.md) |
-| Modal | [Official Site](https://modal.com/) | [Modal-Bench: measuring coding agent performan…](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) | 1 | 1 | 0 | — | [查看档案](companies/Modal.md) |
+| Modal | [Official Site](https://modal.com/) | [Modal-Bench: measuring coding agent performan…](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) | 1 | 1 | 1 | — | [查看档案](companies/Modal.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) +1 | 2 | 2 | 4 | — | [查看档案](companies/NVIDIA.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [How to evaluate new models: four best practic…](https://claude.com/resources/articles/how-teams-evaluate-new-models) | 1 | 1 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [web](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | — | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 3 | — | [查看档案](companies/ORC%20%28Orchestrator%29.md) |

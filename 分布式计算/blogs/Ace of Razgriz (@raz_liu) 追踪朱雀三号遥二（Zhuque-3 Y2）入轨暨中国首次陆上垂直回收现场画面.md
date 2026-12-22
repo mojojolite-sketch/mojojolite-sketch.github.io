@@ -64,7 +64,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 - Ace of Razgriz (@raz\_liu) 追踪朱雀三号遥二（Zhuque-3 Y2）入轨暨中国首次陆上垂直回收现场画面 · Ace of Razgriz (@raz\_liu) · X账号 · [原站](https://x.com/raz_liu/status/2089861699444801785) · [主体档案：Ace of Razgriz (@raz\_liu)](../entities/people/Ace%20of%20Razgriz%20%28%40raz_liu%29.md) · [本地原件](../../../raw/9bae440c3d72a4565a8f809e26d91c086d4521633b8ffabed5a50b602183fd6c)
   材料版本 `digest-material-9bae440c3d72a4565a8f809e26d91c086d4521633b8ffabed5a50b602183fd6c@1`；获取方式 `web_search_verified_primary`。
   > Ace of Razgriz (@raz\_liu) — Zhuque-3 Y2 Orbital Launch & First China Land-Based Vertical Booster Recovery Record Primary Open-Source Observation Trigger: https://x.com/raz\_liu/status/2089861699444801785 Observer Account: Ace of — 原文提取
-  > Tianlong-3 (天龙三号) maiden flight anomaly on 2026-04-03 (initially reported in observer posts around T+33s engine bay anomaly).  \[2. Cross-Verified Public Mission & Technical Facts (via web search, 2026)\] - Zhuque-3 Y2 Launch & — 原文提取
+  > Tianlong-3 (天龙三号) maiden flight anomaly on 2026-04-03 (initially reported in observer posts around T+33s engine bay anomaly). \[2. Cross-Verified Public Mission & Technical Facts (via web search, 2026)\] - Zhuque-3 Y2 Launch & — 原文提取
 
 归属与范围：完成 Ace of Razgriz (@raz\_liu) 关于蓝箭航天朱雀三号遥二（Zhuque-3 Y2）入轨与陆上垂直回收追踪帖的一手归因分诊，并将其路由调整汇聚至【分布式计算】赛道（互链既有 蓝箭航天.md 与 SpaceX.md）。经 search\_web 交叉核验：朱雀三号遥二于北京时间 2026-08-19 07:35（X 跟踪覆盖 8 月 18–19 日）将鸿鹄03星送入预定轨道，约 6 分钟后一子级展开着陆腿软着陆于甘肃民勤县戈壁场坪，2026 年 11 月 9 台回收 TQ-12A 发动机完成分解复装并通过地面验收试车；同期核实长征十号乙（CZ-10B）于 2026-07-10 完成“领航者”号海上网系捕获回收，并澄清天龙三号 2026-04-03 首飞失利官方归零结果（液氧抽吸二次燃烧致尾舱起火及 T+189.5 s 终止，非早期目击传言的 33 秒单点故障）。因沙箱未能验证蓝箭航天官网朱雀三号遥二精确新闻长链 URL，已按 unavailable 诚实保留官方发布页缺口，主信源挂载 @raz\_liu 开源观测快照。
 

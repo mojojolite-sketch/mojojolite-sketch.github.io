@@ -57,20 +57,20 @@ Form 8-K 封面列明了公司在 The Nasdaq Stock Market LLC（纳斯达克股�
 
 ## 原文摘录与一手信源存证
 
-> Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.75% Convertible Senior Notes Offering due 2030  一手发布主体：Amazon Web Services
+> Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.75% Convertible Senior Notes Offering due 2030 一手发布主体：Amazon Web Services
 > — 原文摘录，文字段落 1；证据 `digest-material-dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6-excerpt-1@1`
 
 > Inc. filed Form 8-K reporting completion of a \$13.0 billion private offering of 0.75% Convertible Senior Notes due 2030 (~\$12.960B estimated net proceeds) under an Indenture dated December 4, 2026, following December 1 launch and
 > — 原文摘录，文字段落 2；证据 `digest-material-dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6-excerpt-2@1`
 
-> an Indenture dated December 4, 2026, following December 1 launch and pricing announceme…  【分诊与中枢定位】 【宏观与金融】Amazon Web Services (AWS)：涉及 Amazon.com, Inc., Wing；含指标 \$13.0B, 0.75%, \$13.0 b；关联未决问题「Xometry, Inc. Form 8-K
+> an Indenture dated December 4, 2026, following December 1 launch and pricing announceme… 【分诊与中枢定位】 【宏观与金融】Amazon Web Services (AWS)：涉及 Amazon.com, Inc., Wing；含指标 \$13.0B, 0.75%, \$13.0 b；关联未决问题「Xometry, Inc. Form 8-K
 > — 原文摘录，文字段落 3；证据 `digest-material-dbab57ef73e3c810d121913824180ebdc0408a07b66556759b4c619bc1af45e6-excerpt-3@1`
 
 一手材料：
 
 - Amazon.com, Inc. Form 8-K: Completion of \$13.0B 0.75% Convertible Senior Notes Offering due 2030 · Amazon.com, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) · [主体档案：Amazon.com, Inc.](../entities/companies/Amazon.com%2C%20Inc..md) · [本地原件](../../../raw/19d9ed962c1ff31ecf185594259d2fc34b279a3ae5255aaa65f41460bb836a92)
   材料版本 `digest-material-19d9ed962c1ff31ecf185594259d2fc34b279a3ae5255aaa65f41460bb836a92@1`；获取方式 `http_full_text`。
-  > | (State  or other jurisdiction of   incorporation)   |   | (Commission  File Number)   |   | (IRS  Employer Identification No.) — 原文提取
+  > | (State or other jurisdiction of incorporation) | | (Commission File Number) | | (IRS Employer Identification No.) — 原文提取
   > Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§240.12b-2 of this chapter). — 原文提取
 - Amazon.com, Inc. Form 8-K Exhibit 99.2: Pricing of \$13.0B 0.75% Convertible Senior Notes · Amazon.com, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_ex99-2.htm) · [主体档案：Amazon Press Center](../entities/companies/Amazon%20Press%20Center.md) / [主体档案：Amazon.com, Inc.](../entities/companies/Amazon.com%2C%20Inc..md) · [本地原件](../../../raw/b940ecf41048abe6981190586373f162f7d2e4e45fc3b03addbd509903a8032e)
   材料版本 `digest-material-b940ecf41048abe6981190586373f162f7d2e4e45fc3b03addbd509903a8032e@1`；获取方式 `http_full_text`。

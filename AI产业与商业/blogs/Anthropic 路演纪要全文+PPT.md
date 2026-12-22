@@ -124,8 +124,8 @@ origin_domain: "sec"
 
 - Anthropic, PBC IPO Investor Roadshow Presentation (2026-11-10) & SEC Form S-1/A (Amendment No. 2, CIK 0002130357) · Anthropic, PBC (IPO 路演 · S-1/A) · [原站](https://www.sec.gov/edgar/browse/?CIK=0002130357) · [主体档案：Anthropic](../entities/companies/Anthropic.md) · [本地原件](../../../raw/73dbfd7199bceeb013ab9c168748de9705a9f68d7f1bb34d24ae5d4f46029158)
   材料版本 `digest-material-73dbfd7199bceeb013ab9c168748de9705a9f68d7f1bb34d24ae5d4f46029158@1`；获取方式 `sec_edgar_s1a_and_roadshow_dossier`。
-  > - \*\*Issuer & Corporate Form\*\*: Anthropic, PBC (a Delaware Public Benefit Corporation). - \*\*Proposed Exchange & Ticker\*\*: Nasdaq Global Select Market — Symbol: \*\*\`ANT\`\*\*. — 原文提取
-  > ### 2.1 Roadshow Roster (42:43 Video, 11 Chapters) 1. \*\*Dario Amodei\*\* — Chief Executive Officer & Co-Founder (Ch. 1 Opening 00:00–01:20; Ch. 11 Closing 40:36–42:43) 2. \*\*Daniela Amodei\*\* — President & Co-Founder (Ch. — 原文提取
+  > - Issuer & Corporate Form: Anthropic, PBC (a Delaware Public Benefit Corporation). - Proposed Exchange & Ticker: Nasdaq Global Select Market — Symbol: ANT. — 原文提取
+  > ### 2.1 Roadshow Roster (42:43 Video, 11 Chapters) 1. Dario Amodei — Chief Executive Officer & Co-Founder (Ch. 1 Opening 00:00–01:20; Ch. 11 Closing 40:36–42:43) 2. Daniela Amodei — President & Co-Founder (Ch. — 原文提取
 
 归属与范围：主信源穿透至 Anthropic, PBC 于 2026-11-10 启动的官方 IPO 投资者路演视频实录（42分43秒，11个章节，57页幻灯片）及同日向美国 SEC 提交的 Form S-1/A（Amendment No. 2, CIK 0002130357）与 11-17 Amendment No. 3；路演中管理层与站台客户（BMS、埃森哲、AIG）表述具有明确公开发行募资激励，全部经营与财务主张均对照法定报表附注交叉核对并关联 OpenAI/Akamai/云厂商本体关系。
 

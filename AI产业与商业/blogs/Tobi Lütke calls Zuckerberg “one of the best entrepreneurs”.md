@@ -69,7 +69,7 @@ Lütke 开篇定下鲜明的技术乐观基调：他将 AI 形容为「教沙子
 - Tobi Lütke on the AI agent revolution and future of Shopify · Sources (Alex Heath) · [原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [主体档案：Shopify](../entities/companies/Shopify.md) / [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1)
   材料版本 `digest-material-da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1@1`；获取方式 `tg_approved_full_text`。
   > # Tobi Lütke on the AI agent revolution and future of Shopify Canonical URL: https://sources.news/p/tobi-lutke-shopify-ai-agents Published: 2026-10-28T15:52:12.817Z Subtitle: Shopify’s CEO on where agent commerce is headed, sci-fi becoming reality, and his GPU wine cellar. — 原文提取
-  > === Article & Episode Notes === I brought a long list of questions to my conversation with Shopify co-founder and CEO Tobi Lütke . Within minutes, I was setting them aside. — 原文提取
+  > = Article & Episode Notes = I brought a long list of questions to my conversation with Shopify co-founder and CEO Tobi Lütke . Within minutes, I was setting them aside. — 原文提取
 - Tobi Lütke calls Zuckerberg “one of the best entrepreneurs” · Sources (Alex Heath) · [原站](https://www.youtube.com/shorts/5yCDe6W4dPo) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) / [主体档案：Sources Podcast](../entities/people/Sources%20Podcast.md) · [本地原件](../../../raw/b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02)
   材料版本 `digest-material-b637ad5f0e6a7a71680065ead90d33e955a0bc9a5bc87f630ecd7c9a543d5e02@1`；获取方式 `tg_approved_source_update`。
   > 【信源巡检核心摘要】 Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury. — 原文提取

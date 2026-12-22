@@ -58,10 +58,10 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ## 原文摘录与一手信源存证
 
-> @Pisone\_eroVer (白锁Pisone♿坟)：https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm 白锁Pisone♿坟 (@Pisone\_eroVer) 2026-12-09T14:06:19+08:00 X (Twitter)  【作者简介 @Pisone\_eroVer (白锁Pisone♿坟)】：绘画账户：
+> @Pisone\_eroVer (白锁Pisone♿坟)：https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm 白锁Pisone♿坟 (@Pisone\_eroVer) 2026-12-09T14:06:19+08:00 X (Twitter) 【作者简介 @Pisone\_eroVer (白锁Pisone♿坟)】：绘画账户：
 > — 原文摘录，文字段落 1；证据 `digest-material-831d8f7a00587d5e4572cb41835191e01ef7a1badf8e1ff236417a972f8a702f-excerpt-1@1`
 
-> (Twitter)  【作者简介 @Pisone\_eroVer (白锁Pisone♿坟)】：绘画账户： @PisoneDimension，长期接稿中 最好的宝宝： @innerleiyun  一只猫，乐天派，是无可救药的混乱善良。 /furry/beatsgame/CGdrawing/🏳️‍🌈-G Chinese/English
+> (Twitter) 【作者简介 @Pisone\_eroVer (白锁Pisone♿坟)】：绘画账户： @PisoneDimension，长期接稿中 最好的宝宝： @innerleiyun 一只猫，乐天派，是无可救药的混乱善良。 /furry/beatsgame/CGdrawing/🏳️‍🌈-G Chinese/English
 > — 原文摘录，文字段落 2；证据 `digest-material-831d8f7a00587d5e4572cb41835191e01ef7a1badf8e1ff236417a972f8a702f-excerpt-2@1`
 
 一手材料：

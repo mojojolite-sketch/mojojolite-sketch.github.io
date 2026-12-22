@@ -89,7 +89,7 @@ AI 研发与数学具备高度同构的可验证属性，且更看重实证效�
   > Many thanks to Max Farrens, Gabe Fried, and Thomas Larsen for pairing with me through significant parts of writing and researching this essay. — 原文提取
 - Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 · METR (Model Evaluation and Threat Research) · [原站](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) · [主体档案：METR](../entities/labs/METR.md) · [本地原件](../../../raw/f17dc76de0630f492e29c182bcbb903152abadd56eda04babd53d857aed11eae)
   材料版本 `digest-material-f17dc76de0630f492e29c182bcbb903152abadd56eda04babd53d857aed11eae@1`；获取方式 `web_fetch_full_text`。
-  > URL: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ Title: Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 Date: 2026-11-05  Independent Assessment of AI R&D Acceleration at — 原文提取
+  > URL: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ Title: Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 Date: 2026-11-05 Independent Assessment of AI R&D Acceleration at — 原文提取
   > the acceleration rate is the ratio of growth rates. If a variable is growing 3x/year, then to make 2 years of progress in 1 year the growth rate must be (3 2 )x/yr = 9x/yr (and acceleration can be written as ln(9)/ln(3) = 2). — 原文提取
 
 归属与范围：已通过网页检索穿透核验 Dwarkesh Patel 于 2026-11-13 发布的书面长文原件（dwarkesh.com/p/rsi）及同名 44 分钟播客单集，并交叉核验 METR 于 2026-11-05 发布的 Anthropic 内部 AI 研发加速独立评估一手报告（metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/）。同时核实待补齐主体中 METR 为独立非营利模型评估机构，Arithmetic 为原文 basic arithmetic 的实体抽取误报。

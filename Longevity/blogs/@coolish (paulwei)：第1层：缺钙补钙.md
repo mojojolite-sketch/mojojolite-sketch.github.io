@@ -70,8 +70,8 @@ Bear Liu分享体检提示轻度缺钙且日常饮用咖啡后，paulwei提出�
   > 一是说我有微弱缺钙，医生建议少喝咖啡，开始补钙。我在新西兰一直在吃钙片，回国没有吃。看来药不能停啊哈哈。 — 原文提取
 - High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial (Watson et al., JBMR 2018) · PubMed / NCBI · [原站](https://pubmed.ncbi.nlm.nih.gov/28975661/) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/fea6744eaaaa7475fe52667442647b453171c8138787e8195e02b00d206adba0)
   材料版本 `digest-material-fea6744eaaaa7475fe52667442647b453171c8138787e8195e02b00d206adba0@1`；获取方式 `pubmed_efetch_abstract`。
-  > 1. J Bone Miner Res. 2018 Feb;33(2):211-220. doi: 10.1002/jbmr.3284. Epub 2017 Oct  4. — 原文提取
-  > High-Intensity Resistance and Impact Training Improves Bone Mineral Density and  Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The  LIFTMOR Randomized Controlled Trial. — 原文提取
+  > 1. J Bone Miner Res. 2018 Feb;33(2):211-220. doi: 10.1002/jbmr.3284. Epub 2017 Oct 4. — 原文提取
+  > High-Intensity Resistance and Impact Training Improves Bone Mineral Density and Physical Function in Postmenopausal Women With Osteopenia and Osteoporosis: The LIFTMOR Randomized Controlled Trial. — 原文提取
 
 归属与范围：已穿透核查 @coolish 原帖、被引用 @bearliu 上游原帖（2015571895362433348）、附图真实 DEXA 数据（L1-L4 BMD 1.112 g/cm2 T -0.6 Z +0.4 vs 股骨颈 0.820 g/cm2 T -1.6 Z -0.9）及 LIFTMOR 临床试验（PMID 28975661），验证轴向负重局部刺激机制并界定骨-肉-皮外推边界。
 

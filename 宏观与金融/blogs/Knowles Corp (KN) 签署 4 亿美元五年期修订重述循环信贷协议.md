@@ -90,13 +90,13 @@ Knowles Corporation（NYSE: KN）是一家美股上市公司，本次与卢森�
 
 ## 原文摘录与一手信源存证
 
-> Knowles Corp (KN) (8-K) — 重大合同/订单披露 (2026-12-17)  一手发布主体：SEC EDGAR 美股设备与硬科技大额合同公告（8-K /
+> Knowles Corp (KN) (8-K) — 重大合同/订单披露 (2026-12-17) 一手发布主体：SEC EDGAR 美股设备与硬科技大额合同公告（8-K /
 > — 原文摘录，文字段落 1；证据 `digest-material-1e00922fd38c535399cacc0358cf4ff7af405ecc012a89be1cbf1f1b165a4359-excerpt-1@1`
 
 > 8-K (Items: 1.01, 2.03, 9.01, SIC: 3651) | EX-10.1 2 exhibit101tokn8k121526.htm EX-10.1 exhibit101tokn8k121526 EXECUTION VERSION SECOND AMENDED AND RESTATED CREDIT AGREEMENT dated as of December 15, 2026, among KNOWLES
 > — 原文摘录，文字段落 2；证据 `digest-material-1e00922fd38c535399cacc0358cf4ff7af405ecc012a89be1cbf1f1b165a4359-excerpt-2@1`
 
-> AND RESTATED CREDIT AGREEMENT dated as of December 15, 2026, among KNOWLES CORPORATION, KNOWLES LUXEMBOURG INTER…  【分诊与中枢定位】 【宏观与金融】一手信源：涉及 Wing, Embo；关联未决问题「Nuvve Holding Corp.
+> AND RESTATED CREDIT AGREEMENT dated as of December 15, 2026, among KNOWLES CORPORATION, KNOWLES LUXEMBOURG INTER… 【分诊与中枢定位】 【宏观与金融】一手信源：涉及 Wing, Embo；关联未决问题「Nuvve Holding Corp.
 > — 原文摘录，文字段落 3；证据 `digest-material-1e00922fd38c535399cacc0358cf4ff7af405ecc012a89be1cbf1f1b165a4359-excerpt-3@1`
 
 一手材料：

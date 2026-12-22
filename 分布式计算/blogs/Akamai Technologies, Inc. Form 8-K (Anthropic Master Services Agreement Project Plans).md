@@ -81,12 +81,12 @@ Akamai 向 Anthropic 发行 Warrant（WARRANT，按约定行权价在期限内�
 
 - Akamai Technologies, Inc. Form 8-K (Filed 2026-09-24, Event Date 2026-09-18) · Akamai Technologies, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm) · [主体档案：Akamai](../entities/companies/Akamai.md) · [本地原件](../../../raw/82eee2b8638c8fd1a9411d082ec3d5585830f14ff6af2e511d720666c5004466)
   材料版本 `digest-material-82eee2b8638c8fd1a9411d082ec3d5585830f14ff6af2e511d720666c5004466@1`；获取方式 `sec_edgar_official_html`。
-  > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
-  > Item 1.01 Entry into a Material Definitive Agreement. — 原文提取
+  > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
+  > Item 1.01 Entry into a Material Definitive Agreement. — 原文提取
 - Exhibit 99.1: Akamai Announces \$11.6 Billion Multi-year Agreement with Anthropic to Support Growing Demand · Akamai Technologies, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154dex991.htm) · [主体档案：Akamai](../entities/companies/Akamai.md) · [本地原件](../../../raw/bd4948f1e4872ac94dc80889886d303ad562b4841539056447272a34a3bb005e)
   材料版本 `digest-material-bd4948f1e4872ac94dc80889886d303ad562b4841539056447272a34a3bb005e@1`；获取方式 `sec_edgar_official_html`。
   > commitments across Akamai’s customer base previously announced this year. These agreements underscore a growing demand for Akamai to enable customers to build, deploy and operate AI workloads at scale. — 原文提取
-  > today’s announced \$11.6 billion commitment. The remaining approximately 3% would vest throughout the successful expansion of the commitment up to an additional \$9 billion within the seven-year term of the warrant. — 原文提取
+  > today’s announced \$11.6 billion commitment. The remaining approximately 3% would vest throughout the successful expansion of the commitment up to an additional \$9 billion within the seven-year term of the warrant. — 原文提取
 - Exhibit 4.1: Warrant Agreement dated September 18, 2026 between Akamai Technologies, Inc. and Anthropic, PBC · Akamai Technologies, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154dex41.htm) · [主体档案：Akamai](../entities/companies/Akamai.md) · [本地原件](../../../raw/f9729dde440a83f53b848a1062d5ce644b518ab4939f490c95362ff352e9ac48)
   材料版本 `digest-material-f9729dde440a83f53b848a1062d5ce644b518ab4939f490c95362ff352e9ac48@1`；获取方式 `sec_edgar_official_html`。
   > REGISTRATION STATEMENT UNDER SUCH ACT AND APPLICABLE STATE SECURITIES LAWS OR UNDER AN EXEMPTION FROM REGISTRATION UNDER SUCH ACT OR SUCH LAWS. — 原文提取

@@ -21,6 +21,7 @@
 - ← [Siyuan Huang](../people/Siyuan%20Huang.md) · UVTA 穿戴式视触觉外骨骼合作（human_certified/verified）
 - ← 禾赛科技 · 供应 / 服务（rule_verified/verified）
 - ← [逻辑起源](../companies/%E9%80%BB%E8%BE%91%E8%B5%B7%E6%BA%90.md) · 合作 / 联合研发 [2026-12-10..至今]（rule_verified/verified）
+- ← [Hesai Group](../../../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/entities/companies/Hesai%20Group.md) · 合作 / 联合研发（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -113,8 +113,8 @@ SageVLA-A2 采用混合变换器（MoT，语言主干与动作专家共享关键
   > Out-of-the-Box Zero-Shot Real-Robot Deployment: If you have an ARX-ACONE or ARX-LIFT2 (ARX Robotics / 方舟无限), you can deploy the pre-trained SageVLA-A2-base checkpoint directly without any task-specific data collection or fine-tuning via deploy/infer\_sagevla\_a2.py (supports text, text\_image, and none reasoning modes, defaulting to text). — 原文提取
 - SageVLA-A2 - InternRobotics Collection · InternRobotics · [原站](https://huggingface.co/collections/InternRobotics/sagevla-a2) · [主体档案：InternRobotics](../entities/companies/InternRobotics.md) · [本地原件](../../../raw/f75c4edb1a1bc2cb0369cd05843704bcaa2d3d6dec71941b71f73049356f3174)
   材料版本 `digest-material-f75c4edb1a1bc2cb0369cd05843704bcaa2d3d6dec71941b71f73049356f3174@1`；获取方式 `http_full_text`。
-  > InternRobotics  's Collections  Collection actions  RoboAtom  SageVLA-A2  SageVLA-D0  EgoExplorer  ІnternW0  InternW0-Δ  InternVLA-A1.5  EBench  World Model  Humanoid  Navigation  Manipulation  SageVLA-A2  updated  3 days — 原文提取
-  > 7 hours ago  •  73  •  2  Robotics  •  5B  •  Updated  3 days ago  •  32  Robotics  •  5B  •  Updated  about 7 hours ago  •  33  Robotics  •  5B  •  Updated  3 days ago  •  28  Robotics  •  5B  •  Updated  3 days — 原文提取
+  > InternRobotics 's Collections Collection actions RoboAtom SageVLA-A2 SageVLA-D0 EgoExplorer ІnternW0 InternW0-Δ InternVLA-A1.5 EBench World Model Humanoid Navigation Manipulation SageVLA-A2 updated 3 days — 原文提取
+  > 7 hours ago • 73 • 2 Robotics • 5B • Updated 3 days ago • 32 Robotics • 5B • Updated about 7 hours ago • 33 Robotics • 5B • Updated 3 days ago • 28 Robotics • 5B • Updated 3 days — 原文提取
 
 归属与范围：已定位并穿透读取上游一手文献与开源仓库：arXiv 论文 2612.06090v1（2026-12-03 提交）、官方项目主页 sage-physicalai.github.io/sagevla-a2/、GitHub 代码仓 Sage-PhysicalAI/SageVLA-A-series 及 Hugging Face 模型集合 InternRobotics/SageVLA-A2-base 等，核实了网络架构、训练超参、数据配比、真机零样本前提条件及仿真基准数据。
 

@@ -51,13 +51,13 @@ origin_domain: "press"
 
 ## 原文摘录与一手信源存证
 
-> We are so early  一手发布主体：Sources (Alex Heath) 原始链接：https://sources.news/p/we-are-so-early 发布日期：2026-11-14 归属赛道：AI应用与开发工具  【信源巡检核心摘要】 Alex Heath newsletter analyzing the nascent AI agent market, tech M&A, and Nvidia's deal-making
+> We are so early 一手发布主体：Sources (Alex Heath) 原始链接：https://sources.news/p/we-are-so-early 发布日期：2026-11-14 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 Alex Heath newsletter analyzing the nascent AI agent market, tech M&A, and Nvidia's deal-making
 > — 原文摘录，文字段落 1；证据 `digest-material-f46a81203e06344908c8c1e1ea89d3e7547c25d1ae2ef093b989fbf87f041da5-excerpt-1@1`
 
 > the nascent AI agent market, tech M&A, and Nvidia's deal-making footprint, contrasting San Francisco and New York agent adoption sentiment against hard usage metrics (such as Uber's ~320M Halloween-week trips versus ~500 Uber
 > — 原文摘录，文字段落 2；证据 `digest-material-f46a81203e06344908c8c1e1ea89d3e7547c25d1ae2ef093b989fbf87f041da5-excerpt-2@1`
 
-> (such as Uber's ~320M Halloween-week trips versus ~500 Uber Ea…  【分诊与中枢定位】 【AI应用与开发工具】Sources (Alex Heath)：涉及 Alex Heath, NVIDIA；关联未决问题「Beyond 1M Hours: The
+> (such as Uber's ~320M Halloween-week trips versus ~500 Uber Ea… 【分诊与中枢定位】 【AI应用与开发工具】Sources (Alex Heath)：涉及 Alex Heath, NVIDIA；关联未决问题「Beyond 1M Hours: The
 > — 原文摘录，文字段落 3；证据 `digest-material-f46a81203e06344908c8c1e1ea89d3e7547c25d1ae2ef093b989fbf87f041da5-excerpt-3@1`
 
 一手材料：

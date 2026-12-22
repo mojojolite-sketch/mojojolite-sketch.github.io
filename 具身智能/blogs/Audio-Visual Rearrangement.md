@@ -83,7 +83,7 @@ Audio-Visual Rearrangement（AVR）要求移动机械臂（Fetch）在多人物�
 - Audio-Visual Rearrangement (Full HTML Paper) · 中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等) · [原站](https://arxiv.org/html/2611.30171v1) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/45366b7171d8f81519ffd6f143803701fa5a2dc529a9a42ed2fd7d2266df1a43)
   材料版本 `digest-material-45366b7171d8f81519ffd6f143803701fa5a2dc529a9a42ed2fd7d2266df1a43@1`；获取方式 `http_full_text`。
   > We introduce Audio-Visual Rearrangement (AVR), a novel task in which an agent hears a spoken request, retrieves a suitable object, and delivers it to the requesting user or an instruction-specified destination. — 原文提取
-  > Figure 1 :  Overview of Audio-Visual Rearrangement. Given a spoken request, an agent must (1) search for and pick up a suitable object and (2) navigate to the requesting speaker and hand it over. — 原文提取
+  > Figure 1 : Overview of Audio-Visual Rearrangement. Given a spoken request, an agent must (1) search for and pick up a suitable object and (2) navigate to the requesting speaker and hand it over. — 原文提取
 
 归属与范围：基于 arXiv:2611.30171v1 HTML 全文核验 Audio-Visual Rearrangement (AVR)：在 Habitat 3.0 + HSSD + SoundSpaces 2.0 仿真环境中结合 Qwen3-TTS 生成 2,000 条训练验证轨迹与 400 条评测轨迹（200 seen / 200 unseen，三类八子类 4:3:3 分布）。框架基于 Qwen2.5-Omni-7B 接入 32 层 MAS Audio Encoder 与 bottleneck=128 的 Motion Adapter，经三阶段课程训练与 6 张 A100 LoRA 微调后，seen OSR 达 20.5%、unseen OSR 达 17.0%（较带真值场景图的 LLM Planner 高 8.0 / 5.5 个百分点）；但并发干扰声源下 unseen OSR 降至 6.5%，说话人相对放置子类仅 3.3%，且底层仍依赖仿真器深度图、精确位姿与 navmesh，代码尚未开源。
 

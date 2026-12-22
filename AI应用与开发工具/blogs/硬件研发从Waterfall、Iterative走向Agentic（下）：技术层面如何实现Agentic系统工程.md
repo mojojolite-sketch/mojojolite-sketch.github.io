@@ -86,7 +86,7 @@ Flow v3 产品化三类主力代理及跨工具对齐能力（门禁手册提及
 - Skills · Flow Engineering · [原站](https://docs.flowengineering.com/ai-automations/skills.md) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/9934d74a06889a90044b6c0085d45ca951699891645fbbc47f697ce395232870)
   材料版本 `digest-material-9934d74a06889a90044b6c0085d45ca951699891645fbbc47f697ce395232870@1`；获取方式 `http_full_text`。
   > \> Instructions the agent loads on request, shared with your project or kept to yourself. — 原文提取
-  > A skill saves how your team does a recurring task, so the agent applies the same method every time, in chat and in automations. Use \*\*FLOW\\.md\*\* for broad project rules and skills for specific methods. — 原文提取
+  > A skill saves how your team does a recurring task, so the agent applies the same method every time, in chat and in automations. Use FLOW\\.md for broad project rules and skills for specific methods. — 原文提取
 - Automations · Flow Engineering · [原站](https://docs.flowengineering.com/ai-automations/automations.md) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/5a9b1c9cf68b152ce3aac30b2f7ee53aaf559c16fc75acf31a483f3acab7a081)
   材料版本 `digest-material-5a9b1c9cf68b152ce3aac30b2f7ee53aaf559c16fc75acf31a483f3acab7a081@1`；获取方式 `http_full_text`。
   > \> Run saved instructions or scripts in the background, on a schedule, or when something happens. — 原文提取

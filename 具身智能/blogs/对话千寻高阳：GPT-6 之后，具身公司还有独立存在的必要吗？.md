@@ -79,12 +79,12 @@ GPT-6 Astra 凭借强零样本规划震动具身圈，甚至引发「具身公�
   > 过去几年，具身智能公司一直在解决机器人的泛化问题——如何让机器人在一个从未见过的环境里，完成一件从未做过的事。现在，一家主要通过语言、图像等数据训练模型的公司，在这件事上走到了他们前面。 — 原文提取
 - Spirit-AI-Tech/spirit-v1.8 Official Implementation & README · 千寻智能 (Spirit AI) · [原站](https://github.com/Spirit-AI-Tech/spirit-v1.8) · [主体档案：千寻智能 (Spirit AI)](../entities/companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) · [本地原件](../../../raw/b71b9910594be3b4c16234b71be5abaed10f6f23d9c332238af3197ace21ad8b)
   材料版本 `digest-material-b71b9910594be3b4c16234b71be5abaed10f6f23d9c332238af3197ace21ad8b@1`；获取方式 `http_full_text`。
-  > The official PyTorch implementation of \*\*Spirit v1.8\*\*, a vision-language-action model for robotic manipulation. This repository provides model checkpoints, inference interfaces, a Franka robot example, and fine-tuning code. — 原文提取
+  > The official PyTorch implementation of Spirit v1.8, a vision-language-action model for robotic manipulation. This repository provides model checkpoints, inference interfaces, a Franka robot example, and fine-tuning code. — 原文提取
   > 1. From the repository root, create a virtual environment with Python 3.10 or later. — 原文提取
 - Spirit-AI-robotics/Spirit-v1.8-Moz1 Model Card & Config · 千寻智能 (Spirit AI) · [原站](https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1) · [主体档案：千寻智能 (Spirit AI)](../entities/companies/%E5%8D%83%E5%AF%BB%E6%99%BA%E8%83%BD%20%28Spirit%20AI%29.md) · [本地原件](../../../raw/159c3f402d058398732b353b99b90ad48ce92824a75b6499d1e9375b7b6dda7d)
   材料版本 `digest-material-159c3f402d058398732b353b99b90ad48ce92824a75b6499d1e9375b7b6dda7d@1`；获取方式 `http_full_text`。
-  > Spirit v1.8 is a \*\*Vision-Language-Action (VLA)\*\* model for robotic manipulation. — 原文提取
-  > This checkpoint is the \*\*base model trained on Moz1 data\*\*. — 原文提取
+  > Spirit v1.8 is a Vision-Language-Action (VLA) model for robotic manipulation. — 原文提取
+  > This checkpoint is the base model trained on Moz1 data. — 原文提取
 
 归属与范围：已通读晚点AI（晚点LatePost）2026-12-08 原创独家专访全文，并交叉穿透千寻智能同日开源的 Spirit v1.8 GitHub 仓库（Spirit-AI-Tech/spirit-v1.8）与 Hugging Face 模型卡（Spirit-AI-robotics/Spirit-v1.8-Moz1），核实其 Qwen3-VL-4B-Instruct 底座与 MoT 流匹配动作专家架构；同时联动库内 HandsOn GPT-6.2 Astra 评测、SemiAnalysis GDPx、Physical Intelligence 及 Core Matter 年度复盘（宁德时代中州工厂常态化部署），严格区分受访者自述/业内传闻与已核实开源代码及第三方实测证据。
 

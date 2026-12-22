@@ -64,8 +64,8 @@ origin_domain: "sec"
 
 - Tempus AI, Inc. Form 8-K: Entry into Senior Secured Credit Agreement with Ares Capital · Tempus AI, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1717115/000119312526478564/d51820d8k.htm) · [主体档案：Tempus AI](../entities/companies/Tempus%20AI.md) · [本地原件](../../../raw/355a5cb1cd2d69f03fd7ebf349322edf64051bfc5bee9a76583eed089314e432)
   材料版本 `digest-material-355a5cb1cd2d69f03fd7ebf349322edf64051bfc5bee9a76583eed089314e432@1`；获取方式 `http_full_text`。
-  > | (State or other jurisdiction of incorporation)   |   | (Commission File Number)   |   | (IRS Employer Identification No.) — 原文提取
-  > Registrant’s telephone number, including area code: (800) 976-5448   Not Applicable  (Former name or former address, if changed since last report.) — 原文提取
+  > | (State or other jurisdiction of incorporation) | | (Commission File Number) | | (IRS Employer Identification No.) — 原文提取
+  > Registrant’s telephone number, including area code: (800) 976-5448 Not Applicable (Former name or former address, if changed since last report.) — 原文提取
 
 归属与范围：已从 SEC EDGAR 完整抓取并核验 Tempus AI, Inc. 2026-11-25 Form 8-K 原件：确认以约 \$600M 现金 + 约 \$900M TEM 股票收购 Personalis，并为此签署 Ares Capital \$385.0M 定期贷款（Term SOFR+5.50%）与 \$115.0M 循环信贷（Term SOFR+3.75%，最低按 50.0% 即 \$57.5M 计息），全资产第一顺位抵押且附带早于 2030 年 0.75% 可转债 91 天的跳期到期条款。
 

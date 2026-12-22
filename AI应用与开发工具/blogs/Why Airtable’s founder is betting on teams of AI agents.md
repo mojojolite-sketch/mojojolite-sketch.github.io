@@ -64,8 +64,8 @@ origin_domain: "press"
 
 - Why Airtable’s founder is betting on teams of AI agents · Sources (Alex Heath) · [原站](https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/5228bc1435c383e9149ce1b13caca0c42b475e98fa2f88f050c919282cadf957)
   材料版本 `digest-material-5228bc1435c383e9149ce1b13caca0c42b475e98fa2f88f050c919282cadf957@1`；获取方式 `tg_approved_full_text`。
-  > === Article & Episode Highlights === Howie Liu says Airtable was approaching \$500 million in revenue and still growing when he decided to sell it to Bending Spoons. — 原文提取
-  > === Full Podcast Transcript (58m22s; SPEAKER\_01=Alex Heath, SPEAKER\_02=Howie Liu) === \[SPEAKER\_01\] Howie, it's great to have you on this show. — 原文提取
+  > = Article & Episode Highlights = Howie Liu says Airtable was approaching \$500 million in revenue and still growing when he decided to sell it to Bending Spoons. — 原文提取
+  > = Full Podcast Transcript (58m22s; SPEAKER\_01=Alex Heath, SPEAKER\_02=Howie Liu) = \[SPEAKER\_01\] Howie, it's great to have you on this show. — 原文提取
 - Bending Spoons S.p.A. Form 6-K Ex-99.1: Definitive Agreement to Acquire Airtable (2026-08-04) · Bending Spoons S.p.A. · [原站](https://www.sec.gov/Archives/edgar/data/2004711/000200471126000009/bsp_ex99-1.htm) · [主体档案：Bending Spoons](../entities/companies/Bending%20Spoons.md) · [本地原件](../../../raw/723bfd3417f6b53d3235f15d502b60db7f36968e899c97d96390f3a293a079e9)
   材料版本 `digest-material-723bfd3417f6b53d3235f15d502b60db7f36968e899c97d96390f3a293a079e9@1`；获取方式 `http_full_text`。
   > “We’re looking forward to welcoming Airtable into Bending Spoons,” said Luca Ferrari, Bending Spoons CEO and co-founder. “Airtable is a pioneering brand reshaping how teams organize data and manage critical workflows. — 原文提取

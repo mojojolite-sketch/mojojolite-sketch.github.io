@@ -98,7 +98,7 @@ TrendForce 在 2026-11-27 发布的新闻稿进一步给出时间节点与催化
 
 - Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results · Micron Technology, Inc. · [原站](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) · [主体档案：Micron](../entities/companies/Micron.md) · [本地原件](../../../raw/3c92d7583fe0c4f3f2ba221bd9ad980b3d78d2f023a481efc60297112da3aae8)
   材料版本 `digest-material-3c92d7583fe0c4f3f2ba221bd9ad980b3d78d2f023a481efc60297112da3aae8@1`；获取方式 `http_full_text`。
-  > BOISE, Idaho, Sept. 30, 2026  (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced results for its fourth quarter and full year of fiscal 2026, which ended September 3, 2026. — 原文提取
+  > BOISE, Idaho, Sept. 30, 2026 (GLOBE NEWSWIRE) -- Micron Technology, Inc. (Nasdaq: MU) today announced results for its fourth quarter and full year of fiscal 2026, which ended September 3, 2026. — 原文提取
   > “Micron delivered record fiscal 2026 results, and we expect an even stronger fiscal 2027,” said Sanjay Mehrotra, Chairman and CEO of Micron Technology. — 原文提取
 - SK hynix Announces 3Q26 Financial Results · SK Hynix · [原站](https://news.skhynix.com/en/q3-2026-business-results/) · [主体档案：SK Hynix](../entities/companies/SK%20Hynix.md) · [本地原件](../../../raw/0cd6af021ef1338449300a415808963b6745d6a607e8586ea8ba252ef9746945)
   材料版本 `digest-material-0cd6af021ef1338449300a415808963b6745d6a607e8586ea8ba252ef9746945@1`；获取方式 `http_full_text`。
@@ -111,7 +111,7 @@ TrendForce 在 2026-11-27 发布的新闻稿进一步给出时间节点与催化
 - Micron Technology, Inc. FY2026 Form 10-K (Strategic Customer Agreements & Fab Ramp) · Micron Technology, Inc. (Form 10-K) · [原站](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm) · [主体档案：Micron](../entities/companies/Micron.md) · [本地原件](../../../raw/cb93b161a6cb8e9676375ee8180009df6e313b2de17b0f46180ba7980ea1ddf5)
   材料版本 `digest-material-cb93b161a6cb8e9676375ee8180009df6e313b2de17b0f46180ba7980ea1ddf5@1`；获取方式 `http_full_text`。
   > d segments experiencing higher growth. The pivot to higher-growth segments, together with our strong execution, robust overall industry DRAM demand, and constrained supply, led to improved profitability across our DRAM portfolio. — 原文提取
-  > ements and Supplementary Data, Notes to Consolidated Financial Statements: • Note 9. Debt • Note 14. Equity Compensation Plans • Note 17. Other Operating (Income) Expense, Net • Note 18. — 原文提取
+  > ements and Supplementary Data, Notes to Consolidated Financial Statements: • Note 9. Debt • Note 14. Equity Compensation Plans • Note 17. Other Operating (Income) Expense, Net • Note 18. — 原文提取
 
 归属与范围：本条目先交叉链接库内既有导读《DRAM Prices To Fall By As Much As 50% In 2028, Analyst Predicts (Jeff Pu / GF Securities)》（含 TrendForce 11-25 产值预测与广发证券 11-26 纪要），并穿透补采四份一手原件与法定文件（巡检线索来自 Windows Latest 2026-11-30）：① TrendForce 2026-11-27 最新官方新闻稿（trendforce.com，明确 2028Q1 全品类转跌基准与 2027Q4 提前转跌悲观情景及美国中期选举/BIS 出口管制/NVIDIA Neocloud 融资收紧三大催化）；② Micron 2026-09-30 FY26 Q4 财报新闻稿（investors.micron.com，单季营收 \$542.3 亿、GAAP 毛利率 86.8%、FQ1-27 指引 \$615 亿±\$15 亿）；③ Micron FY26 Form 10-K（2026-10-09 提交，披露 take-or-pay 战略客户协议含上下限价格带与现金押金、Idaho 首座新晶圆厂 2027 年中首片出片、HBM4E 2027 年爬坡）；④ SK Hynix 2026-10-28 Q3 财报官方新闻稿（news.skhynix.com，单季营收 104.62 万亿韩元、营业利润率 80%、2027–2028 年超 50% 产能已签含区间调价机制的 5 年期 LTA、预期短缺持续至 2030 年）。
 

@@ -96,7 +96,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   > First, set up a Docker container following the instructions in SETUP.md. — 原文提取
 - nvidia/Cosmos-Policy-ALOHA-Predict2-2B Model Card · NVIDIA · [原站](https://huggingface.co/nvidia/Cosmos-Policy-ALOHA-Predict2-2B/raw/main/README.md) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) · [本地原件](../../../raw/8537c3c114ed433aa5e68e407be04c222e0d0a65d7748328a1b8acd49edf9abe)
   材料版本 `digest-material-8537c3c114ed433aa5e68e407be04c222e0d0a65d7748328a1b8acd49edf9abe@1`；获取方式 `http_full_text`。
-  > Cosmos-Policy-ALOHA-Predict2-2B is a 2B-parameter bimanual robot manipulation policy model fine-tuned from the \[NVIDIA Cosmos-Predict2-2B-Video2World\](https://huggingface.co/nvidia/Cosmos-Predict2-2B-Video2World) video foundation model. — 原文提取
+  > Cosmos-Policy-ALOHA-Predict2-2B is a 2B-parameter bimanual robot manipulation policy model fine-tuned from the NVIDIA Cosmos-Predict2-2B-Video2World video foundation model. — 原文提取
   > This model is for research and development only. — 原文提取
 
 归属与范围：NVIDIA × Stanford University 于 2026-01-22 发布 Cosmos Policy（arXiv:2601.16163v1），验证了无需魔改视频扩散模型结构、仅凭隐空间帧注入（Latent Frame Injection）即可把 2B 预训练视频模型 Cosmos-Predict2-2B-Video2World 单阶段微调为兼具「动作策略 + 世界模型 + 价值函数」的统一具身策略。实证层面，在 LIBERO（6,000 次试验）达 98.5%、RoboCasa 仅用 50 条人类示范/任务达 67.1%（超越 300 条示范的 GR00T-N1.5 与 FLARE）、ALOHA 双臂真机 101 次试验全集平均 93.6 分（领先 π0.5 的 88.6 分），并在 648 条回放微调后靠 Best-of-8 模型规划再涨 12.5 分；关键局限在于全参数微调高算力门槛（LIBERO 需 64× H100 跑 48 小时）、串行 chunk 间推理停顿（单 H100 0.95 秒/规划 8× H100 4.9 秒）、ALOHA OOD 分布下略逊 π0.5（89.3 vs 92.5），以及权重受限于 NSCLv1 非商用协议。

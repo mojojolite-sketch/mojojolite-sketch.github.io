@@ -94,12 +94,12 @@ QM 的核心服务端采用 Node >=24.22.1 与 TypeScript（基于轻量级 Web 
   > QM gives every person and every shared room an always-on agent with its own computer, memory and schedule. Everyone's agent is isolated, rooms share theirs, and it all runs in your own cloud, in Slack and on the web. — 原文提取
 - yc-software/qm README & Architecture · YC Labs (Y Combinator) · [原站](https://github.com/yc-software/qm) · [主体档案：YC Labs](../entities/companies/YC%20Labs.md) · [本地原件](../../../raw/b976a682536ffb885f605b87df82d3efb769bd03d88bd4a2fc048944fcb135b4)
   材料版本 `digest-material-b976a682536ffb885f605b87df82d3efb769bd03d88bd4a2fc048944fcb135b4@1`；获取方式 `http_full_text`。
-  > \*\*A multiplayer agent harness for teams. In Slack and on the web.\*\*\<br\> Run it in your own cloud, with your own models and keys. — 原文提取
+  > A multiplayer agent harness for teams. In Slack and on the web.\<br\> Run it in your own cloud, with your own models and keys. — 原文提取
   > Most agents are designed like personal assistants. You can make one work for a whole team, but it quickly gets complex. QM is designed for teams. — 原文提取
 - yc-software/qm SECURITY.md (Threat Model & Limitations) · YC Labs (Y Combinator) · [原站](https://github.com/yc-software/qm/blob/main/SECURITY.md) · [主体档案：YC Labs](../entities/companies/YC%20Labs.md) · [本地原件](../../../raw/21b88c1c4d22e780ceca28177cb8dc416649b446a17e744f0c018358fe46e366)
   材料版本 `digest-material-21b88c1c4d22e780ceca28177cb8dc416649b446a17e744f0c018358fe46e366@1`；获取方式 `http_full_text`。
   > QM is designed to isolate each person's data and activity by scope. — 原文提取
-  > Please report suspected vulnerabilities privately through this repository's \*\*Security → Report a vulnerability\*\* flow. Do not open a public issue, discussion, or pull request with exploit details. — 原文提取
+  > Please report suspected vulnerabilities privately through this repository's Security → Report a vulnerability flow. Do not open a public issue, discussion, or pull request with exploit details. — 原文提取
 - yc-software/qm docs/swarms.md (Agent Swarms Spec) · YC Labs (Y Combinator) · [原站](https://github.com/yc-software/qm/blob/main/docs/swarms.md) · [主体档案：YC Labs](../entities/companies/YC%20Labs.md) · [本地原件](../../../raw/c2bb0728e056c730afde6fdbeec6a614b5f2bd08df55bd28b45bc97b5fc75afb)
   材料版本 `digest-material-c2bb0728e056c730afde6fdbeec6a614b5f2bd08df55bd28b45bc97b5fc75afb@1`；获取方式 `http_full_text`。
   > A swarm coordinates ordinary QM sessions. The initiating session is its root; workers have their own durable transcripts, runs, identity, and editable JSON character/context. — 原文提取

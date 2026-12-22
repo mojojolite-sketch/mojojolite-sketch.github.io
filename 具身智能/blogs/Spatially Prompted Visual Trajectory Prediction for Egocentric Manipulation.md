@@ -120,8 +120,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
   > for action. We view spatial prompts as a complementary instance-grounding interface for language. — PDF p.1
 - JackYFL/SP-VTP Official Code Repository · Michigan State University · NVIDIA Research · [原站](https://github.com/JackYFL/SP-VTP) · [主体档案：Yifan Li](../entities/people/Yifan%20Li.md) · [本地原件](../../../raw/93f02108ff90ff39ad567a1d0a4dd6980e77a3401edf4a7dbdabb14f8f56d03e)
   材料版本 `digest-material-93f02108ff90ff39ad567a1d0a4dd6980e77a3401edf4a7dbdabb14f8f56d03e@1`；获取方式 `http_full_text`。
-  > \> \*\*TL;DR\*\* — A spatial prompt on the first frame specifies \*\*which object to pick\*\* and \*\*where to place it\*\*. — 原文提取
-  > | Component | What it provides | | :--- | :--- | | \*\*SP-VTP\*\* | Visual trajectory prediction conditioned on first-frame object–target points or boxes. — 原文提取
+  > \> TL;DR — A spatial prompt on the first frame specifies which object to pick and where to place it. — 原文提取
+  > | Component | What it provides | | :--- | :--- | | SP-VTP | Visual trajectory prediction conditioned on first-frame object–target points or boxes. — 原文提取
 
 归属与范围：已穿透抓取 arXiv:2605.20085v2 全文 PDF（3,472 行）、WACV 2027 项目主页及 2026-11-04 更新版论文 PDF（含连续预测反馈 rollout 实验）与 GitHub 仓 JackYFL/SP-VTP；同时纠正此前自动摘要将标题词 Trajectory 误匹配至创业公司 Trajectory & Sequoia Capital 的主体归属错误。
 

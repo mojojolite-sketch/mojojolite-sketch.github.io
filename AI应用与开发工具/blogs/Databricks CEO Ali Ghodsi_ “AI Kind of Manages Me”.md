@@ -80,8 +80,8 @@ Genie 的价值来自打通财务数据、组织架构、项目进度、会议�
   > Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn’t model intelligence, but context. — 原文提取
 - Databricks CEO Ali Ghodsi: “AI Kind of Manages Me” (23m19s Full Audio Transcript) · a16z (The a16z Show) · [原站](https://player.simplecast.com/f81c8b82-c962-475e-97a5-5b03b7cf1167) · [主体档案：a16z](../entities/funds/a16z.md) · [本地原件](../../../raw/446beb2009b21fb07121db41b3ab4fbc3f7b8b13c1074ecc99930d1ea689bc24)
   材料版本 `digest-material-446beb2009b21fb07121db41b3ab4fbc3f7b8b13c1074ecc99930d1ea689bc24@1`；获取方式 `podcast_audio_transcript`。
-  > \*\*00:00 — Ali Ghodsi\*\* It kind of manages me, honestly. So I feel like it's this new CEO of Databricks, and I'm just working for it. I think it's going to change how organizations are completely run in the future. — 原文提取
-  > \*\*00:25 — Host\*\* What happens when AI becomes part of the management layer of a 12,000-person company? — 原文提取
+  > 00:00 — Ali Ghodsi It kind of manages me, honestly. So I feel like it's this new CEO of Databricks, and I'm just working for it. I think it's going to change how organizations are completely run in the future. — 原文提取
+  > 00:25 — Host What happens when AI becomes part of the management layer of a 12,000-person company? — 原文提取
 
 归属与范围：基于 a16z 官方页面与 Simplecast 23m19s 完整播客逐字稿整理：Ali Ghodsi 披露 Databricks 12,000 人组织内部如何以 Genie 接入组织架构、财务数据、权限控制与全量会议纪要管理日常经营，同时拆解 20% 数字原生企业与 80% 传统企业的 5 至 10 年扩散分化、SaaS 按量计费转型与 RSI 过度炒作论。
 

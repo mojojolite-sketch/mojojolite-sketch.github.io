@@ -104,7 +104,7 @@ RoboDojo-RC Tier 1（每配置 120 次真实物理尝试）暴露出编码代理
   > 。此类工序对精度与稳定性要求极高，在此前测试中，SynDexy C1关键任务成功率超过 98%，展现出面向工业精细操作场景的应用潜力。 — 原文提取
 - 工业高精度灵巧操作人形机器人 | 瞬恒智能 SynDexy · 瞬恒智能（SynDexy） · [原站](https://syndexy.tech/) · [主体档案：瞬恒智能 (SynDexy)](../entities/companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md) · [本地原件](../../../raw/0cf61e7e014e875c1dfa531e150e61b95a12b2306478e60a985c42846b5f637e)
   材料版本 `digest-material-0cf61e7e014e875c1dfa531e150e61b95a12b2306478e60a985c42846b5f637e@1`；获取方式 `http_full_text`。
-  > 瞬恒智能以「感知 — 数据 — 模型 — 场景」的全栈闭环能力，打造面向工业精密制造场景的高性能具身智能平台，涵盖人形机器人本体SynDexy  C1、视触觉传感器SynDexy TS、视触力三态融合操作模型SynDexy M1、高精度多模态数采平台SynDexy D1等自研产品，让灵巧操作成为真实工业世界的可靠生产力。 — 原文提取
+  > 瞬恒智能以「感知 — 数据 — 模型 — 场景」的全栈闭环能力，打造面向工业精密制造场景的高性能具身智能平台，涵盖人形机器人本体SynDexy C1、视触觉传感器SynDexy TS、视触力三态融合操作模型SynDexy M1、高精度多模态数采平台SynDexy D1等自研产品，让灵巧操作成为真实工业世界的可靠生产力。 — 原文提取
   > 业内领先的全栈自研轮式人形机器人，依托软硬件深度耦合、双向兜底，显著降低算法适配成本、提升迭代效率。 — 原文提取
 - Robocurve — Real-world evaluations of physical AI · Robocurve, Inc. · [原站](https://robocurve.ai/) · [主体档案：Robocurve](../entities/companies/Robocurve.md) · [本地原件](../../../raw/e7733dda992f53e4fd620693d9dc12ae6363dde5dbdcc11a8367a6bc41737de7)
   材料版本 `digest-material-e7733dda992f53e4fd620693d9dc12ae6363dde5dbdcc11a8367a6bc41737de7@1`；获取方式 `http_full_text`。

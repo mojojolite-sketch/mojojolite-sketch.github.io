@@ -103,8 +103,8 @@ origin_domain: "press"
   > Scoop: Google has suspened work with Mercor, according to sources familiar with the decision. The news comes just days after Mercor was dragged into a public fight over whether it supplied training data to Chinese labs. — 原文提取
 - Alexandr Wang post calling Mercor allegations pretty concerning · Alexandr Wang (Meta Chief AI Officer) · [原站](https://x.com/alexandr_wang/status/2127945894985417171) · [主体档案：Alexandr Wang](../entities/people/Alexandr%20Wang.md) · [本地原件](../../../raw/e6422a61b5f75fe689813b1346ccf08fb5b0622fd4eaa60e8c488976eee5f7e6)
   材料版本 `digest-material-e6422a61b5f75fe689813b1346ccf08fb5b0622fd4eaa60e8c488976eee5f7e6@1`；获取方式 `http_full_text`。
-  > Post  Log in  Sign up  Post  Log in  Sign up  Alexandr Wang on X: "Pretty concerning…"  Conversation  Alexandr Wang  @alexandr\_wang  Pretty concerning…  dogboosted  @dogboosted  Dec 2  i’ve heard of other data companies doing — 原文提取
-  > 2  i’ve heard of other data companies doing this as well but Mercor is the most egregious  no data company that works with US frontier labs should be working with chinese labs, especially a company at the scale of Mercor  shame — 原文提取
+  > Post Log in Sign up Post Log in Sign up Alexandr Wang on X: "Pretty concerning…" Conversation Alexandr Wang @alexandr\_wang Pretty concerning… dogboosted @dogboosted Dec 2 i’ve heard of other data companies doing — 原文提取
+  > 2 i’ve heard of other data companies doing this as well but Mercor is the most egregious no data company that works with US frontier labs should be working with chinese labs, especially a company at the scale of Mercor shame — 原文提取
 
 归属与范围：已穿透定位并核查可 HTTP 200 直采的一手英文信源：TechCrunch（2026-12-12，Anthony Ha 报道全文）、micro1 官方政策简报《Protecting the American data moat》（2026-12-01，已读取全文）、Forbes Australia 公开报道（2026-12-02）以及 Brendan Foody、Ali Ansari、Alexandr Wang 的 X 公开原帖。Forbes US（2026-12-11）与 The Economist（2026-12-10）原文受付费墙阻断（HTTPError），已移出 primary\_sources 并在 gaps 显式登记 unavailable，关键事实由 TechCrunch 全文与 micro1 博客交叉确认。
 

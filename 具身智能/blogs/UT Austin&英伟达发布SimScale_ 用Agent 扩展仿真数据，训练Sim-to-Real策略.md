@@ -91,7 +91,7 @@ SimScale 论文（arXiv:2611.41502v1，2026-11-30）由 Tianyuan Dai、Kevin Lin
 
 - SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (arXiv:2611.41502v1) · UT Austin · NVIDIA · [原站](https://arxiv.org/abs/2611.41502v1) · [主体档案：NVIDIA](../entities/companies/NVIDIA.md) / [主体档案：NVIDIA GEAR Lab](../entities/labs/NVIDIA%20GEAR%20Lab.md) / [主体档案：UT Austin](../entities/labs/UT%20Austin.md) · [本地原件](../../../raw/921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5)
   材料版本 `digest-material-921c8844031a96c6239c098e27dd48f1daa309b7ed517dbf535cb82f0431ced5@2`；获取方式 `http_full_text`。
-  > for Sim-to-Real Policy LearningThanks: \*Equal contribution. †Equal advising. — 原文提取
+  > for Sim-to-Real Policy LearningThanks: \*Equal contribution. †Equal advising. — 原文提取
   > Simulation offers a scalable source of robot training data, but constructing diverse, physically plausible assets and generating demonstrations across their different geometries remain two major bottlenecks. — 原文提取
 - SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning (Project Page) · UT Austin · NVIDIA (SimScale Team) · [原站](https://simscale-agentic.github.io/) · [主体档案：UT Austin](../entities/labs/UT%20Austin.md) · [本地原件](../../../raw/66fd62c9f51c628f3f29e1b1d7e9339380a54d1bc8083d84ee6c9df487f1e6cb)
   材料版本 `digest-material-66fd62c9f51c628f3f29e1b1d7e9339380a54d1bc8083d84ee6c9df487f1e6cb@2`；获取方式 `http_full_text`。
@@ -100,11 +100,11 @@ SimScale 论文（arXiv:2611.41502v1，2026-11-30）由 Tianyuan Dai、Kevin Lin
 - ARISE-Initiative/simscale — Simulation Infrastructure & Dataset Documentation · ARISE Initiative (UT Austin) · [原站](https://github.com/ARISE-Initiative/simscale) · [主体档案：ARISE Initiative](../entities/companies/ARISE%20Initiative.md) · [本地原件](../../../raw/7a71b53bfcc87f560095f1347b06b64911008ce7babdf0eddcf5f4f08b20ccd1)
   材料版本 `digest-material-7a71b53bfcc87f560095f1347b06b64911008ce7babdf0eddcf5f4f08b20ccd1@1`；获取方式 `http_full_text`。
   > This repository is a simulation infrastructure for data collection, data generation, large-scale parallel evaluation, and sim-to-real transfer. — 原文提取
-  > \*\*Data Released: 400 hours of synthetically generated data and 1,200 objects\*\* across three bimanual manipulation tasks. See \[Data & Downloads\](#2-data--downloads). — 原文提取
+  > Data Released: 400 hours of synthetically generated data and 1,200 objects across three bimanual manipulation tasks. See Data & Downloads. — 原文提取
 - simscale-agentic/simscale-datasets (Hugging Face) · SimScale Team (Hugging Face) · [原站](https://huggingface.co/datasets/simscale-agentic/simscale-datasets) · [主体档案：SimScale](../entities/companies/SimScale.md) · [本地原件](../../../raw/3f9e1ed306e3b9d8eed9be4d59c7a586db8a2b82e216a0ad4f987751ce633b69)
   材料版本 `digest-material-3f9e1ed306e3b9d8eed9be4d59c7a586db8a2b82e216a0ad4f987751ce633b69@2`；获取方式 `http_full_text`。
-  > Dataset Viewer  Auto-converted  to Parquet  API  Embed  Duplicate  Data Studio  Subset (1)  default  ·  179 rows  default (179 rows)  Split (2)  train  ·  126 rows  train (126 rows)  test (53 rows)  Search is not available for — 原文提取
-  > of preview.  Expand  in  Data Studio  README.md exists but content is empty.  Copy to bucket  Use this dataset  More actions  Downloads last month  5,753  Number of rows:  179  Total file size:  115 — 原文提取
+  > Dataset Viewer Auto-converted to Parquet API Embed Duplicate Data Studio Subset (1) default · 179 rows default (179 rows) Split (2) train · 126 rows train (126 rows) test (53 rows) Search is not available for — 原文提取
+  > of preview. Expand in Data Studio README.md exists but content is empty. Copy to bucket Use this dataset More actions Downloads last month 5,753 Number of rows: 179 Total file size: 115 — 原文提取
 
 归属与范围：已穿透核查 arXiv:2611.41502v1 全文 HTML、官方项目页（simscale-agentic.github.io 及 figures.js 图表原始数据）、GitHub 仿真基建仓库（ARISE-Initiative/simscale README 与目录树）及 Hugging Face 开源数据集（simscale-agentic/simscale-datasets）。将微信公众号 SourceMind 降级为中文编译触发线索（trigger\_source），主信源归属 UT Austin 与 NVIDIA 研究团队；补充核对出 30.0%/31.7% 跨策略均差计算口径、Isaac Lab 2 生成数据与 Isaac Lab 3 开源代码版本差异，以及 AssetEngine/DemoEngine 智能体编写管线尚未随仓库开源的边界缺口。
 

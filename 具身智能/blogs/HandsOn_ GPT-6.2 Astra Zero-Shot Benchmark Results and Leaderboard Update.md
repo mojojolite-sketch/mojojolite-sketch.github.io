@@ -85,8 +85,8 @@ Newton 与 `Wuji Hand 2` 虽补 10,000 条轨迹，官方 Newton 评测器仍仅
   > The model receives three RGB views, measured robot state, the task instruction, static task guidance, and execution feedback. The controller retains compact feedback and the latest two image turns. The move\_eef function specifies palm poses and up to 40 finger-joint targets. The native executor runs at 30 Hz and pauses simulation while awaiting the API. — 原文提取
 - HandsOn Unified Leaderboard & Commit 1ba76dd Protocol · GitHub (TsinghuaC3I/HandsOn) · [原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/leaderboard.md) · [主体档案：TsinghuaC3I](../entities/labs/TsinghuaC3I.md) · [本地原件](../../../raw/d234f96e96d3a7fe6c352761b3a9d77c14e75a87bf79ab2b647c47b9f34365cf)
   材料版本 `digest-material-d234f96e96d3a7fe6c352761b3a9d77c14e75a87bf79ab2b647c47b9f34365cf@1`；获取方式 `notebooklm_indexed_text`。
-  > The single leaderboard reports native task success on Core-50, Transfer-16 and all 66 tasks. Overall is the task-macro mean across the full catalog: \`(50 x Core + 16 x Transfer) / 66\`. — 原文提取
-  > The eight trained-model Overall entries are \*\*derived from the manuscript's suite rates rounded to one decimal place\*\*; they are not an additional 66-task evaluation. — 原文提取
+  > The single leaderboard reports native task success on Core-50, Transfer-16 and all 66 tasks. Overall is the task-macro mean across the full catalog: (50 x Core + 16 x Transfer) / 66. — 原文提取
+  > The eight trained-model Overall entries are derived from the manuscript's suite rates rounded to one decimal place; they are not an additional 66-task evaluation. — 原文提取
 
 归属与范围：直抓 TsinghuaC3I/HandsOn 仓库 docs/gpt62-astra-results.md、docs/leaderboard.md、docs/fable52-results.md、docs/gpt6-results.md、results/gpt62-astra-call100.json 与 2026-11-30 commit 1ba76dd 原文：核实 gpt-6.2-astra 在 100 次调用预算下 Core-50 46/500 (9.20%)、Transfer-16 5/160 (3.13%)、All 66 51/660 (7.73%，280 次预算耗尽，仅 18/66 任务有成功)；并与库内 HandsOn (Newton/Wuji2) 及 SemiAnalysis GDPx (GPT-6 Astra 9.6% pass@1 / \$53.99) 交叉对比。
 

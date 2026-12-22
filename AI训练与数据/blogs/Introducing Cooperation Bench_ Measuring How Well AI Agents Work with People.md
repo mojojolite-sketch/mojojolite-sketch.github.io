@@ -103,7 +103,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 - scaleapi/agentenv-framework: Open-Source Agentic RL & Evaluation Environment SDK · Scale AI Labs · [原站](https://github.com/scaleapi/agentenv-framework) · [主体档案：Scale AI Labs](../entities/companies/Scale%20AI%20Labs.md) · [本地原件](../../../raw/c243ed7c62361308fd910558ef4087916ab0ade43152dca38000f17af293976a)
   材料版本 `digest-material-c243ed7c62361308fd910558ef4087916ab0ade43152dca38000f17af293976a@1`；获取方式 `http_full_text`。
   > AgentEnv Framework is a Python SDK and CLI for building, deploying and running agentic environments and the tasks that grade agents inside them. — 原文提取
-  > \*\*Documentation: \[www.agentenvframework.com/docs\](https://www.agentenvframework.com/docs)\*\* covers environments, artifacts, agents, tasks, the registry and plugins. — 原文提取
+  > Documentation: www.agentenvframework.com/docs covers environments, artifacts, agents, tasks, the registry and plugins. — 原文提取
 
 归属与范围：Scale AI Labs 发布 Cooperation Bench（75 项动态职场任务：25 项开源 + 50 项私有留存），基于开源 AgentEnv 框架与 Daytona 沙盒构建含 21 名员工、41 名外部联系人与 11 个实时企业工具（Gmail/Google Calendar/Google Drive/Docs/Sheets/Slack/Contacts/Linear/Airtable/HubSpot/QuickBooks）的模拟物业公司 Star Property Management。22 款模型全集 75 题评测（每题 3 次共 4,948 次有效计分）显示：GPT-6.2 Astra（Codex max）pass^3 38.7%（pass@1 57.3%，单题成本 \$7.52）、Claude Fable 5.2（Claude Code max）36.0%（pass@1 51.6%，单题成本 \$27.46），其余 20 款模型 pass^3 均 \<=22.7%（Gemini 4 Neon 22.7%、Claude Opus 5.5 6.7%）；32% 跑次触发负分禁止项，暴露出多方冲突下“不问、不等、不告知”与越权迎合的系统短板。
 

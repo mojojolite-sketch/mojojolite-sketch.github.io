@@ -141,11 +141,11 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 - TsinghuaC3I/HandsOn Official Repository README · Tsinghua C3I Lab · Nature Will (自然意志) · [原站](https://github.com/TsinghuaC3I/HandsOn) · [主体档案：Nature Will (自然意志)](../entities/companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) / [主体档案：Tsinghua University](../entities/labs/Tsinghua%20University.md) / [主体档案：TsinghuaC3I](../entities/labs/TsinghuaC3I.md) · [本地原件](../../../raw/6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda)
   材料版本 `digest-material-6d277e8cf0b75f86ae06a2d2d34a7ef229fdcb464ef2afedd7e3aa5c0f437bda@1`；获取方式 `http_full_text`。
   > HandsOn is a simulation data platform and benchmark for dexterous manipulation, built on NVIDIA Isaac Sim 5.1 with a ROKAE–Wuji bimanual platform. — 原文提取
-  > \> \*\*Dataset releases:\*\* The paper corpus contains \*\*18,000 PhysX/Wuji1 demonstrations\*\*. — 原文提取
+  > \> Dataset releases: The paper corpus contains 18,000 PhysX/Wuji1 demonstrations. — 原文提取
 - HandsOn Robot Assets and Attribution (docs/robot-assets.md) · Tsinghua C3I Lab · Nature Will (自然意志) · [原站](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md) · [主体档案：TsinghuaC3I](../entities/labs/TsinghuaC3I.md) · [本地原件](../../../raw/a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07)
   材料版本 `digest-material-a0d4c8db268b1343631ef2d9feab3b551ce93b92fca6291bba641e1d116eef07@1`；获取方式 `http_full_text`。
   > The catalog identifies the arm models used in the paper's overview figure and three paper hand families, plus the existing Panda and Allegro descriptions. Ten models are bundled. — 原文提取
-  > \*\*Asset availability and benchmark execution are separate.\*\* The released 66-task evaluator, EEF52 action interface and reported experiments use \*\*ROKAE AR5-5\_08 + Wuji Hand 1 + PhysX\*\*. — 原文提取
+  > Asset availability and benchmark execution are separate. The released 66-task evaluator, EEF52 action interface and reported experiments use ROKAE AR5-5\_08 + Wuji Hand 1 + PhysX. — 原文提取
 
 归属与范围：已完整抓取并核查 arXiv:2610.26765v1 HTML 全文（142,850 字符）及开源仓库 github.com/TsinghuaC3I/HandsOn（README.md 与 docs/robot-assets.md、docs/newton-wuji2-dataset.md）；精准核实 10 种基线在 Core-50（最佳 OpenWAM 29.1%，GPT-6 move\_eef 5.2%）与 Transfer-16（最高 0.9%，GPT-6 1.9%）的全量成绩，并依据论文 4.6 节、Appendix F 与 robot-assets.md 界定多机械臂/多灵巧手「资产收录 vs 单一配置评测」及真机定性无计分边界，关联 Nature Will (自然意志)、丁宁 (Ning Ding)、Sharpa 与清华大学实体网络。
 

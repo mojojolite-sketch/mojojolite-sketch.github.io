@@ -22,22 +22,24 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents bu
+### [Modal-Bench 实测 30 个编程 Agent：头部得分收敛，速度与成本差一个数量级](../../blogs/Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md)
 
-2026-12-22 · 来源：Modal · 状态：已整理
+2026-12-22 · 来源：Modal · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) · [本地原件](../../../../raw/459bbfdc0779807578fa6611e2c5382f870a8a8afe725c2082aaa6bd4a8cdea1) · 固定版本 `digest-material-459bbfdc0779807578fa6611e2c5382f870a8a8afe725c2082aaa6bd4a8cdea1@1`
+[单篇导读（blogs/）](../../blogs/Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md) · [微信原件](../../../../raw/459bbfdc0779807578fa6611e2c5382f870a8a8afe725c2082aaa6bd4a8cdea1) · 固定版本 `digest-material-459bbfdc0779807578fa6611e2c5382f870a8a8afe725c2082aaa6bd4a8cdea1@1`
 
 > Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents
 
 关联一手材料：
 
-- Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents bu（Modal）· [原站](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) · [本地原件](../../../../raw/459bbfdc0779807578fa6611e2c5382f870a8a8afe725c2082aaa6bd4a8cdea1) · 版本 `digest-material-459bbfdc0779807578fa6611e2c5382f870a8a8afe725c2082aaa6bd4a8cdea1@1`
-  > Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents — 原文提取
+- Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents bu（Modal）· [原站](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) · [本地原件](../../../../raw/19f808b34cb18d842328fdbac9cb80d5c7ff6f91e65eacfb2d8fd67a9773301e) · 版本 `digest-material-19f808b34cb18d842328fdbac9cb80d5c7ff6f91e65eacfb2d8fd67a9773301e@1`
+  > Building with coding agents has become the predominant way developers work, with agents increasingly writing and shipping code to production. — 原文提取
 
 
 ## 3. 研究问题与待核查争议（Questions & Open Debates）
 
-### 📌 归属范围与核验边界
+### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- 《Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents bu》：站点增量发现链接（来源入口：https://modal.com/）
+- `not_disclosed`：任务分布局限于 Modal 平台四大产品线（推理、沙箱、训练、批处理），未覆盖探索性研究任务，且全部代理均按默认思考强度运行，未披露更高推理档位下的帕累托前沿。（关联：[《Modal-Bench 实测 30 个编程 Agent：头部得分收敛，速度与成本差一个数量级》](../../blogs/Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md)）
+
+- [《Modal-Bench 实测 30 个编程 Agent：头部得分收敛，速度与成本差一个数量级》](../../blogs/Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md)：已离线读取本地 Modal 官方博客快照（227,940 bytes / 8,813 字），核对 16 项任务设计、Scott-Knott ESD 统计分档与关键得分/耗时/成本数值；未见第三方独立复现。

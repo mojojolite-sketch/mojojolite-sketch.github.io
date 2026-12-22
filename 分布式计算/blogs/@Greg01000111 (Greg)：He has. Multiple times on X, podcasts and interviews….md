@@ -53,10 +53,10 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 原文摘录与一手信源存证
 
-> November 3, 2026 – Primary numbers post “Yeah, much easier to cool in space.
+> November 3, 2026 – Primary numbers post “Yeah, much easier to cool in space.
 > — 原文摘录，文字段落 1；证据 `digest-material-869ea9c9e7c1e54dcb05a8b851b1bc605321d1d4e8debeefd35a259e50efdf1a-excerpt-1@1`
 
-> November 3, 2026 – Follow-up reply on scaling “Yup, T^4 scales super fast.” Link: https://x.com/elonmusk/status/2117466364407586921 (Responding to discussion of how sharply radiation rises with temperature.)
+> November 3, 2026 – Follow-up reply on scaling “Yup, T^4 scales super fast.” Link: https://x.com/elonmusk/status/2117466364407586921 (Responding to discussion of how sharply radiation rises with temperature.)
 > — 原文摘录，文字段落 2；证据 `digest-material-869ea9c9e7c1e54dcb05a8b851b1bc605321d1d4e8debeefd35a259e50efdf1a-excerpt-2@1`
 
 一手材料：

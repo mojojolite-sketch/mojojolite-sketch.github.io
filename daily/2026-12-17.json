@@ -31,11 +31,11 @@
       "title": "Big Ideas 2027: Part 1",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.a16z.news/p/big-ideas-2027-part-1",
-      "blog_rel_url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Check out a16z’s companion podcast to our Big Ideas 2027 here . Every year, investors and operating partners from across the firm all huddle together over the same Google Doc and answer one question: What is your Big Idea for 2027…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.98
     },
     {
@@ -67,11 +67,11 @@
       "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
       "source": "arXiv:2612.01109 · TouchMem",
       "origin_url": "https://arxiv.org/abs/2612.01109v1",
-      "blog_rel_url": "https://arxiv.org/abs/2612.01109v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.9
     },
     {
@@ -85,11 +85,11 @@
       "title": "PLoRA: An NDP-Enhanced Pooled-Memory System for Cost-Efficient Multi-LoRA Serving",
       "source": "arXiv:2608.05483 · PLoRA",
       "origin_url": "https://arxiv.org/abs/2608.05483v1",
-      "blog_rel_url": "https://arxiv.org/abs/2608.05483v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Multi-LoRA serving is how one base model becomes thousands of specialized variants, one adapter per user, task, or agent, and the deployments can hold 1000-plus adapters. Serving them is hard because the workload inverts what GPUs…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.89
     },
     {
@@ -103,11 +103,11 @@
       "title": "ENERGY FUELS INC (UUUU) (8-K) — 重大合同/订单披露 (2026-12-16)",
       "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/exhibit99-1.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/exhibit99-1.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "SEC 8-K (Items: 8.01, 9.01, SIC: 1400) | EX-99.1 2 exhibit99-1.htm EXHIBIT 99.1 Energy Fuels Inc.: Exhibit 99.1 - Filed by newsfilecorp.com Unaudited Interim Condensed Consolidated Financial Statements As of and for the three and …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.88
     },
     {
@@ -121,11 +121,11 @@
       "title": "LiveWire Group, Inc. (LVWR, LVWWQ) (8-K) — 重大合同/订单披露 (2026-12-16)",
       "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/txnb26-90222docket110xor.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/txnb26-90222docket110xor.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "SEC 8-K (Items: 1.01, 2.03, 3.01, 8.01, 9.01, SIC: 3751) | ... the Auction, the Sale Hearing, and the assumption and assignment of the Assumed Contracts and proposed cure relating thereto, and (iv) scheduling the Sale Hearing; Cas…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.86
     },
     {
@@ -139,11 +139,11 @@
       "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
-      "blog_rel_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.82
     },
     {
@@ -157,11 +157,11 @@
       "title": "UNITED MICROELECTRONICS CORP (UMC) (6-K) — 重大合同/订单披露 (2026-12-16)",
       "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526498401/umc-ex99.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526498401/umc-ex99.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "SEC 6-K (Items: N/A, SIC: 3674) | ... al budget execution 3. Projected monetary amount of the investment: NT$ 138,926 million 4. Projected date of the investment: by capital budget plan 5. Source of capital funds: working capital …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.81
     },
     {
@@ -175,11 +175,11 @@
       "title": "CoRL 2026 Recap",
       "source": "PrismaX",
       "origin_url": "https://prismax.ai/blog/corl-2026-recap",
-      "blog_rel_url": "https://prismax.ai/blog/corl-2026-recap",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "PrismaX's field report from CoRL 2026 in Austin (nearly 5,000 attendees and 2,094 paper submissions) covering live robot demonstrations, Boston Dynamics Atlas hardware architecture, and exhibit-floor evaluations of humanoid autono…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.73
     },
     {
@@ -193,11 +193,11 @@
       "title": "Litheli Unveils Its New Vision for Yard Life and Previews Next-Generation Outdoor Power Tools Ahead of CES 2027",
       "source": "EQS News 欧洲中小设备商大额订单公告（Ad-hoc",
       "origin_url": "https://www.eqs-news.com/news/corporate/litheli-unveils-its-new-vision-for-yard-life-and-previews-next-generation-outdoor-power-tools-ahead-of-ces-2027/80170543-3b50-4ca0-9f98-76ef1dc294dc_en",
-      "blog_rel_url": "https://www.eqs-news.com/news/corporate/litheli-unveils-its-new-vision-for-yard-life-and-previews-next-generation-outdoor-power-tools-ahead-of-ces-2027/80170543-3b50-4ca0-9f98-76ef1dc294dc_en",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "[Corporate] Litheli (ISIN: noisin382744) — Litheli Unveils Its New Vision for Yard Life and Previews Next-Generation Outdoor Power Tools Ahead of CES 2027 | Litheli / Key word(s): Miscellaneous/Miscellaneous Litheli Unveils Its Ne…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.62
     },
     {
@@ -211,11 +211,11 @@
       "title": "A fireside chat: the year in robotics, and what's next",
       "source": "Foxglove",
       "origin_url": "https://www.youtube.com/watch?v=AoyxuF1kp-w",
-      "blog_rel_url": "https://www.youtube.com/watch?v=AoyxuF1kp-w",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "People who build and cover robots look back at 2026 in robotics and talk about what comes next in 2027. Recorded live on December 16, 2026, with audience Q&A. NEXT LIVESTREAM Foxglove in 2027: what we're building next Lev Lazinski…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.61
     },
     {
@@ -229,11 +229,11 @@
       "title": "Is AI just a rat race? #substack #shorts",
       "source": "Sources (Alex Heath)",
       "origin_url": "https://www.youtube.com/shorts/fS2NuudrpI4",
-      "blog_rel_url": "https://www.youtube.com/shorts/fS2NuudrpI4",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "This is a clip from See the full video: shorts substack",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.58
     },
     {
@@ -247,11 +247,11 @@
       "title": "Patrick and John Collison on OpenRouter and the future of Stripe",
       "source": "Sources (Alex Heath)",
       "origin_url": "https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe",
-      "blog_rel_url": "https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "The way Stripe CEO Patrick Collison sees it, businesses increasingly have to manage two flows. One is the flow of money. The other is what he calls “the flow of intelligence.” Stripe would like to handle both. For my last Sources …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.58
     },
     {
@@ -265,11 +265,11 @@
       "title": "Read on the Elorian blog →",
       "source": "Elorian",
       "origin_url": "https://elorian.ai/blog/introducing-glimpse",
-      "blog_rel_url": "https://elorian.ai/blog/introducing-glimpse",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.44
     },
     {
@@ -283,11 +283,11 @@
       "title": "xingang2/image_process — GitHub Repository Update",
       "source": "Xingang Guo",
       "origin_url": "https://github.com/xingang2/image_process",
-      "blog_rel_url": "https://github.com/xingang2/image_process",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "GitHub 仓库更新： (Stars: 0, Language: HTML)",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.4
     }
   ],
@@ -319,11 +319,11 @@
         "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
         "source": "arXiv:2612.01109 · TouchMem",
         "origin_url": "https://arxiv.org/abs/2612.01109v1",
-        "blog_rel_url": "https://arxiv.org/abs/2612.01109v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Code-as-Policies enables vision-language models (VLMs) to perform robotic manipulation by generating code that coordinates perception and control. However, existing coding agents typically rely on visual and proprioceptive signals…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.9
       },
       {
@@ -337,11 +337,11 @@
         "title": "CoRL 2026 Recap",
         "source": "PrismaX",
         "origin_url": "https://prismax.ai/blog/corl-2026-recap",
-        "blog_rel_url": "https://prismax.ai/blog/corl-2026-recap",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "PrismaX's field report from CoRL 2026 in Austin (nearly 5,000 attendees and 2,094 paper submissions) covering live robot demonstrations, Boston Dynamics Atlas hardware architecture, and exhibit-floor evaluations of humanoid autono…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.73
       },
       {
@@ -355,11 +355,11 @@
         "title": "Litheli Unveils Its New Vision for Yard Life and Previews Next-Generation Outdoor Power Tools Ahead of CES 2027",
         "source": "EQS News 欧洲中小设备商大额订单公告（Ad-hoc",
         "origin_url": "https://www.eqs-news.com/news/corporate/litheli-unveils-its-new-vision-for-yard-life-and-previews-next-generation-outdoor-power-tools-ahead-of-ces-2027/80170543-3b50-4ca0-9f98-76ef1dc294dc_en",
-        "blog_rel_url": "https://www.eqs-news.com/news/corporate/litheli-unveils-its-new-vision-for-yard-life-and-previews-next-generation-outdoor-power-tools-ahead-of-ces-2027/80170543-3b50-4ca0-9f98-76ef1dc294dc_en",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "[Corporate] Litheli (ISIN: noisin382744) — Litheli Unveils Its New Vision for Yard Life and Previews Next-Generation Outdoor Power Tools Ahead of CES 2027 | Litheli / Key word(s): Miscellaneous/Miscellaneous Litheli Unveils Its Ne…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.62
       },
       {
@@ -373,11 +373,11 @@
         "title": "A fireside chat: the year in robotics, and what's next",
         "source": "Foxglove",
         "origin_url": "https://www.youtube.com/watch?v=AoyxuF1kp-w",
-        "blog_rel_url": "https://www.youtube.com/watch?v=AoyxuF1kp-w",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "People who build and cover robots look back at 2026 in robotics and talk about what comes next in 2027. Recorded live on December 16, 2026, with audience Q&A. NEXT LIVESTREAM Foxglove in 2027: what we're building next Lev Lazinski…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.61
       }
     ],
@@ -393,11 +393,11 @@
         "title": "Big Ideas 2027: Part 1",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.a16z.news/p/big-ideas-2027-part-1",
-        "blog_rel_url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Check out a16z’s companion podcast to our Big Ideas 2027 here . Every year, investors and operating partners from across the firm all huddle together over the same Google Doc and answer one question: What is your Big Idea for 2027…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.98
       },
       {
@@ -411,11 +411,11 @@
         "title": "Where 11 a16z Investors See the Biggest Opportunities in AI",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
-        "blog_rel_url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.82
       }
     ],
@@ -449,11 +449,11 @@
         "title": "PLoRA: An NDP-Enhanced Pooled-Memory System for Cost-Efficient Multi-LoRA Serving",
         "source": "arXiv:2608.05483 · PLoRA",
         "origin_url": "https://arxiv.org/abs/2608.05483v1",
-        "blog_rel_url": "https://arxiv.org/abs/2608.05483v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Multi-LoRA serving is how one base model becomes thousands of specialized variants, one adapter per user, task, or agent, and the deployments can hold 1000-plus adapters. Serving them is hard because the workload inverts what GPUs…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.89
       },
       {
@@ -467,11 +467,11 @@
         "title": "xingang2/image_process — GitHub Repository Update",
         "source": "Xingang Guo",
         "origin_url": "https://github.com/xingang2/image_process",
-        "blog_rel_url": "https://github.com/xingang2/image_process",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "GitHub 仓库更新： (Stars: 0, Language: HTML)",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.4
       }
     ],
@@ -487,11 +487,11 @@
         "title": "UNITED MICROELECTRONICS CORP (UMC) (6-K) — 重大合同/订单披露 (2026-12-16)",
         "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526498401/umc-ex99.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1033767/000119312526498401/umc-ex99.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "SEC 6-K (Items: N/A, SIC: 3674) | ... al budget execution 3. Projected monetary amount of the investment: NT$ 138,926 million 4. Projected date of the investment: by capital budget plan 5. Source of capital funds: working capital …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.81
       },
       {
@@ -505,11 +505,11 @@
         "title": "Is AI just a rat race? #substack #shorts",
         "source": "Sources (Alex Heath)",
         "origin_url": "https://www.youtube.com/shorts/fS2NuudrpI4",
-        "blog_rel_url": "https://www.youtube.com/shorts/fS2NuudrpI4",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "This is a clip from See the full video: shorts substack",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.58
       },
       {
@@ -523,11 +523,11 @@
         "title": "Patrick and John Collison on OpenRouter and the future of Stripe",
         "source": "Sources (Alex Heath)",
         "origin_url": "https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe",
-        "blog_rel_url": "https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "The way Stripe CEO Patrick Collison sees it, businesses increasingly have to manage two flows. One is the flow of money. The other is what he calls “the flow of intelligence.” Stripe would like to handle both. For my last Sources …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.58
       },
       {
@@ -541,11 +541,11 @@
         "title": "Read on the Elorian blog →",
         "source": "Elorian",
         "origin_url": "https://elorian.ai/blog/introducing-glimpse",
-        "blog_rel_url": "https://elorian.ai/blog/introducing-glimpse",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.44
       }
     ],
@@ -561,11 +561,11 @@
         "title": "ENERGY FUELS INC (UUUU) (8-K) — 重大合同/订单披露 (2026-12-16)",
         "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/exhibit99-1.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/exhibit99-1.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "SEC 8-K (Items: 8.01, 9.01, SIC: 1400) | EX-99.1 2 exhibit99-1.htm EXHIBIT 99.1 Energy Fuels Inc.: Exhibit 99.1 - Filed by newsfilecorp.com Unaudited Interim Condensed Consolidated Financial Statements As of and for the three and …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.88
       },
       {
@@ -579,11 +579,11 @@
         "title": "LiveWire Group, Inc. (LVWR, LVWWQ) (8-K) — 重大合同/订单披露 (2026-12-16)",
         "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/txnb26-90222docket110xor.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/txnb26-90222docket110xor.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "SEC 8-K (Items: 1.01, 2.03, 3.01, 8.01, 9.01, SIC: 3751) | ... the Auction, the Sale Hearing, and the assumption and assignment of the Assumed Contracts and proposed cure relating thereto, and (iv) scheduling the Sale Hearing; Cas…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.86
       }
     ]

@@ -62,7 +62,7 @@ Padilla复盘指出，纯第三方兜售具身原始数据是结构性Broken Bus
 > Robotics Data is a Broken Business — Post-Mortem on Eidon AI & Practical Guide to Robot Training Data Author: Sam Padilla (@theSamPadilla), Co-founder of By Crux & Co-founder / Head of Product at Eidon AI (Solidic Labs
 > — 原文摘录，文字段落 1；证据 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083-excerpt-1@1`
 
-> contributors in their homes. After operating for over two years, Eidon AI wound down operations and released over 1,270+ hours of paired egocentric video and 7-point arm-tracking sensor data (\`tracker-pov-imu\` and \`tracker-pov\`)
+> contributors in their homes. After operating for over two years, Eidon AI wound down operations and released over 1,270+ hours of paired egocentric video and 7-point arm-tracking sensor data (tracker-pov-imu and tracker-pov)
 > — 原文摘录，文字段落 2；证据 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083-excerpt-2@1`
 
 > CapEx for custom hardware manufacturing, global shipping, customs delays, sensor calibration drift, and manual quality filtering. Every robotics lab demands incompatible formats—ranging from raw camera + IMU streams to specific
@@ -73,7 +73,7 @@ Padilla复盘指出，纯第三方兜售具身原始数据是结构性Broken Bus
 - Robotics Data is a Broken Business & Robot Training Data Guide: Eidon AI Post-Mortem and 1,270+ Hours Open Egocentric-IMU Corpus · Sam Padilla (@theSamPadilla) · By Crux & Eidon AI · [原站](https://bycrux.com/insights/robotics-data-is-a-broken-business) · [主体档案：By Crux](../entities/companies/By%20Crux.md) / [主体档案：Eidon AI](../entities/companies/Eidon%20AI.md) / [主体档案：cyber·Fund](../entities/funds/cyber%C2%B7Fund.md) · [本地原件](../../../raw/fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083)
   材料版本 `digest-material-fa59eab89cce0cbc9626b5b7049efd93ddca9efbc2377c8aa1a760dd1bc86083@1`；获取方式 `user_curated_source_seed`。
   > Robotics Data is a Broken Business — Post-Mortem on Eidon AI & Practical Guide to Robot Training Data Author: Sam Padilla (@theSamPadilla), Co-founder of By Crux & Co-founder / Head of Product at Eidon AI (Solidic Labs — 原文提取
-  > contributors in their homes. After operating for over two years, Eidon AI wound down operations and released over 1,270+ hours of paired egocentric video and 7-point arm-tracking sensor data (\`tracker-pov-imu\` and \`tracker-pov\`) — 原文提取
+  > contributors in their homes. After operating for over two years, Eidon AI wound down operations and released over 1,270+ hours of paired egocentric video and 7-point arm-tracking sensor data (tracker-pov-imu and tracker-pov) — 原文提取
 - @eidon\_ai (EIDON AI)：After 2+ years, we're winding down Eidon. · Eidon AI (@eidon\_ai) · [原站](https://x.com/eidon_ai/status/2102153839616926175) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/ee669ff97d786abe0d7736d06a587448cf6218fb641713b0a782cbd87a1fc668)
   材料版本 `digest-material-ee669ff97d786abe0d7736d06a587448cf6218fb641713b0a782cbd87a1fc668@2`；获取方式 `x_official_wind_down_announcement`。
   > We started out chasing multimodal data but at the beginning of 2025 we turned toward robotics, and from there our team built a full arm-tracking and egocentric video data platform and the first Eidon hand. — 原文提取

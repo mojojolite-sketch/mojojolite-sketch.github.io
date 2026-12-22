@@ -67,13 +67,13 @@ stack_claims: [{"layer_id": "interconnect_networking", "pattern_id": "high_radix
 
 ## 原文摘录与一手信源存证
 
-> Arista Networks Q3 2026 Form 10-Q: Revenue \$3.66B (+58.5% YoY), Q4 Guide \$3.90B–\$4.00B & FY27 ~\$18.5B Outlook (AI Fabrics ~\$7B)  一手发布主体：Arista Networks, Inc. (SEC
+> Arista Networks Q3 2026 Form 10-Q: Revenue \$3.66B (+58.5% YoY), Q4 Guide \$3.90B–\$4.00B & FY27 ~\$18.5B Outlook (AI Fabrics ~\$7B) 一手发布主体：Arista Networks, Inc. (SEC
 > — 原文摘录，文字段落 1；证据 `digest-material-2e2bd5a70300d763f4c6aaa59a9fc59980fe8bd3024ecd8d96f2b16bb44418b0-excerpt-1@1`
 
 > Networks (NYSE: ANET, SEC CIK 0001596532) 2026Q3 Form 10-Q（2026-11-04 递交）：单季营收创纪录达 \$3.66B（+58.5% YoY），显著高于 \$3.3B 原先指引上限；管理层给出 2026Q4 营收指引 \$3.90B–\$4.00B（中值 \$3.95B），并首次披露 2027 全年营收展望约 \$18.5B（隐含 +38%–40% 年增速），其中超大规模云厂商与 AI
 > — 原文摘录，文字段落 2；证据 `digest-material-2e2bd5a70300d763f4c6aaa59a9fc59980fe8bd3024ecd8d96f2b16bb44418b0-excerpt-2@1`
 
-> 营收指引 \$3.90B–\$4.00B（中值 \$3.95B），并首次披露 2027 全年营收展望约 \$18.5B（隐含 +38%–40% 年增速），其中超大规模云厂商与 AI 后端交换网络规模预计达约 \$7B，持续推进 800G/1.6T 高…  【分诊与中枢定位】 【分布式计算】Arista Networks, Inc. (SEC 10-Q)：含指标 \$3.66B, 58.5%,
+> 营收指引 \$3.90B–\$4.00B（中值 \$3.95B），并首次披露 2027 全年营收展望约 \$18.5B（隐含 +38%–40% 年增速），其中超大规模云厂商与 AI 后端交换网络规模预计达约 \$7B，持续推进 800G/1.6T 高… 【分诊与中枢定位】 【分布式计算】Arista Networks, Inc. (SEC 10-Q)：含指标 \$3.66B, 58.5%,
 > — 原文摘录，文字段落 3；证据 `digest-material-2e2bd5a70300d763f4c6aaa59a9fc59980fe8bd3024ecd8d96f2b16bb44418b0-excerpt-3@1`
 
 一手材料：

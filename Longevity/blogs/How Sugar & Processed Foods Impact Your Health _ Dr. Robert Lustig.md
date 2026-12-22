@@ -77,7 +77,7 @@ Food Industry（食品工业，隶属现代大型加工Industry产业链）利�
 > How Sugar & Processed Foods Impact Your Health | Dr. Robert Lustig Host: Andrew Huberman (Stanford School of Medicine, Huberman Lab) Guest: Robert Lustig, M.D., M.S.L.
 > — 原文摘录，文字段落 1；证据 `digest-material-611afd9d90fd2cc85237197e7439dd75294152d7a020cf1fa5f6286f2709ab57-excerpt-1@1`
 
-> === Episode Summary (Huberman Lab Show Notes & RSS) === In this episode, guest Dr.
+> = Episode Summary (Huberman Lab Show Notes & RSS) = In this episode, guest Dr.
 > — 原文摘录，文字段落 2；证据 `digest-material-611afd9d90fd2cc85237197e7439dd75294152d7a020cf1fa5f6286f2709ab57-excerpt-2@1`
 
 一手材料：
@@ -93,7 +93,7 @@ Food Industry（食品工业，隶属现代大型加工Industry产业链）利�
 - Effects of aspartame-, monk fruit-, stevia- and sucrose-sweetened beverages on postprandial glucose, insulin and energy intake (Tey et al., Int J Obes 2016) · International Journal of Obesity · [原站](https://pubmed.ncbi.nlm.nih.gov/27956737/) · [主体档案：International Journal of Obesity](../entities/companies/International%20Journal%20of%20Obesity.md) · [本地原件](../../../raw/a0af117320c3209b4baa70a35b5fea999979ee9a58b9fcf80f12e1ca9e553763)
   材料版本 `digest-material-a0af117320c3209b4baa70a35b5fea999979ee9a58b9fcf80f12e1ca9e553763@1`；获取方式 `http_full_text`。
   > BACKGROUND: Substituting sweeteners with non-nutritive sweeteners (NNS) may aid in glycaemic control and body weight management. — 原文提取
-  > OBJECTIVES: This study compared the effects of consuming NNS (artificial versus natural) and sucrose (65 g) on energy intake, blood glucose and insulin responses. — 原文提取
+  > OBJECTIVES: This study compared the effects of consuming NNS (artificial versus natural) and sucrose (65 g) on energy intake, blood glucose and insulin responses. — 原文提取
 - The Metabolic Matrix: Re-engineering ultraprocessed foods to feed the gut, protect the liver, and support the brain (Harlan, Lustig et al., Front Nutr 2023) · Frontiers in Nutrition · [原站](https://pubmed.ncbi.nlm.nih.gov/37063330/) · [主体档案：Robert Lustig UCSF Academic Profile](../entities/companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) / [主体档案：Frontiers in Nutrition](../entities/labs/Frontiers%20in%20Nutrition.md) · [本地原件](../../../raw/755f5396239ed00f638bc96952c68d46d07131b8c42fff795f598503b8e1c55a)
   材料版本 `digest-material-755f5396239ed00f638bc96952c68d46d07131b8c42fff795f598503b8e1c55a@1`；获取方式 `http_full_text`。
   > Ultraprocessed food is established as a metabolic disruptor acting to increase adiposity, reduce mitochondrial efficiency, drive insulin resistance, alter growth, and contribute to human morbidity and mortality. — 原文提取

@@ -78,8 +78,8 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 - Why Airtable’s founder is betting on teams of AI agents · Sources (Alex Heath) · [原站](https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/5228bc1435c383e9149ce1b13caca0c42b475e98fa2f88f050c919282cadf957)
   材料版本 `digest-material-5228bc1435c383e9149ce1b13caca0c42b475e98fa2f88f050c919282cadf957@1`；获取方式 `tg_approved_full_text`。
-  > === Article & Episode Highlights === Howie Liu says Airtable was approaching \$500 million in revenue and still growing when he decided to sell it to Bending Spoons. — 原文提取
-  > === Full Podcast Transcript (58m22s; SPEAKER\_01=Alex Heath, SPEAKER\_02=Howie Liu) === \[SPEAKER\_01\] Howie, it's great to have you on this show. — 原文提取
+  > = Article & Episode Highlights = Howie Liu says Airtable was approaching \$500 million in revenue and still growing when he decided to sell it to Bending Spoons. — 原文提取
+  > = Full Podcast Transcript (58m22s; SPEAKER\_01=Alex Heath, SPEAKER\_02=Howie Liu) = \[SPEAKER\_01\] Howie, it's great to have you on this show. — 原文提取
 - Hyperagent Official Site: Agents that ship real, powerful work · Hyperagent · [原站](https://hyperagent.com/) · [主体档案：Hyperagent](../entities/companies/Hyperagent.md) · [本地原件](../../../raw/d0c511b6f5733e1323999b35d3b20c12781b310f1e454b8a2a195af1401b0959)
   材料版本 `digest-material-d0c511b6f5733e1323999b35d3b20c12781b310f1e454b8a2a195af1401b0959@1`；获取方式 `web_primary_text`。
   > Deliverables that stay alive, using your data, your tools, and your style. Available wherever your team already works. — 原文提取

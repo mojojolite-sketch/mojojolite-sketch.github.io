@@ -84,8 +84,8 @@ origin_domain: "sec"
   > 1. Portfolio Headline Metrics & Structural Decomposition - Total 13F Long Equity + Option Notional Value: \$4.47B (Q3 2026) vs \$5.21B (Q2 2026), net decline of -\$740M (-14.2%). — 原文提取
 - Stanley Druckenmiller (@standuquesne) & ICE Strategic Investment in Trade\[XYZ\] on Hyperliquid + Hyperliquid Strategies (NASDAQ: PURR) Filings · Stanley Druckenmiller (@standuquesne) · ICE & Trade\[XYZ\] · [原站](https://hyperliquid.xyz/) · [主体档案：Hyperliquid](../entities/companies/Hyperliquid.md) / [主体档案：Intercontinental Exchange (ICE)](../entities/companies/Intercontinental%20Exchange%20%28ICE%29.md) / [主体档案：Trade\[XYZ\]](../entities/companies/Trade%5BXYZ%5D.md) · [本地原件](../../../raw/7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292)
   材料版本 `digest-material-7f518cdd28402f35a43ec057546e8f2639f077035edb2b4005e713fd2f74b292@1`；获取方式 `web_search_verified_primary`。
-  > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered:   (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
-  > TRACK A: PUBLIC EQUITY TREASURY PROXY — HYPERLIQUID STRATEGIES INC. (NASDAQ: PURR)  1. — 原文提取
+  > Hyperliquid Ecosystem Investment Verification: Duquesne Family Office / Stanley Druckenmiller Tracks Covered: (A) Public Equity DAT Exposure: Hyperliquid Strategies Inc. — 原文提取
+  > TRACK A: PUBLIC EQUITY TREASURY PROXY — HYPERLIQUID STRATEGIES INC. (NASDAQ: PURR) 1. — 原文提取
 
 归属与范围：已穿透 SEC EDGAR CIK 0001536411（2026-11-16 13F-HR）及 @standuquesne / ICE × Trade\[XYZ\] 一手披露，ZeroHedge 退居 trigger\_source。
 

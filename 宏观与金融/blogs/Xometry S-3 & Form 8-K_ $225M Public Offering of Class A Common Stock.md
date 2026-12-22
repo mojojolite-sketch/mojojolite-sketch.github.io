@@ -87,12 +87,12 @@ Xometry, Inc.（特拉华州 2013 年 5 月注册，总部位于马里兰州 Nor
 
 - Xometry, Inc. Form 424B5 Prospectus Supplement (June 2, 2026 — 2,647,059 Shares + 397,058 Option @ \$85.00) · Xometry, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm) · [主体档案：Xometry](../entities/companies/Xometry.md) · [本地原件](../../../raw/e65284a064d97020dc33e7de3d40290d2b7612159c6bfe37ece3532bd3c63f41)
   材料版本 `digest-material-e65284a064d97020dc33e7de3d40290d2b7612159c6bfe37ece3532bd3c63f41@1`；获取方式 `sec_edgar_primary`。
-  > We are offering 2,647,059 shares of our Class A common stock. — 原文提取
-  > reported sale price of our Class A common stock on the Nasdaq Global Select Market was \$95.29 per share. — 原文提取
+  > We are offering 2,647,059 shares of our Class A common stock. — 原文提取
+  > reported sale price of our Class A common stock on the Nasdaq Global Select Market was \$95.29 per share. — 原文提取
 - Xometry, Inc. Form 8-K (Item 8.01, June 2, 2026 — Underwriting Agreement) · Xometry, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526253897/d109952d8k.htm) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/141c7ab1e761362a60153fc36dccd701fa0f8e000670d18cb806567d0a6e94ec)
   材料版本 `digest-material-141c7ab1e761362a60153fc36dccd701fa0f8e000670d18cb806567d0a6e94ec@1`；获取方式 `sec_edgar_primary`。
   > If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. — 原文提取
-  > On June 1, 2026, Xometry, Inc. (the “Company”) entered into an underwriting agreement (the “Underwriting Agreement”) with J.P. Morgan Securities LLC and Goldman Sachs & Co. — 原文提取
+  > On June 1, 2026, Xometry, Inc. (the “Company”) entered into an underwriting agreement (the “Underwriting Agreement”) with J.P. Morgan Securities LLC and Goldman Sachs & Co. — 原文提取
 - Xometry, Inc. Form 10-Q for Q2 2026 (Period Ended June 30, 2026) · Xometry, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526332776/xmtr-20260630.htm) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/44c22833ec1bd0464a54113753c745f583c213b68b5d02ad634e35c276ba614a)
   材料版本 `digest-material-44c22833ec1bd0464a54113753c745f583c213b68b5d02ad634e35c276ba614a@1`；获取方式 `sec_edgar_primary`。
   > Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). — 原文提取

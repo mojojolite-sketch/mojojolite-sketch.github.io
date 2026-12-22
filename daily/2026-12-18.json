@@ -123,11 +123,11 @@
       "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
       "source": "arXiv:2612.06185 · WAX",
       "origin_url": "https://arxiv.org/abs/2612.06185v1",
-      "blog_rel_url": "https://arxiv.org/abs/2612.06185v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn share…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.82
     },
     {
@@ -141,11 +141,11 @@
       "title": "永住許可に関するガイドライン（令和８年１０月１日改定）｜出入国在留管理庁",
       "source": "出入国在留管理庁 (Immigration Services Agency of Japan)",
       "origin_url": "https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html",
-      "blog_rel_url": "https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "日本法务省入管厅2026-10-01修订版永住许可指南官方页面（检索确认存在 nyukokukanri07_00037.html 及英文版 10_00279.html?lang=en，但直接HTTP请求仍返回403 Forbidden）。据检索摘要，全面新规自2027-04-01起适用，其中「收入」及「不成为公共负担」条款对2026-04-01至2027-03-31过渡期申请亦追溯适用；需通过浏览器人工核查原文PDF以闭合直连403缺口",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.8
     },
     {
@@ -177,11 +177,11 @@
       "title": "The Big Ideas Shaping 2027",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
-      "blog_rel_url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.73
     },
     {
@@ -195,11 +195,11 @@
       "title": "Unitree Announces H2 Plus, an NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research",
       "source": "宇树科技 (Unitree Robotics)",
       "origin_url": "https://www.unitree.com/news/40",
-      "blog_rel_url": "https://www.unitree.com/news/40",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Official Unitree release introducing the H2 Plus full-size humanoid robot integrating Sharpa five-fingered tactile dexterous hands and NVIDIA Jetson Thor compute running the Isaac GR00T platform for academic research.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.73
     },
     {
@@ -213,11 +213,11 @@
       "title": "How a Bottle of Hot Sauce Started Instacart",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
-      "blog_rel_url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Apoorva Mehta, co-founder of Instacart, on the bet behind Instacart. Source: Fireside chat with Elad Gil, 2023.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.71
     },
     {
@@ -249,11 +249,11 @@
       "title": "scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)",
       "source": "Scale AI Labs",
       "origin_url": "https://github.com/scaleapi/nemotron-post-training-deep-research",
-      "blog_rel_url": "https://github.com/scaleapi/nemotron-post-training-deep-research",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "GitHub 仓库更新：Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) (Stars: 0, Language: Python)",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.69
     },
     {
@@ -267,11 +267,11 @@
       "title": "中部圏市場動向－＜静岡県＞（統計資料 2026年12月14日更新）",
       "source": "公益社団法人 中部圏不動産流通機構（中部レインズ）",
       "origin_url": "https://www.chubu-reins.or.jp/pref_report?key=shizuoka",
-      "blog_rel_url": "https://www.chubu-reins.or.jp/pref_report?key=shizuoka",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "静冈县及伊豆地区归属中部レインズ而非东日本レインズ（首都圈）；该页于 2026-12-14 更新静冈县全域及静冈市最新 3 个月（2026年7～9月）与二手公寓成交/挂牌价格推移 PDF，但并不提供伊豆全域同品质五年指数及跨区域/用途成交金额权重",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.69
     },
     {
@@ -285,11 +285,11 @@
       "title": "Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026",
       "source": "宇树科技 (Unitree Robotics)",
       "origin_url": "https://www.unitree.com/news/50",
-      "blog_rel_url": "https://www.unitree.com/news/50",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Official Unitree News Center release published 2026-12-09 announcing that the Unitree GD01 Transformable Mecha (2.7m, human-piloted bipedal/quadrupedal platform) was selected for TIME's Best Inventions of 2026.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.66
     }
   ],
@@ -352,11 +352,11 @@
         "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
         "source": "arXiv:2612.06185 · WAX",
         "origin_url": "https://arxiv.org/abs/2612.06185v1",
-        "blog_rel_url": "https://arxiv.org/abs/2612.06185v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn share…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.82
       },
       {
@@ -370,11 +370,11 @@
         "title": "The Big Ideas Shaping 2027",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
-        "blog_rel_url": "https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.73
       },
       {
@@ -388,11 +388,11 @@
         "title": "Unitree Announces H2 Plus, an NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research",
         "source": "宇树科技 (Unitree Robotics)",
         "origin_url": "https://www.unitree.com/news/40",
-        "blog_rel_url": "https://www.unitree.com/news/40",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Official Unitree release introducing the H2 Plus full-size humanoid robot integrating Sharpa five-fingered tactile dexterous hands and NVIDIA Jetson Thor compute running the Isaac GR00T platform for academic research.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.73
       },
       {
@@ -424,11 +424,11 @@
         "title": "Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026",
         "source": "宇树科技 (Unitree Robotics)",
         "origin_url": "https://www.unitree.com/news/50",
-        "blog_rel_url": "https://www.unitree.com/news/50",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Official Unitree News Center release published 2026-12-09 announcing that the Unitree GD01 Transformable Mecha (2.7m, human-piloted bipedal/quadrupedal platform) was selected for TIME's Best Inventions of 2026.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.66
       }
     ],
@@ -484,11 +484,11 @@
         "title": "scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)",
         "source": "Scale AI Labs",
         "origin_url": "https://github.com/scaleapi/nemotron-post-training-deep-research",
-        "blog_rel_url": "https://github.com/scaleapi/nemotron-post-training-deep-research",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "GitHub 仓库更新：Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) (Stars: 0, Language: Python)",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.69
       }
     ],
@@ -522,11 +522,11 @@
         "title": "How a Bottle of Hot Sauce Started Instacart",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
-        "blog_rel_url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Apoorva Mehta, co-founder of Instacart, on the bet behind Instacart. Source: Fireside chat with Elad Gil, 2023.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.71
       }
     ],
@@ -560,11 +560,11 @@
         "title": "永住許可に関するガイドライン（令和８年１０月１日改定）｜出入国在留管理庁",
         "source": "出入国在留管理庁 (Immigration Services Agency of Japan)",
         "origin_url": "https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html",
-        "blog_rel_url": "https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "日本法务省入管厅2026-10-01修订版永住许可指南官方页面（检索确认存在 nyukokukanri07_00037.html 及英文版 10_00279.html?lang=en，但直接HTTP请求仍返回403 Forbidden）。据检索摘要，全面新规自2027-04-01起适用，其中「收入」及「不成为公共负担」条款对2026-04-01至2027-03-31过渡期申请亦追溯适用；需通过浏览器人工核查原文PDF以闭合直连403缺口",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.8
       },
       {
@@ -578,11 +578,11 @@
         "title": "中部圏市場動向－＜静岡県＞（統計資料 2026年12月14日更新）",
         "source": "公益社団法人 中部圏不動産流通機構（中部レインズ）",
         "origin_url": "https://www.chubu-reins.or.jp/pref_report?key=shizuoka",
-        "blog_rel_url": "https://www.chubu-reins.or.jp/pref_report?key=shizuoka",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "静冈县及伊豆地区归属中部レインズ而非东日本レインズ（首都圈）；该页于 2026-12-14 更新静冈县全域及静冈市最新 3 个月（2026年7～9月）与二手公寓成交/挂牌价格推移 PDF，但并不提供伊豆全域同品质五年指数及跨区域/用途成交金额权重",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.69
       }
     ]

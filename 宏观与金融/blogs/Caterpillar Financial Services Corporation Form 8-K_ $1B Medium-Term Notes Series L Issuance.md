@@ -81,8 +81,8 @@ origin_domain: "sec"
 
 - Caterpillar Financial Services Corporation Form 8-K & Series L Pricing Supplements No. 8 & 9 (\$1.0B Notes due 2028) · Caterpillar Inc. · [原站](https://www.sec.gov/Archives/edgar/data/764764/000110465926126947/tm2629723d1_8k.htm) · [主体档案：Caterpillar](../entities/companies/Caterpillar.md) · [本地原件](../../../raw/35d94ce7bcea2db34168e10343f60e6431763a2fcc5f8bc34eac3914b1f47d22)
   材料版本 `digest-material-35d94ce7bcea2db34168e10343f60e6431763a2fcc5f8bc34eac3914b1f47d22@1`；获取方式 `sec_edgar_primary_compilation`。
-  > === FORM 8-K (2026-11-13, CIK 0000764764) === false 0000764764 0000764764 2026-11-13 2026-11-13 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. — 原文提取
-  > === PRICING SUPPLEMENT NO. 8 (FLOATING RATE DUE 2028, \$400M, SOFR + 51 BPS) === 424B3 1 tm2629320d1\_424b3.htm 424B3 Filed Pursuant to Rule 424(b)(3) Registration No. 333-294677 PRICING SUPPLEMENT NO. — 原文提取
+  > = FORM 8-K (2026-11-13, CIK 0000764764) = false 0000764764 0000764764 2026-11-13 2026-11-13 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. — 原文提取
+  > = PRICING SUPPLEMENT NO. 8 (FLOATING RATE DUE 2028, \$400M, SOFR + 51 BPS) = 424B3 1 tm2629320d1\_424b3.htm 424B3 Filed Pursuant to Rule 424(b)(3) Registration No. 333-294677 PRICING SUPPLEMENT NO. — 原文提取
 - Caterpillar Financial Services Corporation Form 10-Q for Q3 2026 (Period Ended Sept 30, 2026) · Caterpillar Inc. · [原站](https://www.sec.gov/Archives/edgar/data/764764/000076476426000030/cfsc-20260930.htm) · [主体档案：Caterpillar](../entities/companies/Caterpillar.md) · [本地原件](../../../raw/cc511af9d266d0c3294f6f68d850e88b6b04fe7b0b3d6ffb6a3139b0f60299ff)
   材料版本 `digest-material-cc511af9d266d0c3294f6f68d850e88b6b04fe7b0b3d6ffb6a3139b0f60299ff@1`；获取方式 `sec_edgar_primary_compilation`。
   > --- Consolidated Statements of Profit --- not applicable. 2 PART I. FINANCIAL INFORMATION ITEM 1. — 原文提取

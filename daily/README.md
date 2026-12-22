@@ -2,7 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
-| 2026-12-22 | 分布式计算 · 视频与传感器分析 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · BookList · AI医药 · 具身智能 · 宏观与金融（31 篇一手研究更新：SEC EDGAR 美股设备与硬科技大额合同公告（8-K、Airship AI Holdings, Inc. (NASDAQ: AISP)、OnePWR Solutions、DeepSeek（深度求索）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-22.html) · [Markdown](2026-12-22.md) |
+| 2026-12-22 | 分布式计算 · 视频与传感器分析 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · BookList · AI医药 · 具身智能 · 宏观与金融（31 篇一手研究更新：SEC EDGAR（Eco Wave Power 6-K）、SEC EDGAR（Hesai Group 6-K）、SEC EDGAR（Airship AI Holdings 8-K）、Anthropic（GitHub）、DeepSeek（GitHub）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-22.html) · [Markdown](2026-12-22.md) |
 | 2026-12-21 | AI产业与商业 · AI应用与开发工具 · 宏观与金融 · 具身智能 · 分布式计算 · AI医药（2 篇主动收录 · 8 篇信源推荐：@Yusen DAI（本地 PDF 原件）、Elad Gil（具身阿尔法 / Berryxia.AI 译）、The a16z Show (a16z Podcast)、Knowles Corporation (SEC 8-K Exhibit 10.1)、Horizon Robotics World Model Team (arXiv)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-21.html) · [Markdown](2026-12-21.md) |
 | 2026-12-20 | 分布式计算 · BookList · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · 宏观与金融 · 具身智能（12 篇一手研究更新：DeepSeek（深度求索）、OpenAI、Founders Podcast、NVIDIA、arXiv:2612.28669 · Where Do Spatial Answers Come） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-20.html) · [Markdown](2026-12-20.md) |
 | 2026-12-19 | AI应用与开发工具 · AI医药 · 宏观与金融 · 具身智能 · 视频与传感器分析 · AI训练与数据 · 分布式计算（18 篇一手研究更新：The a16z Show (a16z Podcast)、GRAIL, Inc. (SEC Form 8-K)、arXiv:2609.38163 · Rethinking Representations、arXiv:2612.29411 · What Your Policy Cannot See） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-19.html) · [Markdown](2026-12-19.md) |

@@ -87,20 +87,20 @@ tracepress 将批处理分析与在线流式监控统一封装进一个惰性求
 
 - Hierarchical Map Reduce for Trace Science · Noah Ziems · [原站](https://noahziems.com/trace-science) · [主体档案：Noah Ziems](../entities/people/Noah%20Ziems.md) · [本地原件](../../../raw/796f3d7a48cc5247ae67754564ac4a8903e54783e33cad24cc250a06fb1b83f4)
   材料版本 `digest-material-796f3d7a48cc5247ae67754564ac4a8903e54783e33cad24cc250a06fb1b83f4@1`；获取方式 `http_full_text`。
-  > November 25, 2026  TL;DR. I built tracepress, an open source tool that lets you extract information from gigabytes of agent traces at once by layering language model map and reduce operations into a hierarchy. You can write the — 原文提取
-  > /app/drift\_monitor/normalize.py  Each row in the DataFrame is a separate step in a trace and has extra data to know which trial (or trace) it belongs to, which task it’s for, what role it came from (user, agent, system, etc.), — 原文提取
+  > November 25, 2026 TL;DR. I built tracepress, an open source tool that lets you extract information from gigabytes of agent traces at once by layering language model map and reduce operations into a hierarchy. You can write the — 原文提取
+  > /app/drift\_monitor/normalize.py Each row in the DataFrame is a separate step in a trace and has extra data to know which trial (or trace) it belongs to, which task it’s for, what role it came from (user, agent, system, etc.), — 原文提取
 - Ziems/tracepress: LLM-powered map/reduce over agent traces · Noah Ziems · [原站](https://github.com/Ziems/tracepress) · [主体档案：Noah Ziems](../entities/people/Noah%20Ziems.md) · [本地原件](../../../raw/d418c55c6db604234befa48c69cdab27de16a35d424572aa55324b9a7a19a781)
   材料版本 `digest-material-d418c55c6db604234befa48c69cdab27de16a35d424572aa55324b9a7a19a781@1`；获取方式 `http_full_text`。
-  > \<p align="center"\>   \<picture\>     \<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ziems/tracepress/main/assets/tracepress-wide-dark.png"\>     \<img alt="TracePress. — 原文提取
-  > TracePress runs \*\*LLM-powered map/reduce over your agent traces\*\*. — 原文提取
+  > \<p align="center"\> \<picture\> \<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ziems/tracepress/main/assets/tracepress-wide-dark.png"\> \<img alt="TracePress. — 原文提取
+  > TracePress runs LLM-powered map/reduce over your agent traces. — 原文提取
 - Choose a model - TracePress Docs · Noah Ziems · [原站](https://docs.tracepress.ai/models) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/ac25dbea22be0b03e7e3cbd54377b55b23c9f29ac669e57890c5cef06558139d)
   材料版本 `digest-material-ac25dbea22be0b03e7e3cbd54377b55b23c9f29ac669e57890c5cef06558139d@1`；获取方式 `http_full_text`。
   > A run without a model fails before it makes any calls. — 原文提取
-  > \`openrouter:openai/gpt-6-luna\` is the suggested model. It's cheap (about \$0.10 per million input tokens and \$0.50 per million output tokens) and works well for trace analysis. — 原文提取
+  > openrouter:openai/gpt-6-luna is the suggested model. It's cheap (about \$0.10 per million input tokens and \$0.50 per million output tokens) and works well for trace analysis. — 原文提取
 - Live pipelines - TracePress Docs · Noah Ziems · [原站](https://docs.tracepress.ai/cookbooks/live) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/765335864480a8b956eaa910a46a95edf5af0ad6bf4eec0d031f1821f01509f4)
   材料版本 `digest-material-765335864480a8b956eaa910a46a95edf5af0ad6bf4eec0d031f1821f01509f4@1`；获取方式 `http_full_text`。
   > A live pipeline is an ordinary pipeline over a live source: it emits results while runs are still going instead of after they finish. — 原文提取
-  > monitor = live.steps.group\_by("trace").lm\_fold(     "progress, source, message, reasoning, tool\_calls: list\[dict\], observation -\> progress, stuck: bool, concern",     instructions="You are monitoring a coding agent live. — 原文提取
+  > monitor = live.steps.group\_by("trace").lm\_fold( "progress, source, message, reasoning, tool\_calls: list\[dict\], observation -\> progress, stuck: bool, concern", instructions="You are monitoring a coding agent live. — 原文提取
 
 归属与范围：穿透微信公众号「无尽前沿 Endless Frontier」（魏城，2026-11-27）二次编译稿，定位并归档 Noah Ziems 英文原博文（noahziems.com/trace-science）、Ziems/tracepress GitHub 仓库（v0.2.4，Apache-2.0）及官方模型/实时管线文档 4 份一手快照。核清核心数字口径边界：160 次调用/42.3 万（精确 422,993）tokens/67.0 秒/\$0.048108 对应 2 个指定任务（10 次尝试）的 step\_summary 阶段，10 次调用/1.2 万（精确 11,991）tokens/10.3 秒/\$0.001796 对应随后的 trace\_summary reduce 阶段（中文稿误述为缩小到单步摘要样例）；补充 GEPA 验证集准确率由 60.4% 升至 68.8%（513 次调用、459 秒、\$0.025）及 tracepress serve 使用 cloudpickle 需防跨主机未授权代码执行的安全边界。
 

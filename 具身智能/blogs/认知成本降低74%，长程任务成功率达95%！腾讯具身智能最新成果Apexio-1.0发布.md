@@ -85,7 +85,7 @@ Hy-Embodied-Apexio-1.0 将具身控制拆分为按需认知层与常驻感知行
 
 - Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations (Technical Report) · Tencent Robotics X · 福田实验室 · 腾讯混元团队 · [原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · [主体档案：Tencent Robotics X](../entities/companies/Tencent%20Robotics%20X.md) / [主体档案：腾讯](../entities/companies/%E8%85%BE%E8%AE%AF.md) · [本地原件](../../../raw/29132c0cdc479d693dc143051bd440999c30cd1b070428e5e1672a1b02d83844)
   材料版本 `digest-material-29132c0cdc479d693dc143051bd440999c30cd1b070428e5e1672a1b02d83844@1`；获取方式 `notebooklm_indexed_text`。
-  > --- PAGE 2 --- Event Trigger Perception-Action  Always-On ≥ 15 Hz Perception Action Prediction Execution Reflex Trigger  ≥ 100 Hz Human / Agent Collaboration Locomotion, Manipulation & Dialogue Extrinsic / Intrinsic Goals Cognition ● On-Demand Cognition-Sys2 Cognition-Sys1 Low-level Control Router User Input Multimodal Observations Fig. — 原文提取
+  > --- PAGE 2 --- Event Trigger Perception-Action Always-On ≥ 15 Hz Perception Action Prediction Execution Reflex Trigger ≥ 100 Hz Human / Agent Collaboration Locomotion, Manipulation & Dialogue Extrinsic / Intrinsic Goals Cognition ● On-Demand Cognition-Sys2 Cognition-Sys1 Low-level Control Router User Input Multimodal Observations Fig. — 原文提取
   > --- PAGE 3 --- We pre-train the Hy-Apexio family (0.47B–3.26B PerAction parameters) from scratch on up to 30.6k effective hours of cross-embodiment robot and human data, and evaluate it across continuous real-world operation, real-robot subtasks, and RoboTwin 2.0 simulation \[27\] (§5). — 原文提取
 - Hy-Embodied-Apexio-1.0 官方开源仓库与中英文文档 · Tencent Robotics X · 福田实验室 · 腾讯混元团队 · [原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [主体档案：Tencent Robotics X](../entities/companies/Tencent%20Robotics%20X.md) · [本地原件](../../../raw/2722da001a460518d6805a09cc7ab9bebc78235aee096c0d1020ce87fe0da6a0)
   材料版本 `digest-material-2722da001a460518d6805a09cc7ab9bebc78235aee096c0d1020ce87fe0da6a0@1`；获取方式 `notebooklm_indexed_text`。
@@ -93,8 +93,8 @@ Hy-Embodied-Apexio-1.0 将具身控制拆分为按需认知层与常驻感知行
   > 让具身智能体（智能机器人）在开放环境中围绕外部任务与内在需求连续自主运行，需要兼顾持续感知、认知能力、响应速度与计算成本。为此，腾讯 Robotics X、福田实验室与混元团队联合发布 Hy-Embodied-Apexio-1.0（简称 Apexio）。 — 原文提取
 - Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin 官方模型卡 · Tencent Robotics X · 福田实验室 · 腾讯混元团队 · [原站](https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin) · [主体档案：腾讯](../entities/companies/%E8%85%BE%E8%AE%AF.md) · [本地原件](../../../raw/4a2e55e2c4a704f86c7bc31eefb4ea1036764c22ad28b7e46d3a7fdba980bb7e)
   材料版本 `digest-material-4a2e55e2c4a704f86c7bc31eefb4ea1036764c22ad28b7e46d3a7fdba980bb7e@1`；获取方式 `notebooklm_indexed_text`。
-  > \`Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin\` is the PerAction core of Hy-Embodied-Apexio-1.0 \*\*post-trained on RoboTwin 2.0\*\* (aloha-agilex, 50 tasks): the \`m\` tier with HY-Embodied-0.5 as Cognition-Sys1, in bimanual joint space. — 原文提取
-  > \`\`\` tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin/ ├── checkpoint\_step\_20000.safetensors  # PerAction weights incl. — 原文提取
+  > Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin is the PerAction core of Hy-Embodied-Apexio-1.0 post-trained on RoboTwin 2.0 (aloha-agilex, 50 tasks): the m tier with HY-Embodied-0.5 as Cognition-Sys1, in bimanual joint space. — 原文提取
+  > tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin/ ├── checkpoint\_step\_20000.safetensors # PerAction weights incl. — 原文提取
 
 归属与范围：已穿透获取 GitHub 官方仓库中文/英文 README、34 页官方技术报告 PDF（docs/Hy-Embodied-Apexio-1.0.pdf）及 Hugging Face 官方模型卡快照；arXiv 预印本与 Tairos 独立正文尚未挂号发布，以及真机对比执行器混杂与端到端 GPT-6 Astra 推理成本口径已显式登记在 gaps。
 

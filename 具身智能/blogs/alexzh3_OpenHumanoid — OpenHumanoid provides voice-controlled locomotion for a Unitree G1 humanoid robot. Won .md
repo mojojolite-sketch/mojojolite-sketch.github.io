@@ -65,8 +65,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 - alexzh3/OpenHumanoid — OpenHumanoid provides voice-controlled locomotion for a Unitree G1 humanoid robot. Won 2nd place at ETH Robotics Club hackathon. · Alex Zheng (@AIex\_3) · GitHub · [原站](https://github.com/alexzh3/OpenHumanoid) · [主体档案：宇树科技 (Unitree Robotics)](../entities/companies/%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%20%28Unitree%20Robotics%29.md) / [主体档案：Alex Zheng (@AIex\_3)](../entities/people/Alex%20Zheng%20%28%40AIex_3%29.md) · [本地原件](../../../raw/78300bed77582f4a74738bec66d65856686863ff8e59201a3a5ea8077b0175b4)
   材料版本 `digest-material-78300bed77582f4a74738bec66d65856686863ff8e59201a3a5ea8077b0175b4@1`；获取方式 `github_readme_full_text`。
-  > Open-source agentic AI framework for voice-controlled humanoid robots. Currently running \*\*voice-driven locomotion\*\* on the \*\*Unitree G1\*\* via \*\*OpenClaw\*\* and \*\*GR00T Whole-Body Control\*\*. — 原文提取
-  > Built during \*\*HACK2026 Hackathon\*\*, organized by the ETH Robotics Club and won the 2nd place. — 原文提取
+  > Open-source agentic AI framework for voice-controlled humanoid robots. Currently running voice-driven locomotion on the Unitree G1 via OpenClaw and GR00T Whole-Body Control. — 原文提取
+  > Built during HACK2026 Hackathon, organized by the ETH Robotics Club and won the 2nd place. — 原文提取
 
 归属与范围：MIT 开源项目 alexzh3/OpenHumanoid（ETH Robotics Club HACK2026 黑客松亚军）基于 Unitree G1，通过共享 HTTP 桥接端口 8765 将语音/Agent 指令直接写入 NVlabs/GR00T-WholeBodyControl（decoupled\_wbc Docker）速度接口：Fast 模式（OpenAI Realtime API）标称约 500ms 延迟，Full 模式（OpenClaw Gateway，端口 18789）标称 2–5s 延迟；Roadmap 显示 Task 1（OpenClaw + WBC）已完成，Task 2（FAST-LIO + Open3D 3D SLAM/LiDAR）仅搭建骨架未接闭环，Task 3（VLA 操作集成）尚在规划中。
 

@@ -94,8 +94,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
   > TL;DR: DreamFree scales imagination-free WAMs through future representation distillation that effectively leverages the predictive priors of pretrained video diffusion models. — 原文提取
 - DreamFree Official GitHub Repository · KAIST · [原站](https://github.com/harryjo97/dreamfree) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/78732407e41181207627cd57cab4615f76a68ebda2ce9aa6ae31482bc9b4e46e)
   材料版本 `digest-material-78732407e41181207627cd57cab4615f76a68ebda2ce9aa6ae31482bc9b4e46e@1`；获取方式 `notebooklm_indexed_text`。
-  > Official codebase for \*\*Future Representation Distillation for Imagination-free World Action Models\*\*. — 原文提取
-  > This repository contains the training and evaluation code for DreamFree. It supports \*\*5B\*\* and \*\*14B\*\* video backbones. — 原文提取
+  > Official codebase for Future Representation Distillation for Imagination-free World Action Models. — 原文提取
+  > This repository contains the training and evaluation code for DreamFree. It supports 5B and 14B video backbones. — 原文提取
 
 归属与范围：已抓取并精读 arXiv:2611.04527v2 完整 23 页 PDF、DreamFree 项目主页与 GitHub 仓库（harryjo97/dreamfree）：完整提炼两阶段 Future Representation Distillation 数学与架构（Wan2.2-5B/A14B + 1B Action DiT + Perceiver 64-query Readout）、LIBERO (98.6%) / RoboCasa (5B 58.5% -\> 14B 71.7% -\> +video 74.4% vs Fast-WAM 44.4%/44.7%) / DROID 真机 (64% SR / 83% 进度 / 91 ms / 11 Hz vs DreamZero 56%/71.8%/1632 ms 与 π0.5 16%/33.5%)、无动作跨本体迁移 (0%-\>21.7%, 6.7%-\>30%) 及 KAIST 与 NVIDIA GEAR Lab (Seonghyeon Ye/Sihyun Yu) 协作谱系。
 

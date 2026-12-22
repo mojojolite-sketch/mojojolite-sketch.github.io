@@ -116,7 +116,7 @@ Kaon 的底层科学背书源自 UCSF Chang Lab 及加州大学伯克利分校�
   > : Overview of a naturalistic streaming silent-speech neuroprosthesis. — 原文提取
 - A neural code for generative speech production in human Wernicke's area (Science 2026) · Science · UCSF Chang Lab · [原站](https://pubmed.ncbi.nlm.nih.gov/43056455/) · [主体档案：Science](../entities/labs/Science.md) / [主体档案：UCSF](../entities/labs/UCSF.md) · [本地原件](../../../raw/a323ae219cbb00dfd1df41485d48428af14483f4df4c8350ae40fa869a19b11e)
   材料版本 `digest-material-a323ae219cbb00dfd1df41485d48428af14483f4df4c8350ae40fa869a19b11e@1`；获取方式 `http_full_text`。
-  > 1. Science. 2026 Nov 19;394(6826):eaef8963. doi: 10.1126/science.aef8963. Epub 2026  Nov 19. — 原文提取
+  > 1. Science. 2026 Nov 19;394(6826):eaef8963. doi: 10.1126/science.aef8963. Epub 2026 Nov 19. — 原文提取
   > A neural code for generative speech production in human Wernicke's area. — 原文提取
 - ClinicalTrials.gov NCT03698149 — ECoG BMI for Motor and Speech Control (BRAVO) · ClinicalTrials.gov · UCSF · [原站](https://clinicaltrials.gov/study/NCT03698149) · [主体档案：UCSF](../entities/labs/UCSF.md) · [本地原件](../../../raw/62ae681a29c5fc9d1a478ed0afb7e0fe1d1f4cadb926b1ecffda4726744af384)
   材料版本 `digest-material-62ae681a29c5fc9d1a478ed0afb7e0fe1d1f4cadb926b1ecffda4726744af384@1`；获取方式 `http_full_text`。

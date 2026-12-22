@@ -80,8 +80,8 @@ Amon 在访谈中沿着「通信介质演进、网络功能重构、标准与芯
 
 - Qualcomm’s CEO on the coming AI phone supercycle (Full Sources Episode & Transcript with Cristiano Amon) · Sources (Alex Heath) · [原站](https://sources.news/p/qualcomm-ceo-ai-phone) · [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/03d7a887fc01383015cf3be8b4c559b308ec847d2662a2f440a19cd934287f43)
   材料版本 `digest-material-03d7a887fc01383015cf3be8b4c559b308ec847d2662a2f440a19cd934287f43@1`；获取方式 `web_primary_text`。
-  > === Article & Highlights === Qualcomm’s CEO on the coming AI phone supercycle AI could give people a reason to buy a new phone again. — 原文提取
-  > === Full Podcast Transcript (SPEAKER\_01=Alex Heath, SPEAKER\_00=Cristiano Amon) === \[SPEAKER\_01\] So, Cristiano, you run Qualcomm, and your technology powers many Android phones, met a smart glasses, a bunch of coming wearables, and a growing number of cars. — 原文提取
+  > = Article & Highlights = Qualcomm’s CEO on the coming AI phone supercycle AI could give people a reason to buy a new phone again. — 原文提取
+  > = Full Podcast Transcript (SPEAKER\_01=Alex Heath, SPEAKER\_00=Cristiano Amon) = \[SPEAKER\_01\] So, Cristiano, you run Qualcomm, and your technology powers many Android phones, met a smart glasses, a bunch of coming wearables, and a growing number of cars. — 原文提取
 - Qualcomm Official 6G Trajectory, 3GPP Release 21 Milestones & X105 Modem-RF Releases (2026) · Qualcomm · [原站](https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa) · [主体档案：Qualcomm](../entities/companies/Qualcomm.md) · [本地原件](../../../raw/0e36e16dbb4ea009d6b53807ec2d04f7c4fff37faeca8113c892cfdb5b0c897b)
   材料版本 `digest-material-0e36e16dbb4ea009d6b53807ec2d04f7c4fff37faeca8113c892cfdb5b0c897b@1`；获取方式 `primary_source_dossier_compilation`。
   > Qualcomm Official 6G & Modem-RF Releases (2026) 1. — 原文提取

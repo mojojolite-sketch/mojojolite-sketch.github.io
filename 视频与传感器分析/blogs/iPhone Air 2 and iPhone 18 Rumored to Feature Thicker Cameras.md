@@ -72,8 +72,8 @@ origin_domain: "other"
   > — and it looks like they'll look a lot more like the more expensive iPhones. CAD images of the new iPhone 18e seen by Engadget show a redesigned camera bump on the back of the phone, similar to the one on the Pro models. — 原文提取
 - iPhone Air - Technical Specifications (Apple Official Production Baseline, Model A3260) · Apple · [原站](https://www.apple.com/iphone-air/specs/) · [主体档案：Apple](../entities/companies/Apple.md) · [本地原件](../../../raw/d7badacdd7a388cefe67634aecad980bbf691acacd271696185715b470952cd1)
   材料版本 `digest-material-d7badacdd7a388cefe67634aecad980bbf691acacd271696185715b470952cd1@1`；获取方式 `http_full_text`。
-  > The iPhone Air display has rounded corners that follow a beautiful curved design, and these corners are within a standard rectangle. — 原文提取
-  > The next generation of Apple Intelligence is centered around you, integrated into your apps, and built with privacy. — 原文提取
+  > The iPhone Air display has rounded corners that follow a beautiful curved design, and these corners are within a standard rectangle. — 原文提取
+  > The next generation of Apple Intelligence is centered around you, integrated into your apps, and built with privacy. — 原文提取
 - iPhone Air 2 and iPhone 18 Rumored to Feature Thicker Cameras · MacRumors · 综合 Jeff Pu (广发证券) / Sonny Dickson 口径 · [原站](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) · [主体档案：MacRumors](../entities/labs/MacRumors.md) / [主体档案：Jeff Pu 蒲得宇 (@sssjeffpu)](../entities/people/Jeff%20Pu%20%E8%92%B2%E5%BE%97%E5%AE%87%20%28%40sssjeffpu%29.md) · [本地原件](../../../raw/24c4737957c7b4e0183b48b67d7b7fe7f3f7212a76726f0f2b7656aa26b3fe46)
   材料版本 `digest-material-24c4737957c7b4e0183b48b67d7b7fe7f3f7212a76726f0f2b7656aa26b3fe46@1`；获取方式 `http_full_text`。
   > says it has seen computer-aided design (CAD) files showing the ‌iPhone Air‌ 2 with two rear cameras positioned side-by-side. — 原文提取

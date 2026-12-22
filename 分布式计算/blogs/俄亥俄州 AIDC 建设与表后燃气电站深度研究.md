@@ -107,7 +107,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
   > = Withheld to avoid disclosure of individual company data. — 原文提取
 - SB Energy, Inc. SEC Form S-1/A (PORTS-Pike Technology Campus 8,024 MW-IT & Gas Generation Disclosures) · SB Energy · [原站](https://www.sec.gov/Archives/edgar/data/2133037/000162828026059639/sbenergy-sx1.htm) · [主体档案：SB Energy](../entities/companies/SB%20Energy.md) · [本地原件](../../../raw/02956f0132a0edd5323b174da5113fa3ee6d4575b562c7866c8f305f080dee8a)
   材料版本 `digest-material-02956f0132a0edd5323b174da5113fa3ee6d4575b562c7866c8f305f080dee8a@1`；获取方式 `sec_edgar_verified_excerpt`。
-  > \[PORTS-Pike Technology Campus @ 22175\]  dated January 9, 2026, between us and OpenAI Infra Holdings, LLC, which was amended and restated by the Amended and Restated OpenAI Warrant Agreement. — 原文提取
+  > \[PORTS-Pike Technology Campus @ 22175\] dated January 9, 2026, between us and OpenAI Infra Holdings, LLC, which was amended and restated by the Amended and Restated OpenAI Warrant Agreement. — 原文提取
   > \[PORTS-Pike Technology Campus @ 28578\] center capacity is currently in operation. Our first data center projects, the Cosmos Technology Campus and Milam County Data Center, are under construction. — 原文提取
 - SoftBank Group Corp.: SB Energy Announces Public Filing of Registration Statement for Proposed IPO · SoftBank Group Corp. · [原站](https://group.softbank/en/news/press/20260902) · [主体档案：SoftBank Group Corp.](../entities/funds/SoftBank%20Group%20Corp..md) · [本地原件](../../../raw/61871400d6a842f21bd28d3224c6a7b685c3f80f8c1d1210f5c9e9e34e22d2b5)
   材料版本 `digest-material-61871400d6a842f21bd28d3224c6a7b685c3f80f8c1d1210f5c9e9e34e22d2b5@1`；获取方式 `http_full_text`。

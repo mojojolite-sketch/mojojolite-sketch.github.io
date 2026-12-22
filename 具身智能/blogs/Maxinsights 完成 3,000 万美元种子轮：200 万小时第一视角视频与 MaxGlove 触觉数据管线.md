@@ -54,7 +54,7 @@ origin_domain: "other"
 > Maxinsights' operational scale: over 5,000 contractors across six countries wearing custom ego-centric camera hardware have captured 2M+ hours of real-world footage (1.5M hours model-ready) for robotics and physical AI foundation
 > — 原文摘录，文字段落 2；证据 `digest-material-aea05afd10584db208fa68b9ccd44c024030cace1292d8c3240d1c4a8944246d-excerpt-2@1`
 
-> footage (1.5M hours model-ready) for robotics and physical AI foundation models, with MaxLoop c…  【分诊与中枢定位】 【具身智能】Maxinsights：涉及 Maxinsights, MaxLoop；含指标 \$30M, 90%；关联未决问题「Beyond 1M Hours: The
+> footage (1.5M hours model-ready) for robotics and physical AI foundation models, with MaxLoop c… 【分诊与中枢定位】 【具身智能】Maxinsights：涉及 Maxinsights, MaxLoop；含指标 \$30M, 90%；关联未决问题「Beyond 1M Hours: The
 > — 原文摘录，文字段落 3；证据 `digest-material-aea05afd10584db208fa68b9ccd44c024030cace1292d8c3240d1c4a8944246d-excerpt-3@1`
 
 归属与范围：已完整抓取 Dealroom News 2026-10-22 报道正文，核实融资额 3,000 万美元、领投方 Peak XV 与参投机构、5,000+ 采集员与 200 万/150 万小时数据规模、MaxLoop 削减 90% 人工复核、MaxGlove 联手 Genesis AI 及 30+ 客户/8 家续费合同。

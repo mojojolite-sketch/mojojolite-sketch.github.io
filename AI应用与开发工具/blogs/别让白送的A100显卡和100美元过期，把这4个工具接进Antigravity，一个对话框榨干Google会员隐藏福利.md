@@ -110,7 +110,7 @@ origin_domain: "other"
 - Manage your Google Flow credits · Google · [原站](https://support.google.com/flow/answer/16526234?hl=en) · [主体档案：Google](../entities/companies/Google.md) · [本地原件](../../../raw/4b4355fad936ecf9330d670e2cd61caeb39f41a63b46790742f25afd2acb1b6e)
   材料版本 `digest-material-4b4355fad936ecf9330d670e2cd61caeb39f41a63b46790742f25afd2acb1b6e@1`；获取方式 `http_full_text_snapshot`。
   > To generate content in Google Flow, you need to use Google Flow credits or AI credits. Your Google Flow or AI credits are shared across your account, regardless of which device you use. — 原文提取
-  > During peak hours, roughly 2 PM to 5 PM UTC, you may not be able to generate videos without a subscription. — 原文提取
+  > During peak hours, roughly 2 PM to 5 PM UTC, you may not be able to generate videos without a subscription. — 原文提取
 - Google Antigravity - Pricing · Google · [原站](https://antigravity.google/pricing) · [主体档案：Google](../entities/companies/Google.md) · [本地原件](../../../raw/3d54b14900739eafb61fd50dbbfabaec97ece1879625c2e13ae17f5446c9705c)
   材料版本 `digest-material-3d54b14900739eafb61fd50dbbfabaec97ece1879625c2e13ae17f5446c9705c@1`；获取方式 `http_full_text_snapshot`。
   > Start building for free, scale daily agent workflows with Google AI Pro or Ultra, or deploy organization-wide on Google Cloud. — 原文提取
@@ -125,12 +125,12 @@ origin_domain: "other"
   > Designed to support seamless developer productivity, headless automation, and AI agent integrations. — 原文提取
 - ffroliva/gflow-cli README · ffroliva (第三方开源) · [原站](https://raw.githubusercontent.com/ffroliva/gflow-cli/main/README.md) · [主体档案：ffroliva](../entities/people/ffroliva.md) · [本地原件](../../../raw/314e90e8e61e004160e38b3e5753ccb93202578af8726693b13facfb7f38cd1e)
   材料版本 `digest-material-314e90e8e61e004160e38b3e5753ccb93202578af8726693b13facfb7f38cd1e@1`；获取方式 `http_full_text_snapshot`。
-  > \> \*\*gflow-cli is an open-source MCP server and command-line tool that automates \[Google Flow\](https://labs.google/fx/tools/flow).\*\* It generates Veo 3.1 and Omni video and Nano Banana and Imagen images from Claude Code, Claude Desktop, Cursor, Codex, VS Code or your terminal, billed to your own Google account's Flow credits. — 原文提取
+  > \> gflow-cli is an open-source MCP server and command-line tool that automates Google Flow. It generates Veo 3.1 and Omni video and Nano Banana and Imagen images from Claude Code, Claude Desktop, Cursor, Codex, VS Code or your terminal, billed to your own Google account's Flow credits. — 原文提取
   > An independent project, not affiliated with Google. — 原文提取
 - googleworkspace/cli (gws) README · googleworkspace/cli (社区项目) · [原站](https://raw.githubusercontent.com/googleworkspace/cli/main/README.md) · [主体档案：Google](../entities/companies/Google.md) · [本地原件](../../../raw/adfe1c02dd51ee7e99f316abf5b80b931d0780e90d9924a50eeeec83d12204c1)
   材料版本 `digest-material-adfe1c02dd51ee7e99f316abf5b80b931d0780e90d9924a50eeeec83d12204c1@1`；获取方式 `http_full_text_snapshot`。
-  > \*\*One CLI for all of Google Workspace — built for humans and AI agents.\*\*\<br\> Drive, Gmail, Calendar, and every Workspace API. Zero boilerplate. Structured JSON output. 40+ agent skills included. — 原文提取
-  > \> \[!NOTE\] \> The official Google Workspace CLI (\`gwscli\`) is now available. It's supported by Google and built for AI agents. Give it a try and \[tell us\](https://forms.gle/4rSpc9941Cecg1BUA) what's missing. — 原文提取
+  > One CLI for all of Google Workspace — built for humans and AI agents.\<br\> Drive, Gmail, Calendar, and every Workspace API. Zero boilerplate. Structured JSON output. 40+ agent skills included. — 原文提取
+  > \> \[!NOTE\] \> The official Google Workspace CLI (gwscli) is now available. It's supported by Google and built for AI agents. Give it a try and tell us what's missing. — 原文提取
 - Google Workspace CLI (gwscli) Documentation · Google · [原站](https://developers.google.com/workspace/guides/workspace-cli) · [主体档案：Google](../entities/companies/Google.md) · [本地原件](../../../raw/82760e4e0fa1be84bbc35771948e80fabcf9d624176fbf80f698487fa64ddcc0)
   材料版本 `digest-material-82760e4e0fa1be84bbc35771948e80fabcf9d624176fbf80f698487fa64ddcc0@1`；获取方式 `http_full_text_snapshot`。
   > Some Google Workspace MCP tools are currently rolling out and might be temporarily unavailable. — 原文提取

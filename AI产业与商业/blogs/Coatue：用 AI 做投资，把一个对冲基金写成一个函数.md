@@ -73,8 +73,8 @@ origin_domain: "youtube"
 
 - AI Agents Will Upend Investing Even More Than Coding — Frank Long, Coatue · Coatue Management · Frank Long (AI Engineer NYC 2026) · [原站](https://www.youtube.com/watch?v=AYFcmnQrZCg) · [主体档案：Coatue Management](../entities/funds/Coatue%20Management.md) / [主体档案：AI Engineer](../entities/labs/AI%20Engineer.md) · [本地原件](../../../raw/6a8d490e9a602afac9394f8d066600a1ba25c6d355f79e20c5a0e3ed3fa23f35)
   材料版本 `digest-material-6a8d490e9a602afac9394f8d066600a1ba25c6d355f79e20c5a0e3ed3fa23f35@1`；获取方式 `web_search_verified_primary`。
-  > Primary Source Verification Snapshot (#344) =========================================  1. Talk & Primary Video Metadata -------------------------------- - Title: AI Agents Will Upend Investing Even More Than Coding - Speaker: — 原文提取
-  > Coatue has spent over a decade building internal data science teams, ingestion pipelines, and an organizational note-taking culture capturing rationale behind every trade made or passed over decades.  3. Engineering Architecture — 原文提取
+  > Primary Source Verification Snapshot (#344) = 1. Talk & Primary Video Metadata -------------------------------- - Title: AI Agents Will Upend Investing Even More Than Coding - Speaker: — 原文提取
+  > Coatue has spent over a decade building internal data science teams, ingestion pipelines, and an organizational note-taking culture capturing rationale behind every trade made or passed over decades. 3. Engineering Architecture — 原文提取
 
 归属与范围：已穿透至 AI Engineer NYC 2026 原演讲 https://www.youtube.com/watch?v=AYFcmnQrZCg（2026-11-05，14 分 04 秒），并核实讲者 Frank Long（Coatue Management Head of AI & Partner，2025 年加入，此前任 Goldman Sachs Global Institute VP 与 Google Product Manager）及 Philippe Laffont 创立的 Coatue 一二级科技投研平台背景；微信公众号「大声思考ThinkingAloud」全文中译稿退居 trigger\_source 触发线索，正文重排为状态压缩函数架构先行并补齐本体关系边。
 

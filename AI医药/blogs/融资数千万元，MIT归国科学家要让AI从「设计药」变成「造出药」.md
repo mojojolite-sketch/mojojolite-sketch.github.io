@@ -82,8 +82,8 @@ origin_domain: "journal"
 
 - Peptway (杭州肽为生物) & Prof. Chengxi Li Primary Verification Dossier: JACS CycloBot/DAN Linker (10.1021/jacs.5c16902), Nat. Commun. CycloPepper (10.1038/s41467-026-69441-w), SuFEx 100mM Macrocyclization & Global AI Pharma Synthesis Benchmark · Journal of the American Chemical Society / Nature Communications / 浙江大学李承喜团队与肽为生物工商专利一手核查档案 · [原站](https://doi.org/10.1021/jacs.5c16902) · [主体档案：Chemify](../entities/companies/Chemify.md) / [主体档案：Emerald Cloud Lab](../entities/companies/Emerald%20Cloud%20Lab.md) / [主体档案：Lila Sciences](../entities/companies/Lila%20Sciences.md) · [本地原件](../../../raw/189025d00869c39a404ddcabb4adeff89ff4ded466085235e77c6f31b82fa2aa)
   材料版本 `digest-material-189025d00869c39a404ddcabb4adeff89ff4ded466085235e77c6f31b82fa2aa@1`；获取方式 `notebooklm_indexed_text`。
-  > ### 1.1 Industrial and Commercial Registration (工商登记核验) - \*\*Full Legal Name\*\*: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
-  > ### 1.2 Financing History & Investors (融资口径核验) - \*\*Seed Round (2024–2025)\*\*: Multi-million RMB (数百万元人民币) invested by \*\*Daocin Capital (道生资本 / 杭州道昇投资)\*\*, founded in 2015 by Vipshop co-founder Wu Bin (吴彬). — 原文提取
+  > ### 1.1 Industrial and Commercial Registration (工商登记核验) - Full Legal Name: 杭州肽为生物科技有限公司 (Hangzhou Peptway Biotechnology Co., Ltd. — 原文提取
+  > ### 1.2 Financing History & Investors (融资口径核验) - Seed Round (2024–2025): Multi-million RMB (数百万元人民币) invested by Daocin Capital (道生资本 / 杭州道昇投资), founded in 2015 by Vipshop co-founder Wu Bin (吴彬). — 原文提取
 
 归属与范围：触发线索为36氪Pro旗下「暗涌Waves」融资专访（作者：刘旌），一手核查锚定浙江大学李承喜教授主页、JACS（10.1021/jacs.5c16902、10.1021/jacs.6c12217、10.1021/jacs.6c09909）与Nature Communications（10.1038/s41467-026-69441-w、10.1038/s41467-021-24598-4）同行评审论文、中国发明专利CN202410573195.2及国家企业信用信息公示系统工商登记。
 

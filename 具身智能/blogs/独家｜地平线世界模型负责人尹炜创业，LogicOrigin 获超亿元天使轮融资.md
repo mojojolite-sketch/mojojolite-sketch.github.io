@@ -76,7 +76,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 - 独家| 地平线世界模型负责人尹炜创业，获超亿元天使轮融资 · AI科技评论 · [原站](https://finance.sina.com.cn/wm/2026-12-10/doc-inkcqzns9737679.shtml) · [主体档案：AI科技评论（雷峰网）](../entities/labs/AI%E7%A7%91%E6%8A%80%E8%AF%84%E8%AE%BA%EF%BC%88%E9%9B%B7%E5%B3%B0%E7%BD%91%EF%BC%89.md) / [主体档案：新浪科技 (TechWeb)](../entities/labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) · [本地原件](../../../raw/63d8b978aea7d7ad23e83dbe30302a31f6b1017df59c090befdbeb276f17c5a0)
   材料版本 `digest-material-63d8b978aea7d7ad23e83dbe30302a31f6b1017df59c090befdbeb276f17c5a0@1`；获取方式 `http_full_text`。
-  > AI 科技评论独家获悉，前地平线世界模型负责人尹炜今年8月份创立具身智能公司LogicOrigin（逻辑起源）并担任CEO。据了解，LogicOrigin已完成超亿元天使轮融资，由禾赛科技领投，地平线、阳光电源产业基金仁发投资、华测导航跟投。 — 原文提取
+  > AI 科技评论独家获悉，前地平线世界模型负责人尹炜今年8月份创立具身智能公司LogicOrigin（逻辑起源）并担任CEO。据了解，LogicOrigin已完成超亿元天使轮融资，由禾赛科技领投，地平线、阳光电源产业基金仁发投资、华测导航跟投。 — 原文提取
   > 尹炜博士毕业于澳大利亚阿德莱德大学，师从计算机视觉领域知名学者沈春华教授，长期从事三维视觉、深度估计及世界模型相关研究。 — 原文提取
 - 地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道 · 证券之星 (Stockstar) · [原站](https://wap.stockstar.com/detail/IG2026121000016301) · [主体档案：证券之星](../entities/labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F.md) / [主体档案：证券之星 (Stockstar)](../entities/labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F%20%28Stockstar%29.md) · [本地原件](../../../raw/e83f17331abf115f1f11880462b390ade7227ee6953fb31157c66c1a477b5b19)
   材料版本 `digest-material-e83f17331abf115f1f11880462b390ade7227ee6953fb31157c66c1a477b5b19@1`；获取方式 `http_full_text`。

@@ -69,13 +69,13 @@ CEO Josh Gruenstein 绕开了“先等通用算法成熟再上岗”的旧路，
 
 ## 原文摘录与一手信源存证
 
-> Tutor Intelligence and the Next Age of Machines  一手发布主体：Tutor Intelligence 原始链接：https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines 发布日期：2026-11-01 归属赛道：具身智能  【信源巡检核心摘要】 Official Tutor Intelligence
+> Tutor Intelligence and the Next Age of Machines 一手发布主体：Tutor Intelligence 原始链接：https://tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines 发布日期：2026-11-01 归属赛道：具身智能 【信源巡检核心摘要】 Official Tutor Intelligence
 > — 原文摘录，文字段落 1；证据 `digest-material-6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9-excerpt-1@1`
 
 > Tutor Intelligence announcement post detailing its robot-by-the-hour warehouse model (starting around \$14/hour with Sonny and Cassie robots), Data Factory training, and frontier robot foundation model scaling around its \$75M
 > — 原文摘录，文字段落 2；证据 `digest-material-6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9-excerpt-2@1`
 
-> robot foundation model scaling around its \$75M Series B led by Andreessen…  【分诊与中枢定位】 【具身智能】Tutor Intelligence：涉及 Tutor Intelligence, Intel；含指标 \$14, \$75M；关联未决问题「Beyond 1M Hours: The
+> robot foundation model scaling around its \$75M Series B led by Andreessen… 【分诊与中枢定位】 【具身智能】Tutor Intelligence：涉及 Tutor Intelligence, Intel；含指标 \$14, \$75M；关联未决问题「Beyond 1M Hours: The
 > — 原文摘录，文字段落 3；证据 `digest-material-6688bc2a78bb0a47120172451c7c84184427778a502160eb18f52bc223ee0fe9-excerpt-3@1`
 
 一手材料：

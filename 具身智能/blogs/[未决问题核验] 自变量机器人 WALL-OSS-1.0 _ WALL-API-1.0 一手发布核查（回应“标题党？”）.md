@@ -64,23 +64,23 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 - WALL-OSS-1.0: Understand More, Act Better — A Native Foundation for the Physical World · X Square Robot (自变量机器人) · [原站](https://x2robot.com/en/blog/wall-oss-1) · [主体档案：X Square Robot (自变量机器人)](../entities/companies/X%20Square%20Robot%20%28%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%29.md) · [本地原件](../../../raw/f2005381f8ef083d0eb5e2be33c0f02573141c04761a3c33fca1bbe7c585c1a7)
   材料版本 `digest-material-f2005381f8ef083d0eb5e2be33c0f02573141c04761a3c33fca1bbe7c585c1a7@1`；获取方式 `http_full_text`。
-  > === Official Blog Tail (Chinese Edition x2robot.com/blog/wall-oss-1: Parcel Sorting, XR Harness, Roadmap & References) === 从基准评测走向真实世界应用 迈向更强 VLA 的可扩展路径 引用本文 迈向通用具身智能 我们正在见证具身智能指数增长曲线的起点。 — 原文提取
+  > = Official Blog Tail (Chinese Edition x2robot.com/blog/wall-oss-1: Parcel Sorting, XR Harness, Roadmap & References) = 从基准评测走向真实世界应用 迈向更强 VLA 的可扩展路径 引用本文 迈向通用具身智能 我们正在见证具身智能指数增长曲线的起点。 — 原文提取
 - WALL-X API 接口使用说明 — 量子一号Pro 1.0 (X Square Robot Developer Docs) · X Square Robot (自变量机器人) · [原站](https://x2robot.com/docs/quantax1pro/v1/model-development/wallx-api/api-usage-instruction) · [主体档案：X Square Robot (自变量机器人)](../entities/companies/X%20Square%20Robot%20%28%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%29.md) · [本地原件](../../../raw/88da69fab5787b9ed63adfc8a1fdeaed4baaa6138d41d80c37f57669a0ef82c0)
   材料版本 `digest-material-88da69fab5787b9ed63adfc8a1fdeaed4baaa6138d41d80c37f57669a0ef82c0@1`；获取方式 `http_full_text`。
   > quanta\_x1\_pro 与 quanta\_x1\_pro/gripper-g 相同。夹爪后缀和实机一致。用 normalization: "provided"，三路相机都要。不传 dof\_mask、normalizer、robot\_id。 — 原文提取
   > 位置和姿态写绝对量，单位是米和弧度。相对量由服务内部计算。rotation\_rpy 是 \[roll, pitch, yaw\]，旋转矩阵是 Rz(yaw) · Ry(pitch) · Rx(roll)。画面左侧是机器人的右臂。 — 原文提取
 - X-Square-Robot/xr-harness: An Open-Source Agent Harness for Robotics · X-Square-Robot · [原站](https://github.com/X-Square-Robot/xr-harness) · [主体档案：X Square Robot (自变量机器人)](../entities/companies/X%20Square%20Robot%20%28%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%29.md) · [本地原件](../../../raw/f88c928409389367669ccc776527d999712157dd456bf4d32121e84e20ee0754)
   材料版本 `digest-material-f88c928409389367669ccc776527d999712157dd456bf4d32121e84e20ee0754@2`；获取方式 `http_full_text`。
-  > \*\*XR Harness is an open-source agent harness for robotics.\*\* It provides model integration, task context, robot tools, and execution feedback to connect reasoning and planning with action execution. — 原文提取
-  > \*\*Developer Preview.\*\* XR Harness is currently available as an open-source developer preview. We will continue to improve its capabilities, performance, and reliability through ongoing updates. — 原文提取
+  > XR Harness is an open-source agent harness for robotics. It provides model integration, task context, robot tools, and execution feedback to connect reasoning and planning with action execution. — 原文提取
+  > Developer Preview. XR Harness is currently available as an open-source developer preview. We will continue to improve its capabilities, performance, and reliability through ongoing updates. — 原文提取
 - X-Square-Robot/xinfer & Scaling VLA Serving Under Robotic Execution Constraints (arXiv:2611.14969) · X-Square-Robot (GitHub) · [原站](https://github.com/X-Square-Robot/xinfer) · [主体档案：X Square Robot (自变量机器人)](../entities/companies/X%20Square%20Robot%20%28%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%29.md) · [本地原件](../../../raw/b7c45d2abdf91e416da61ecd3219582c462a5ba4204243e42b86eca41c483197)
   材料版本 `digest-material-b7c45d2abdf91e416da61ecd3219582c462a5ba4204243e42b86eca41c483197@1`；获取方式 `http_full_text`。
-  > \*\*XInfer\*\* is an inference and serving framework for vision-language-action (VLA) models. — 原文提取
-  > - \*\*Real-time chunking (RTC).\*\* Predict the next action chunk from a new observation while the robot executes the current one. — 原文提取
+  > XInfer is an inference and serving framework for vision-language-action (VLA) models. — 原文提取
+  > - Real-time chunking (RTC). Predict the next action chunk from a new observation while the robot executes the current one. — 原文提取
 - x-square-robot/wall-oss-1.0-lite-robodojo Official Model Card · x-square-robot (Hugging Face) · [原站](https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo) · [主体档案：X Square Robot (自变量机器人)](../entities/companies/X%20Square%20Robot%20%28%E8%87%AA%E5%8F%98%E9%87%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%29.md) · [本地原件](../../../raw/d7ed4c9dc936614059f4f218f49aa804231165228a958a932bcc7db93590c707)
   材料版本 `digest-material-d7ed4c9dc936614059f4f218f49aa804231165228a958a932bcc7db93590c707@1`；获取方式 `http_full_text`。
-  > A Qwen3.5-based vision-language-action (VLA) policy from the \[WALL-OSS\](https://github.com/X-Square-Robot/wall-x) family, fine-tuned on RoboDojo demonstrations and released for evaluation on the \[RoboDojo benchmark\](https://robodojo-benchmark.com/LeaderBoard) through \[XPolicyLab\](https://github.com/XPolicyLab/XPolicyLab). — 原文提取
-  > - Predicts a 32-step native end-effector-pose action chunk for the dual-arm   \`arx\_x5\` robot (EE poses + gripper states), refined by a residual refiner   (four chained passes). — 原文提取
+  > A Qwen3.5-based vision-language-action (VLA) policy from the WALL-OSS family, fine-tuned on RoboDojo demonstrations and released for evaluation on the RoboDojo benchmark through XPolicyLab. — 原文提取
+  > - Predicts a 32-step native end-effector-pose action chunk for the dual-arm arx\_x5 robot (EE poses + gripper states), refined by a residual refiner (four chained passes). — 原文提取
 
 归属与范围：已穿透 GlobeNewswire 2026-11-23 发布摘要（StreetInsider 与 GlobeNewswire 原链均遇 Cloudflare 403 反爬拦截，经 syndicated 新闻摘要 robotico.market 交叉验证）、自变量官方技术博客中英文全量正文与全部核心贡献者/参考文献（x2robot.com/en/blog/wall-oss-1 与 /blog/wall-oss-1）、WALL-API-1.0 开发者文档（wss://maas-api.x2robot.com/v1/vla/wallx）、GitHub 全部关联仓（wall-x、xr-harness、xinfer、x2real、policy-space）以及 Hugging Face 模型卡与 config.json 权重结构（wall-oss-1.0-lite-robodojo、wall-oss-1.0-lite-robodojo-base、wall-wm-2.0-robodojo），截至 2026-11-26 完成对「标题党？」的实时一手复核。
 

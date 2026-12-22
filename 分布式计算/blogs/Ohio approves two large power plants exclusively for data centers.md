@@ -51,20 +51,20 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ## 原文摘录与一手信源存证
 
-> Ohio approves two large power plants exclusively for data centers  一手发布主体：Signal
+> Ohio approves two large power plants exclusively for data centers 一手发布主体：Signal
 > — 原文摘录，文字段落 1；证据 `digest-material-117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb-excerpt-1@1`
 
 > 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public grid: PowerConneX (EdgeConneX affiliate) 800 MW Ashville Energy Center (Case 26-196-EL-BGN, 41
 > — 原文摘录，文字段落 2；证据 `digest-material-117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb-excerpt-2@1`
 
-> Energy Center (Case 26-196-EL-BGN, 41 conditions) and Advanced Power 1,350 M…  【分诊与中枢定位】 【分布式计算】Signal Cleveland：涉及 Vanta, Vantage Data Centers；含指标 800 MW, 350 MW, 040 MW；关联未决问题「Anthropic 11.6bn
+> Energy Center (Case 26-196-EL-BGN, 41 conditions) and Advanced Power 1,350 M… 【分诊与中枢定位】 【分布式计算】Signal Cleveland：涉及 Vanta, Vantage Data Centers；含指标 800 MW, 350 MW, 040 MW；关联未决问题「Anthropic 11.6bn
 > — 原文摘录，文字段落 3；证据 `digest-material-117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb-excerpt-3@1`
 
 一手材料：
 
 - Ohio approves two large power plants exclusively for data centers · Signal Cleveland · [原站](https://signalcleveland.org/ohio-approves-two-large-power-plants-exclusively-for-data-centers/) · [主体档案：Signal Cleveland](../entities/labs/Signal%20Cleveland.md) · [本地原件](../../../raw/117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb)
   材料版本 `digest-material-117cc9eeb8beb1c57f9ee43ab0b15e7b194d15016cdfa3cea69258276906a7eb@1`；获取方式 `tg_approved_source_update`。
-  > Ohio approves two large power plants exclusively for data centers  一手发布主体：Signal — 原文提取
+  > Ohio approves two large power plants exclusively for data centers 一手发布主体：Signal — 原文提取
   > 2026-11-19, the Ohio Power Siting Board (OPSB) approved two behind-the-meter natural gas plants not connected to the public grid: PowerConneX (EdgeConneX affiliate) 800 MW Ashville Energy Center (Case 26-196-EL-BGN, 41 — 原文提取
 - PowerConneX Ashville Energy Center Project Information · EdgeConneX · [原站](https://www.edgeconnex.com/ashville-oh-energy-center/) · [主体档案：EdgeConneX](../entities/companies/EdgeConneX.md) · [本地原件](../../../raw/1255e086921954505d48c258936baa77807b99a676d1281c8224928cb6ce6667)
   材料版本 `digest-material-1255e086921954505d48c258936baa77807b99a676d1281c8224928cb6ce6667@1`；获取方式 `http_full_text`。

@@ -101,7 +101,7 @@
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
-| MicroAGI | [web](https://www.microagi.ai/) | [查看档案](companies/MicroAGI.md) |
+| microagi | [web](https://www.microagi.ai/) | [查看档案](companies/microagi.md) |
 | Mohan Kumar Srirama | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Srirama%2C+Mohan) | [查看档案](people/Mohan%20Kumar%20Srirama.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
@@ -530,7 +530,7 @@
 | Ambi Robotics | — | 待补 | 1 | 0 | 6 | — | [查看档案](companies/Ambi%20Robotics.md) |
 | AMD | [官方网站](https://ir.amd.com/)、[web](https://www.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +2 | 3 | 3 | 10 | 完成收购 World Labs 的上市公司官方披露入口 | [查看档案](companies/AMD.md) |
 | AMD Newsroom | [web](https://newsroom.amd.com/) | [AMD Acquires Robotec.ai to Advance Physical A…](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) | 1 | 1 | 3 | — | [查看档案](companies/AMD%20Newsroom.md) |
-| Anthropic | [web\_search\_only](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) +1 | 2 | 2 | 12 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [web](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) +1 | 2 | 2 | 12 | — | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
 | Black Forest Labs | [Official Website](https://bfl.ai/) | [Black Forest Labs acquires @mimicrobotics to …](https://x.com/bfl_ai/status/2130936846410518746) | 1 | 1 | 5 | — | [查看档案](companies/Black%20Forest%20Labs.md) |
@@ -592,7 +592,7 @@
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
-| MicroAGI | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/MicroAGI.md) |
+| microagi | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/microagi.md) |
 | mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |
@@ -671,7 +671,7 @@
 | Xiaomi EV | [GitHub](https://github.com/xiaomi-research) | [Xiaomi Auto World Model 2.0: Causal World Mod…](https://arxiv.org/abs/2611.01677) +1 | 1 | 2 | 8 | 托管 DriveLaW 论文代码与权重链接 | [查看档案](companies/Xiaomi%20EV.md) |
 | Xiaomi Robotics | [GitHub](https://github.com/XiaomiRobotics) | [Xiaomi-Robotics-0: An Open-Sourced Vision-Lan…](https://arxiv.org/abs/2602.12684) +2 | 1 | 3 | 2 | — | [查看档案](companies/Xiaomi%20Robotics.md) |
 | Xiaomi Tech | [X](https://x.com/XiaomiTech_) | [Xiaomi Tech: 8 hours on the production line](https://x.com/XiaomiTech_/status/2117542298238222588) | 1 | 1 | 2 | • 小米技术@XiaomiTech\_官方账号，非集团主页。 • 文章称人形机器人在汽车工厂连做8小时。 • 用于跟踪小米机器人试点，不代表… | [查看档案](companies/Xiaomi%20Tech.md) |
-| Xometry, Inc. | [website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | [Tackling Drill Bits Part 02: Chipped Lips and…](https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/) +5 | 6 | 6 | 0 | — | [查看档案](companies/Xometry%2C%20Inc..md) |
+| Xometry, Inc. | [website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | [8 Ways to Extend Tool Life](https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/) +5 | 6 | 6 | 1 | — | [查看档案](companies/Xometry%2C%20Inc..md) |
 | XPeng | [Official Site](https://www.xpeng.com/) | [Decoupled Asynchronous System for Humanoids (…](https://arxiv.org/html/2611.11854v1) +3 | 2 | 4 | 10 | XPeng PWM Team 研发主体 | [查看档案](companies/XPeng.md) |
 | XPENG Robotics | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/XPENG%20Robotics.md) |
 | Yaskawa Electric Corporation | [Motoman战略合作官网](https://www.motoman.com/)、[official\_website](https://www.yaskawa-global.com/) | [Yaskawa MOTOMAN Production Reaches 500,000 un…](https://www.yaskawa-global.com/newsrelease/news/38960) +1 | 2 | 2 | 5 | Path Robotics核心工业六轴机械臂运动学底座战略合作伙伴。 提供官方工业机器人出货规模证明 | [查看档案](companies/Yaskawa%20Electric%20Corporation.md) |

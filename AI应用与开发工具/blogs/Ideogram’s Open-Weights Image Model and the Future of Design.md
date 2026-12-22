@@ -97,7 +97,7 @@ Ideogram 4.0没有微调既有开源权重，而是在全新数据与架构上�
   > JSON and validates it against the schema before generation. — 原文提取
 - ideogram-oss/ideogram4 官方推理仓 README 与基准明细 · Ideogram · [原站](https://raw.githubusercontent.com/ideogram-oss/ideogram4/main/README.md) · [主体档案：Ideogram](../entities/companies/Ideogram.md) · [本地原件](../../../raw/baac6e04de78b700b52942b716b3eff654aa00449a0ae2ba7c43f47868fd1c8e)
   材料版本 `digest-material-baac6e04de78b700b52942b716b3eff654aa00449a0ae2ba7c43f47868fd1c8e@1`；获取方式 `http_full_text`。
-  > Ideogram 4 is \*\*\[Ideogram\](https://ideogram.ai)'s first open-weight text-to-image model\*\*. It is a \*\*state-of-the-art foundation model trained from scratch\*\* — not a fine-tune of any existing model. — 原文提取
+  > Ideogram 4 is Ideogram's first open-weight text-to-image model. It is a state-of-the-art foundation model trained from scratch — not a fine-tune of any existing model. — 原文提取
   > We believe openness drives innovation, and we invite the research community to innovate with us on the forefront of visual intelligence. — 原文提取
 - Ideogram Licensing: Open Weights, Self-Serve Commercial & Enterprise · Ideogram · [原站](https://ideogram.ai/licensing) · [主体档案：Ideogram](../entities/companies/Ideogram.md) · [本地原件](../../../raw/7db04c36989a36c0b13d24aba268f5a84a0e6d424fbb864542cd238cef1410d2)
   材料版本 `digest-material-7db04c36989a36c0b13d24aba268f5a84a0e6d424fbb864542cd238cef1410d2@1`；获取方式 `http_full_text`。

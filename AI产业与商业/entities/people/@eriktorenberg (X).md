@@ -25,19 +25,6 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### From Xbox to Roblox: The New Rules of Consumer AI
-
-2026-12-21 · 来源：The a16z Show (a16z Podcast) · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze) · [本地原件](../../../../raw/77d20f99ed3a1b244693d34ce35446a804431b01075271a85afabaa41ffdff8a) · 固定版本 `digest-material-77d20f99ed3a1b244693d34ce35446a804431b01075271a85afabaa41ffdff8a@1`
-
-> 【信源巡检核心摘要】 a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era.
-
-关联一手材料：
-
-- From Xbox to Roblox: The New Rules of Consumer AI（The a16z Show (a16z Podcast)）· [原站](https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze) · [本地原件](../../../../raw/77d20f99ed3a1b244693d34ce35446a804431b01075271a85afabaa41ffdff8a) · 版本 `digest-material-77d20f99ed3a1b244693d34ce35446a804431b01075271a85afabaa41ffdff8a@1`
-  > 【信源巡检核心摘要】 a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. — 原文提取
-
 ### [Replay: From Swipe to Scale: How Tinder Became #1 (2024)](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)
 
 2026-11-27 · 来源：The a16z Show (a16z Podcast) · 状态：有来源缺口
@@ -92,7 +79,6 @@
 - `unavailable`：Simplecast 2026-11-24 REPLAY 页面仅提供 RSS 摘要与 31m21s 音频流（Hosted by Simplecast / AdsWizz），未附完整未删节逐字稿；本工作台已穿透至 a16z.com 2024-10-22 首播页获取官方精编实录（注明 condensed and edited for readability and clarity），未公开的删节口语片段仍属不可得。 [线索](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE)（关联：[《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)）
 - `unavailable`：a16z 官网与 Simplecast 仅提供该期播客音频流与简短节目介绍，未公开官方完整文字逐字稿；正文中涉及的详细历史案例与论点已通过 2019 年与 2026 年公开节目纪要及原书内容交叉核实。 [线索](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/)（关联：[《a16z Podcast: How the Internet Happened (互联网如何诞生：2018 年原版对话与 2026 年重播)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)）
 
-- 《From Xbox to Roblox: The New Rules of Consumer AI》：a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, YouTube, Google Assistant, and R…
 - [《Replay: From Swipe to Scale: How Tinder Became #1 (2024)》](../../blogs/Replay_%20From%20Swipe%20to%20Scale_%20How%20Tinder%20Became%20%231%20%282024%29.md)：已从 Andreessen Horowitz (a16z) 官网首播节目页（2024-10-03，Speedrun 栏目，Andrew Chen 对谈 Tinder 创始人 Sean Rad）与 Simplecast 重播 RSS 渠道完成一手核验。两处官方文本均仅包含节目介绍与历史渗透背景（线上婚恋占比自 1995 年 2% 升至 \>50%），未附带 27m02s 音频逐字稿，且 YouTube 同源视频（watch?v=h8oKT7o6vC4）受登录验证拦截；相关文字逐字稿缺口已登记为 unavailable，未做音频之外的细节脑补。
 - [《REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)》](../../blogs/REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md)：已从 a16z 官网原版节目页穿透取回 2024-10-22 首播精编全文实录（In the Vault: The Story of Apple Pay with Jennifer Bailey，41,672 字符），并对照 Apple Newsroom 十周年官方数据（78 个市场、11,000+ 银行与卡网合作伙伴）完成多维口径核验及补全两份上游信源的 publisher\_accounts；Simplecast 重播页仅含 RSS 摘要与 31m21s 音频，未公开逐字未删节版本已在 gaps 如实登记。
 - [《a16z Podcast: How the Internet Happened (互联网如何诞生：2018 年原版对话与 2026 年重播)》](../../blogs/Replay_%20How%20the%20Internet%20Happened%20_%20Chris%20Dixon%20%26%20Brian%20McCullough%20%282018%29.md)：已核实上游原版为 a16z Podcast 于 2018-12-24 首播的第 421 期节目（00:46:16），2022-03-10 重播（第 649 期，00:47:01），2026-11-22 于 Simplecast 重播（第 1267 期，00:47:54）。官方页面仅提供节目简介与音频流，未附公开逐字稿；已通过 2019 与 2026 年公开节目纪要及原书《How the Internet Happened》核实对谈要点，并补全 Chris Dixon、Brian McCullough、eBay 与 NeXT 的实体档案。

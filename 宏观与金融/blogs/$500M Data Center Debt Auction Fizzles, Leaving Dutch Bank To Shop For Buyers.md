@@ -63,7 +63,7 @@ Bisnow 系列报道同步补全了 Project Jupiter 的完整资本栈与信用�
 > open\_question 中 2026-11-19 ING 5 亿美元数据中心贷款 BWIC 进展：据彭博及 Bisnow 报道，ING 打包出售约 12 笔数据中心贷款（含与 OpenAI/Oracle 新墨西哥州 Project Jupiter 挂钩的 2500 万美元债权及 Vantage、CyrusOne 相关敞口）因出价过低且买家需求冷淡而流拍，ING 已放弃整体 BWIC 并转向逐笔双边洽谈；另证实 HSBC 于 11 月初以低于面值 90
 > — 原文摘录，文字段落 2；证据 `digest-material-575847fa45a7d97ae70b9f276716df88d074a8d8df3dd40bc04ea567fbd6cbc7-excerpt-2@1`
 
-> 相关敞口）因出价过低且买家需求冷淡而流拍，ING 已放弃整体 BWIC 并转向逐笔双边洽谈；另证实 HSBC 于 11 月初以低于面值 90 美分的价格出清了 3 亿美元 Project Jupi…  【分诊与中枢定位】 【宏观与金融】Bisnow：涉及 OpenAI, Oracle；含指标 \$500M, 5 亿, 2500
+> 相关敞口）因出价过低且买家需求冷淡而流拍，ING 已放弃整体 BWIC 并转向逐笔双边洽谈；另证实 HSBC 于 11 月初以低于面值 90 美分的价格出清了 3 亿美元 Project Jupi… 【分诊与中枢定位】 【宏观与金融】Bisnow：涉及 OpenAI, Oracle；含指标 \$500M, 5 亿, 2500
 > — 原文摘录，文字段落 3；证据 `digest-material-575847fa45a7d97ae70b9f276716df88d074a8d8df3dd40bc04ea567fbd6cbc7-excerpt-3@1`
 
 一手材料：
@@ -79,7 +79,7 @@ Bisnow 系列报道同步补全了 Project Jupiter 的完整资本栈与信用�
 - Oracle Project Delays Raise Concerns On Debt-Heavy AI Data Center Deals · Bisnow (Jon Banister) · [原站](https://www.bisnow.com/news/national/data-center-capital-markets/oracle-delays-raise-concerns-on-debt-heavy-ai-data-center-deals) · [主体档案：Bisnow](../entities/labs/Bisnow.md) · [本地原件](../../../raw/3ef6b251a78644911383f907bdb5f7e4ebf514145542ff5aca76557ee49cb611)
   材料版本 `digest-material-3ef6b251a78644911383f907bdb5f7e4ebf514145542ff5aca76557ee49cb611@1`；获取方式 `http_full_text`。
   > Billions of dollars of debt are tied to artificial intelligence data center campuses that are becoming increasingly unpopular, and delays on one of those projects are sending shockwaves through the market. — 原文提取
-  > Oracle sent a notice to development partner Stack Infrastructure — owned by asset management giant Blue Owl Capital — seeking to delay full rent payments on the 1,400-acre Project Jupiter in New Mexico due to setbacks in moving the project forward, Bloomberg first reported Thursday . — 原文提取
+  > Oracle sent a notice to development partner Stack Infrastructure — owned by asset management giant Blue Owl Capital — seeking to delay full rent payments on the 1,400-acre Project Jupiter in New Mexico due to setbacks in moving the project forward, Bloomberg first reported Thursday . — 原文提取
 
 归属与范围：已穿透 Bisnow 2026-11-23 原站全文及同系列 3 篇一手跟进报道（HSBC \$300M 折价出售、ING \$500M 中选后抛售、Oracle 不可抗力与 Project Jupiter 融资结构），完成与本库 2026-11-06《软银燃气轮机订单正在违约 & 11.19 需要重点关注荷兰银行 ING 出售的数据中心债的价格》的节点衔接：11 月 19 日截标的 ING \$500M（约 12 笔、单笔起投 \$10M、含 OpenAI/Oracle 新墨西哥州 Project Jupiter \$25M 切片及 Vantage/CyrusOne/德州 Stargate 敞口）BWIC 拍卖因出价过低且买家需求冷淡而流拍，ING 已放弃整体 BWIC 竞价并转向逐笔双边洽谈（individual deals）；同时证实 Project Jupiter 总融资为 Blue Owl \$3B 股权 + 20 家银行 \$18B 银团建设贷（代号 Project Miner），Oracle 9 月发出可顺延全额租金最多 3 年的不可抗力通知后，HSBC 于 11 月初以低于面值 90 美分率先出清 \$300M 贷款份额。上游 Bloomberg 原文返回 HTTP 403 付费墙与双边洽谈单笔报价明细保留为 unavailable / not\_disclosed 缺口。
 

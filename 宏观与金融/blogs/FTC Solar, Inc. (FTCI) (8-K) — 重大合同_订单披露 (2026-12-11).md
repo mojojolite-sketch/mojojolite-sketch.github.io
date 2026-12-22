@@ -61,7 +61,7 @@ origin_domain: "sec"
 
 ## 原文摘录与一手信源存证
 
-> FTC Solar, Inc. (FTCI) (8-K) — 重大合同/订单披露 (2026-12-11)  一手发布主体：SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K） 原始链接：https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10\_1.htm 发布日期：2026-12-11 归属赛道：宏观与金融  【信源巡检核心摘要】 SEC
+> FTC Solar, Inc. (FTCI) (8-K) — 重大合同/订单披露 (2026-12-11) 一手发布主体：SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K） 原始链接：https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10\_1.htm 发布日期：2026-12-11 归属赛道：宏观与金融 【信源巡检核心摘要】 SEC
 > — 原文摘录，文字段落 1；证据 `digest-material-9afe7ff7fea0efef8fd0fe33601de98b29b2c71a0f7c191fd4ae8dfde3185153-excerpt-1@1`
 
 > 8-K (Items: 1.01, 2.03, 9.01, SIC: 3674) | EX-10.1 2 ftci-ex10\_1.htm EX-10.1 EX-10.1 Exhibit 10.1 FOURTH AMENDMENT AND LIMITED WAIVER TO CREDIT AGREEMENT This FOURTH AMENDMENT AND LIMITED WAIVER TO CREDIT AGREEMENT, dated as of
@@ -75,7 +75,7 @@ origin_domain: "sec"
   > (b) Schedule 2.01 of the Existing Credit Agreement is hereby supplemented by the information and commitments set forth on Annex B hereto, with such information and commitments on Annex B being added to such Schedule 2.01. — 原文提取
 - FTC Solar, Inc. Form 8-K (Items 1.01, 2.03, 9.01, filed Dec 11, 2026) · FTC Solar, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-20261207.htm) · [主体档案：FTC Solar, Inc.](../entities/companies/FTC%20Solar%2C%20Inc..md) · [本地原件](../../../raw/936c7cc66bdaedeb16a79fd78651b1d668229ce4bb7ffdaf70e269fd0060c515)
   材料版本 `digest-material-936c7cc66bdaedeb16a79fd78651b1d668229ce4bb7ffdaf70e269fd0060c515@1`；获取方式 `http_full_text`。
-  > Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). — 原文提取
+  > Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (§ 230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (§ 240.12b-2 of this chapter). — 原文提取
   > Pursuant to the Fourth Amendment and the Credit Agreement, in addition to certain waivers thereunder, the Company requested, and the Lenders agreed to make, Second Delayed Draw Term Loans in the aggregate principal amount of \$2,140,000, which were funded on the date of the Fourth Amendment. — 原文提取
 - FTC Solar, Inc. Exhibit 10.2: Form of Amended and Restated Governance Rights Letter (Dec 7, 2026) · FTC Solar, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1828161/000119312526494555/ftci-ex10_2.htm) · [主体档案：FTC Solar, Inc.](../entities/companies/FTC%20Solar%2C%20Inc..md) · [本地原件](../../../raw/28161001eeca2a4b2f14390ed36474563c2d98b1965bffe0ac014a15f8f74a27)
   材料版本 `digest-material-28161001eeca2a4b2f14390ed36474563c2d98b1965bffe0ac014a15f8f74a27@1`；获取方式 `http_full_text`。
@@ -83,8 +83,8 @@ origin_domain: "sec"
   > that the Observer shall be reimbursed for his or her reasonable and documented travel expenses on the same basis as all non-management directors of the Company. — 原文提取
 - FTC Solar Announces \$75 Million Strategic Financing (July 2, 2025 8-K Exhibit 99.1) · FTC Solar, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1828161/000119312525155869/d96355dex991.htm) · [主体档案：FTC Solar, Inc.](../entities/companies/FTC%20Solar%2C%20Inc..md) · [本地原件](../../../raw/766ca5da4afee79e903daffbe7b8456330897ec0213d60116c07cedde541984d)
   材料版本 `digest-material-766ca5da4afee79e903daffbe7b8456330897ec0213d60116c07cedde541984d@1`；获取方式 `http_full_text`。
-  > services, today announced that it entered into a new \$75 million strategic financing facility (the “Financing Facility”) with Cleanhill Partners and affiliates, AV Securities and other long-term investors. — 原文提取
-  > an associated warrant issuance closed and funded on July 2, 2025. — 原文提取
+  > services, today announced that it entered into a new \$75 million strategic financing facility (the “Financing Facility”) with Cleanhill Partners and affiliates, AV Securities and other long-term investors. — 原文提取
+  > an associated warrant issuance closed and funded on July 2, 2025. — 原文提取
 
 归属与范围：使用合规 SEC User-Agent 完整取回 2026-12-11 申报的 Form 8-K 主表（ftci-20261207.htm）、Exhibit 10.1 第四次修订与有限豁免完整协议（含修订红线与完整重述信贷协议）、Exhibit 10.2 修订版治理权附函，并交叉取回 2025-07-02 原始融资 8-K Exhibit 99.1 以核实 Cleanhill Partners 与 AV Securities 等出资主体身份；纠偏自动巡检将本文件误标为设备大额合同的问题。
 

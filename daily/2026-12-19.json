@@ -67,11 +67,11 @@
       "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
-      "blog_rel_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evol…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.81
     },
     {
@@ -85,11 +85,11 @@
       "title": "Rethinking Representations for World-Action Modeling",
       "source": "arXiv:2609.38163 · Rethinking Representations",
       "origin_url": "https://arxiv.org/abs/2609.38163v1",
-      "blog_rel_url": "https://arxiv.org/abs/2609.38163v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction. We study the design of this space through controlled comparisons, findi…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.81
     },
     {
@@ -103,11 +103,11 @@
       "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
       "source": "arXiv:2612.29411 · What Your Policy Cannot See",
       "origin_url": "https://arxiv.org/abs/2612.29411v1",
-      "blog_rel_url": "https://arxiv.org/abs/2612.29411v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.81
     },
     {
@@ -121,11 +121,11 @@
       "title": "previously mentioned",
       "source": "PrismaX",
       "origin_url": "https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance",
-      "blog_rel_url": "https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.78
     },
     {
@@ -139,11 +139,11 @@
       "title": "Robot Learning",
       "source": "PrismaX",
       "origin_url": "https://www.prismax.ai/blog/category/robot-learning",
-      "blog_rel_url": "https://www.prismax.ai/blog/category/robot-learning",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.77
     },
     {
@@ -157,11 +157,11 @@
       "title": "artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance",
       "source": "EQS News 欧洲中小设备商大额订单公告（Ad-hoc",
       "origin_url": "https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en",
-      "blog_rel_url": "https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
       "takeaway": "[Ad-hoc] artec technologies ag (ISIN: DE0005209589) — artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance | artec technologies AG / Key word(s): Forecast / Full year/Signif…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.71
     },
     {
@@ -175,11 +175,11 @@
       "title": "openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca",
       "source": "PrismaX",
       "origin_url": "https://www.prismax.ai/blog/openpi-pi05-fine-tuning",
-      "blog_rel_url": "https://www.prismax.ai/blog/openpi-pi05-fine-tuning",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.71
     },
     {
@@ -193,11 +193,11 @@
       "title": "How to evaluate new models: four best practices from six teams",
       "source": "OnePWR Solutions",
       "origin_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-      "blog_rel_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "【AI训练与数据】一手信源：涉及 OnePWR Solutions；关联未决问题「Beyond 1M Hours: The Dat」",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.68
     },
     {
@@ -211,11 +211,11 @@
       "title": "The path to an AI-native SDLC: where and how to start",
       "source": "OnePWR Solutions",
       "origin_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-      "blog_rel_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「Beyond 1M Hours: The Dat」",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -229,11 +229,11 @@
       "title": "How T-Mobile uses Claude to reimagine the customer experience",
       "source": "OnePWR Solutions",
       "origin_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-      "blog_rel_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「How Spawn Uses Claude to」",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -247,11 +247,11 @@
       "title": "Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.",
       "source": "PrismaX",
       "origin_url": "https://www.prismax.ai/blog/intro-to-ai-for-robotics",
-      "blog_rel_url": "https://www.prismax.ai/blog/intro-to-ai-for-robotics",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -265,11 +265,11 @@
       "title": "E-Power Inc. (EPOW) (6-K) — 重大合同/订单披露 (2026-12-18)",
       "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "SEC 6-K (Items: N/A, SIC: 3690) | EX-99.2 3 ea031524101ex99-2.htm MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS Exhibit 99.2 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND R…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.64
     },
     {
@@ -283,11 +283,11 @@
       "title": "Talk instead of type with Claude in more apps and languages",
       "source": "OnePWR Solutions",
       "origin_url": "https://claude.com/resources/articles/talk-instead-of-type",
-      "blog_rel_url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「40岁后到底哪些补剂能真正抗衰 —— 第七篇：免」",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.64
     },
     {
@@ -301,11 +301,11 @@
       "title": "Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers",
       "source": "Amazon Web Services (AWS)",
       "origin_url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
-      "blog_rel_url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Zipline will enable drone delivery from smaller Amazon Now quick commerce sites, complementing Prime Air drone delivery from Amazon’s larger fulfillment sites.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.61
     },
     {
@@ -319,11 +319,11 @@
       "title": "scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.",
       "source": "Scale AI Labs",
       "origin_url": "https://github.com/scaleapi/vero",
-      "blog_rel_url": "https://github.com/scaleapi/vero",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "GitHub 仓库更新：VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better perfo…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.59
     },
     {
@@ -337,11 +337,11 @@
       "title": "Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a",
       "source": "Scale AI Labs",
       "origin_url": "https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories",
-      "blog_rel_url": "https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.49
     }
   ],
@@ -360,11 +360,11 @@
         "title": "Rethinking Representations for World-Action Modeling",
         "source": "arXiv:2609.38163 · Rethinking Representations",
         "origin_url": "https://arxiv.org/abs/2609.38163v1",
-        "blog_rel_url": "https://arxiv.org/abs/2609.38163v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction. We study the design of this space through controlled comparisons, findi…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.81
       },
       {
@@ -378,11 +378,11 @@
         "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
         "source": "arXiv:2612.29411 · What Your Policy Cannot See",
         "origin_url": "https://arxiv.org/abs/2612.29411v1",
-        "blog_rel_url": "https://arxiv.org/abs/2612.29411v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.81
       },
       {
@@ -396,11 +396,11 @@
         "title": "previously mentioned",
         "source": "PrismaX",
         "origin_url": "https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance",
-        "blog_rel_url": "https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.78
       },
       {
@@ -414,11 +414,11 @@
         "title": "Robot Learning",
         "source": "PrismaX",
         "origin_url": "https://www.prismax.ai/blog/category/robot-learning",
-        "blog_rel_url": "https://www.prismax.ai/blog/category/robot-learning",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.77
       },
       {
@@ -432,11 +432,11 @@
         "title": "openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca",
         "source": "PrismaX",
         "origin_url": "https://www.prismax.ai/blog/openpi-pi05-fine-tuning",
-        "blog_rel_url": "https://www.prismax.ai/blog/openpi-pi05-fine-tuning",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.71
       },
       {
@@ -450,11 +450,11 @@
         "title": "Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.",
         "source": "PrismaX",
         "origin_url": "https://www.prismax.ai/blog/intro-to-ai-for-robotics",
-        "blog_rel_url": "https://www.prismax.ai/blog/intro-to-ai-for-robotics",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       },
       {
@@ -468,11 +468,11 @@
         "title": "Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers",
         "source": "Amazon Web Services (AWS)",
         "origin_url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
-        "blog_rel_url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Zipline will enable drone delivery from smaller Amazon Now quick commerce sites, complementing Prime Air drone delivery from Amazon’s larger fulfillment sites.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.61
       }
     ],
@@ -506,11 +506,11 @@
         "title": "The path to an AI-native SDLC: where and how to start",
         "source": "OnePWR Solutions",
         "origin_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
-        "blog_rel_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「Beyond 1M Hours: The Dat」",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       },
       {
@@ -524,11 +524,11 @@
         "title": "How T-Mobile uses Claude to reimagine the customer experience",
         "source": "OnePWR Solutions",
         "origin_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-        "blog_rel_url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「How Spawn Uses Claude to」",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       },
       {
@@ -542,11 +542,11 @@
         "title": "Talk instead of type with Claude in more apps and languages",
         "source": "OnePWR Solutions",
         "origin_url": "https://claude.com/resources/articles/talk-instead-of-type",
-        "blog_rel_url": "https://claude.com/resources/articles/talk-instead-of-type",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「40岁后到底哪些补剂能真正抗衰 —— 第七篇：免」",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.64
       },
       {
@@ -560,11 +560,11 @@
         "title": "scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.",
         "source": "Scale AI Labs",
         "origin_url": "https://github.com/scaleapi/vero",
-        "blog_rel_url": "https://github.com/scaleapi/vero",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "GitHub 仓库更新：VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better perfo…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.59
       },
       {
@@ -578,11 +578,11 @@
         "title": "Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a",
         "source": "Scale AI Labs",
         "origin_url": "https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories",
-        "blog_rel_url": "https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.49
       }
     ],
@@ -598,11 +598,11 @@
         "title": "E-Power Inc. (EPOW) (6-K) — 重大合同/订单披露 (2026-12-18)",
         "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "SEC 6-K (Items: N/A, SIC: 3690) | EX-99.2 3 ea031524101ex99-2.htm MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS Exhibit 99.2 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND R…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.64
       }
     ],
@@ -618,11 +618,11 @@
         "title": "How to evaluate new models: four best practices from six teams",
         "source": "OnePWR Solutions",
         "origin_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
-        "blog_rel_url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "【AI训练与数据】一手信源：涉及 OnePWR Solutions；关联未决问题「Beyond 1M Hours: The Dat」",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.68
       }
     ],
@@ -638,11 +638,11 @@
         "title": "How Blue Owl Went From Lending Money to Building Data Centers With Meta",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
-        "blog_rel_url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evol…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.81
       }
     ],
@@ -658,11 +658,11 @@
         "title": "artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance",
         "source": "EQS News 欧洲中小设备商大额订单公告（Ad-hoc",
         "origin_url": "https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en",
-        "blog_rel_url": "https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
         "takeaway": "[Ad-hoc] artec technologies ag (ISIN: DE0005209589) — artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance | artec technologies AG / Key word(s): Forecast / Full year/Signif…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.71
       }
     ],

@@ -50,13 +50,13 @@ Elbit Systems Ltd.（以色列防务电子与精确打击武器供应商，全�
 
 ## 原文摘录与一手信源存证
 
-> ELBIT SYSTEMS LTD (ESLT) (6-K) — 重大合同/订单披露 (2026-12-17)  一手发布主体：SEC EDGAR 美股设备与硬科技大额合同公告（8-K /
+> ELBIT SYSTEMS LTD (ESLT) (6-K) — 重大合同/订单披露 (2026-12-17) 一手发布主体：SEC EDGAR 美股设备与硬科技大额合同公告（8-K /
 > — 原文摘录，文字段落 1；证据 `digest-material-97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c-excerpt-1@1`
 
 > 6-K (Items: N/A, SIC: 3728) | EX-99 2 exhibit\_1.htm EXHIBIT 1 Exhibit 1 Elbit Systems Awarded Contracts Totaling Approximately \$5 Billion to Supply Surface-to-Surface Missiles to the German Armed Forces and Establish a Missile
 > — 原文摘录，文字段落 2；证据 `digest-material-97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c-excerpt-2@1`
 
-> Missiles to the German Armed Forces and Establish a Missile Production Line in Germany Ha…  【分诊与中枢定位】 【AI产业与商业】一手信源：涉及 Ember, company；含指标 \$5 B, \$4.9；关联未决问题「Axiom Solutions
+> Missiles to the German Armed Forces and Establish a Missile Production Line in Germany Ha… 【分诊与中枢定位】 【AI产业与商业】一手信源：涉及 Ember, company；含指标 \$5 B, \$4.9；关联未决问题「Axiom Solutions
 > — 原文摘录，文字段落 3；证据 `digest-material-97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c-excerpt-3@1`
 
 一手材料：

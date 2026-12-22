@@ -87,8 +87,8 @@ Stereolabs 用两代 Jetson 模组切出「常规多目感知」与「端侧 VLA
   > company and leader in 3D AI vision, today introduced the ZED Box 2 Series, a new generation of industrial edge AI computers engineered for autonomous mobile robots (AMRs), robot vision, and spatial AI systems requiring high-throughput multi-camera perception and edge processing. — 原文提取
 - Stereolabs Store: ZED Box 2 / Max T4000 / Max T5000 Official Pricing & Hardware Specs · Stereolabs · [原站](https://www.stereolabs.com/store/products/zed-box-2) · [主体档案：Stereolabs](../entities/companies/Stereolabs.md) · [本地原件](../../../raw/6e798a891e9019d0286d9616e8d2e6db24744358138d2ca815d5639ef67f1e5f)
   材料版本 `digest-material-6e798a891e9019d0286d9616e8d2e6db24744358138d2ca815d5639ef67f1e5f@1`；获取方式 `http_full_text`。
-  > === https://www.stereolabs.com/store/products/zed-box-2 === ZED Box 2 | Embedded PC | Stereolabs Skip to content Meet the New ZED Box 2 Series – Physical AI Power for Robotics. — 原文提取
-  > === https://www.stereolabs.com/store/products/zed-box-2-max-t4000 === ZED Box 2 Max | Embedded PC for Physical AI | Stereolabs Skip to content Meet the New ZED Box 2 Series – Physical AI Power for Robotics. — 原文提取
+  > = https://www.stereolabs.com/store/products/zed-box-2 = ZED Box 2 | Embedded PC | Stereolabs Skip to content Meet the New ZED Box 2 Series – Physical AI Power for Robotics. — 原文提取
+  > = https://www.stereolabs.com/store/products/zed-box-2-max-t4000 = ZED Box 2 Max | Embedded PC for Physical AI | Stereolabs Skip to content Meet the New ZED Box 2 Series – Physical AI Power for Robotics. — 原文提取
 
 归属与范围：已核对 Ouster / Stereolabs 于 2026-10-27 07:00 通过 Business Wire 发布的 15,926 字符英文官方新闻稿，并新抓回 Stereolabs 官方商城 ZED Box 2 / Max T4000 / Max T5000 实时规格与美元标价快照（\$1,799 / \$2,149 / \$5,999 / \$7,999，补充触发稿遗漏的 80W vs 250W 功耗与主动散热边界）；独立交叉核实 Ouster (Nasdaq: OUST，同步纠偏前序档案局部 NYSE 误标) 2026-02-04 收购 Stereolabs 对价（约 \$35M 现金 + 180 万股）、2026-10-27 股价收涨 +10.37%（\$32.79）及 2026-11-03 发布的 Q3 2026 业绩（营收 \$59.33M、+50% YoY、47% Non-GAAP 毛利率、\>27,000 台套出货），并揭示 157 TOPS（INT8）与 2,070 FP4 TFLOPS 跨精度算力口径差异；ZED Box 2 系列单线毛利率与首批客户批量订单量保留未披露缺口。
 

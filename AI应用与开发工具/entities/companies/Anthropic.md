@@ -5,9 +5,9 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：Claude 官方入口
 - 关联账号与官方入口：
-  - GitHub（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1`
   - Official Site（Anthropic）：[机构／作者主页](https://claude.com/) · 登记对象 `digest-publisher-8b508401560d90364161320c` — Claude 官方入口
-  - web\_search\_only（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - github（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1`
+  - web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -48,7 +48,7 @@
 - ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
 - ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
-- ← [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
+- ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
 - ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
@@ -58,7 +58,7 @@
 - ← [AMD](../companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - ← [Dario Amodei](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Dario%20Amodei.md) · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
 - ← [Micron](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Micron.md) · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
-- → [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
+- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
 - ← [SpaceX](../companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
 - ← Avital Balwit · 任职 / 隶属（rule_verified/verified）
@@ -73,18 +73,59 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.
+### [claude-code-base-action 镜像仓库：GitHub Actions 薄封装与 CI 信任模型边界](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md)
 
-2026-12-21 · 来源：OnePWR Solutions · 状态：已整理
+2026-12-21 · 来源：Anthropic（GitHub） · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-base-action) · [本地原件](../../../../raw/7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b) · 固定版本 `digest-material-7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b@1`
+[单篇导读（blogs/）](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md) · [微信原件](../../../../raw/7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b) · 固定版本 `digest-material-7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b@1`
 
 > anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.
 
 关联一手材料：
 
-- anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action) · [本地原件](../../../../raw/7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b) · 版本 `digest-material-7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b@1`
-  > anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action. — 原文提取
+- anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.（Anthropic（GitHub））· [原站](https://github.com/anthropics/claude-code-base-action) · [本地原件](../../../../raw/92dc49233b62282ccf5934ca60e1c3e45ba828ed06defce5ccd987cdb214de5b) · 版本 `digest-material-92dc49233b62282ccf5934ca60e1c3e45ba828ed06defce5ccd987cdb214de5b@1`
+  > GitHub Repository: anthropics/claude-code-base-action Description: This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action. — 原文提取
+
+### [claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md)
+
+2026-12-21 · 来源：Anthropic（GitHub） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md) · [微信原件](../../../../raw/11b524bef3e79209ee920fdb999e9bd914a719f2c6cdb01fadbc89bb50748726) · 固定版本 `digest-material-11b524bef3e79209ee920fdb999e9bd914a719f2c6cdb01fadbc89bb50748726@1`
+
+关联一手材料：
+
+- anthropics/claude-code-action — GitHub Repository Update（Anthropic（GitHub））· [原站](https://github.com/anthropics/claude-code-action) · [本地原件](../../../../raw/f7f65a8c995b8158782fe60677d11d03a6a1ec815903c95c37bdeaccc50ed184) · 版本 `digest-material-f7f65a8c995b8158782fe60677d11d03a6a1ec815903c95c37bdeaccc50ed184@1`
+  > A general-purpose Claude Code action for GitHub PRs and issues that can answer questions and implement code changes. — 原文提取
+
+### [Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md)
+
+2026-12-21 · 来源：Anthropic（GitHub） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md) · [微信原件](../../../../raw/3dbd04a22e904d4cbc478e2a98cc2129e89dae89841f87b9c753fed071f1a734) · 固定版本 `digest-material-3dbd04a22e904d4cbc478e2a98cc2129e89dae89841f87b9c753fed071f1a734@1`
+
+> anthropics/claude-code — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+
+> 【信源巡检核心摘要】 GitHub 仓库更新：Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+
+关联一手材料：
+
+- anthropics/claude-code — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.（Anthropic（GitHub））· [原站](https://github.com/anthropics/claude-code) · [本地原件](../../../../raw/4ca09250316f8e3aaa422aeded9dfe380152602a21ae5e7b43ff89bbcf084a62) · 版本 `digest-material-4ca09250316f8e3aaa422aeded9dfe380152602a21ae5e7b43ff89bbcf084a62@1`
+  > GitHub Repository: anthropics/claude-code Description: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. — 原文提取
+
+### [Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕](../../blogs/Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md)
+
+2026-12-21 · 来源：Anthropic（GitHub） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md) · [微信原件](../../../../raw/3ce4847a88b2a5417e60c0b1ac82acf333f01131ff53fdea01971ad2aff24725) · 固定版本 `digest-material-3ce4847a88b2a5417e60c0b1ac82acf333f01131ff53fdea01971ad2aff24725@1`
+
+> anthropics/prompt-eng-interactive-tutorial — Anthropic's Interactive Prompt Engineering Tutorial 一手发布主体：OnePWR
+
+> 仓库更新：Anthropic's Interactive Prompt Engineering Tutorial (Stars: 40912, Language: Jupyter Notebook) 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Anthropic,
+
+关联一手材料：
+
+- anthropics/prompt-eng-interactive-tutorial — Anthropic's Interactive Prompt Engineering Tutorial（Anthropic（GitHub））· [原站](https://github.com/anthropics/prompt-eng-interactive-tutorial) · [本地原件](../../../../raw/4fda25e2eb653da6e0df27ef5b4d39200e7686f4949162a6dec519dd793c5612) · 版本 `digest-material-4fda25e2eb653da6e0df27ef5b4d39200e7686f4949162a6dec519dd793c5612@1`
+  > = README = \> ⚠ No longer maintained. This tutorial was written for models that have been retired, and this repository will be archived on or after December 21, 2026. — 原文提取
 
 ### [Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)
 
@@ -100,6 +141,71 @@
 
 - anthropics/rattle: End-to-end verified Rust-like dependently-typed language（Anthropic）· [原站](https://github.com/anthropics/rattle) · [本地原件](../../../../raw/61596a24d46996fc17ba10efa5f6b038f067bca02e87d85172e8d25eb0a310a3) · 版本 `digest-material-61596a24d46996fc17ba10efa5f6b038f067bca02e87d85172e8d25eb0a310a3@1`
   > Research preview. Not maintained and not accepting contributions. — 原文提取
+
+### Salesforce’s Meir Amiel on why safeguards belong in architecture
+
+2026-12-18 · 来源：Anthropic · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) · [本地原件](../../../../raw/f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514) · 固定版本 `digest-material-f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514@1`
+
+关联一手材料：
+
+- Salesforce’s Meir Amiel on why safeguards belong in architecture（Anthropic）· [原站](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture) · [本地原件](../../../../raw/f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514) · 版本 `digest-material-f3d7cb1403cbb1dc2fe74b6a54a863d76db613099672edc0325763adb3a6b514@1`
+
+### Morgan Stanley works with Claude to investigate financial differences and help fund administration
+
+2026-12-18 · 来源：Anthropic · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/morgan-stanley-works-with-claude) · [本地原件](../../../../raw/a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe) · 固定版本 `digest-material-a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe@1`
+
+关联一手材料：
+
+- Morgan Stanley works with Claude to investigate financial differences and help fund administration（Anthropic）· [原站](https://claude.com/resources/articles/morgan-stanley-works-with-claude) · [本地原件](../../../../raw/a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe) · 版本 `digest-material-a4d7de556fb29fae5f7444d742d794126fa2fd0e12683cccdf67ba0d60990cfe@1`
+
+### The path to an AI-native SDLC: where and how to start
+
+2026-12-17 · 来源：Anthropic · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) · [本地原件](../../../../raw/7b5a171cc5f37fafc271d6c440e2a884170c7a853bb098dbe8e9346d2cd5cd70) · 固定版本 `digest-material-7b5a171cc5f37fafc271d6c440e2a884170c7a853bb098dbe8e9346d2cd5cd70@1`
+
+关联一手材料：
+
+- The path to an AI-native SDLC: where and how to start（Anthropic）· [原站](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) · [本地原件](../../../../raw/7b5a171cc5f37fafc271d6c440e2a884170c7a853bb098dbe8e9346d2cd5cd70) · 版本 `digest-material-7b5a171cc5f37fafc271d6c440e2a884170c7a853bb098dbe8e9346d2cd5cd70@1`
+
+### Talk instead of type with Claude in more apps and languages
+
+2026-12-17 · 来源：Anthropic · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/talk-instead-of-type) · [本地原件](../../../../raw/a1b8e7d1eea6716818212d54e57c7910d8ef1c269ba196a959bac7d9121a39cc) · 固定版本 `digest-material-a1b8e7d1eea6716818212d54e57c7910d8ef1c269ba196a959bac7d9121a39cc@1`
+
+关联一手材料：
+
+- Talk instead of type with Claude in more apps and languages（Anthropic）· [原站](https://claude.com/resources/articles/talk-instead-of-type) · [本地原件](../../../../raw/a1b8e7d1eea6716818212d54e57c7910d8ef1c269ba196a959bac7d9121a39cc) · 版本 `digest-material-a1b8e7d1eea6716818212d54e57c7910d8ef1c269ba196a959bac7d9121a39cc@1`
+
+### How T-Mobile uses Claude to reimagine the customer experience
+
+2026-12-17 · 来源：Anthropic · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://claude.com/resources/articles/how-t-mobile-uses-claude) · [本地原件](../../../../raw/ce7d3b691ebf74b2ca16c24e9b24e15311d2529b0a8cf5792f397010bcc045f0) · 固定版本 `digest-material-ce7d3b691ebf74b2ca16c24e9b24e15311d2529b0a8cf5792f397010bcc045f0@1`
+
+关联一手材料：
+
+- How T-Mobile uses Claude to reimagine the customer experience（Anthropic）· [原站](https://claude.com/resources/articles/how-t-mobile-uses-claude) · [本地原件](../../../../raw/ce7d3b691ebf74b2ca16c24e9b24e15311d2529b0a8cf5792f397010bcc045f0) · 版本 `digest-material-ce7d3b691ebf74b2ca16c24e9b24e15311d2529b0a8cf5792f397010bcc045f0@1`
+
+### [Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md)
+
+2026-12-16 · 来源：Anthropic（GitHub） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md) · [微信原件](../../../../raw/b263c0d4b49ca45c077cbdc49bfcb30103a978661fbceaf5d2182dfb46a02ce9) · 固定版本 `digest-material-b263c0d4b49ca45c077cbdc49bfcb30103a978661fbceaf5d2182dfb46a02ce9@1`
+
+> anthropics/claude-for-legal — A suite of plugins for legal workflows 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-for-legal 发布日期：2026-12-16 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 GitHub 仓库更新：A suite of plugins for legal
+
+> 仓库更新：A suite of plugins for legal workflows (Stars: 10297, Language: Python) 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Anthropic, GitHub；关联未决问题「The Best Programming
+
+关联一手材料：
+
+- anthropics/claude-for-legal — A suite of plugins for legal workflows（Anthropic（GitHub））· [原站](https://github.com/anthropics/claude-for-legal) · [本地原件](../../../../raw/2f8b01c8823f46aacd336069c59248d3d820cea58c7f0529259b31e748d27e99) · 版本 `digest-material-2f8b01c8823f46aacd336069c59248d3d820cea58c7f0529259b31e748d27e99@1`
+  > Reference agents, skills, and data connectors for the legal workflows we see most — in-house commercial, privacy, product, corporate, employment, litigation, regulatory, AI governance, IP, and the learning side of the practice (law school clinics and students). — 原文提取
 
 ### [Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)
 
@@ -132,6 +238,21 @@
 
 - Akamai Q3 2026 Form 10-Q & Financial Results: CIS Compute +34% YoY (\$108.8M), \$14B+ Multi-Year Cloud Commitments (\$11.6B Anthropic) & \$2.45B–\$2.65B Q4 CapEx Surge（Akamai Technologies (2026Q3 10-Q · Earnings)）· [原站](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) · [本地原件](../../../../raw/6324dc80b405193cee7b9563d9e7ac7da7b1e3b2420838919ecedb6d6ce07ff7) · 版本 `digest-material-6324dc80b405193cee7b9563d9e7ac7da7b1e3b2420838919ecedb6d6ce07ff7@1`
   > 【信源巡检核心摘要】 Akamai 发布 2026Q3 财报及 Form 10-Q（截至 2026-09-30）：总营收 \$1.122B（+6% YoY，恒定汇率 +7%），Non-GAAP 营业利润 \$286M（营业利润率 25%，同比因算力前置投入下降 6pct），Adjusted EBITDA \$435M。 — 原文提取
+
+### [Anthropic 开源 defending-code-reference-harness：Claude 漏洞挖掘与检测响应参考管线](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md)
+
+2026-08-06 · 来源：Anthropic（GitHub） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md) · [微信原件](../../../../raw/06d7ac59395943b9089951b2443254ec679b7bd88c46edbdc26f4dc924893c22) · 固定版本 `digest-material-06d7ac59395943b9089951b2443254ec679b7bd88c46edbdc26f4dc924893c22@1`
+
+> anthropics/defending-code-reference-harness — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize 一手发布主体：OnePWR
+
+> 仓库更新：Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize (Stars: 8099, Language: Python) 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Anthropic, GitHub；关联未决问题「We Built An AI Coworker
+
+关联一手材料：
+
+- anthropics/defending-code-reference-harness — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize（Anthropic（GitHub））· [原站](https://github.com/anthropics/defending-code-reference-harness) · [本地原件](../../../../raw/4a93219fb3de84d0f30cf51fef538f3a6d697838985bc03b82e76730147bf37a) · 版本 `digest-material-4a93219fb3de84d0f30cf51fef538f3a6d697838985bc03b82e76730147bf37a@1`
+  > A reference implementation for autonomous vulnerability discovery and remediation with Claude, based on our learnings from partnering with security teams at several organizations since launching Claude Mythos Preview. — 原文提取
 
 ### [Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)
 
@@ -172,22 +293,35 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：该仓库仅为自动同步镜像，未在首页完整复述主仓的版本变更历史及所有可选输入参数默认值。（关联：[《claude-code-base-action 镜像仓库：GitHub Actions 薄封装与 CI 信任模型边界》](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md)）
+- `not_disclosed`：本次仓库更新快照仅包含首页 README，未收录逐版本 commit/CHANGELOG 变更明细与 PR 审查延迟或成功率基准数据。（关联：[《claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构》](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md)）
+- `not_disclosed`：仓库许可证（License）字段为空，README 主要包含安装指引、社区与数据政策摘要，未披露完整客户端源码与详细留存天数。（关联：[《Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明》](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md)）
+- `not_disclosed`：仓库 License 字段为空，且原 README 引用的外部 Google Sheets 答案表与 Claude for Sheets 链接在离线环境中未独立验证可用性。（关联：[《Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕》](../../blogs/Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md)）
+- `unverified_claim`：实体关系入库跳过 (Anthropic --produces--\> prompt-eng-interactive-tutorial)：relationship.status 非法: 'deprecated'（关联：[《Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕》](../../blogs/Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md)）
 - `pending_verification`：仓库中提及的 zlib 解压 1.5 倍于 libdeflate、ray tracer 媲美工业级引擎及 Debug 构建快于 Rust 10 倍均为官方声明的初步基准，未附第三方独立复现。（关联：[《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)）
 - `pending_verification`：广义黎曼猜想 Lean 证明（转译为 1.4 GB AnTT 证明项）官方明确标注尚未通过学术同行评审。（关联：[《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)）
 - `not_disclosed`：AnTT 与 Rattle 编译器存在已知漏洞且尚未经过安全审计，自举链路仍依赖未验证的 AnTT 与静态链接的 musl 库。（关联：[《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)）
+- `not_disclosed`：仓库 README 未提供各法律领域代理在真实合同审查或判例检索任务上的召回率、误报率或耗时基准测试数据。（关联：[《Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md)）
 - `not_disclosed`：Anthropic 未在播客与工程博客中披露 Messages API 与 Managed Agents 迁移前后的绝对 CPU 核数、机群规模与单请求美元算力成本，仅公开归一化相对降幅（单请求 CPU 降约 70%、Claude Code 中位 TTFT 降约 20%、Managed Agents 平均 CPU 降至原方案约三分之一及 p50/p95 TTFT 降 60%/\>90%）。（关联：[《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
 - `not_disclosed`：Anthropic 未披露 Claude PR 风险分类器自动合并放行占比、误放行回滚率以及实验性 Agent 协作面试的候选人通过率与评分信度分布。（关联：[《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
 - `unavailable`：节目笔记 References 列表中『Thariq’s post on how engineers and non-engineers feel about their skills』条目原文未附带超链接，无法定位对应原帖 URL。 [线索](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in)（关联：[《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)）
 - `not_disclosed`：Akamai 于 2026-10-27 推出的 Akamai Inference（Serverless / Dedicated）与基于 Fermyon Spin WebAssembly 的 Akamai Agent Sandbox 目前仍处于 Beta 阶段，Q3 财报及 Form 10-Q 均未单独拆分披露两项开发者产品的调用量、活跃开发者数或独立营收贡献。 [线索](https://www.akamai.com/newsroom/press-release/akamai-launches-ai-inference-service-and-agent-execution-environment)（关联：[《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `not_disclosed`：Akamai 2026Q3 Form 10-Q 确认 Anthropic 7 年 \$11.6B 专用 CPU 容量协议细节，但未公开其内部工作负载在编程沙盒、容器托管与数据处理管线之间的核数配比，亦未最终锁定新建 CIS 专用服务器在 2026 年报（Form 10-K）采用的法定折旧年限（5 年 vs 7 年）。 [线索](https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm)（关联：[《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
 - `pending_verification`：实体关系入库跳过 (Akamai --supplies--\> Anthropic)：human\_certified 边受只补不盖锁保护，自动流程不得覆盖（关联：[《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)）
+- `not_disclosed`：仓库明确标注不再维护（not maintained）且许可证字段为 NOASSERTION，未提供跨语言基准召回率、误报率及 CVSS 自动定级实测对比数据。（关联：[《Anthropic 开源 defending-code-reference-harness：Claude 漏洞挖掘与检测响应参考管线》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md)）
+- `unverified_claim`：实体关系入库跳过 (Anthropic --produces--\> defending-code-reference-harness)：relationship.status 非法: 'deprecated'（关联：[《Anthropic 开源 defending-code-reference-harness：Claude 漏洞挖掘与检测响应参考管线》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md)）
 - `not_disclosed`：Cognition 未披露 Devin Review「平均每个 PR 检出 2 个缺陷且约 58% 为严重缺陷」背后的 PR 抽样总量（分母）、仓库覆盖分布及多轮生成器-验证器对抗循环增加的单任务耗时与推理成本；亦未披露 SWE-1.5 / SWE-1.6 与 Sonnet 4.5 / Opus-4.5 搭配 Smart Friend 时的具体基准得分差值。 [线索](https://cognition.com/blog/multi-agents-working)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 - `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 - `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
 
-- 《anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.》：GitHub 仓库更新：This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action. (Stars: 1109, Language: TypeScript)
+- [《claude-code-base-action 镜像仓库：GitHub Actions 薄封装与 CI 信任模型边界》](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md)：已离线读取本地 GitHub README 快照（23,480 bytes / 23,453 字），核对镜像仓库警示、信任模型与 MIT 协议说明。
+- [《claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构》](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md)：已离线读取本地 GitHub README 快照（16,948 bytes / 16,867 字），核对 10,406 Stars、MIT 协议及四类认证通道；首页未附完整 CHANGELOG 版本差异。
+- [《Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明》](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md)：已离线读取本地 GitHub README 快照（9,813 bytes），核对 160,032 Stars、NPM 弃用通知、四类推荐安装方式及不用于模型训练的数据政策。
+- [《Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕》](../../blogs/Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md)：已离线读取本地 GitHub README 快照（5,961 bytes / 5,959 字），核对停维归档声明（2026-12-21）、40,912 Stars 与 9 章课程结构。
 - [《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)：已完整抓取 anthropics/rattle 官方仓库 README.md 一手全文。项目包含 rattle/（类 Rust 依赖类型语言、编译器与自托管后端）、antt/（笛卡尔立方类型论证明助手）与 x86-model/（Lean 与 AnTT 下的 x86/Linux 形式化模型），采用 Apache-2.0 协议作为研究预览开源。仓库明确披露多项信任边界与已知漏洞，禁止用于生产部署或不可信代码验证；文中提及的广义黎曼猜想 Lean 证明（1.4 GB AnTT 证明项）尚未经过学术同行评审。
+- [《Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md)：已离线读取本地 GitHub README 快照（28,916 bytes / 28,827 字），核对双部署模式、MCP 连接器清单、命名代理及律师复核免责声明；未包含定量准确率评测。
 - [《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)：基于 The Pragmatic Engineer 官方播客与通讯原站（2026-11-25，Gergely Orosz 专访 Anthropic Claude Platform 工程负责人 Katelyn Lesse，取回 Substack 官方 109 分钟完整英文逐字稿 2,114 段与节目笔记），并交叉检索核对 Anthropic 工程博客《Migrating our Messages API to Rust》（2026-11-25）、《Scaling Managed Agents with stable interfaces》（2026-04-08）、《Redesigning source control at Anthropic》（2026-10-13）及 Katelyn Lesse 个人技术博客（2026-09/10）一手原文。
 - [《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)：已从 SEC EDGAR（CIK 0001086222）完整抓回 Akamai 2026-11-05 Q3 2026 业绩新闻稿原件（Form 8-K Exhibit 99.1，42,116 字符）并同步核验 2026-11-06 Form 10-Q（0001086222-26-000100）、2026-10-27 Akamai Inference & Agent Sandbox 发布公告与 2026-11-09 循环信贷修订及 \$2.2B（含绿鞋 \$2.5B）可转债 8-K；同时按 SEC Q3 2026 一手财报横向对账 Cloudflare (NET)、Fastly (FSLY) 与 Arista Networks (ANET)。立足 AI 应用与开发工具赛道，以纯 CPU Agent 运行时与 Spin Wasm 沙盒机制前置，再行复核分部财报、\$19.9B RPO、Anthropic \$11.6B 合约与重资产融资压力。
+- [《Anthropic 开源 defending-code-reference-harness：Claude 漏洞挖掘与检测响应参考管线》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md)：已离线读取本地 GitHub 仓库 README 快照（39,994 bytes / 39,862 字），核对双轨技能清单、gVisor 强制隔离条件及维护状态；仓库未指定标准开源许可证（NOASSERTION）。
 - [《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)：已采集 Cognition 官方工程博客原件（2026-04-22，Walden Yan），并穿透核验文中引用的 7 篇关键一级技术文献（Cognition SWE-1.5 / SWE-1.6、Anthropic The Advisor Strategy / Multi-Agent Research System / Building a C Compiler、Cursor Scaling Agents、Chroma Context Rot，连同原文共 8/14 条技术引用完成正文取证）；Devin Review 抽样 PR 分母与 Smart Friend 内部对照得分未公开，已登记 not\_disclosed 缺口。
 - [《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)：已采集 Cognition 官方工程博客原件（2025-06-12，Walden Yan），并交叉核验 Anthropic《Building effective AI agents》（2024-12-19）、OpenAI Swarm、Microsoft AutoGen 与 MetaGPT 等引用框架背景（2/6 条重点架构文献完成正文核验）；原文未披露内部历史压缩模型的参数规模及单线程对比多代理的定量任务成功率，已登记 not\_disclosed 缺口。

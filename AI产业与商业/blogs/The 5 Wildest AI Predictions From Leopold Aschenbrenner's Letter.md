@@ -83,7 +83,7 @@ Letter 5 发布后，结合第三方机构 Refine、Compound、ZharfAI 的交叉
 
 ## 原文摘录与一手信源存证
 
-> The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter  一手发布主体：Business
+> The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter 一手发布主体：Business
 > — 原文摘录，文字段落 1；证据 `digest-material-7e288a35f0ef44f153d116a1ddee66e3d57045acc5f3d15b2f36ba4a093d1862-excerpt-1@1`
 
 > Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月 30 日 YTD 仍涨 88.5%，成立以来累计 +477.6%），其后向 Citadel 大宗抛售公开市场多头并依托 Anthropic IPO
@@ -93,7 +93,7 @@ Letter 5 发布后，结合第三方机构 Refine、Compound、ZharfAI 的交叉
 
 - The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter · Business Insider · [原站](https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11) · [主体档案：Business Insider](../entities/labs/Business%20Insider.md) · [本地原件](../../../raw/7e288a35f0ef44f153d116a1ddee66e3d57045acc5f3d15b2f36ba4a093d1862)
   材料版本 `digest-material-7e288a35f0ef44f153d116a1ddee66e3d57045acc5f3d15b2f36ba4a093d1862@1`；获取方式 `tg_approved_source_update`。
-  > The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter  一手发布主体：Business — 原文提取
+  > The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter 一手发布主体：Business — 原文提取
   > Leopold Aschenbrenner 旗下对冲基金 Situational Awareness LP 于 2026 年 11 月 24 日发布的约 167 页 Q3 投资者信：7 月科技股回调引发杠杆平仓导致 Q3 净亏 65%（截至 9 月 30 日 YTD 仍涨 88.5%，成立以来累计 +477.6%），其后向 Citadel 大宗抛售公开市场多头并依托 Anthropic IPO — 原文提取
 
 归属与范围：已完成上游一手信源穿透与交叉核查：定位并读取 Leopold Aschenbrenner 代表 Situational Awareness LP 于 2026 年 11 月 24 日签发的 167 页第 5 号季度信函（Letter 5, Q3 2026）原文，并结合 Business Insider 报道《The 5 Wildest AI Predictions From Leopold Aschenbrenner's Letter》（2026-11-28）、Anthropic 2026 年 11 月 IPO 招股书引用数据、Q3 Form 13F 持仓及第三方深度一致性审计（Refine、Compound、ZharfAI）完成核验。因信函未披露截至 11 月底的最新净值、四季度实盘损益与重组后期权敞口，且 Business Insider 原页受付费墙限制，已将相关披露边界与内部口径冲突写入 gaps。

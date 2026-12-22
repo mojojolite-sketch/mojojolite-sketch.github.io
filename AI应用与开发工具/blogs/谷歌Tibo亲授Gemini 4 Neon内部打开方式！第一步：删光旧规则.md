@@ -90,7 +90,7 @@ stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "isolated_clean_c
   > In my tests, bloated ban lists did not always help older models stay read-only during debugging. They just added conflicting instructions and extra thinking tokens. — 原文提取
 - Introducing Gemini 4 Neon · Google · [原站](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) · [主体档案：Google](../entities/companies/Google.md) / [主体档案：Google DeepMind](../entities/labs/Google%20DeepMind.md) · [本地原件](../../../raw/4f9abde8b1633b8ec7232eedda0da656a188faa839eef1308e4aa80a9572a96d)
   材料版本 `digest-material-4f9abde8b1633b8ec7232eedda0da656a188faa839eef1308e4aa80a9572a96d@1`；获取方式 `http_full_text`。
-  > Bringing frontier-level intelligence with fast end-to-end task completion  across complex software engineering, knowledge work, and science workflows. — 原文提取
+  > Bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. — 原文提取
   > Your browser does not support the audio element. — 原文提取
 
 归属与范围：已穿透量子位（QbitAI）二次编译稿（2026-11-28），取回作者 Philipp Schmid 于 2026-11-25 在个人站点 philschmid.de 发布的一手英文全文、X 原帖（status/2125579472594223340 及关联 X Article 2125577971788386305）与 Google 2026-11-18 官方 Gemini 4 Neon 发布公告；补齐作者履历与模型发布关系边，同时显式保留基准消融明细与内部压缩触发阈值未披露缺口。

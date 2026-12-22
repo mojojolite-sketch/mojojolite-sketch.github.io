@@ -96,10 +96,10 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 - Cylingo/Xinyuan-LLM-14B-0428 模型卡 · Cylingo Group (心言集团) · [原站](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428) · [主体档案：Cylingo (心言集团)](../entities/companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) · [本地原件](../../../raw/bfe87feceab57310c43d2401cfae66c90abbf3d581f6702fdf1f3e365e0ff9d8)
   材料版本 `digest-material-bfe87feceab57310c43d2401cfae66c90abbf3d581f6702fdf1f3e365e0ff9d8@1`；获取方式 `http_full_text`。
   > ## Xinyuan-LLM-14B-0428 Highlights Xinyuan-LLM-14B-0428 is the first foundational model in the mental health industry, launched by Cylingo Group. — 原文提取
-  > 1. \*\*The First All-Scenario Mental Health Support Foundation Model with 24/7 Intelligent Capabilities\*\*   2. \*\*Covering Diverse Mental Health Scenarios and Building Personalized Psychological Profiles\*\*   3. — 原文提取
+  > 1. The First All-Scenario Mental Health Support Foundation Model with 24/7 Intelligent Capabilities 2. Covering Diverse Mental Health Scenarios and Building Personalized Psychological Profiles 3. — 原文提取
 - Cylingo/Xinyuan-VL-2B 端侧多模态模型卡 · Cylingo Group (心言集团) · [原站](https://huggingface.co/Cylingo/Xinyuan-VL-2B) · [主体档案：Cylingo (心言集团)](../entities/companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) · [本地原件](../../../raw/5e34b086c50bd2a9d58b3c6626979268dc50c5647a9ef7194a19629468210e3d)
   材料版本 `digest-material-5e34b086c50bd2a9d58b3c6626979268dc50c5647a9ef7194a19629468210e3d@1`；获取方式 `http_full_text`。
-  > \*\*Xinyuan-VL-2B\*\* is a high-performance multimodal large model for the end-side from the Cylingo Group, which is fine-tuned with \`Qwen/Qwen2-VL-2B-Instruct\`, and uses more than 5M of multimodal data as well as a small amount of plain text data. — 原文提取
+  > Xinyuan-VL-2B is a high-performance multimodal large model for the end-side from the Cylingo Group, which is fine-tuned with Qwen/Qwen2-VL-2B-Instruct, and uses more than 5M of multimodal data as well as a small amount of plain text data. — 原文提取
   > It performs well on several authoritative Benchmarks. — 原文提取
 
 归属与范围：完成来源分诊并保留中国日报网新品发布会一手新闻稿；新增抓取心言机器人官网（xyrobot.com）、心言集团官网（cylingo.com）及Hugging Face Cylingo组织下Xinyuan-LLM-14B-0428与Xinyuan-VL-2B模型卡快照；核对9499元/7999元定价、13类26个传感器与Qwen基座微调路径，同时标出Xinyuan-VL-Emo/LLM-Psy及Bubbo OS白皮书未公开、LOVOT留存指标与端侧门控实测待核验。

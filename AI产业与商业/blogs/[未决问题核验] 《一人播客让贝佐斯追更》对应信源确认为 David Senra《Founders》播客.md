@@ -51,13 +51,13 @@ Ask Sage 切中的是长篇音频内容「跨集检索难、听后遗忘快」�
 
 ## 原文摘录与一手信源存证
 
-> \[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客  一手发布主体：Founders Podcast (David
+> \[未决问题核验\] 《一人播客让贝佐斯追更》对应信源确认为 David Senra《Founders》播客 一手发布主体：Founders Podcast (David
 > — 原文摘录，文字段落 1；证据 `digest-material-b75af5a18e8f258f9785ceee55e5191bacf2b7d3d1f53e1c563d00126c0ffeb0-excerpt-1@1`
 
-> Senra及《Founders》播客人物特写（Fortune China 2026-11-22编译，https://www.fortunechina.com/shangye/c/2026-11/22/content\_478320.htm）；节目由Senra一人运营并拒绝对方超5,000万美元收购邀约，长期听众含Jeff Bezos、Daniel Ek、Tobi Lütke、Brian Arm…  【分诊与中枢定位】 【AI产业与商业】Founders
+> Senra及《Founders》播客人物特写（Fortune China 2026-11-22编译，https://www.fortunechina.com/shangye/c/2026-11/22/content\_478320.htm）；节目由Senra一人运营并拒绝对方超5,000万美元收购邀约，长期听众含Jeff Bezos、Daniel Ek、Tobi Lütke、Brian Arm… 【分诊与中枢定位】 【AI产业与商业】Founders
 > — 原文摘录，文字段落 2；证据 `digest-material-b75af5a18e8f258f9785ceee55e5191bacf2b7d3d1f53e1c563d00126c0ffeb0-excerpt-2@1`
 
-> Bezos、Daniel Ek、Tobi Lütke、Brian Arm…  【分诊与中枢定位】 【AI产业与商业】Founders Podcast (David Senra)：涉及 Brian Armstrong, Fortune；含指标 000万；关联未决问题「这档“一人播客”，让贝佐斯等亿万富翁争相追更
+> Bezos、Daniel Ek、Tobi Lütke、Brian Arm… 【分诊与中枢定位】 【AI产业与商业】Founders Podcast (David Senra)：涉及 Brian Armstrong, Fortune；含指标 000万；关联未决问题「这档“一人播客”，让贝佐斯等亿万富翁争相追更
 > — 原文摘录，文字段落 3；证据 `digest-material-b75af5a18e8f258f9785ceee55e5191bacf2b7d3d1f53e1c563d00126c0ffeb0-excerpt-3@1`
 
 一手材料：

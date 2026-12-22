@@ -70,7 +70,7 @@ origin_domain: "sec"
 
 - Xometry, Inc. Form 10-Q for Q3 2026 (Period Ended Sept 30, 2026) — Debt & Balance Sheet · Xometry, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm) · [主体档案：Xometry](../entities/companies/Xometry.md) · [本地原件](../../../raw/6ad6dc971b30674fec419fbf92ccc94817544722eb2dbc0575d44299c87c2155)
   材料版本 `digest-material-6ad6dc971b30674fec419fbf92ccc94817544722eb2dbc0575d44299c87c2155@2`；获取方式 `sec_edgar_primary_compilation`。
-  > === XOMETRY, INC. FORM 8-K (NOVEMBER 5, 2026, CIK 0001657573) === 8-K false 0001657573 0001657573 2026-11-05 2026-11-05 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. — 原文提取
+  > = XOMETRY, INC. FORM 8-K (NOVEMBER 5, 2026, CIK 0001657573) = 8-K false 0001657573 0001657573 2026-11-05 2026-11-05 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. — 原文提取
   > ) \$ ( 1.05 ) Net income (loss) per share, diluted \$ 0.03 \$ ( 0.23 ) \$ ( 0.16 ) \$ ( 1.05 ) For the three months ended September 30, 2026, diluted net income per share includes the dilutive effect of stock options, RSUs, PRSUs and shares reserved for charitable contribution, determined using the treasury stock method. — 原文提取
 
 归属与范围：完成 Xometry 2026-11-05 Form 8-K（xmtr-20261105.htm）与 Q3 2026 Form 10-Q（xmtr-20260930.htm）原文穿透取证并与库内 26Q3 深度研究交叉核算：确认 2027 Notes 在 Q3 触发 130% 股价条件（\$72.94+）后公司同步宣布全额赎回并选择 Physical Settlement（转换率上调 0.0018 股至 17.8231 股/\$1,000，对应 \$56.1069/股），系统拆解强迫转股 vs 现金赎回两套情景对 \$504.98M 流动性、总杠杆（-\$84.8M 降幅 25.8%）及 Q4 起净利息收入负利差的影响。

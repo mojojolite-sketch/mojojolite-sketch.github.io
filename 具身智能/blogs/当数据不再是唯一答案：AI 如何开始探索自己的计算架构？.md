@@ -92,7 +92,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - MetaCircleAI/supermimic-speedrun: How fast can one H100 train a humanoid to track 129,487 human motions? · MetaCircle AI · [原站](https://github.com/MetaCircleAI/supermimic-speedrun) · [主体档案：MetaCircle AI](../entities/companies/MetaCircle%20AI.md) · [本地原件](../../../raw/453ddc0a6c3f9d7850fdf0618927f153ec22cde36758d45cd2cb0d9d5cc9cc87)
   材料版本 `digest-material-453ddc0a6c3f9d7850fdf0618927f153ec22cde36758d45cd2cb0d9d5cc9cc87@1`；获取方式 `http_full_text`。
   > How fast can one H100 train a humanoid to track 129,487 human motions? — 原文提取
-  > \*\*Current record: 16.08 minutes.\*\* The single-H100 training curve of the \[SuperMimic paper\](https://arxiv.org/abs/2610.28480) reaches this level at about 3 hours, and the original \[Uni-SuperMimic\](https://github.com/Motphys/Uni-SuperMimic) policy takes about 65 minutes with the same engineering used here. — 原文提取
+  > Current record: 16.08 minutes. The single-H100 training curve of the SuperMimic paper reaches this level at about 3 hours, and the original Uni-SuperMimic policy takes about 65 minutes with the same engineering used here. — 原文提取
 
 归属与范围：已沿公众号 candidate\_links 穿透至 MetaCircle AI 官方英文研究博客（Bangzhe Huang, Ziming Liu, 2026-11）及 GitHub 开源仓库 supermimic-speedrun；原附带链接 just-change-the-architecture 返回 404 已记录为 unavailable 缺口，元模型生成器实现与探索算力开销记录为 not\_disclosed。
 

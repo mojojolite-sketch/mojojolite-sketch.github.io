@@ -83,7 +83,7 @@ CS146S（斯坦福《现代软件开发者》课程编号，2026 秋季 3 学分
   > Large language models have changed software development from a primarily manual coding process into one where developers collaborate with increasingly capable coding agents. — 原文提取
 - mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Official Assignments) · Mihail Eric / Stanford CS146S · [原站](https://github.com/mihail911/modern-software-dev-assignments) · [主体档案：Mihail Eric](../entities/people/Mihail%20Eric.md) · [本地原件](../../../raw/270265b91a21a6b1f87405c77ba7b0807914269a30956974243ed4668493b9ab)
   材料版本 `digest-material-270265b91a21a6b1f87405c77ba7b0807914269a30956974243ed4668493b9ab@1`；获取方式 `notebooklm_indexed_text`。
-  > This is the home of the assignments for \[CS146S: The Modern Software Developer\](https://themodernsoftware.dev), taught at Stanford University fall 2026. — 原文提取
+  > This is the home of the assignments for CS146S: The Modern Software Developer, taught at Stanford University fall 2026. — 原文提取
   > ## Repo Setup These steps work with Python 3.12. — 原文提取
 - Stanford Bulletin: CS 146S The Modern Software Developer · Stanford University · [原站](https://bulletin.stanford.edu/courses/2274401) · [主体档案：Stanford Bulletin](../entities/labs/Stanford%20Bulletin.md) / [主体档案：Stanford CS146S](../entities/labs/Stanford%20CS146S.md) · [本地原件](../../../raw/fb1f6bbccedbc6e58d056b5d9f14c1732a47d1e89115add6a4cf0917226191eb)
   材料版本 `digest-material-fb1f6bbccedbc6e58d056b5d9f14c1732a47d1e89115add6a4cf0917226191eb@6`；获取方式 `notebooklm_indexed_text`。

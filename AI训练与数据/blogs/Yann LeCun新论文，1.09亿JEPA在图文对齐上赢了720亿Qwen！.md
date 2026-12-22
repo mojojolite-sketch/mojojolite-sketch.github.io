@@ -103,7 +103,7 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 
 - Proving and Improving the Platonic Representation Hypothesis with JEPAs · Randall Balestriero, Yann LeCun / Brown University, New York University (NYU), AMI Labs · [原站](https://arxiv.org/abs/2610.39302) · [主体档案：Brown University Computer Science](../entities/labs/Brown%20University%20Computer%20Science.md) / [主体档案：GalilAI Group](../entities/labs/GalilAI%20Group.md) / [主体档案：NYU Courant Institute](../entities/labs/NYU%20Courant%20Institute.md) · [NotebookLM](https://notebook.google.com/notebook/a5a6cb11-e073-464c-ae6c-a945ef70f174) · [Drive](https://drive.google.com/file/d/107bhS1-0SG3qCeGw6iuE17ZzjKh5xRZB/view?usp=drivesdk)
   材料版本 `digest-material-06a5fc823460253bd81c09437f31342c8e90c4e0220d396ef1e41f2b933d6883@1`；获取方式 `http_pdf_download`。
-  > Everything is read from \`data/\<name\>\`, a folder or a symbolic link to an existing copy; \[\`docs/data.md\`\](https://github.com/galilai-group/prh-proof/blob/main/docs/data.md) gives every download command and the expected layouts. — PDF p.3
+  > Everything is read from data/\<name\>, a folder or a symbolic link to an existing copy; docs/data.md gives every download command and the expected layouts. — PDF p.3
 
 归属与范围：完成一手信源追溯与 /r 逐项事实复核：获取 Randall Balestriero 与 Yann LeCun（布朗大学 / NYU / AMI Labs）发布的《Proving and Improving the Platonic Representation Hypothesis with JEPAs》（arXiv:2610.39302）及官方开源代码与实验数据库（github.com/galilai-group/prh-proof），构建包含完整理论证明代码、复现指南、全量 CSV 实验数据表与 13 张原始矢量图的 1.62MB 归档 PDF；完成论文四大定理与实验结果拆解，并对微信公众号（智猩猩AI）总结的 10 项核心主张进行逐条核查（确认核心数字 100% 匹配，同时揭示第 4 种子退化至 0.121、训练坍塌敏感性、1样本=3倍Token/8视图计算代价、Captioner 背后挂载 DINOv2-g+DINOv3-L+Qwen2.5-1.5B/3B 重型组件等 4 处口径偏差，并补充 AMI Labs 背景、定理 3 干扰项方差占比、预注册标度律公式与零配对对齐实验等 5 项一手增量发现）。
 

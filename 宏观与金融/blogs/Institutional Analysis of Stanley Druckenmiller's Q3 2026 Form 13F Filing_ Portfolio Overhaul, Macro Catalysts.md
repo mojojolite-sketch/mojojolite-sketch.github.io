@@ -104,7 +104,7 @@ Q3 2026 全量 65-LINE INFOTABLE（覆盖 60 家发行人，按发行人合并�
 
 - Duquesne Family Office LLC Form 13F-HR (Q3 2026 Ended 2026-09-30 & Q2 2026 Comparison) · Duquesne Family Office LLC · [原站](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html) · [主体档案：Duquesne Family Office](../entities/funds/Duquesne%20Family%20Office.md) · [本地原件](../../../raw/39df29d50358d14942effd0e778e56bfa4f1f5c83f94b5200aa911cdf82c774d)
   材料版本 `digest-material-39df29d50358d14942effd0e778e56bfa4f1f5c83f94b5200aa911cdf82c774d@1`；获取方式 `sec_edgar_primary_xml`。
-  > Q3 2026 FULL 65-LINE INFOTABLE (sorted by value desc):  1. Natera Inc | COM | CUSIP 632307104 | SHARES | \$1,306,335k | 3,160,666 SH  2. Seagate Technology Hldngs Pl | ORD SHS | CUSIP G7997R103 | SHARES | \$315,247k | 341,790 SH  3. — 原文提取
+  > Q3 2026 FULL 65-LINE INFOTABLE (sorted by value desc): 1. Natera Inc | COM | CUSIP 632307104 | SHARES | \$1,306,335k | 3,160,666 SH 2. Seagate Technology Hldngs Pl | ORD SHS | CUSIP G7997R103 | SHARES | \$315,247k | 341,790 SH 3. — 原文提取
 
 归属与范围：已直接穿透 SEC EDGAR CIK 0001536411 Q3 2026（0001536411-26-000011）与 Q2 2026（0001536411-26-000006）原始 XML：65 行 / 60 家发行人合计 \$4,470,866k（环比 -14.20%），Call 期权名义值削减 62.41% 至 \$321,994k，正股仅降 4.72% 至 \$4,148,873k；HHI 升至 0.1110；NTRA 占比 29.22%、STX+WDC 合计 \$442.4M、金矿四杰 \$138.0M；SOPHIE Daddy Quant Blog 已退居 trigger\_source 并标注成本估算与 Q4 推演口径边界。
 

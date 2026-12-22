@@ -116,7 +116,7 @@ Rocket.new 发言人坚决否认存在营收数据造假或账目不符，解释
 - Emergent’s \$100 million ARR puzzle: What counts as revenue in the AI era · Moneycontrol · [原站](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) · [主体档案：Moneycontrol](../entities/labs/Moneycontrol.md) · [本地原件](../../../raw/13ddd28f6f4a90cff608a31a45dc34d136b01ff60df1dfa76edd319bf4567333)
   材料版本 `digest-material-13ddd28f6f4a90cff608a31a45dc34d136b01ff60df1dfa76edd319bf4567333@1`；获取方式 `http_full_text`。
   > Emergent, a Bengaluru and San Francisco-based Artificial Intelligence (AI) startup, has found itself at the centre of a widening debate on how artificial intelligence companies report revenue. — 原文提取
-  > The discussion has intensified after the company  announced a series of revenue milestones in quick succession, raising questions on whether traditional SaaS metrics apply to new-age AI businesses. — 原文提取
+  > The discussion has intensified after the company announced a series of revenue milestones in quick succession, raising questions on whether traditional SaaS metrics apply to new-age AI businesses. — 原文提取
 
 归属与范围：触发稿件为微信公众号「深思SenseAI」（2026-11-30）二手编译评述，已退居 trigger\_source；本工作台直接穿透并抓取 Rocket 官方主站（rocket.new）及 6 篇 TechCrunch、Moneycontrol 与 The Economic Times 一手报道全文入库。核心核查确认：Rocket 累计股权融资 \$25.2M（含 2025-09 Salesforce Ventures 领投 \$15M 种子轮），2026-06 拟以 \$500M 估值融资 \$40M-\$50M 期间被安永（EY）查出实收 ARR 仅个位数百万美元（与对外 \$60M 口径差近十倍）及营销/发票/供应商付款不一致，叠加 CEO Vishal Virani 9 月底严重心脏事件，公司于 2026-11-29 宣布 12 月 5 日切断构建功能、12 月 31 日彻底关服并由外部机构接管有序清算（通过用户邮件及付款页弹窗通知，未发公开博客）。
 

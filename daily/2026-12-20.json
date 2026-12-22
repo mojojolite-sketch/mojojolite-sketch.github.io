@@ -67,11 +67,11 @@
       "title": "#442 How Mike Tyson Was Brainwashed Into Greatness",
       "source": "Founders Podcast",
       "origin_url": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
-      "blog_rel_url": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
       "takeaway": "What I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson Made possible by: Ramp: ⁠⁠ OpenAI AppLovin: ⁠⁠ Some of my favorite quotes: 0:00 — “Find the first guy who real…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.8
     },
     {
@@ -85,11 +85,11 @@
       "title": "NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "source": "NVIDIA",
       "origin_url": "https://github.com/NVIDIA/NOCA",
-      "blog_rel_url": "https://github.com/NVIDIA/NOCA",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "GitHub 仓库更新：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (Stars: 90, Language: Python)",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.79
     },
     {
@@ -103,11 +103,11 @@
       "title": "Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene",
       "source": "arXiv:2612.28669 · Where Do Spatial Answers Come",
       "origin_url": "https://arxiv.org/abs/2612.28669v1",
-      "blog_rel_url": "https://arxiv.org/abs/2612.28669v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning. However, it remains unclear which visual features these models rely on to generate their answers. Attention maps and representation probes re…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.75
     },
     {
@@ -121,11 +121,11 @@
       "title": "NVIDIA/FasterTransformer — Transformer related optimization, including BERT, GPT",
       "source": "NVIDIA",
       "origin_url": "https://github.com/NVIDIA/FasterTransformer",
-      "blog_rel_url": "https://github.com/NVIDIA/FasterTransformer",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "GitHub 仓库更新：Transformer related optimization, including BERT, GPT (Stars: 6460, Language: C++)",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.74
     },
     {
@@ -139,11 +139,11 @@
       "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
       "source": "OnePWR Solutions",
       "origin_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-      "blog_rel_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions, Salesforce；关联未决问题「AI coding CEO isn't sure」",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.66
     },
     {
@@ -157,11 +157,11 @@
       "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
       "source": "OnePWR Solutions",
       "origin_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-      "blog_rel_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions, Morgan Stanley；关联未决问题「Circleback创始人：8人团队如何用AI做」",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -175,11 +175,11 @@
       "title": "Bridgit Mendler’s advice for young founders",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
-      "blog_rel_url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Bridgit Mendler’s advice for young founders on the gap between wanting to do something and doing it well. Treat the work as a craft, and give it the time it takes.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.61
     },
     {
@@ -193,11 +193,11 @@
       "title": "Kalshi investor responds to sports betting criticism",
       "source": "Sources (Alex Heath)",
       "origin_url": "https://www.youtube.com/shorts/v990kdjcW3M",
-      "blog_rel_url": "https://www.youtube.com/shorts/v990kdjcW3M",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.59
     },
     {
@@ -211,11 +211,11 @@
       "title": "2026, 18th Annual Feldstein Lecture, Mark Duggan, \"Social Security Reform in an Era of Fiscal Deficits\"",
       "source": "NBER (National Bureau of Economic Research)",
       "origin_url": "https://www.nber.org/index%2Ephp/research/videos/2026-18th-annual-feldstein-lecture-mark-duggan-social-security-reform-era-fiscal-deficits",
-      "blog_rel_url": "https://www.nber.org/index%2Ephp/research/videos/2026-18th-annual-feldstein-lecture-mark-duggan-social-security-reform-era-fiscal-deficits",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
       "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.58
     },
     {
@@ -229,11 +229,11 @@
       "title": "Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code",
       "source": "Genesis AI",
       "origin_url": "https://github.com/Genesis-Embodied-AI/real-time-monitor",
-      "blog_rel_url": "https://github.com/Genesis-Embodied-AI/real-time-monitor",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "GitHub 仓库更新：A monitor (GUI + probe) to inspect the real-time behavior of your code (Stars: 8, Language: C++)",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.53
     }
   ],
@@ -259,11 +259,11 @@
         "title": "Genesis-Embodied-AI/real-time-monitor — A monitor (GUI + probe) to inspect the real-time behavior of your code",
         "source": "Genesis AI",
         "origin_url": "https://github.com/Genesis-Embodied-AI/real-time-monitor",
-        "blog_rel_url": "https://github.com/Genesis-Embodied-AI/real-time-monitor",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "GitHub 仓库更新：A monitor (GUI + probe) to inspect the real-time behavior of your code (Stars: 8, Language: C++)",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.53
       }
     ],
@@ -279,11 +279,11 @@
         "title": "NVIDIA/NOCA — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "source": "NVIDIA",
         "origin_url": "https://github.com/NVIDIA/NOCA",
-        "blog_rel_url": "https://github.com/NVIDIA/NOCA",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "GitHub 仓库更新：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (Stars: 90, Language: Python)",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.79
       },
       {
@@ -297,11 +297,11 @@
         "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
         "source": "OnePWR Solutions",
         "origin_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
-        "blog_rel_url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions, Salesforce；关联未决问题「AI coding CEO isn't sure」",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.66
       },
       {
@@ -315,11 +315,11 @@
         "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
         "source": "OnePWR Solutions",
         "origin_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
-        "blog_rel_url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "【AI应用与开发工具】一手信源：涉及 OnePWR Solutions, Morgan Stanley；关联未决问题「Circleback创始人：8人团队如何用AI做」",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       }
     ],
@@ -371,11 +371,11 @@
         "title": "NVIDIA/FasterTransformer — Transformer related optimization, including BERT, GPT",
         "source": "NVIDIA",
         "origin_url": "https://github.com/NVIDIA/FasterTransformer",
-        "blog_rel_url": "https://github.com/NVIDIA/FasterTransformer",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "GitHub 仓库更新：Transformer related optimization, including BERT, GPT (Stars: 6460, Language: C++)",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.74
       }
     ],
@@ -391,11 +391,11 @@
         "title": "Where Do Spatial Answers Come From? Tracing Utility Across the Visual Scene",
         "source": "arXiv:2612.28669 · Where Do Spatial Answers Come",
         "origin_url": "https://arxiv.org/abs/2612.28669v1",
-        "blog_rel_url": "https://arxiv.org/abs/2612.28669v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "Vision-language models (VLMs) have made rapid progress on video-based spatial reasoning. However, it remains unclear which visual features these models rely on to generate their answers. Attention maps and representation probes re…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.75
       }
     ],
@@ -411,11 +411,11 @@
         "title": "Bridgit Mendler’s advice for young founders",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
-        "blog_rel_url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Bridgit Mendler’s advice for young founders on the gap between wanting to do something and doing it well. Treat the work as a craft, and give it the time it takes.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.61
       }
     ],
@@ -431,11 +431,11 @@
         "title": "Kalshi investor responds to sports betting criticism",
         "source": "Sources (Alex Heath)",
         "origin_url": "https://www.youtube.com/shorts/v990kdjcW3M",
-        "blog_rel_url": "https://www.youtube.com/shorts/v990kdjcW3M",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.59
       },
       {
@@ -449,11 +449,11 @@
         "title": "2026, 18th Annual Feldstein Lecture, Mark Duggan, \"Social Security Reform in an Era of Fiscal Deficits\"",
         "source": "NBER (National Bureau of Economic Research)",
         "origin_url": "https://www.nber.org/index%2Ephp/research/videos/2026-18th-annual-feldstein-lecture-mark-duggan-social-security-reform-era-fiscal-deficits",
-        "blog_rel_url": "https://www.nber.org/index%2Ephp/research/videos/2026-18th-annual-feldstein-lecture-mark-duggan-social-security-reform-era-fiscal-deficits",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
         "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.58
       }
     ],
@@ -469,11 +469,11 @@
         "title": "#442 How Mike Tyson Was Brainwashed Into Greatness",
         "source": "Founders Podcast",
         "origin_url": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
-        "blog_rel_url": "https://traffic.megaphone.fm/DSLLC1165527130.mp3",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
         "takeaway": "What I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson Made possible by: Ramp: ⁠⁠ OpenAI AppLovin: ⁠⁠ Some of my favorite quotes: 0:00 — “Find the first guy who real…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.8
       }
     ]

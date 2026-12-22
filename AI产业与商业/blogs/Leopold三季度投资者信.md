@@ -94,7 +94,7 @@ HBM（高带宽内存，缓解算力与访存失衡的堆叠内存）与现货�
   > SEE THE IMPORTANT PERFORMANCE-RELATED AND OTHER DISCLOSURES AT THE END OF THIS PRESEN- TATION. — PDF p.1
 - Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 · METR (Model Evaluation and Threat Research) · [原站](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) · [主体档案：METR](../entities/labs/METR.md) · [本地原件](../../../raw/f17dc76de0630f492e29c182bcbb903152abadd56eda04babd53d857aed11eae)
   材料版本 `digest-material-f17dc76de0630f492e29c182bcbb903152abadd56eda04babd53d857aed11eae@1`；获取方式 `web_fetch_full_text`。
-  > URL: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ Title: Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 Date: 2026-11-05  Independent Assessment of AI R&D Acceleration at — 原文提取
+  > URL: https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/ Title: Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 Date: 2026-11-05 Independent Assessment of AI R&D Acceleration at — 原文提取
   > the acceleration rate is the ratio of growth rates. If a variable is growing 3x/year, then to make 2 years of progress in 1 year the growth rate must be (3 2 )x/yr = 9x/yr (and acceleration can be written as ln(9)/ln(3) = 2). — 原文提取
 - Anthropic, PBC · SEC Form S-1/A Amendment No. 3 (2026-11-17) · Anthropic, PBC · [原站](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) · [主体档案：Anthropic](../entities/companies/Anthropic.md) · [本地原件](../../../raw/ed307581f99222be232c1566563a0733450ea5e9b18dab67a1538370341ee831)
   材料版本 `digest-material-ed307581f99222be232c1566563a0733450ea5e9b18dab67a1538370341ee831@1`；获取方式 `sec_edgar_full_text`。
@@ -102,7 +102,7 @@ HBM（高带宽内存，缓解算力与访存失衡的堆叠内存）与现货�
   > Act registration statement number of the earlier effective registration statement for the same offering. — 原文提取
 - Situational Awareness LP — SEC Form 13F-HR & Schedule 13D Filings (Q1 2026, Q2 2026 & Q3 2026 Comparison) · Situational Awareness LP · SEC Form 13F-HR · [原站](https://www.sec.gov/edgar/browse/?CIK=0002045724) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310)
   材料版本 `digest-material-858f0b8cb78a460f64aacaf53327d5b4d0dd8560f491a4f4a3b9375552d88310@1`；获取方式 `web_search_verified_primary`。
-  > 2. QUARTERLY SEC FORM 13F-HR TRAJECTORY (Q4 2024 – Q3 2026)  - Q4 2024: ~\$225M reported 13F public portfolio value. - Q4 2025 (reported Feb 2026): ~\$5.5B reported 13F public portfolio value. — 原文提取
+  > 2. QUARTERLY SEC FORM 13F-HR TRAJECTORY (Q4 2024 – Q3 2026) - Q4 2024: ~\$225M reported 13F public portfolio value. - Q4 2025 (reported Feb 2026): ~\$5.5B reported 13F public portfolio value. — 原文提取
   > \[A\] Q1 2026 Form 13F-HR (Period Ended 2026-03-31; SEC Filing Window Mid-May 2026 / Deadline 2026-05-15, 13f.info submission timestamp May 18, 2026) - Total 13F Reported Value: \$13.68B across 42 line items. — 原文提取
 
 归属与范围：已通过 Telegram 补齐 Situational Awareness LP Letter 5（Q3 2026，2026-11-24，167 页）完整英文原信 PDF 并升格为第一一手信源，替换此前仅凭 2030FY 微信 AI 摘要的二手口径；全文核对完整基金业绩表、Part II 投资序列（Anthropic、SK Hynix、Spot Compute、Robotics、ASI 淘汰框架）、Part III 7 月回撤处置/SEC 问询/配偶合规隔离/组织扩编及 Appendix A（Fluidstack、Lumentum、Siemens Energy、Bloom Energy）一手披露，并与 SEC EDGAR CIK 0002045724（Q1–Q3 13F-HR / Schedule 13D/A）、METR 2026-11-05 审计报告及 Anthropic 2026-11-17 Form S-1/A-3 交叉校验。

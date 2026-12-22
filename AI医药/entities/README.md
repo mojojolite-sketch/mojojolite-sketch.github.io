@@ -74,7 +74,7 @@
 | @OpenAI (X) | [X](https://x.com/OpenAI) | [OpenAI acquires Orchestra Bio (2026-10-20)](https://openai.com/index/openai-to-acquire-orchestra-bio/) | 1 | 1 | 3 | OpenAI 官方 X 账号 | [查看档案](companies/%40OpenAI%20%28X%29.md) |
 | AlphaFold | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AlphaFold.md) |
 | Anew Labs | [Official Website](https://anewbt.com/) | [Training AnewMind on Real Wet-Lab Data: A Clo…](https://anewbt.com/blog/anewmind-wetlab-rl) +1 | 1 | 2 | 1 | AI drug discovery company spun off from ByteDance, author of AnewDDE p… | [查看档案](companies/Anew%20Labs.md) |
-| Anthropic | [web\_search\_only](https://www.anthropic.com/) | [anthropics/via-align — Fast search and alignm…](https://github.com/anthropics/via-align) | 1 | 1 | 0 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [web](https://www.anthropic.com/) | [anthropics/via-align — Fast search and alignm…](https://github.com/anthropics/via-align) | 1 | 1 | 2 | — | [查看档案](companies/Anthropic.md) |
 | AstraZeneca | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/AstraZeneca.md) |
 | Chai Discovery | [公司官网](https://www.chaidiscovery.com/) | [David Baker 2026 Royal Society Croonian Lectu…](https://rfd4-proteina.org/) | 1 | 1 | 1 | 由前Meta ESM负责人Joshua Meier创立的全原子生物分子大模型独角兽（Chai-1/2/3），2026年7月完成4亿美元C轮融… | [查看档案](companies/Chai%20Discovery.md) |
 | Chemify | [公司官网](https://www.chemify.io/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 英国格拉斯哥自动化化学合成公司，通过χDL化学编程语言驱动工业级Chemifarm无人反应堆，2025-2026年完成超5,000万美元B轮… | [查看档案](companies/Chemify.md) |

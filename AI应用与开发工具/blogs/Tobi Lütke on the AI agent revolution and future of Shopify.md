@@ -75,7 +75,7 @@ origin_domain: "press"
 - Tobi Lütke on the AI agent revolution and future of Shopify · Sources (Alex Heath) · [原站](https://sources.news/p/tobi-lutke-shopify-ai-agents) · [主体档案：Shopify](../entities/companies/Shopify.md) / [主体档案：Alex Heath](../entities/people/Alex%20Heath.md) · [本地原件](../../../raw/da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1)
   材料版本 `digest-material-da5ec2268d8a22cbb92e1b982cb43271de54a0bc395e83b090efccff3bf254b1@1`；获取方式 `tg_approved_full_text`。
   > # Tobi Lütke on the AI agent revolution and future of Shopify Canonical URL: https://sources.news/p/tobi-lutke-shopify-ai-agents Published: 2026-10-28T15:52:12.817Z Subtitle: Shopify’s CEO on where agent commerce is headed, sci-fi becoming reality, and his GPU wine cellar. — 原文提取
-  > === Article & Episode Notes === I brought a long list of questions to my conversation with Shopify co-founder and CEO Tobi Lütke . Within minutes, I was setting them aside. — 原文提取
+  > = Article & Episode Notes = I brought a long list of questions to my conversation with Shopify co-founder and CEO Tobi Lütke . Within minutes, I was setting them aside. — 原文提取
 
 归属与范围：已穿透 Sources 官方网页及 1h24m20s 完整播客逐字稿（Substack VTT 96,737 字符 + 5,858 字符节目摘要，规范 URL 为 sources.news/p/tobi-lutke-shopify-ai-agents；库内原登记 slug tobi-lutke-on-the-ai-agent-revolution-and-future-of-shopify 返回 HTTP 404）；本轮补全行内 sources.news、OpenAI（Instant Checkout / ACP / ChatGPT Wallet）、Stripe（ACP / Link）与 The Prompting Company / a16z 一手超链，严格区隔本期 2026-10-28 Alex Heath 多伦多总部专访与库内 2026-11-22 David Senra Ep.57 访谈，并建立 Shopify 与 Meta / OpenAI / Stripe / Amazon 的结构化实体关系边。
 

@@ -66,7 +66,7 @@ origin_domain: "sec"
 
 ## 原文摘录与一手信源存证
 
-> Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M  一手发布主体：Airship AI Holdings, Inc. (NASDAQ:
+> Airship AI Q3 2026 Form 10-Q & \$29.0M DHS Firm-Fixed-Price Award: Validated Backlog Reaches Record \$30.6M 一手发布主体：Airship AI Holdings, Inc. (NASDAQ:
 > — 原文摘录，文字段落 1；证据 `digest-material-03e2d4b2cccd967fa7b18b09b229f8c5604f8fd29296155343aaca80df8aa522-excerpt-1@1`
 
 > AI (NASDAQ: AISP) 披露 2026Q3 财报与 SEC Form 10-Q：Q3 单季营收同比增长 429% 至 \$6.23M（前三季度累计 \$16.71M），毛利率提升至 56.2%，季末现金 \$12.74M；直接回应 \$30.6M backlog 兑现节奏（aisp-q-backlog-execution）：公司斩获美国国土安全部（DHS）\$29.0M 固定总价（Firm-Fixed-Price）6 个月履约期合同（部署
@@ -76,7 +76,7 @@ origin_domain: "sec"
 
 - Airship AI Announces \$29.0M of Firm Fixed Price Brand Name Only Awards from Department of Homeland Security · Airship AI Holdings, Inc. (NASDAQ: AISP) · [原站](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) · [主体档案：Mark Scott](../entities/people/Mark%20Scott.md) / [主体档案：Scott Searle](../entities/people/Scott%20Searle.md) / [主体档案：Victor Huang](../entities/people/Victor%20Huang.md) · [本地原件](../../../raw/14ab5030660925e4e4a70c56e5d0f990fffd6d0cb769ae458cb2f577e8fcfd8f)
   材料版本 `digest-material-14ab5030660925e4e4a70c56e5d0f990fffd6d0cb769ae458cb2f577e8fcfd8f@1`；获取方式 `tg_approved_full_text`。
-  > Awards Include Tailored Software Integrations, Edge and Server-Side AI Offerings, and Turnkey Integrated Hardware Solutions   Expects to Release New Agentic AI Functionality within Ask Airship Before the End of 2026   REDMOND, Wash., Oct. — 原文提取
+  > Awards Include Tailored Software Integrations, Edge and Server-Side AI Offerings, and Turnkey Integrated Hardware Solutions Expects to Release New Agentic AI Functionality within Ask Airship Before the End of 2026 REDMOND, Wash., Oct. — 原文提取
   > Acropolis Software Ecosystem: Airship AI will develop new capabilities that enhance how users interact with its existing Acropolis software ecosystem. — 原文提取
 - Airship AI Holdings, Inc. Form 10-Q for the Quarterly Period Ended September 30, 2026 · U.S. SEC EDGAR (Airship AI Holdings, Inc.) · [原站](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm) · [主体档案：Airship AI](../entities/companies/Airship%20AI.md) · [本地原件](../../../raw/04412849f3da7b52fe9e7756d2c5559958ac3028520e1543bb9fd8ab148f8ef3)
   材料版本 `digest-material-04412849f3da7b52fe9e7756d2c5559958ac3028520e1543bb9fd8ab148f8ef3@1`；获取方式 `sec_edgar_full_text`。
@@ -84,12 +84,12 @@ origin_domain: "sec"
   > Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. — 原文提取
 - Airship AI Reports Third Quarter 2026 Financial Results · Airship AI Holdings, Inc. (NASDAQ: AISP) · [原站](https://ir.airship.ai/news-events/press-releases/detail/54/airship-ai-reports-third-quarter-2026-financial-results) · [主体档案：Airship AI](../entities/companies/Airship%20AI.md) · [本地原件](../../../raw/8b7d13706404f412af70cadbd3ba959a39cefa8e42bec2ecd076804c327a31dd)
   材料版本 `digest-material-8b7d13706404f412af70cadbd3ba959a39cefa8e42bec2ecd076804c327a31dd@1`；获取方式 `tg_approved_full_text`。
-  > Third Quarter 2026  Net Revenues of \$6.23 Million, Gross Profit of \$3.50 Million and Gross Margin of 56.2%   Net Revenue Increase of 429% and Gross Profit Increase of 481% as Compared to Q3 of the Prior Year   Backlog of \$28.3M of Awarded Firm-Fixed Price Orders Going into the Fourth Quarter of 2026   REDMOND, Wash., Nov. — 原文提取
+  > Third Quarter 2026 Net Revenues of \$6.23 Million, Gross Profit of \$3.50 Million and Gross Margin of 56.2% Net Revenue Increase of 429% and Gross Profit Increase of 481% as Compared to Q3 of the Prior Year Backlog of \$28.3M of Awarded Firm-Fixed Price Orders Going into the Fourth Quarter of 2026 REDMOND, Wash., Nov. — 原文提取
   > Net revenues for the quarter ended September 30, 2026, were \$6.23 million. — 原文提取
 - Airship AI Secures \$1.7 Million in Incremental Software Platform Awards; Validated Contract Backlog Expands to Record \$30.6 Million · Airship AI Holdings, Inc. (NASDAQ: AISP) · [原站](https://ir.airship.ai/news-events/press-releases/detail/53/airship-ai-secures-1-7-million-in-incremental-software-platform-awards-validated-contract-backlog-expands-to-record-30-6-million) · [主体档案：Airship AI](../entities/companies/Airship%20AI.md) · [本地原件](../../../raw/5e64c573400204aaa1651b56c90c58db11d381170a0e2b9cb56b2ac56813017e)
   材料版本 `digest-material-5e64c573400204aaa1651b56c90c58db11d381170a0e2b9cb56b2ac56813017e@1`；获取方式 `tg_approved_full_text`。
-  > New high-margin deployments strengthen expansion velocity across federal and enterprise environments; all installations scheduled for execution over next two fiscal quarters   REDMOND, Wash., Oct. — 原文提取
-  > © 2026   Airship AI Holdings, Inc. All Rights Reserved. — 原文提取
+  > New high-margin deployments strengthen expansion velocity across federal and enterprise environments; all installations scheduled for execution over next two fiscal quarters REDMOND, Wash., Oct. — 原文提取
+  > © 2026 Airship AI Holdings, Inc. All Rights Reserved. — 原文提取
 
 归属与范围：完成Airship AI 2026年Q3财报与DHS大单的一手穿透核查：抓回detail/52、detail/53、detail/54三份官方IR新闻稿与SEC Q3 2026 Form 10-Q全文快照；核实detail/52实为10月1日DHS 2900万美元Brand-Name-Only固定总价订单，真正的Q3业绩新闻稿位于detail/54，并基于10-Q拆分961.5万美元净利润中的1006万美元权证/或有对价公允价值非现金收益与80.7%的客户集中度。
 

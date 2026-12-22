@@ -95,7 +95,7 @@ SynDexy C1 选择「轮式双臂 + 端侧本地视触觉解算 + 1 毫秒实时�
 - 视触觉传感器 SynDexy TS系列 产品规格页 · 瞬恒智能科技（北京）有限公司 · [原站](https://syndexy.tech/products/syndexy-ts) · [主体档案：瞬恒智能 (SynDexy)](../entities/companies/%E7%9E%AC%E6%81%92%E6%99%BA%E8%83%BD%20%28SynDexy%29.md) · [本地原件](../../../raw/8a910983132a1dea3dc3792da47af5003ea34a0993c22165892f27ac57352cd5)
   材料版本 `digest-material-8a910983132a1dea3dc3792da47af5003ea34a0993c22165892f27ac57352cd5@1`；获取方式 `http_full_text`。
   > SynDexy TS系列 | 瞬恒智能 SynDexy 跳至正文 首页 核心产品 灵巧操作人形机器人 SynDexy C1 视触觉传感器 SynDexy TS系列 高精度多模态数据采集平台 SynDexy D1 关于我们 新闻动态 招贤纳士 商务合作 CN | EN 视触觉传感器 SynDexy TS系列 连接感知与操作，探索精细制造 率先让视触觉难题 — 原文提取
-  > TS-F30 平面指尖视触觉传感器 SynDexy TS-C30 曲面指尖视触觉传感器 有效触觉区域 14\*22mm 外形尺寸 20\*17\*43mm 空间分辨率 ≤0.1mm 最小识别力 ≤0.02N 力精度 ≤3%FS 按压寿命 ≥300万次，且力学/零点漂移在限值内 摩擦寿命 ≥10万次 开发支持 Python/C++ SDK + ROS2 — 原文提取
+  > TS-F30 平面指尖视触觉传感器 SynDexy TS-C30 曲面指尖视触觉传感器 有效触觉区域 14\*22mm 外形尺寸 201743mm 空间分辨率 ≤0.1mm 最小识别力 ≤0.02N 力精度 ≤3%FS 按压寿命 ≥300万次，且力学/零点漂移在限值内 摩擦寿命 ≥10万次 开发支持 Python/C++ SDK + ROS2 — 原文提取
 
 归属与范围：完成来源分诊并保留TechWeb/新浪科技交付通稿；新增抓取瞬恒智能官网（syndexy.tech）交付新闻稿、SynDexy C1产品规格页及SynDexy TS系列视触觉传感器规格页快照；交叉发现“关键任务成功率\>98%”与官网“0.1mm公差稳定成功率80%/复杂工况最高\>90%”的口径分层，同时确认128GB Blackwell端侧算力与0.02N力分辨率；客户名单与实际部署台数仍未披露。
 

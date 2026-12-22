@@ -72,34 +72,34 @@ Vlad Tenev 与 Baiju Bhatt 早期开发对冲基金低延迟软件（UCLA 数学
   > It was like, well, first they asked for 3 billion, then it was 1.8. We didn't have that much money. Maybe it was a little bit more than that, but definitely not 3 billion. 1.8 would have been tough. — 原文提取
 - Robinhood Markets, Inc. Form 10-Q (Q3 2026, Period Ended 2026-09-30) · Robinhood Markets, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm) · [主体档案：Robinhood Markets, Inc.](../entities/companies/Robinhood%20Markets%2C%20Inc..md) · [本地原件](../../../raw/0e616033026b82204faa4faaba4d90b5e58d196f1cc9bab0ac9903363574d79b)
   材料版本 `digest-material-0e616033026b82204faa4faaba4d90b5e58d196f1cc9bab0ac9903363574d79b@1`；获取方式 `http_full_text`。
-  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm === HEADER === TED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C. — 原文提取
-  > === KEY PERFORMANCE METRICS === ca (CDNA) and also a separate trader-focused App under the brand OG.com. — 原文提取
+  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm = HEADER = TED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. — 原文提取
+  > = KEY PERFORMANCE METRICS = ca (CDNA) and also a separate trader-focused App under the brand OG.com. — 原文提取
 - Robinhood Markets, Inc. Form 10-K (FY2025, Ended 2025-12-31) · Robinhood Markets, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/hood-20251231.htm) · [主体档案：Robinhood Markets, Inc.](../entities/companies/Robinhood%20Markets%2C%20Inc..md) · [本地原件](../../../raw/aad2650a0bf3e32c4d2b08050d41685548a7a6a4ac296ac719eb70285378e79b)
   材料版本 `digest-material-aad2650a0bf3e32c4d2b08050d41685548a7a6a4ac296ac719eb70285378e79b@1`；获取方式 `http_full_text`。
-  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/hood-20251231.htm === HEADER === TED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C. — 原文提取
-  > === RESULTS OF OPERATIONS === se terminations, and settlements and penalties. — 原文提取
+  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/hood-20251231.htm = HEADER = TED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. — 原文提取
+  > = RESULTS OF OPERATIONS = se terminations, and settlements and penalties. — 原文提取
 - Robinhood Markets, Inc. Form 10-K (FY2021, Ended 2021-12-31) · Robinhood Markets, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1783879/000178387922000044/hood-20211231.htm) · [主体档案：Robinhood Markets, Inc.](../entities/companies/Robinhood%20Markets%2C%20Inc..md) · [本地原件](../../../raw/2d827ec3b59c6790e0c1fb67fe8aa1b98fba692d82a2461b878b74429c18e2a8)
   材料版本 `digest-material-2d827ec3b59c6790e0c1fb67fe8aa1b98fba692d82a2461b878b74429c18e2a8@1`；获取方式 `http_full_text`。
-  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387922000044/hood-20211231.htm === HEADER === TED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C. — 原文提取
-  > === REGULATORY SETTLEMENTS === injunctions, fines, penalties, and monetary settlements. — 原文提取
+  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387922000044/hood-20211231.htm = HEADER = TED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. — 原文提取
+  > = REGULATORY SETTLEMENTS = injunctions, fines, penalties, and monetary settlements. — 原文提取
 - Robinhood Markets, Inc. Form 10-Q (Q2 2021, Ended 2021-06-30) · Robinhood Markets, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1783879/000178387921000029/hood-20210630.htm) · [主体档案：Robinhood Markets, Inc.](../entities/companies/Robinhood%20Markets%2C%20Inc..md) · [本地原件](../../../raw/3c21f3b8f10303a82919bf692ef9501ef569782db74a7c4f33ff7581105c26ac)
   材料版本 `digest-material-3c21f3b8f10303a82919bf692ef9501ef569782db74a7c4f33ff7581105c26ac@1`；获取方式 `http_full_text`。
-  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387921000029/hood-20210630.htm === HEADER === TED STATES   SECURITIES AND EXCHANGE COMMISSION   Washington, D.C. — 原文提取
+  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387921000029/hood-20210630.htm = HEADER = TED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. — 原文提取
 - Robinhood Markets, Inc. IPO Prospectus Form 424B4 (2021-07-30) · Robinhood Markets, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm) · [主体档案：Robinhood Markets, Inc.](../entities/companies/Robinhood%20Markets%2C%20Inc..md) · [本地原件](../../../raw/a1f6061e5bcda73c7b5ee611752cc35b51d4be0607d3b6f145cdd09e9ab7cb3b)
   材料版本 `digest-material-a1f6061e5bcda73c7b5ee611752cc35b51d4be0607d3b6f145cdd09e9ab7cb3b@1`；获取方式 `http_full_text`。
-  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm === QUARTERLY RESULTS ===  consolidated financial statements and related notes included elsewhere in this prospectus. — 原文提取
-  > === RIBBIT CONVERTIBLE NOTES ===  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_   (1) Consists of DST Global VII, L.P. (2) Consists of Bullfrog Capital, L.P. — 原文提取
+  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000162828021015076/robinhood424.htm = QUARTERLY RESULTS = consolidated financial statements and related notes included elsewhere in this prospectus. — 原文提取
+  > = RIBBIT CONVERTIBLE NOTES = \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (1) Consists of DST Global VII, L.P. (2) Consists of Bullfrog Capital, L.P. — 原文提取
 - Robinhood Markets, Inc. 2026 Proxy Statement Form DEF 14A (2026-04-22) · Robinhood Markets, Inc. · [原站](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm) · [主体档案：Robinhood Markets, Inc.](../entities/companies/Robinhood%20Markets%2C%20Inc..md) · [本地原件](../../../raw/d39bb00aad742e9526471a9fdf82a7bcf7851ac5a93f3eb0ca424b5d1269a7b4)
   材料版本 `digest-material-d39bb00aad742e9526471a9fdf82a7bcf7851ac5a93f3eb0ca424b5d1269a7b4@1`；获取方式 `http_full_text`。
-  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm === VLAD TENEV === g technological opportunities and risks, including AI   QUALIFICATIONS AND ADDITIONAL EXPERIENCES   Mr. — 原文提取
-  > === BAIJU BHATT === nd internal operations and oversee cybersecurity risk   QUALIFICATIONS AND ADDITIONAL EXPERIENCES   Mr. Bhatt co-founded Robinhood with Mr. Tenev in 2013 with a mission to democratize finance for all. — 原文提取
+  > SOURCE: https://www.sec.gov/Archives/edgar/data/1783879/000178387926000053/hood-20260422.htm = VLAD TENEV = g technological opportunities and risks, including AI QUALIFICATIONS AND ADDITIONAL EXPERIENCES Mr. — 原文提取
+  > = BAIJU BHATT = nd internal operations and oversee cybersecurity risk QUALIFICATIONS AND ADDITIONAL EXPERIENCES Mr. Bhatt co-founded Robinhood with Mr. Tenev in 2013 with a mission to democratize finance for all. — 原文提取
 - SEC Staff Report on Equity and Options Market Structure Conditions in Early 2021 · U.S. Securities and Exchange Commission (SEC) · [原站](https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf) · [主体档案库](../entities/README.md) · [本地原件](../../../raw/cf6e8d49a14d9919081df6d57eb96f6bb0699effe03275900e6d7fbe189923d2)
   材料版本 `digest-material-cf6e8d49a14d9919081df6d57eb96f6bb0699effe03275900e6d7fbe189923d2@1`；获取方式 `http_full_text`。
   > DISCLAIMER: This is a report of the Staff of the U.S. Securities and Exchange Commission. — 原文提取
   > 3.5 Clearing Agency Margin and Capital Issues Clearing agencies (i.e., NSCC and, to a lesser extent, OCC) played important roles during the January 2021 GME market events. — 原文提取
 - Game Stopped: How the Meme Stock Market Event Exposed Troubling Business Practices, Inadequate Risk Management, and the Need for Regulatory and Legislative Reform · U.S. House Committee on Financial Services · [原站](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) · [主体档案：U.S. House Committee on Financial Services](../entities/labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) · [本地原件](../../../raw/79ab1ed8efa649e0a82cecfdb1f6bd240c7e43d2ccaff11dbf2753a8cf8397da)
   材料版本 `digest-material-79ab1ed8efa649e0a82cecfdb1f6bd240c7e43d2ccaff11dbf2753a8cf8397da@1`；获取方式 `http_full_text`。
-  > SOURCE: https://democrats-financialservices.house.gov/uploadedfiles/6.22\_hfsc\_gs.report\_hmsmeetbp.irm.nlrf.pdf Table of Contents I. — 原文提取
+  > SOURCE: https://democrats-financialservices.house.gov/uploadedfiles/6.22\_hfsc\_gs.report\_hmsmeetbp.irm.nlrf.pdf Table of Contents I. — 原文提取
   > EXECUTIVE SUMMARY ................................................................................................... 3 1. — 原文提取
 
 归属与范围：已基于 74,822 字符完整访谈逐字稿，交叉核验 Robinhood SEC Form 10-K（FY2021、FY2025）、Form 10-Q（2021Q2、2026Q3）、Form 424B4 招股书、2026 DEF 14A、SEC 2021 年 10 月《早期市场结构工作人员报告》及美国众议院金融服务委员会 2022 年 6 月《Game Stopped》调查报告；完整印证 NSCC 2021-01-28 清算追缴（\$3.7B 总要求 / \$696M 已存管 → \$3.0B 净缺口 → 免除 \$2.2B ECP 后降至 \$1.4B / \$734M）与 Ribbit Capital \$501.6M 领投 \$3.55B 可转债细节，并纠正访谈对 2020 Q3–2021 Q2 加密收入时间轴及 2021 Q2 单季口径的口述记忆偏差。

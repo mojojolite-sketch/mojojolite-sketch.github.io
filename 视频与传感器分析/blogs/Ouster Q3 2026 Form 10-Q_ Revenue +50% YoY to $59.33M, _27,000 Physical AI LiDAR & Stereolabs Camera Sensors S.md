@@ -36,20 +36,20 @@ origin_domain: "sec"
 
 ## 原文摘录与一手信源存证
 
-> Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to \$59.33M, \>27,000 Physical AI LiDAR & Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin  一手发布主体：Ouster, Inc. (SEC
+> Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to \$59.33M, \>27,000 Physical AI LiDAR & Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin 一手发布主体：Ouster, Inc. (SEC
 > — 原文摘录，文字段落 1；证据 `digest-material-f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5-excerpt-1@1`
 
 > AI 视觉与激光雷达传感器龙头 Ouster（NYSE: OUST, CIK 0001816581）2026Q3 Form 10-Q 法定报表：单季总营收达 \$59.33M（+50% YoY，含约 \$3M 专利授权收入），GAAP 毛利率 43%、Non-GAAP 毛利率稳定在 47%；单季确认收入的传感器总出货量突破 27,000 台套，其中数字激光雷达（LiDAR）占比约 27%（\>7,000 台），并购 Stereolabs
 > — 原文摘录，文字段落 2；证据 `digest-material-f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5-excerpt-2@1`
 
-> 毛利率稳定在 47%；单季确认收入的传感器总出货量突破 27,000 台套，其中数字激光雷达（LiDAR）占比约 27%（\>7,000 台），并购 Stereolabs 后整合的双目深度视觉相机占比逾 73%（\>20,000 台），验证工业移动机器…  【分诊与中枢定位】 【视频与传感器分析】Ouster, Inc. (SEC 10-Q)：含指标 50%, \$59.33M,
+> 毛利率稳定在 47%；单季确认收入的传感器总出货量突破 27,000 台套，其中数字激光雷达（LiDAR）占比约 27%（\>7,000 台），并购 Stereolabs 后整合的双目深度视觉相机占比逾 73%（\>20,000 台），验证工业移动机器… 【分诊与中枢定位】 【视频与传感器分析】Ouster, Inc. (SEC 10-Q)：含指标 50%, \$59.33M,
 > — 原文摘录，文字段落 3；证据 `digest-material-f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5-excerpt-3@1`
 
 一手材料：
 
 - Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to \$59.33M, \>27,000 Physical AI LiDAR & Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin · Ouster, Inc. (SEC 10-Q) · [原站](https://www.sec.gov/edgar/browse/?CIK=0001816581) · [主体档案：Ouster IR](../entities/companies/Ouster%20IR.md) · [本地原件](../../../raw/f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5)
   材料版本 `digest-material-f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5@1`；获取方式 `tg_approved_source_update`。
-  > Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to \$59.33M, \>27,000 Physical AI LiDAR & Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin  一手发布主体：Ouster, Inc. (SEC — 原文提取
+  > Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to \$59.33M, \>27,000 Physical AI LiDAR & Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin 一手发布主体：Ouster, Inc. (SEC — 原文提取
   > AI 视觉与激光雷达传感器龙头 Ouster（NYSE: OUST, CIK 0001816581）2026Q3 Form 10-Q 法定报表：单季总营收达 \$59.33M（+50% YoY，含约 \$3M 专利授权收入），GAAP 毛利率 43%、Non-GAAP 毛利率稳定在 47%；单季确认收入的传感器总出货量突破 27,000 台套，其中数字激光雷达（LiDAR）占比约 27%（\>7,000 台），并购 Stereolabs — 原文提取
 
 归属与范围：穿透核查 Ouster, Inc. (NYSE: OUST, CIK 0001816581) 2026Q3 Form 10-Q 与官方业绩披露：单季总营收 \$59.33M (+50.1% YoY，产品收入 \$56.03M + 专利许可与特许权使用费 \$3.29M)、GAAP/Non-GAAP 毛利率 43%/47%、Adjusted EBITDA 亏损收窄至 \$3M、期末现金及短投 \$421M 且零有息负债；单季确认收入传感器出货 \>27,000 台套（数字 LiDAR \>7,000 台占约 27% vs 并购 Stereolabs 之 ZED 双目相机 \>20,000 台占逾 73%），验证非车规多模态物理 AI 感知与高毛利软件生态正在替代纯车载长距价格战路线。

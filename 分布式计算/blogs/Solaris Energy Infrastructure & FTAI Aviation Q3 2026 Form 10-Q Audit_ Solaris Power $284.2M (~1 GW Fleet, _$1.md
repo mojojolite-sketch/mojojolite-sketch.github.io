@@ -47,20 +47,20 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ## 原文摘录与一手信源存证
 
-> Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits)  一手发布主体：Solaris Energy Infrastructure & FTAI
+> Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits) 一手发布主体：Solaris Energy Infrastructure & FTAI
 > — 原文摘录，文字段落 1；证据 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df-excerpt-1@1`
 
 > AI 数据中心表后移动式/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季总营收翻倍至 \$341.09M（+104.5% YoY），其中数据中心主阵地 Solaris Power Solutions 贡献 \$284.2M（占比 83%），在运装机约 1 GW，长期合同积压超 \$16B；（2）FTAI
 > — 原文摘录，文字段落 2；证据 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df-excerpt-2@1`
 
-> Solutions 贡献 \$284.2M（占比 83%），在运装机约 1 GW，长期合同积压超 \$16B；（2）FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）集…  【分诊与中枢定位】 【分布式计算】Solaris Energy Infrastructure & FTAI Aviation (SEC 10-Q)：涉及 FTAI Aviation, Solaris Energy Infrastructure；含指标
+> Solutions 贡献 \$284.2M（占比 83%），在运装机约 1 GW，长期合同积压超 \$16B；（2）FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）集… 【分诊与中枢定位】 【分布式计算】Solaris Energy Infrastructure & FTAI Aviation (SEC 10-Q)：涉及 FTAI Aviation, Solaris Energy Infrastructure；含指标
 > — 原文摘录，文字段落 3；证据 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df-excerpt-3@1`
 
 一手材料：
 
 - Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits) · Solaris Energy Infrastructure & FTAI Aviation (SEC 10-Q) · [原站](https://www.sec.gov/edgar/browse/?CIK=0001697500) · [主体档案：FTAI Aviation](../entities/companies/FTAI%20Aviation.md) / [主体档案：Solaris Energy Infrastructure](../entities/companies/Solaris%20Energy%20Infrastructure.md) · [本地原件](../../../raw/98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df)
   材料版本 `digest-material-98613818aaf85ba704ea510c9527607848b3003b27d1cd41cece97e916b278df@1`；获取方式 `tg_approved_source_update`。
-  > Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits)  一手发布主体：Solaris Energy Infrastructure & FTAI — 原文提取
+  > Solaris Energy Infrastructure & FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power \$284.2M (~1 GW Fleet, \>\$16B Backlog) vs FTAI Power \>100 Mod-1 Turbines (\>2.5 GW, \$234M Deposits) 一手发布主体：Solaris Energy Infrastructure & FTAI — 原文提取
   > AI 数据中心表后移动式/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季总营收翻倍至 \$341.09M（+104.5% YoY），其中数据中心主阵地 Solaris Power Solutions 贡献 \$284.2M（占比 83%），在运装机约 1 GW，长期合同积压超 \$16B；（2）FTAI — 原文提取
 
 归属与范围：北美 AI 表后移动/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季营收 \$341.09M（+104.5% YoY），Solaris Power Solutions 占 \$284.2M（83%），Adjusted EBITDA \$136.1M，Q3 CapEx \$547.2M，在运约 1 GW、签约 3.2 GW（含 15 年 900 MW 合约）、Backlog \>\$16B，背负 \$2.40B 债务并于 10 月增发 \$1.25B 7.000% 优先票据，且 Stateline/Southaven 园区面临清洁空气法环评博弈；（2）FTAI Aviation（NASDAQ: FTAI, CIK 0001590364）单季营收 \$977.7M（+46.6% YoY），Q3 生产 311 个 CFM56 模块，通过 J&F Power Systems 将退役波音/空客 CFM56 核心机改造为 25MW Mod-1 航改燃机，在手锁单超 100 台（\>2.5 GW，含 xAI 1 GW 份额），当季实收 \$234.0M 客户预付款以轻资本对冲备货爬坡。

@@ -12,5 +12,5 @@
 <!-- theses-summary:end -->
 
 <!-- daily-digest:begin -->
-归档：[交互图谱](https://mojojolite-sketch.github.io/AI%E5%8C%BB%E8%8D%AF/index.html) · [主体档案（70）](entities/README.md) · [单篇导读（22）](blogs/README.md)
+归档：[交互图谱](https://mojojolite-sketch.github.io/AI%E5%8C%BB%E8%8D%AF/index.html) · [主体档案（70）](entities/README.md) · [单篇导读（23）](blogs/README.md)
 <!-- daily-digest:end -->

@@ -45,20 +45,20 @@ AI 缺电 → 抢购 Center Turbines（数据中心燃机）→ 拉动 Generatio
 
 ## 原文摘录与一手信源存证
 
-> Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to \$3.42B Driven by AI Data Center Turbines & Record \$78B Enterprise Backlog  一手发布主体：Caterpillar Inc. (SEC
+> Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to \$3.42B Driven by AI Data Center Turbines & Record \$78B Enterprise Backlog 一手发布主体：Caterpillar Inc. (SEC
 > — 原文摘录，文字段落 1；证据 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840-excerpt-1@1`
 
 > CAT, CIK 0000018230）2026Q3 Form 10-Q 法定报表：全集团营收 \$20.682B（+17% YoY），期末在手订单积压（Order Backlog）创历史新高至 \$78.0B；其中 Power & Energy 分部营收跃居第一大板块达 \$8.784B（+18% YoY）、分部利润 \$2.143B（+31% YoY，OPM 24.4%），核心增长极 Power Generation 销售额暴增 +30% YoY 至
 > — 原文摘录，文字段落 2；证据 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840-excerpt-2@1`
 
-> & Energy 分部营收跃居第一大板块达 \$8.784B（+18% YoY）、分部利润 \$2.143B（+31% YoY，OPM 24.4%），核心增长极 Power Generation 销售额暴增 +30% YoY 至 \$3.421B（去年同期 \$2.…  【分诊与中枢定位】 【分布式计算】Caterpillar Inc. (SEC 10-Q)：涉及 Anthropic, Caterpillar；含指标 30%, \$3.42B,
+> & Energy 分部营收跃居第一大板块达 \$8.784B（+18% YoY）、分部利润 \$2.143B（+31% YoY，OPM 24.4%），核心增长极 Power Generation 销售额暴增 +30% YoY 至 \$3.421B（去年同期 \$2.… 【分诊与中枢定位】 【分布式计算】Caterpillar Inc. (SEC 10-Q)：涉及 Anthropic, Caterpillar；含指标 30%, \$3.42B,
 > — 原文摘录，文字段落 3；证据 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840-excerpt-3@1`
 
 一手材料：
 
 - Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to \$3.42B Driven by AI Data Center Turbines & Record \$78B Enterprise Backlog · Caterpillar Inc. (SEC 10-Q) · [原站](https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm) · [主体档案：Caterpillar](../entities/companies/Caterpillar.md) · [本地原件](../../../raw/bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840)
   材料版本 `digest-material-bacd61415914fb2a5cdd61575011b91f5f65c554d4fa429ac611b4eb3f8f0840@1`；获取方式 `tg_approved_source_update`。
-  > Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to \$3.42B Driven by AI Data Center Turbines & Record \$78B Enterprise Backlog  一手发布主体：Caterpillar Inc. (SEC — 原文提取
+  > Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to \$3.42B Driven by AI Data Center Turbines & Record \$78B Enterprise Backlog 一手发布主体：Caterpillar Inc. (SEC — 原文提取
   > CAT, CIK 0000018230）2026Q3 Form 10-Q 法定报表：全集团营收 \$20.682B（+17% YoY），期末在手订单积压（Order Backlog）创历史新高至 \$78.0B；其中 Power & Energy 分部营收跃居第一大板块达 \$8.784B（+18% YoY）、分部利润 \$2.143B（+31% YoY，OPM 24.4%），核心增长极 Power Generation 销售额暴增 +30% YoY 至 — 原文提取
 
 归属与范围：Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 实证：集团总营收 \$20.682B（+17% YoY），期末 Order Backlog 创纪录达 \$78.0B（+96% YoY）；Power & Energy 跃居第一大板块（营收 \$8.784B \[+18% YoY\]、分部利润 \$2.143B \[+31% YoY\]、OPM 24.4%），核心增长极 Power Generation 销售额达 \$3.421B（+30% YoY）。拉斐特大马力工厂扩产至 4 GW/年以上并推进 Solar Turbines 2.5 倍扩能，但排产延至 2029–2030 年，倒逼 Anthropic 以 \$3.4B 接盘 OnePWR 1.7 GW 早年锁定的排产槽位。

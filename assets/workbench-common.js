@@ -1246,7 +1246,84 @@
       return svgEl;
     }
 
+    function isTopbarIcon(el) {
+      return Boolean(el && el.closest && el.closest('.topbar-nav') && !String(el.textContent || '').trim() && el.querySelector && el.querySelector('svg'));
+    }
+
+    function resolveTopbarIconPalette(el) {
+      const href = String(el.getAttribute('href') || '').toLowerCase();
+      const label = String(el.getAttribute('aria-label') || el.getAttribute('title') || '').toLowerCase();
+      if (href.indexOf('workbench') >= 0 || label.indexOf('cooking') >= 0) {
+        return { main: '#e59a16', ink: '#9e6208' };
+      }
+      if (href.indexOf('sources') >= 0 || label.indexOf('sources') >= 0) {
+        return { main: '#e54d34', ink: '#b3321d' };
+      }
+      const theme = document.documentElement.getAttribute('data-theme') || 'pine';
+      const th = THEME_YUASA[theme] || THEME_YUASA.pine;
+      return { main: th.main, ink: th.ink };
+    }
+
+    function buildIconDabOuter(cx, cy) {
+      return 'M ' + (cx - 12.5).toFixed(1) + ' ' + (cy - 5.5).toFixed(1)
+        + ' Q ' + (cx - 2.0).toFixed(1) + ' ' + (cy - 13.0).toFixed(1) + ' ' + (cx + 10.5).toFixed(1) + ' ' + (cy - 8.5).toFixed(1)
+        + ' Q ' + (cx + 16.0).toFixed(1) + ' ' + (cy - 5.5).toFixed(1) + ' ' + (cx + 13.5).toFixed(1) + ' ' + (cy + 3.0).toFixed(1)
+        + ' Q ' + (cx + 10.0).toFixed(1) + ' ' + (cy + 11.8).toFixed(1) + ' ' + (cx - 1.5).toFixed(1) + ' ' + (cy + 10.5).toFixed(1)
+        + ' Q ' + (cx - 14.5).toFixed(1) + ' ' + (cy + 11.5).toFixed(1) + ' ' + (cx - 13.5).toFixed(1) + ' ' + (cy + 1.0).toFixed(1)
+        + ' Q ' + (cx - 14.8).toFixed(1) + ' ' + (cy - 3.5).toFixed(1) + ' ' + (cx - 12.5).toFixed(1) + ' ' + (cy - 5.5).toFixed(1) + ' Z';
+    }
+
+    function buildIconDabCore(cx, cy) {
+      const x = cx + 1.8;
+      const y = cy + 1.4;
+      return 'M ' + (x - 9.2).toFixed(1) + ' ' + (y - 3.2).toFixed(1)
+        + ' Q ' + (x + 1.0).toFixed(1) + ' ' + (y - 9.5).toFixed(1) + ' ' + (x + 9.2).toFixed(1) + ' ' + (y - 4.8).toFixed(1)
+        + ' Q ' + (x + 11.5).toFixed(1) + ' ' + (y + 1.0).toFixed(1) + ' ' + (x + 7.2).toFixed(1) + ' ' + (y + 7.2).toFixed(1)
+        + ' Q ' + (x - 1.5).toFixed(1) + ' ' + (y + 9.2).toFixed(1) + ' ' + (x - 9.5).toFixed(1) + ' ' + (y + 5.5).toFixed(1)
+        + ' Q ' + (x - 11.8).toFixed(1) + ' ' + (y + 0.5).toFixed(1) + ' ' + (x - 9.2).toFixed(1) + ' ' + (y - 3.2).toFixed(1) + ' Z';
+    }
+
+    function mountTopbarCurrentDab() {
+      const curLinks = Array.from(document.querySelectorAll('.topbar-nav a.is-current, .topbar-nav a[aria-current="page"], .topbar-nav a[aria-current="location"]'));
+      curLinks.forEach(function (a) {
+        if (!isTopbarIcon(a)) return;
+        const pal = resolveTopbarIconPalette(a);
+        a.classList.add('is-yuasa-current');
+        const old = a.querySelector('svg.topbar-yuasa-cur-svg');
+        if (old) old.remove();
+        const curSvg = mkEl('svg', {
+          'class': 'topbar-yuasa-cur-svg',
+          viewBox: '0 0 42 36',
+          'aria-hidden': 'true',
+        });
+        const defs = mkEl('defs');
+        const wf = mkEl('filter', {
+          id: 'rw-tb-cur-wash',
+          filterUnits: 'userSpaceOnUse',
+          x: '-10', y: '-10',
+          width: '62', height: '56',
+        });
+        wf.appendChild(mkEl('feTurbulence', {
+          type: 'fractalNoise', baseFrequency: '0.065', numOctaves: '2', seed: '9', result: 'n',
+        }));
+        wf.appendChild(mkEl('feDisplacementMap', {
+          in: 'SourceGraphic', in2: 'n', scale: '3.6',
+          xChannelSelector: 'R', yChannelSelector: 'G',
+        }));
+        defs.appendChild(wf);
+        const g = mkEl('g', { filter: 'url(#rw-tb-cur-wash)' });
+        g.appendChild(mkEl('path', { 'class': 'topbar-cur-outer', d: buildIconDabOuter(21, 18), fill: pal.main }));
+        g.appendChild(mkEl('path', { 'class': 'topbar-cur-core', d: buildIconDabCore(21, 18), fill: pal.main }));
+        g.appendChild(mkEl('ellipse', { 'class': 'topbar-cur-fleck', cx: '34.5', cy: '10.0', rx: '2.1', ry: '1.1', transform: 'rotate(-20 34.5 10.0)', fill: pal.main }));
+        g.appendChild(mkEl('ellipse', { 'class': 'topbar-cur-fleck', cx: '8.2', cy: '25.8', rx: '1.4', ry: '0.95', transform: 'rotate(16 8.2 25.8)', fill: pal.main }));
+        curSvg.appendChild(defs);
+        curSvg.appendChild(g);
+        a.insertBefore(curSvg, a.firstChild);
+      });
+    }
+
     function resolvePalette(el) {
+      if (isTopbarIcon(el)) return resolveTopbarIconPalette(el);
       const toneHost = el.closest('[data-tone]');
       const toneKey = toneHost ? toneHost.getAttribute('data-tone') : '';
       if (toneKey && TONE_YUASA[toneKey]) return TONE_YUASA[toneKey];
@@ -1263,7 +1340,6 @@
       if (!el || !el.nodeType || el.nodeType !== 1) return false;
       if (el.closest('svg')) return false;
       if (el.matches(SKIP_SELECTOR)) return false;
-      if (el.closest('.topbar-nav') && !String(el.textContent || '').trim()) return false;
       const r = el.getBoundingClientRect();
       return r.width >= 4 && r.height >= 6;
     }
@@ -1405,7 +1481,7 @@
         boilTimer = null;
       }
       if (activeEl) {
-        activeEl.classList.remove('is-yuasa-link-hover', 'is-yuasa-box-hover');
+        activeEl.classList.remove('is-yuasa-link-hover', 'is-yuasa-box-hover', 'is-yuasa-icon-hover');
         activeEl = null;
       }
       if (svgEl) {
@@ -1416,12 +1492,18 @@
     function paintFor(el) {
       clearActive();
       if (!isEligible(el)) return;
-      const isBox = el.matches(BOX_SELECTOR);
-      const rects = getMergedLineRects(el, isBox);
+      const isIcon = isTopbarIcon(el);
+      const isBox = !isIcon && el.matches(BOX_SELECTOR);
+      const rects = isIcon
+        ? (function () {
+            const ir = el.getBoundingClientRect();
+            return [{ left: ir.left, top: ir.top, right: ir.right, bottom: ir.bottom, width: ir.width, height: ir.height }];
+          })()
+        : getMergedLineRects(el, isBox);
       if (!rects.length) return;
 
       activeEl = el;
-      el.classList.add(isBox ? 'is-yuasa-box-hover' : 'is-yuasa-link-hover');
+      el.classList.add(isIcon ? 'is-yuasa-icon-hover' : (isBox ? 'is-yuasa-box-hover' : 'is-yuasa-link-hover'));
 
       const host = el.closest('dialog[open]') || document.body;
       const svg = ensureSvg(host);
@@ -1481,52 +1563,62 @@
       const pal = resolvePalette(el);
       const clipG = mkEl('g', { id: 'rw-yl-clip-g', 'clip-path': 'url(#rw-yl-clip)' });
       const layer = mkEl('g', { id: 'rw-yl-layer', filter: 'url(#rw-yl-wash-0)' });
-      const grp = mkEl('g', { 'class': 'rw-yl-g is-painted' + (isBox ? ' is-box' : '') });
+      const grp = mkEl('g', { 'class': 'rw-yl-g is-painted' + (isIcon ? ' is-icon' : (isBox ? ' is-box' : '')) });
 
-      rects.forEach(function (r, li) {
-        const isLast = li === rects.length - 1;
-        const variant = li % 3;
-        grp.appendChild(mkEl('path', {
-          'class': 'rw-yl-outer',
-          d: buildMainSlash(r.left, r.top, r.width, r.height, variant, isBox, isLast),
-          fill: pal.main,
-        }));
-        grp.appendChild(mkEl('path', {
-          'class': 'rw-yl-core',
-          d: buildOverprintSlash(r.left, r.top, r.width, r.height, variant, isBox),
-          fill: pal.main,
-        }));
-        if (!isBox) {
-          const uy = r.bottom + 0.5;
+      if (isIcon) {
+        const ir = rects[0];
+        const cx = (ir.left + ir.right) * 0.5;
+        const cy = (ir.top + ir.bottom) * 0.5;
+        grp.appendChild(mkEl('path', { 'class': 'rw-yl-outer', d: buildIconDabOuter(cx, cy), fill: pal.main }));
+        grp.appendChild(mkEl('path', { 'class': 'rw-yl-core', d: buildIconDabCore(cx, cy), fill: pal.main }));
+        grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (cx + 13.8).toFixed(1), cy: (cy - 8.2).toFixed(1), rx: '2.2', ry: '1.15', transform: 'rotate(-20 ' + (cx + 13.8).toFixed(1) + ' ' + (cy - 8.2).toFixed(1) + ')', fill: pal.main }));
+        grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (cx - 12.6).toFixed(1), cy: (cy + 8.0).toFixed(1), rx: '1.5', ry: '1.0', transform: 'rotate(16 ' + (cx - 12.6).toFixed(1) + ' ' + (cy + 8.0).toFixed(1) + ')', fill: pal.main }));
+      } else {
+        rects.forEach(function (r, li) {
+          const isLast = li === rects.length - 1;
+          const variant = li % 3;
           grp.appendChild(mkEl('path', {
-            'class': 'rw-yl-line',
-            d: 'M ' + (r.left - 2).toFixed(1) + ' ' + uy.toFixed(1)
-              + ' Q ' + (r.left + r.width * 0.5).toFixed(1) + ' ' + (uy + 1.5).toFixed(1)
-              + ' ' + (r.right + 4).toFixed(1) + ' ' + (uy - 1.0).toFixed(1),
-            stroke: pal.ink,
+            'class': 'rw-yl-outer',
+            d: buildMainSlash(r.left, r.top, r.width, r.height, variant, isBox, isLast),
+            fill: pal.main,
           }));
-        }
-        if (isLast) {
-          const flickY = variant === 0 ? -3.4 : variant === 1 ? 3.2 : -2.2;
-          const deg = variant === 1 ? 14 : -12;
-          const flecks = [
-            { cx: r.right + (isBox ? 11 : 10), cy: r.top + r.height * 0.5 + flickY, frx: 2.2, fry: 1.15, rot: deg },
-            { cx: r.right + (isBox ? 14 : 13), cy: r.top + r.height * 0.5 + flickY * 1.45 + (variant === 0 ? -2.8 : 3.2), frx: 1.4, fry: 0.95, rot: -deg * 0.8 },
-          ];
-          if (isBox) {
-            flecks.push({ cx: r.left - 9, cy: r.top + (variant === 1 ? r.height + 2.8 : -2.8), frx: 1.7, fry: 1.0, rot: deg });
-          }
-          flecks.forEach(function (fl) {
-            grp.appendChild(mkEl('ellipse', {
-              'class': 'rw-yl-fleck',
-              cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
-              rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
-              transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
-              fill: pal.main,
+          grp.appendChild(mkEl('path', {
+            'class': 'rw-yl-core',
+            d: buildOverprintSlash(r.left, r.top, r.width, r.height, variant, isBox),
+            fill: pal.main,
+          }));
+          if (!isBox) {
+            const uy = r.bottom + 0.5;
+            grp.appendChild(mkEl('path', {
+              'class': 'rw-yl-line',
+              d: 'M ' + (r.left - 2).toFixed(1) + ' ' + uy.toFixed(1)
+                + ' Q ' + (r.left + r.width * 0.5).toFixed(1) + ' ' + (uy + 1.5).toFixed(1)
+                + ' ' + (r.right + 4).toFixed(1) + ' ' + (uy - 1.0).toFixed(1),
+              stroke: pal.ink,
             }));
-          });
-        }
-      });
+          }
+          if (isLast) {
+            const flickY = variant === 0 ? -3.4 : variant === 1 ? 3.2 : -2.2;
+            const deg = variant === 1 ? 14 : -12;
+            const flecks = [
+              { cx: r.right + (isBox ? 11 : 10), cy: r.top + r.height * 0.5 + flickY, frx: 2.2, fry: 1.15, rot: deg },
+              { cx: r.right + (isBox ? 14 : 13), cy: r.top + r.height * 0.5 + flickY * 1.45 + (variant === 0 ? -2.8 : 3.2), frx: 1.4, fry: 0.95, rot: -deg * 0.8 },
+            ];
+            if (isBox) {
+              flecks.push({ cx: r.left - 9, cy: r.top + (variant === 1 ? r.height + 2.8 : -2.8), frx: 1.7, fry: 1.0, rot: deg });
+            }
+            flecks.forEach(function (fl) {
+              grp.appendChild(mkEl('ellipse', {
+                'class': 'rw-yl-fleck',
+                cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
+                rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
+                transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
+                fill: pal.main,
+              }));
+            });
+          }
+        });
+      }
 
       layer.appendChild(grp);
       clipG.appendChild(layer);
@@ -1577,6 +1669,8 @@
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) clearActive();
     });
+    window.addEventListener('rw-theme-change', mountTopbarCurrentDab);
+    mountTopbarCurrentDab();
   }
 
   if (typeof document !== 'undefined') {

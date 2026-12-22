@@ -55,10 +55,10 @@ Modular（Qualcomm 旗下跨硬件 AI 编译器、推理平台 MAX 与系统语�
 > Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum
 > — 原文摘录，文字段落 1；证据 `digest-material-4b4d8e21944d8146a3e5ead2a6764089aca9fa6ea35246433b49acfc63a7252f-excerpt-1@1`
 
-> 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types  【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Qualcomm, Modular；关联未决问题「Beyond 1M Hours: The
+> 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Qualcomm, Modular；关联未决问题「Beyond 1M Hours: The
 > — 原文摘录，文字段落 2；证据 `digest-material-4b4d8e21944d8146a3e5ead2a6764089aca9fa6ea35246433b49acfc63a7252f-excerpt-2@1`
 
-> across 13 architectures and Mojo 1.3: Sum types  【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Qualcomm, Modular；关联未决问题「Beyond 1M Hours: The
+> across 13 architectures and Mojo 1.3: Sum types 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 Qualcomm, Modular；关联未决问题「Beyond 1M Hours: The
 > — 原文摘录，文字段落 3；证据 `digest-material-4b4d8e21944d8146a3e5ead2a6764089aca9fa6ea35246433b49acfc63a7252f-excerpt-3@1`
 
 一手材料：

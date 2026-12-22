@@ -85,8 +85,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
   > - Three-Source Hybrid Data Engine: Combines third-person video for breadth, egocentric human video for natural hand-object interaction, and instrumented tactile/EMF gloves for high-fidelity hand motion and force signals (over 200,000 hours of egocentric/multimodal training foundation expanding toward million-hour scale). — 原文提取
 - Genesis-Embodied-AI/genesis-world · Genesis AI · [原站](https://github.com/Genesis-Embodied-AI/genesis-world) · [主体档案：Genesis AI](../entities/companies/Genesis%20AI.md) · [本地原件](../../../raw/b7cb6b25d683cf0c0ee6020d00a03bb1e1fe440602fa01ad205a4f41a53117ff)
   材料版本 `digest-material-b7cb6b25d683cf0c0ee6020d00a03bb1e1fe440602fa01ad205a4f41a53117ff@1`；获取方式 `http_full_text_snapshot`。
-  > - \*\*Pull requests\*\* for new features or bug fixes. - \*\*Bug reports\*\* through GitHub Issues. - \*\*Suggestions\*\* to improve Genesis's usability. — 原文提取
-  > Refer to our \[contribution guide\](https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/.github/contributing/PULL\_REQUESTS.md) for more details. — 原文提取
+  > - Pull requests for new features or bug fixes. - Bug reports through GitHub Issues. - Suggestions to improve Genesis's usability. — 原文提取
+  > Refer to our contribution guide for more details. — 原文提取
 
 归属与范围：主信源穿透至 Genesis AI 官方 Series A 博客与 PR Newswire 正式通稿（2026-11-17），并关联 GENE-26.5 官方技术博客与 Genesis-Embodied-AI 开源仓库；量子位（QbitAI）编译稿退居 trigger\_source。同时与本工作台既有 Maxinsights 供应链实证档案交叉核查，勘误创始人大名、合投历史口径及 20 万小时数据来源边界。
 

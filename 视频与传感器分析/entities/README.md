@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 4 | 1 | 3 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 5 | 15 | 6 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 6 | 15 | 7 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 0 | 0 | 0 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 3 | 3 | 2 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -42,6 +42,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Airship AI | [Official IR](https://ir.airship.ai/)、[Official Site](https://airship.ai/) | [Airship AI Holdings, Inc. Form 8-K Exhibit 99…](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009547/airsp_ex991.htm) +1 | 1 | 2 | 1 | NASDAQ: AISP官方IR新闻稿发布源 公司主体官网 | [查看档案](companies/Airship%20AI.md) |
 | Apple | [Web](https://www.apple.com/) | [iPhone Air - Technical Specifications (Apple …](https://www.apple.com/iphone-air/specs/) | 1 | 1 | 1 | — | [查看档案](companies/Apple.md) |
+| Hesai Group | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Hesai%20Group.md) |
 | Ouster IR | [Company IR](https://investors.ouster.com/) | [Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to…](https://www.sec.gov/edgar/browse/?CIK=0001816581) +1 | 2 | 2 | 3 | Ouster IR 官方入口 | [查看档案](companies/Ouster%20IR.md) |
 | Ouster, Inc. | [Official Website](https://ouster.com/) | [Ouster BlueCity with REV8 Selected for Second…](https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic) +4 | 2 | 5 | 3 | Ouster, Inc. 官方主体入口 | [查看档案](companies/Ouster%2C%20Inc..md) |
 | Silynxcom Ltd. | [Official Site](https://silynxcom.com/) | [Silynxcom Ltd. Form 6-K Exhibit 99.1 (Follow-…](https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm) +5 | 1 | 6 | 1 | Silynxcom Ltd. 公司官网 | [查看档案](companies/Silynxcom%20Ltd..md) |
@@ -64,6 +65,3 @@
 | Engadget | [Web](https://www.engadget.com/) | [New leaks reveal the iPhone 18e will have a r…](https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/) | 1 | 1 | 1 | — | [查看档案](labs/Engadget.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [iPhone Air 2 and iPhone 18 Rumored to Feature…](https://www.macrumors.com/2026/11/24/iphone-air-2-and-iphone-18-thicker-cameras/) | 1 | 1 | 1 | — | [查看档案](labs/MacRumors.md) |
 | Traffic Technology Today | [Industry Media](https://www.traffictechnologytoday.com/) | [Nashville adds 100 lidar intersections to Blu…](https://www.traffictechnologytoday.com/news/traffic-management/nashville-adds-100-lidar-intersections-to-bluecity-traffic-network.html) | 1 | 1 | 2 | ITS 行业专业媒体入口 | [查看档案](labs/Traffic%20Technology%20Today.md) |
-
-
-待补账号入口：Airship AI Holdings, Inc. (NASDAQ: AISP)。

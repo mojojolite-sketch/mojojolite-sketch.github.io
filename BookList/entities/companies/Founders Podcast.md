@@ -17,19 +17,6 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### How Uber Beat Lyft
-
-2026-12-21 · 来源：Founders Podcast · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/shorts/9-t4vh4azEA) · [本地原件](../../../../raw/872bfef8355283ae4133ed6ffa501d11f3cc2a2e6b10203c67c3ccc9a52fae32) · 固定版本 `digest-material-872bfef8355283ae4133ed6ffa501d11f3cc2a2e6b10203c67c3ccc9a52fae32@1`
-
-> 【信源巡检核心摘要】 Travis Kalanick says Uber beat Lyft with an efficiency edge that let it subsidize less. Easier signups and shorter pickups meant Uber grew faster.
-
-关联一手材料：
-
-- How Uber Beat Lyft（Founders Podcast）· [原站](https://www.youtube.com/shorts/9-t4vh4azEA) · [本地原件](../../../../raw/872bfef8355283ae4133ed6ffa501d11f3cc2a2e6b10203c67c3ccc9a52fae32) · 版本 `digest-material-872bfef8355283ae4133ed6ffa501d11f3cc2a2e6b10203c67c3ccc9a52fae32@1`
-  > 【信源巡检核心摘要】 Travis Kalanick says Uber beat Lyft with an efficiency edge that let it subsidize less. Easier signups and shorter pickups meant Uber grew faster. — 原文提取
-
 ### What Drives MrBeast
 
 2026-12-20 · 来源：Founders Podcast · 状态：已整理
@@ -112,7 +99,6 @@
 - `unavailable`：YouTube Shorts 原切片（https://www.youtube.com/shorts/bgxdzSGe4\_I）因 YouTube 机器人验证与 IP 频控拦截，未能独立下载其单条短视频剪辑后的字幕轨与精确起止秒数；但其核心内容已由母体正片官方完整逐字稿（https://www.davidsenra.com/episode/jacob-hirshman，29:20 章节）一手覆盖核实。 [线索](https://www.youtube.com/shorts/bgxdzSGe4_I)（关联：[《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)）
 - `not_disclosed`：Erebor 团队约 40% 为前创始人的数据来自联合创始人 Jacob Hirshman 的访谈口述，访谈及 OCC 批文均未披露全行员工总人数分母、「前创始人」统计口径（是否包含未正式注册或未融资的早期项目）、不同部门分布（仅点名工程师团队重点倾斜）及入职后实际离职创业率统计；所援引的 Standard Oil、Ramp 与 PayPal 案例均为历史叙事对照，缺少横向控制变量实证。 [线索](https://www.davidsenra.com/episode/jacob-hirshman)（关联：[《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)）
 
-- 《How Uber Beat Lyft》：Travis Kalanick says Uber beat Lyft with an efficiency edge that let it subsidize less. Easier signups and shorter pickups meant Uber grew faster.
 - 《What Drives MrBeast》：Follow David Senra X: https://x.com/davidsenra Instagram: https://www.instagram.com/davidsenra LinkedIn: https://www.linkedin.com/in/davidsenra Facebook: https://www.linkedin.com/company/senrashow Threads: https://www.threads.com/@davidsenra Spotify: https://s…
 - 《Bad Boys Move in Silence》：David Senra says bad boys move in silence. Rockefeller showed rivals his books to win them over and told holdouts he had ways of making money they didn't know.
 - 《#442 How Mike Tyson Was Brainwashed Into Greatness》：What I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson Made possible by: Ramp: ⁠⁠ https://ramp.com⁠⁠ OpenAI https://chatgpt.com/dot AppLovin: ⁠⁠ https://www.applovin.com Some of my favorite quotes: 0:00 — “Find the first guy who real…

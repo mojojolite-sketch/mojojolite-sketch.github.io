@@ -73,8 +73,8 @@ origin_domain: "sec"
 
 - Guardant Health, Inc. (NASDAQ: GH, CIK 0001576280) 2026Q3 Form 10-Q, Q3 2026 Earnings Release, Shield ECLIPSE NEJM Trial & Reveal Ultra MRD Primary Verification Dossier · U.S. Securities and Exchange Commission (SEC Form 10-Q) / Guardant Health Investor Relations / New England Journal of Medicine · [原站](https://www.sec.gov/edgar/browse/?CIK=0001576280) · [主体档案：Exact Sciences](../entities/companies/Exact%20Sciences.md) / [主体档案：GRAIL](../entities/companies/GRAIL.md) / [主体档案：Guardant Health](../entities/companies/Guardant%20Health.md) · [本地原件](../../../raw/14ab021b077c043e980947b1d0b85ec4b23584cb4338c3b1b7a66526fe6771a7)
   材料版本 `digest-material-14ab021b077c043e980947b1d0b85ec4b23584cb4338c3b1b7a66526fe6771a7@1`；获取方式 `notebooklm_indexed_text`。
-  > - \*\*Primary Source Title\*\*: \*Guardant Health, Inc. — 原文提取
-  > 1. \*\*Oncology (\`Guardant360\` Therapy Selection + \`Guardant Reveal\` MRD)\*\*:    - \*\*Test Volume\*\*: \*\*\`117,000\` tests\*\* in Q3 2026 (\`+58% YoY\` vs \`74,000\` in Q3 2025; \`+13% QoQ\` vs \`104,000\` in Q2 2026). — 原文提取
+  > - Primary Source Title: \*Guardant Health, Inc. — 原文提取
+  > 1. Oncology (Guardant360 Therapy Selection + Guardant Reveal MRD): - Test Volume: 117,000 tests in Q3 2026 (+58% YoY vs 74,000 in Q3 2025; +13% QoQ vs 104,000 in Q2 2026). — 原文提取
 
 归属与范围：触发线索为微信公众号「循因缉药」对Guardant Health 2026Q3财报与投资者演示文稿的解读；一手核查锚定SEC EDGAR CIK 0001576280披露的Guardant Health 2026Q3 Form 10-Q（2026-11-05）、2026Q3业绩公告与PPT、NEJM ECLIPSE注册临床试验论文（10.1056/NEJMoa2304714）、FDA PMA P230043审批文件及美国特拉华州联邦地区法院TwinStrand专利侵权终审判决。
 

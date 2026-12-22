@@ -81,10 +81,10 @@ Silynxcom 的核心业务是面向军警单兵的入耳式战术通信与主动�
   > EX-99.1 2 ea031465101ex99-1.htm PRESS RELEASE ISSUED BY SILYNXCOM LTD. — 原文提取
 - Silynxcom Ltd. Form 6-K Cover & Signature (Dec 2026 Report No. 2, Filed 2026-12-07) · Silynxcom Ltd. (NYSE American: SYNX · SEC Form 6-K) · [原站](https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea0314651-6k_silynxcom.htm) · [主体档案：Silynxcom Ltd.](../entities/companies/Silynxcom%20Ltd..md) · [本地原件](../../../raw/351e6a4d60036552c2f5fad4e136053f7c1241c2f5ebc33e3ab9cb13a5261f28)
   材料版本 `digest-material-351e6a4d60036552c2f5fad4e136053f7c1241c2f5ebc33e3ab9cb13a5261f28@1`；获取方式 `sec_edgar_full_text`。
-  > 6-K 1 ea0314651-6k\_silynxcom.htm REPORT OF FOREIGN PRIVATE ISSUER     UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. — 原文提取
+  > 6-K 1 ea0314651-6k\_silynxcom.htm REPORT OF FOREIGN PRIVATE ISSUER UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. — 原文提取
 - Silynxcom Ltd. Form 6-K Ex. 99.1 & 99.3 (H1 2026 Unaudited Financial Statements & Results, 2026-09-14) · Silynxcom Ltd. (NYSE American: SYNX · SEC Form 6-K) · [原站](https://www.sec.gov/Archives/edgar/data/1976443/000121390026099474/ea030504301ex99-1.htm) · [主体档案：Silynxcom Ltd.](../entities/companies/Silynxcom%20Ltd..md) · [本地原件](../../../raw/8260c2c8f9f33fb7f2eea3b7c1e4632b9dc97957f707e035b797dbf7559a3537)
   材料版本 `digest-material-8260c2c8f9f33fb7f2eea3b7c1e4632b9dc97957f707e035b797dbf7559a3537@1`；获取方式 `sec_edgar_full_text`。
-  > synx-20260630 Exhibit 99.1                               SILYNXCOM LTD. UNAUDITED INTERIM CONDENSED CONSOLIDATED   FINANCIAL STATEMENTS AS OF JUNE 30, 2026                       SYLINXCOM LTD. — 原文提取
+  > synx-20260630 Exhibit 99.1 SILYNXCOM LTD. UNAUDITED INTERIM CONDENSED CONSOLIDATED FINANCIAL STATEMENTS AS OF JUNE 30, 2026 SYLINXCOM LTD. — 原文提取
 - Silynxcom Ltd. Form 6-K Ex. 99.1 (Delivery of \$3M Asian Military Order, 2026-07-07) · Silynxcom Ltd. (NYSE American: SYNX · SEC Form 6-K) · [原站](https://www.sec.gov/Archives/edgar/data/1976443/000121390026075779/ea029724401ex99-1.htm) · [主体档案：Silynxcom Ltd.](../entities/companies/Silynxcom%20Ltd..md) · [本地原件](../../../raw/c0678f4327ddfb7167e7d67e8e2c2810e0ef0c53fbb472de88efd2f5e59831f7)
   材料版本 `digest-material-c0678f4327ddfb7167e7d67e8e2c2810e0ef0c53fbb472de88efd2f5e59831f7@1`；获取方式 `sec_edgar_full_text`。
   > EX-99.1 2 ea029724401ex99-1.htm PRESS RELEASE ISSUED BY SILYNXCOM LTD. — 原文提取

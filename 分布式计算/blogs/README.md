@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | Eco Wave Power（WAVE）6-K：雅法港波浪能电站升级后发电量增 17.3% | SEC EDGAR（Eco Wave Power 6-K） | 1 | 有来源缺口 | [查看导读](Eco%20Wave%20Power%EF%BC%88WAVE%EF%BC%896-K%EF%BC%9A%E9%9B%85%E6%B3%95%E6%B8%AF%E6%B3%A2%E6%B5%AA%E8%83%BD%E7%94%B5%E7%AB%99%E5%8D%87%E7%BA%A7%E5%90%8E%E5%8F%91%E7%94%B5%E9%87%8F%E5%A2%9E%2017.3%25.md) |
 | 2026-12-20 | Fractile 创始人访谈：从内存墙到兆瓦墙，3D 堆叠 DRAM 与推理算力经济学 | 20VC (Walter Goodwin · Fractile) | 1 | 有来源缺口 | [查看导读](Fractile%20%E5%88%9B%E5%A7%8B%E4%BA%BA%E8%AE%BF%E8%B0%88%EF%BC%9A%E4%BB%8E%E5%86%85%E5%AD%98%E5%A2%99%E5%88%B0%E5%85%86%E7%93%A6%E5%A2%99%EF%BC%8C3D%20%E5%A0%86%E5%8F%A0%20DRAM%20%E4%B8%8E%E6%8E%A8%E7%90%86%E7%AE%97%E5%8A%9B%E7%BB%8F%E6%B5%8E%E5%AD%A6.md) |
 | 2026-12-18 | OpenAI × Etched：AI 自动编写并优化异构推理算子，28 小时逼近 97% Roofl… | OpenAI | 1 | 有来源缺口 | [查看导读](OpenAI%20%C3%97%20Etched%EF%BC%9AAI%20%E8%87%AA%E5%8A%A8%E7%BC%96%E5%86%99%E5%B9%B6%E4%BC%98%E5%8C%96%E5%BC%82%E6%9E%84%E6%8E%A8%E7%90%86%E7%AE%97%E5%AD%90%EF%BC%8C28%20%E5%B0%8F%E6%97%B6%E9%80%BC%E8%BF%91%2097%25%20Roofline.md) |
 | 2026-12-17 | FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97… | FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2) | 1 | 有来源缺口 | [查看导读](FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md) |

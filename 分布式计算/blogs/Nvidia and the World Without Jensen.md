@@ -63,7 +63,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 ## 原文摘录与一手信源存证
 
-> Nvidia and the World Without Jensen  一手发布主体：SemiAnalysis 原始链接：https://semianalysis.com/p/nvidia-and-the-world-without-jensen 发布日期：2026-11-12 归属赛道：分布式计算  【信源巡检核心摘要】 SemiAnalysis（Dylan Patel团队）深度剖析Nvidia
+> Nvidia and the World Without Jensen 一手发布主体：SemiAnalysis 原始链接：https://semianalysis.com/p/nvidia-and-the-world-without-jensen 发布日期：2026-11-12 归属赛道：分布式计算 【信源巡检核心摘要】 SemiAnalysis（Dylan Patel团队）深度剖析Nvidia
 > — 原文摘录，文字段落 1；证据 `digest-material-783411e2bf85cabea3d3019137627ca8035ad957b138e0ad1527929d2e251af1-excerpt-1@1`
 
 > Patel团队）深度剖析Nvidia CEO黄仁勋突发离任背后的监管与财务结构风险：基于Accelerator Model测算，累计超1.5 GW受限Nvidia高端算力（对应百万级以上H200与Blackwell
@@ -76,7 +76,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 - Nvidia and the World Without Jensen · SemiAnalysis · [原站](https://semianalysis.com/p/nvidia-and-the-world-without-jensen) · [主体档案：SemiAnalysis](../entities/companies/SemiAnalysis.md) · [本地原件](../../../raw/783411e2bf85cabea3d3019137627ca8035ad957b138e0ad1527929d2e251af1)
   材料版本 `digest-material-783411e2bf85cabea3d3019137627ca8035ad957b138e0ad1527929d2e251af1@1`；获取方式 `tg_approved_source_update`。
-  > Nvidia and the World Without Jensen  一手发布主体：SemiAnalysis 原始链接：https://semianalysis.com/p/nvidia-and-the-world-without-jensen 发布日期：2026-11-12 归属赛道：分布式计算  【信源巡检核心摘要】 SemiAnalysis（Dylan Patel团队）深度剖析Nvidia — 原文提取
+  > Nvidia and the World Without Jensen 一手发布主体：SemiAnalysis 原始链接：https://semianalysis.com/p/nvidia-and-the-world-without-jensen 发布日期：2026-11-12 归属赛道：分布式计算 【信源巡检核心摘要】 SemiAnalysis（Dylan Patel团队）深度剖析Nvidia — 原文提取
   > Patel团队）深度剖析Nvidia CEO黄仁勋突发离任背后的监管与财务结构风险：基于Accelerator Model测算，累计超1.5 GW受限Nvidia高端算力（对应百万级以上H200与Blackwell — 原文提取
 
 归属与范围：主材料锚定 SemiAnalysis（Dylan Patel 团队）于 2026-11-12 发布的深度分析《Nvidia and the World Without Jensen》公开实证摘要（归档至 SemiAnalysis 主体入口），并结合 2026-11-12 NVIDIA 官方新闻稿/SEC Form 8-K（黄仁勋辞任、CFO Colette Kress 任临时 CEO）与 Q2 FY27 Form 10-Q（截至 2026-07-26，CIK 0001045810）逐项复核其模型测算与法定口径差异（重点纠正『\$99B equity book 股权投资组合』与『\$228.98B 账面股东权益』混同问题）；受付费墙及离线沙箱限制，全文 HTML 未抓回本地，显式登记 unavailable 与 not\_disclosed 缺口。

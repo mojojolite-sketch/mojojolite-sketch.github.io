@@ -77,10 +77,10 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 ## 原文摘录与一手信源存证
 
-> @0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass Codez (@0xCodez) 2026-11-16T06:08:53+08:00 X (Twitter)  【作者简介 @0xCodez (Codez)】：Content creator | AI researcher & builder | AI insights from
+> @0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass Codez (@0xCodez) 2026-11-16T06:08:53+08:00 X (Twitter) 【作者简介 @0xCodez (Codez)】：Content creator | AI researcher & builder | AI insights from
 > — 原文摘录，文字段落 1；证据 `digest-material-24e58e803eb6a5db405fdcb3ef821998c66b8a1a215e436e8f81096010fde1ea-excerpt-1@1`
 
-> team of GrokBot agents and loops from 0% to 100%:  “I’ve gotten to a point where i essentially have my agents merge their own pull requests”  10% → 3:36 - giving bots real jobs: own logins, budget 30% → 22:35 - the workflow
+> team of GrokBot agents and loops from 0% to 100%: “I’ve gotten to a point where i essentially have my agents merge their own pull requests” 10% → 3:36 - giving bots real jobs: own logins, budget 30% → 22:35 - the workflow
 > — 原文摘录，文字段落 2；证据 `digest-material-24e58e803eb6a5db405fdcb3ef821998c66b8a1a215e436e8f81096010fde1ea-excerpt-2@1`
 
 一手材料：
@@ -91,7 +91,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
   > Using it feels like texting a colleague, except that colleague has a real, persistent desktop. It can do what you can: use apps, browse the web, write and run code. — 原文提取
 - pstack: Agent Skills & /poteto-mode Playbook by Lauren Tan (@poteto) · Lauren Tan (@poteto) · Cursor · [原站](https://raw.githubusercontent.com/cursor/plugins/main/pstack/README.md) · [主体档案：Cursor (Anysphere)](../entities/companies/Cursor%20%28Anysphere%29.md) / [主体档案：Lauren Tan](../entities/people/Lauren%20Tan.md) · [本地原件](../../../raw/c14d76d2ac9cb9bc9bf86f6523198324df85ab52a605a11891d2a5ba3145fa21)
   材料版本 `digest-material-c14d76d2ac9cb9bc9bf86f6523198324df85ab52a605a11891d2a5ba3145fa21@1`；获取方式 `http_full_text`。
-  > i'm \[poteto\](https://x.com/poteto). i'm not a president or ceo, but i've worked with millions of lines of code at Meta, Netflix, and Cursor. i'm also on the react core team where i help build and maintain react compiler. — 原文提取
+  > i'm poteto. i'm not a president or ceo, but i've worked with millions of lines of code at Meta, Netflix, and Cursor. i'm also on the react core team where i help build and maintain react compiler. — 原文提取
   > there's a growing sense that ai writes too much slop code. i agree. i don't want to ship like a team of twenty slop artists. throughput without quality is not a goal i aspire to. — 原文提取
 
 归属与范围：由 @0xCodez 推文线索穿透定位两份已获取一手官方材料：SpaceXSI 官方 Grok Bot 101 指南（x.ai，Matt Palmer 撰写，2026-09-11）与 Lauren Tan (@poteto) 开源于 Cursor 仓库的 pstack README（github.com/cursor/plugins，含 22 个 playbook 与默认多模型验证面板）；补充 Lauren Tan、Matt Palmer、SpaceX、Cursor (Anysphere)、Meta、Netflix、Grok Bot 与 pstack 的本体关系边；Y Combinator 播客完整视频逐字稿与 X Article 保留不可获取缺口，次级播客转述口径已按非一手线索单列核对。
