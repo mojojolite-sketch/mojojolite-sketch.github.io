@@ -186,7 +186,7 @@
         const sDisp = document.createElementNS(NS, 'feDisplacementMap');
         sDisp.setAttribute('in', 'SourceGraphic');
         sDisp.setAttribute('in2', 'shapeNoise');
-        sDisp.setAttribute('scale', '7.5');
+        sDisp.setAttribute('scale', '4.2');
         sDisp.setAttribute('xChannelSelector', 'R');
         sDisp.setAttribute('yChannelSelector', 'G');
         sDisp.setAttribute('result', 'gouache');
@@ -199,7 +199,7 @@
         const bDisp = document.createElementNS(NS, 'feDisplacementMap');
         bDisp.setAttribute('in', 'gouache');
         bDisp.setAttribute('in2', 'boilNoise');
-        bDisp.setAttribute('scale', '2.1');
+        bDisp.setAttribute('scale', '1.5');
         bDisp.setAttribute('xChannelSelector', 'R');
         bDisp.setAttribute('yChannelSelector', 'G');
         wf.appendChild(sNoise);
@@ -217,17 +217,17 @@
 
       litCards.forEach((card, ci) => {
         if (!card || !card.el) return;
-        const rect = card.el.getBoundingClientRect();
-        const rx = rect.left - wrapRect.left;
-        const ry = rect.top - wrapRect.top;
-        const rw = rect.width;
-        const rh = rect.height;
+        const titleEl = card.el.querySelector('.wb-st-bloom-title, .wb-st-node-title') || card.el;
+        const tr = titleEl.getBoundingClientRect();
+        const rx = tr.left - wrapRect.left;
+        const rw = Math.max(24, tr.width);
+        const rh = 7.5;
+        const ry = tr.bottom - wrapRect.top - 4.5;
         const toneName = card.el.getAttribute('data-tone');
         const fillTone = washColor(toneName);
         const variant = ci % 3;
         const isBloom = Boolean(card.isBloom);
         const isPrimary = Boolean(card.isPrimary);
-        const flickY = variant === 0 ? -5.5 : variant === 1 ? 5.0 : -3.5;
 
         const washG = document.createElementNS(NS, 'g');
         washG.setAttribute(
@@ -237,53 +237,28 @@
 
         const outerPath = document.createElementNS(NS, 'path');
         outerPath.setAttribute('class', 'wb-st-wash-outer');
-        outerPath.setAttribute('d', buildYuasaMainSlash(rx, ry, rw, rh, variant, isBloom, w));
+        outerPath.setAttribute('d', `M ${(rx - 3).toFixed(1)} ${(ry + rh * 0.72).toFixed(1)} Q ${(rx + rw * 0.48).toFixed(1)} ${(ry + 0.6).toFixed(1)} ${(rx + rw + 5).toFixed(1)} ${(ry + 0.8).toFixed(1)} L ${(rx + rw + 2).toFixed(1)} ${(ry + rh * 0.82).toFixed(1)} Q ${(rx + rw * 0.48).toFixed(1)} ${(ry + rh + 0.8).toFixed(1)} ${(rx - 1).toFixed(1)} ${(ry + rh).toFixed(1)} Z`);
         outerPath.setAttribute('fill', fillTone);
         washG.appendChild(outerPath);
 
         const corePath = document.createElementNS(NS, 'path');
         corePath.setAttribute('class', 'wb-st-wash-core');
-        corePath.setAttribute('d', buildYuasaOverprintSlash(rx, ry, rw, rh, variant, isBloom, w));
+        corePath.setAttribute('d', `M ${(rx + 1).toFixed(1)} ${(ry + rh * 0.68).toFixed(1)} Q ${(rx + rw * 0.52).toFixed(1)} ${(ry + 1.8).toFixed(1)} ${(rx + rw + 1).toFixed(1)} ${(ry + 2.2).toFixed(1)} L ${(rx + rw - 1).toFixed(1)} ${(ry + rh * 0.72).toFixed(1)} Z`);
         corePath.setAttribute('fill', fillTone);
         washG.appendChild(corePath);
 
-        const deg = variant === 1 ? 14 : -12;
-        const flecks = [
-          {
-            cx: Math.min(w + 10, rx + rw + (isBloom ? 20 : 18) + (variant * 1.5)),
-            cy: ry + rh * 0.5 + flickY + (variant === 1 ? 1.8 : -1.2),
-            frx: 2.8,
-            fry: 1.4,
-            rot: deg,
-          },
-          {
-            cx: Math.min(w + 12, rx + rw + (isBloom ? 25 : 22) - variant),
-            cy: ry + rh * 0.5 + flickY * 1.45 + (variant === 0 ? -4.2 : 5.2),
-            frx: 1.7,
-            fry: 1.1,
-            rot: -deg * 0.8,
-          },
-        ];
-        if (isPrimary || isBloom) {
-          flecks.push({
-            cx: Math.max(-10, rx - (isBloom ? 18 : 15)),
-            cy: ry + (variant === 1 ? rh + 4.5 : -4.2),
-            frx: 2.2,
-            fry: 1.2,
-            rot: deg * 0.9,
-          });
-        }
-        flecks.forEach(fl => {
-          const dot = document.createElementNS(NS, 'ellipse');
-          dot.setAttribute('class', 'wb-st-wash-fleck');
-          dot.setAttribute('cx', fl.cx.toFixed(1));
-          dot.setAttribute('cy', fl.cy.toFixed(1));
-          dot.setAttribute('rx', fl.frx.toFixed(1));
-          dot.setAttribute('ry', fl.fry.toFixed(1));
-          dot.setAttribute('transform', `rotate(${fl.rot} ${fl.cx.toFixed(1)} ${fl.cy.toFixed(1)})`);
-          dot.setAttribute('fill', fillTone);
-          washG.appendChild(dot);
-        });
+        const deg = variant === 1 ? 12 : -12;
+        const dot = document.createElementNS(NS, 'ellipse');
+        dot.setAttribute('class', 'wb-st-wash-fleck');
+        const fx = Math.min(w + 8, rx + rw + 8.5);
+        const fy = ry + rh * 0.38;
+        dot.setAttribute('cx', fx.toFixed(1));
+        dot.setAttribute('cy', fy.toFixed(1));
+        dot.setAttribute('rx', '1.9');
+        dot.setAttribute('ry', '1.0');
+        dot.setAttribute('transform', `rotate(${deg} ${fx.toFixed(1)} ${fy.toFixed(1)})`);
+        dot.setAttribute('fill', fillTone);
+        washG.appendChild(dot);
 
         washLayer.appendChild(washG);
         paintedWashes.push({
@@ -1356,6 +1331,7 @@
   }
 
   function renderKnowledgeView() {
+    if (!kgSvgEl && !ontoToolbarEl) return;
     renderOntoToolbar();
     if (kgSvgEl) {
       if (state.ontoTab === 'products') drawOntologyProductsSvg();
@@ -2001,8 +1977,358 @@
     });
   }
 
+  function initPersonalBenchmarks() {
+    const dataEl = document.getElementById('pb-benchmarks-data');
+    const spineEl = document.getElementById('pbSSpine');
+    const svgEl = document.getElementById('pbSSvg');
+    const ctxEl = document.getElementById('pbSContext');
+    const whEl = document.getElementById('pbSWhisper');
+    if (!dataEl || !spineEl || !svgEl || !ctxEl || !whEl) return;
+
+    let payload;
+    try {
+      payload = JSON.parse(dataEl.textContent || '{}');
+    } catch (_e) {
+      return;
+    }
+    const suites = payload.suites || [];
+    const decay = payload.decay || { keep: 0.10, prune: 0.03 };
+    if (!suites.length) return;
+
+    let selectedId = suites.some(s => s.id === 'writing_bench') ? 'writing_bench' : suites[0].id;
+    let lockedSeriesId = null;
+
+    const SVG_SERIF = '"Iowan Old Style","Palatino Linotype",Georgia,serif';
+    const SVG_ZH = '-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB",sans-serif';
+    const SVG_MONO = 'ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace';
+
+    const esc = v => String(v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+    const wispSvg = () => (
+      '<svg class="pbS-wisp" viewBox="0 0 180 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">' +
+        '<g data-pb-brush filter="url(#pbSDry)">' +
+          '<path d="M2 8.4C50 5.4 118 4.2 175 2.8L172 7.5C118 8.9 54 9.7 5 10.6Z"/>' +
+          '<circle cx="177" cy="4.4" r="1.25"/>' +
+        '</g>' +
+      '</svg>'
+    );
+
+    const getSuite = id => suites.find(s => s.id === id) || suites[0];
+
+    function renderSpine() {
+      spineEl.innerHTML = suites.map(s => {
+        const on = s.id === selectedId;
+        return (
+          '<button type="button" role="tab" class="pbS-item pbS-boilable' + (on ? ' is-active' : '') + '"' +
+            ' data-pb-suite="' + esc(s.id) + '" style="--c:' + esc(s.color) + '" aria-selected="' + (on ? 'true' : 'false') + '">' +
+            '<span class="pbS-dot" aria-hidden="true"></span>' +
+            '<span class="pbS-item-name-wrap">' + wispSvg() + '<span class="pbS-item-name">' + esc(s.label) + '</span></span>' +
+            '<span class="pbS-item-meta">' + esc(s.meta) + '</span>' +
+          '</button>'
+        );
+      }).join('');
+    }
+
+    function resolveLabelYs(items, minY, maxY, minGap) {
+      items.sort((a, b) => a.rawY - b.rawY);
+      const ys = items.map(it => it.rawY);
+      for (let i = 1; i < ys.length; i++) {
+        if (ys[i] - ys[i - 1] < minGap) ys[i] = ys[i - 1] + minGap;
+      }
+      if (ys.length && ys[ys.length - 1] > maxY) {
+        ys[ys.length - 1] = maxY;
+        for (let j = ys.length - 2; j >= 0; j--) {
+          if (ys[j + 1] - ys[j] < minGap) ys[j] = ys[j + 1] - minGap;
+        }
+      }
+      if (ys.length && ys[0] < minY) {
+        ys[0] = minY;
+        for (let k = 1; k < ys.length; k++) {
+          if (ys[k] - ys[k - 1] < minGap) ys[k] = ys[k - 1] + minGap;
+        }
+      }
+      items.forEach((it, idx) => { it.labelY = ys[idx]; });
+      return items;
+    }
+
+    function decayVerdict(suite, sr) {
+      const d = sr.vals[2] - sr.vals[0];
+      const sign = d >= 0 ? '+' : '−';
+      const absStr = suite.id === 'taste_bench'
+        ? (Math.abs(d * 10).toFixed(0) + '/10')
+        : Math.abs(d).toFixed(3);
+      let cue = '保留约束';
+      if (d < 0) cue = '疑似过约束，需检查规则';
+      else if (Math.abs(d) <= decay.prune) cue = '±' + Number(decay.prune).toFixed(2) + ' 内（裸跑已近金标，可精简约束）';
+      else if (d <= decay.keep) cue = '轻度增益（建议复核）';
+      return sr.name + '：' + sr.fmtVals.join(' → ') + ' · 全约束净变化 ' + sign + absStr + ' · ' + cue;
+    }
+
+    function renderSlopeSvg(s) {
+      const yTop = 28;
+      const yBot = s.axisBreak ? 152 : 186;
+      const dMin = s.yDomain[0];
+      const dMax = s.yDomain[1];
+      const mapY = v => yBot - Math.max(0, Math.min(1, (v - dMin) / (dMax - dMin))) * (yBot - yTop);
+      const xs = [118, 418, 718];
+      const armNames = ['Default 裸跑', 'Slim 轻约束', 'Full 全约束'];
+      const out = [];
+
+      xs.forEach((x, idx) => {
+        out.push('<line x1="' + x + '" y1="' + (yTop - 4) + '" x2="' + x + '" y2="' + (yBot + 6) + '" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 4"/>');
+        out.push('<text x="' + x + '" y="13" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + armNames[idx] + '</text>');
+      });
+
+      s.yTicks.forEach(tk => {
+        const y = mapY(tk[0]);
+        out.push('<line x1="52" y1="' + y.toFixed(1) + '" x2="' + (xs[2] + 4) + '" y2="' + y.toFixed(1) + '" stroke="#141916" stroke-opacity="0.06" stroke-width="1"/>');
+        out.push('<text x="42" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(tk[1]) + '</text>');
+      });
+
+      const gy = mapY(s.gold);
+      out.push('<line x1="52" y1="' + gy.toFixed(1) + '" x2="' + (xs[2] + 8) + '" y2="' + gy.toFixed(1) + '" stroke="#141916" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>');
+
+      if (s.axisBreak && s.histAnchor) {
+        out.push(
+          '<line x1="40" y1="165" x2="50" y2="161" stroke="#141916" stroke-opacity="0.34" stroke-width="1"/>' +
+          '<line x1="40" y1="170" x2="50" y2="166" stroke="#141916" stroke-opacity="0.34" stroke-width="1"/>'
+        );
+        const hy = 194;
+        out.push(
+          '<line x1="' + xs[0] + '" y1="' + hy + '" x2="' + xs[2] + '" y2="' + hy + '" stroke="#141916" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 3"/>' +
+          '<circle cx="' + xs[0] + '" cy="' + hy + '" r="3.2" fill="#f8f7f2" stroke="#4b544f" stroke-width="1.2"/>' +
+          '<text x="' + (xs[0] + 10) + '" y="' + (hy + 3.5) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.histAnchor.label) + '</text>'
+        );
+      }
+
+      const labelItems = [{ id: '_gold', rawY: gy, name: s.goldLabel, score: '', color: '#4b544f', isGold: true }];
+
+      if (s.refLine) {
+        const ry0 = mapY(s.refLine.startVal);
+        const ry1 = mapY(s.refLine.endVal);
+        out.push(
+          '<g class="pbS-series" data-pb-series="v23_ref">' +
+            '<line class="pbS-line-main" x1="' + xs[0] + '" y1="' + ry0.toFixed(1) + '" x2="' + xs[2] + '" y2="' + ry1.toFixed(1) + '"' +
+            ' stroke="' + s.refLine.color + '" stroke-width="1.35" stroke-dasharray="4 4" stroke-opacity="0.72"/>' +
+            '<circle cx="' + xs[0] + '" cy="' + ry0.toFixed(1) + '" r="3.2" fill="#f8f7f2" stroke="' + s.refLine.color + '" stroke-width="1.25"/>' +
+            '<circle class="pbS-line-main" cx="' + xs[2] + '" cy="' + ry1.toFixed(1) + '" r="5.5" fill="' + s.refLine.color + '" fill-opacity="0.32"/>' +
+            '<circle cx="' + xs[2] + '" cy="' + ry1.toFixed(1) + '" r="2.3" fill="' + s.refLine.color + '"/>' +
+            '<line x1="' + xs[0] + '" y1="' + (ry0 + 4).toFixed(1) + '" x2="' + xs[0] + '" y2="178" stroke="' + s.refLine.color + '" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="2 2"/>' +
+            '<text x="' + (xs[0] + 8) + '" y="182" fill="' + s.refLine.color + '" font-size="10.5"' +
+            ' style="paint-order:stroke;stroke:#f8f7f2;stroke-width:4px;stroke-linejoin:round;" font-family="' + SVG_ZH + '">' + esc(s.refLine.startLabel) + '</text>' +
+          '</g>'
+        );
+        labelItems.push({ id: 'v23_ref', rawY: ry1, name: s.refLine.name, score: s.refLine.endFmt, color: s.refLine.color, isRef: true });
+      }
+
+      (s.series || []).forEach(sr => {
+        const pts = sr.vals.map((v, i) => [xs[i], mapY(v)]);
+        const d = 'M' + pts[0][0] + ',' + pts[0][1].toFixed(1) + ' L' + pts[1][0] + ',' + pts[1][1].toFixed(1) + ' L' + pts[2][0] + ',' + pts[2][1].toFixed(1);
+        const dashAttr = sr.dash ? (' stroke-dasharray="' + sr.dash + '"') : '';
+        const seg = [
+          '<g class="pbS-series" data-pb-series="' + esc(sr.id) + '" tabindex="0" role="button" aria-label="' + esc(sr.name + ' ' + sr.fmtVals.join(' to ')) + '">',
+          '<path class="pbS-halo" d="' + d + '" fill="none" stroke="' + sr.color + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#pbSDry)"/>',
+          '<path d="' + d + '" fill="none" stroke="transparent" stroke-width="16"/>',
+          '<path class="pbS-line-main" d="' + d + '" fill="none" stroke="' + sr.color + '" stroke-width="1.45" stroke-opacity="0.88" stroke-linejoin="round"' + dashAttr + '/>',
+        ];
+        pts.forEach((pt, idx) => {
+          seg.push('<circle cx="' + pt[0] + '" cy="' + pt[1].toFixed(1) + '" r="' + (idx === 2 ? '3.7' : '3.0') + '" fill="' + (idx === 0 ? '#f8f7f2' : sr.color) + '" stroke="' + sr.color + '" stroke-width="1.25"/>');
+          seg.push('<text class="pbS-node-val" x="' + pt[0] + '" y="' + (pt[1] - 9).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(sr.fmtVals[idx]) + '</text>');
+        });
+        seg.push('</g>');
+        out.push(seg.join(''));
+        labelItems.push({ id: sr.id, rawY: pts[2][1], name: sr.name, score: sr.fmtVals[2], color: sr.color });
+      });
+
+      resolveLabelYs(labelItems, 26, yBot + 10, 17);
+      labelItems.forEach(it => {
+        const ly = it.labelY;
+        const dy = Math.abs(ly - it.rawY);
+        if (it.isGold) {
+          if (dy > 1.5) out.push('<line x1="' + (xs[2] + 8) + '" y1="' + it.rawY.toFixed(1) + '" x2="' + (xs[2] + 22) + '" y2="' + ly.toFixed(1) + '" stroke="#4b544f" stroke-opacity="0.32" stroke-width="0.9"/>');
+          out.push('<text x="' + (xs[2] + 28) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(it.name) + '</text>');
+          return;
+        }
+        out.push('<g class="pbS-series" data-pb-series="' + esc(it.id) + '">');
+        if (dy > 1.5) {
+          out.push('<path d="M' + (xs[2] + 7) + ',' + it.rawY.toFixed(1) + ' L' + (xs[2] + 15) + ',' + it.rawY.toFixed(1) + ' L' + (xs[2] + 23) + ',' + ly.toFixed(1) + '" fill="none" stroke="' + it.color + '" stroke-opacity="0.38" stroke-width="0.9"/>');
+        } else {
+          out.push('<line x1="' + (xs[2] + 7) + '" y1="' + it.rawY.toFixed(1) + '" x2="' + (xs[2] + 22) + '" y2="' + ly.toFixed(1) + '" stroke="' + it.color + '" stroke-opacity="0.38" stroke-width="0.9"/>');
+        }
+        out.push('<text x="' + (xs[2] + 28) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#141916" font-size="11.5" font-family="' + SVG_SERIF + '">' + esc(it.name) + '</text>');
+        out.push('<text x="' + (xs[2] + 104) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(it.score) + '</text>');
+        out.push('</g>');
+      });
+
+      return out.join('');
+    }
+
+    function renderTwoStageSvg(s) {
+      const yTop = 28;
+      const yBot = 184;
+      const mapY = v => yBot - Math.max(0, Math.min(1, v)) * (yBot - yTop);
+      const x0 = 122;
+      const x1 = 412;
+      const by = mapY(s.baseVal);
+      const hy = mapY(s.harnessVal);
+      const gy = mapY(s.gold);
+      const delta = s.harnessVal - s.baseVal;
+      const gapPct = ((delta / (s.gold - s.baseVal)) * 100).toFixed(1);
+      const out = [];
+
+      s.yTicks.forEach(tk => {
+        const y = mapY(tk[0]);
+        out.push('<line x1="52" y1="' + y.toFixed(1) + '" x2="458" y2="' + y.toFixed(1) + '" stroke="#141916" stroke-opacity="0.06" stroke-width="1"/>');
+        out.push('<text x="42" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(tk[1]) + '</text>');
+      });
+
+      out.push('<line x1="52" y1="' + gy.toFixed(1) + '" x2="458" y2="' + gy.toFixed(1) + '" stroke="#141916" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>');
+      out.push('<text x="466" y="' + (gy + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.goldLabel) + '</text>');
+      out.push('<line x1="' + x0 + '" y1="22" x2="' + x0 + '" y2="' + (yBot + 6) + '" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 4"/>');
+      out.push('<line x1="' + x1 + '" y1="22" x2="' + x1 + '" y2="' + (yBot + 6) + '" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 4"/>');
+      out.push('<text x="' + x0 + '" y="13" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">改造前基线</text>');
+      out.push('<text x="' + x1 + '" y="13" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">当前约束版</text>');
+
+      const d = 'M' + x0 + ',' + by.toFixed(1) + ' L' + x1 + ',' + hy.toFixed(1);
+      out.push('<path d="' + d + '" fill="none" stroke="' + s.color + '" stroke-opacity="0.20" stroke-width="8" stroke-linecap="round" style="mix-blend-mode:multiply" filter="url(#pbSDry)"/>');
+      out.push('<path class="pbS-line-main" d="' + d + '" fill="none" stroke="' + s.color + '" stroke-opacity="0.90" stroke-width="1.5"/>');
+      out.push('<circle cx="' + x0 + '" cy="' + by.toFixed(1) + '" r="4.0" fill="#f8f7f2" stroke="#141916" stroke-width="1.25"/>');
+      out.push('<circle class="pbS-line-main" cx="' + x1 + '" cy="' + hy.toFixed(1) + '" r="6.8" fill="' + s.color + '" fill-opacity="0.30"/>');
+      out.push('<circle cx="' + x1 + '" cy="' + hy.toFixed(1) + '" r="3.0" fill="#141916"/>');
+      out.push('<text x="' + x0 + '" y="' + (by + 16).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="11" font-family="' + SVG_MONO + '">' + s.baseVal.toFixed(3) + '</text>');
+      out.push('<text x="' + x0 + '" y="' + (by + 30).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.baseLabel) + '</text>');
+      out.push('<text x="' + x1 + '" y="' + (hy - 14).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="11.5" font-family="' + SVG_MONO + '">' + s.harnessVal.toFixed(3) + '</text>');
+      out.push('<text x="' + x1 + '" y="' + (hy + 19).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.harnessLabel) + '</text>');
+      out.push('<text x="' + ((x0 + x1) / 2).toFixed(0) + '" y="' + (((by + hy) / 2) - 14).toFixed(1) + '" text-anchor="middle" fill="' + s.color + '" font-size="10.5" font-family="' + SVG_ZH + '">+' + delta.toFixed(3) + ' · 补齐 ' + gapPct + '% 差距</text>');
+      out.push('<text x="560" y="72" fill="#4b544f" font-size="10.5" letter-spacing="0.06em" font-family="' + SVG_ZH + '">实测变化</text>');
+      (s.highlights || []).forEach((h, i) => {
+        const ry = 100 + i * 28;
+        out.push('<circle cx="564" cy="' + (ry - 3.5) + '" r="2.6" fill="' + s.color + '" fill-opacity="0.72"/>');
+        out.push('<text x="576" y="' + ry + '" fill="#141916" font-size="11" font-family="' + SVG_ZH + '">' + esc(h) + '</text>');
+      });
+      return out.join('');
+    }
+
+    function setActiveSeries(sid) {
+      const s = getSuite(selectedId);
+      if (s.mode !== 'slope') return;
+      svgEl.querySelectorAll('[data-pb-series]').forEach(el => {
+        const match = el.getAttribute('data-pb-series') === sid;
+        el.classList.toggle('is-lit', Boolean(sid && match));
+        el.classList.toggle('is-dim', Boolean(sid && !match));
+      });
+      if (!sid) {
+        whEl.textContent = s.whisper;
+        return;
+      }
+      if (sid === 'v23_ref' && s.refLine) {
+        whEl.textContent = 'v2.3 Ref：' + s.refLine.startLabel + ' → 全约束 ' + s.refLine.endFmt + ' · 通过全部 10 项机械门禁';
+        return;
+      }
+      const sr = (s.series || []).find(x => x.id === sid);
+      if (sr) whEl.textContent = decayVerdict(s, sr);
+    }
+
+    function renderChart() {
+      const s = getSuite(selectedId);
+      lockedSeriesId = null;
+      ctxEl.textContent = s.context;
+      svgEl.innerHTML = s.mode === 'slope' ? renderSlopeSvg(s) : renderTwoStageSvg(s);
+      whEl.textContent = s.whisper;
+      if (s.mode === 'slope') {
+        svgEl.querySelectorAll('[data-pb-series]').forEach(el => {
+          const sid = el.getAttribute('data-pb-series');
+          el.addEventListener('pointerenter', () => setActiveSeries(sid));
+          el.addEventListener('pointerleave', () => setActiveSeries(lockedSeriesId));
+          el.addEventListener('click', ev => {
+            ev.stopPropagation();
+            lockedSeriesId = lockedSeriesId === sid ? null : sid;
+            setActiveSeries(lockedSeriesId);
+          });
+        });
+        svgEl.onclick = () => {
+          lockedSeriesId = null;
+          setActiveSeries(null);
+        };
+      }
+    }
+
+    let pbBoilTimer = null;
+    let pbBoilEl = null;
+    let pbBoilTick = 0;
+    const pbBoilTurbs = document.querySelectorAll('#pbSDryBoil feTurbulence');
+    const pbSeeds = [[4, 7], [9, 2], [13, 5]];
+    const pbReduced = Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+    const pbApplyFlt = (el, flt) => {
+      if (!el) return;
+      el.querySelectorAll('[data-pb-brush]').forEach(g => g.setAttribute('filter', flt));
+    };
+
+    const pbStopBoil = () => {
+      if (pbBoilTimer !== null) {
+        clearInterval(pbBoilTimer);
+        pbBoilTimer = null;
+      }
+      if (pbBoilEl) {
+        pbApplyFlt(pbBoilEl, 'url(#pbSDry)');
+        pbBoilEl = null;
+      }
+      if (pbBoilTurbs.length >= 2) {
+        pbBoilTurbs[0].setAttribute('seed', '4');
+        pbBoilTurbs[1].setAttribute('seed', '7');
+      }
+    };
+
+    const pbStartBoil = el => {
+      if (pbReduced || !el) return;
+      pbStopBoil();
+      pbBoilEl = el;
+      pbBoilTick = 0;
+      pbApplyFlt(el, 'url(#pbSDryBoil)');
+      pbBoilTimer = setInterval(() => {
+        pbBoilTick++;
+        const sd = pbSeeds[pbBoilTick % 3];
+        if (pbBoilTurbs.length >= 2) {
+          pbBoilTurbs[0].setAttribute('seed', String(sd[0]));
+          pbBoilTurbs[1].setAttribute('seed', String(sd[1]));
+        }
+        if (pbBoilTick >= 9) pbStopBoil();
+      }, 165);
+    };
+
+    const pbBound = new WeakSet();
+    const bindPbBoil = root => {
+      (root || document).querySelectorAll('.pbS-boilable').forEach(el => {
+        if (pbBound.has(el)) return;
+        pbBound.add(el);
+        el.addEventListener('pointerenter', () => pbStartBoil(el));
+        el.addEventListener('pointerleave', pbStopBoil);
+        el.addEventListener('blur', pbStopBoil);
+      });
+    };
+
+    renderSpine();
+    renderChart();
+    bindPbBoil(spineEl);
+    const act = spineEl.querySelector('.pbS-item.is-active');
+    if (act && spineEl.scrollWidth > spineEl.clientWidth) {
+      spineEl.scrollLeft = Math.max(0, act.offsetLeft - (spineEl.clientWidth - act.offsetWidth) / 2);
+    }
+    spineEl.addEventListener('click', ev => {
+      const btn = ev.target.closest('[data-pb-suite]');
+      if (!btn) return;
+      selectedId = btn.getAttribute('data-pb-suite');
+      renderSpine();
+      renderChart();
+      bindPbBoil(spineEl);
+    });
+    window.addEventListener('blur', pbStopBoil);
+  }
+
   initEmailCopy();
   initSkillTree();
   initActivityCalendar();
   renderKnowledgeView();
+  initPersonalBenchmarks();
 })();

@@ -590,8 +590,8 @@
   color: var(--ink);
 }
 .sc-track-tab.is-active {
-  border-bottom-color: var(--accent);
-  background: linear-gradient(96deg, rgba(34, 84, 61, 0.10) 0%, rgba(34, 84, 61, 0.025) 82%, transparent 100%);
+  border-bottom: 2px solid var(--accent);
+  background: transparent;
   box-shadow: none;
   color: var(--ink);
 }

@@ -1236,34 +1236,36 @@
     yuasaInkInitialized = true;
 
     const NS = 'http://www.w3.org/2000/svg';
-    const TARGET_SELECTOR = 'a[href], .pnp-edge-chip, .pnp-row-btn, .pnp-jump, .wb-cv-copy, [data-open-blog], [data-open-entity]';
+    const PILL_SELECTOR = '.cat-pills button, .ent-role-btn, .living-step, .living-zoom, .sig-pill, .landscape-tab, .pill-btn, .wk-range-btn, .ab-pill, .rw-scope-pill, .btn-secondary';
+    const ACTIVE_PILL_SELECTOR = '.cat-pills button.active, .ent-role-btn.is-active, .sig-pill.is-active, .landscape-tab.active, .pill-btn.active, .wk-range-btn.is-active, .ab-pill.is-active, .rw-scope-pill.is-active';
+    const TARGET_SELECTOR = 'a[href], .pnp-edge-chip, .pnp-row-btn, .pnp-jump, .wb-cv-copy, [data-open-blog], [data-open-entity], ' + PILL_SELECTOR;
     const BOX_SELECTOR = '.ent-hub-card, .ent-idx-item, .pnp-edge-chip';
-    const SKIP_SELECTOR = '.skip-link, .pnp-sector-cta, .sec-chip, .btn-primary, .wb-st-bloom, .wb-st-node, .wb-st-era-btn, .theme-swatch, .living-stage';
+    const SKIP_SELECTOR = '.skip-link, .pnp-sector-cta, .sec-chip, .btn-primary, .wb-st-bloom, .wb-st-node, .wb-st-era-btn, .theme-swatch, .living-stage, .rw-search-item';
 
     const THEME_YUASA = {
-      pine: { main: '#1aa384', ink: '#146e5b', ext: '#e54d34', extInk: '#c6351d' },
-      cobalt: { main: '#2474d6', ink: '#1a4f9c', ext: '#e54d34', extInk: '#c6351d' },
-      slate: { main: '#1696a8', ink: '#0d6873', ext: '#e58a16', extInk: '#a85f0b' },
-      leuchtturm: { main: '#e54d34', ink: '#b3321d', ext: '#e59a16', extInk: '#9c620b' },
+      pine: { main: '#1d6b56', ink: '#175242', ext: '#a84a3c', extInk: '#87382c' },
+      cobalt: { main: '#2f5d9f', ink: '#22457a', ext: '#a84a3c', extInk: '#87382c' },
+      slate: { main: '#256f7c', ink: '#1a535e', ext: '#ad6a2a', extInk: '#87501d' },
+      leuchtturm: { main: '#a84a3c', ink: '#87382c', ext: '#b57a28', extInk: '#8c5c1a' },
     };
     const TONE_YUASA = {
-      accent: { main: '#1aa384', ink: '#146e5b' },
-      ochre: { main: '#e59a16', ink: '#9e6208' },
-      terracotta: { main: '#e54d34', ink: '#b3321d' },
-      violet: { main: '#6d5bd0', ink: '#4b3ba6' },
-      cobalt: { main: '#2474d6', ink: '#1a4f9c' },
+      accent: { main: '#1d6b56', ink: '#175242' },
+      ochre: { main: '#b57a28', ink: '#8c5c1a' },
+      terracotta: { main: '#a84a3c', ink: '#87382c' },
+      violet: { main: '#635499', ink: '#493d75' },
+      cobalt: { main: '#2f5d9f', ink: '#22457a' },
     };
     const SECTOR_YUASA = {
-      '具身智能': { main: '#1aa384', ink: '#146e5b' },
-      'AI训练与数据': { main: '#1696a8', ink: '#0d6873' },
-      '分布式计算': { main: '#2474d6', ink: '#1a4f9c' },
-      '视频与传感器分析': { main: '#3d6b99', ink: '#264b70' },
-      'AI应用与开发工具': { main: '#e59a16', ink: '#9e6208' },
-      'AI产业与商业': { main: '#d97818', ink: '#944f0a' },
-      '宏观与金融': { main: '#b8861e', ink: '#7c570c' },
-      'AI医药': { main: '#e54d34', ink: '#b3321d' },
-      'Longevity': { main: '#c84b6a', ink: '#8f2c46' },
-      'BookList': { main: '#6d5bd0', ink: '#4b3ba6' },
+      '具身智能': { main: '#1d6b56', ink: '#175242' },
+      'AI训练与数据': { main: '#256f7c', ink: '#1a535e' },
+      '分布式计算': { main: '#2f5d9f', ink: '#22457a' },
+      '视频与传感器分析': { main: '#4a6b8a', ink: '#344f68' },
+      'AI应用与开发工具': { main: '#b57a28', ink: '#8c5c1a' },
+      'AI产业与商业': { main: '#ad6a2a', ink: '#87501d' },
+      '宏观与金融': { main: '#997630', ink: '#73561f' },
+      'AI医药': { main: '#a84a3c', ink: '#87382c' },
+      'Longevity': { main: '#9e5068', ink: '#78384c' },
+      'BookList': { main: '#635499', ink: '#493d75' },
     };
     const SECTOR_NAMES = Object.keys(SECTOR_YUASA);
 
@@ -1385,8 +1387,14 @@
     }
 
     function resolveSectorPalette(el) {
+      const isPillBtn = el && el.matches && el.matches(PILL_SELECTOR);
       const href = String(el.getAttribute('href') || '');
       let sec = matchSectorText(href);
+      if (!sec && isPillBtn) {
+        sec = matchSectorText(el.getAttribute('data-csec'))
+          || matchSectorText(el.getAttribute('data-sec-filter'))
+          || matchSectorText(el.textContent);
+      }
       if (!sec) {
         const dsEl = el.closest('[data-sector]');
         if (dsEl) sec = matchSectorText(dsEl.getAttribute('data-sector'));
@@ -1409,6 +1417,30 @@
       return (sec && SECTOR_YUASA[sec]) ? SECTOR_YUASA[sec] : null;
     }
 
+    function resolvePillPalette(el) {
+      if (!el || !el.matches || !el.matches(PILL_SELECTOR)) return null;
+      const kind = el.getAttribute('data-kind');
+      if (kind === 'blog') return { main: '#1aa384', ink: '#146e5b' };
+      if (kind === 'charts') return { main: '#2474d6', ink: '#1a4f9c' };
+      if (kind === 'entity') return { main: '#e54d34', ink: '#b3321d' };
+      if (kind === 'clear') return { main: '#18a0b5', ink: '#0e6c7a' };
+      const bdate = el.getAttribute('data-bdate');
+      if (bdate === 'all') return { main: '#18a0b5', ink: '#0e6c7a' };
+      if (bdate) return { main: '#e59a16', ink: '#9e6208' };
+      const erole = el.getAttribute('data-erole');
+      if (erole === 'all') return { main: '#18a0b5', ink: '#0e6c7a' };
+      if (erole === 'companies') return { main: '#e54d34', ink: '#b3321d' };
+      if (erole === 'people') return { main: '#7b61d8', ink: '#543eb0' };
+      if (erole === 'org') return { main: '#2474d6', ink: '#1a4f9c' };
+      const esort = el.getAttribute('data-esort');
+      if (esort === 'weight') return { main: '#e59a16', ink: '#9e6208' };
+      if (esort === 'alpha') return { main: '#1aa384', ink: '#146e5b' };
+      if (el.getAttribute('data-csec') === 'all') return { main: '#2474d6', ink: '#1a4f9c' };
+      if (el.matches('.blog-date-step, .living-step, .wk-range-btn')) return { main: '#e59a16', ink: '#9e6208' };
+      if (el.matches('.rw-scope-pill, .ab-pill')) return { main: '#18a0b5', ink: '#0e6c7a' };
+      return null;
+    }
+
     function resolvePalette(el) {
       if (isTopbarIcon(el)) return resolveTopbarIconPalette(el);
       const toneHost = el.closest('[data-tone]');
@@ -1423,6 +1455,8 @@
         const thExt = THEME_YUASA[themeExt] || THEME_YUASA.pine;
         return { main: thExt.ext, ink: thExt.extInk };
       }
+      const pillPal = resolvePillPalette(el);
+      if (pillPal) return pillPal;
       const secPal = resolveSectorPalette(el);
       if (secPal) return secPal;
       const theme = document.documentElement.getAttribute('data-theme') || 'pine';
@@ -1434,8 +1468,196 @@
       if (!el || !el.nodeType || el.nodeType !== 1) return false;
       if (el.closest('svg')) return false;
       if (el.matches(SKIP_SELECTOR)) return false;
+      if (el.disabled || el.getAttribute('aria-disabled') === 'true') return false;
       const r = el.getBoundingClientRect();
       return r.width >= 4 && r.height >= 6;
+    }
+
+    function isCompactStep(el) {
+      if (!el || !el.matches) return false;
+      if (el.matches('.living-step')) return true;
+      if (!el.matches(PILL_SELECTOR)) return false;
+      const r = el.getBoundingClientRect();
+      return r.width <= 32 && r.height <= 32;
+    }
+
+    function buildPillSlabOuter(rx, ry, rw, rh, variant) {
+      const padL = 4;
+      const padR = 6;
+      const padY = 1.5;
+      const slant = (variant === 1 ? -1 : 1) * 1.8;
+      const flickY = variant === 0 ? -2.2 : (variant === 1 ? 2.0 : -1.4);
+      const xL = rx - padL;
+      const xR = rx + rw + padR;
+      const cyMid = ry + rh * 0.5;
+      const txL = xL + (variant === 1 ? 2.2 : 0.6);
+      const tyL = ry - padY - slant * 0.35;
+      const bxL = xL + (variant === 1 ? 0.4 : 2.6);
+      const byL = ry + rh + padY - slant * 0.25;
+      const txR = Math.max(txL + 10, xR - 6.5);
+      const tyR = ry - padY + slant * 0.38 + (flickY < 0 ? -0.6 : 1.0);
+      const bxR = Math.max(bxL + 10, xR - 7.5);
+      const byR = ry + rh + padY + slant * 0.32 + (flickY > 0 ? 0.7 : -1.5);
+      const tipY = cyMid + slant * 0.25 + flickY;
+      const mx = (txL + txR) * 0.52;
+      const topCtrlY = (tyL + tyR) * 0.5 + (variant === 0 ? -1.8 : (variant === 1 ? 1.1 : -1.4));
+      const botCtrlY = (byL + byR) * 0.5 + (variant === 0 ? 1.7 : (variant === 1 ? -1.0 : 1.9));
+      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + topCtrlY.toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+        + ' Q ' + (xR - 1.0).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+        + ' Q ' + (xR - 2.0).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + botCtrlY.toFixed(1) + ' ' + bxL.toFixed(1) + ' ' + byL.toFixed(1)
+        + ' Q ' + (xL - 2.4).toFixed(1) + ' ' + (cyMid - slant * 0.16).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    }
+
+    function buildPillSlabCore(rx, ry, rw, rh, variant) {
+      const dx = variant === 1 ? -2.0 : 2.2;
+      const dy = variant === 2 ? -1.2 : 1.4;
+      const slant = (variant === 1 ? -1 : 1) * 1.8;
+      const oppSlant = -slant * 1.1;
+      const sh = rh * 0.68;
+      const cy = ry + rh * 0.5 + dy;
+      const xL = rx + dx - 2.6;
+      const xR = rx + rw + dx + 3.2;
+      const txL = xL + 1.4;
+      const tyL = cy - sh * 0.5 - oppSlant * 0.35;
+      const byL = cy + sh * 0.5 - oppSlant * 0.28;
+      const txR = Math.max(txL + 8, xR - 4.8);
+      const tyR = cy - sh * 0.42 + oppSlant * 0.38;
+      const bxR = Math.max(xL + 8, xR - 5.6);
+      const byR = cy + sh * 0.34 + oppSlant * 0.32;
+      const tipY = cy + oppSlant * 0.35 + (variant === 1 ? -1.4 : 1.2);
+      const mx = (txL + txR) * 0.5;
+      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + (Math.min(tyL, tyR) - 1.2).toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+        + ' Q ' + (xR - 0.9).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+        + ' Q ' + (xR - 1.6).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+        + ' Q ' + mx.toFixed(1) + ' ' + (Math.max(byL, byR) + 1.1).toFixed(1) + ' ' + xL.toFixed(1) + ' ' + byL.toFixed(1)
+        + ' Q ' + (xL - 1.8).toFixed(1) + ' ' + (cy - oppSlant * 0.14).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    }
+
+    function buildSmallDabOuter(cx, cy) {
+      return 'M ' + (cx - 8.6).toFixed(1) + ' ' + (cy - 3.6).toFixed(1)
+        + ' Q ' + (cx - 1.2).toFixed(1) + ' ' + (cy - 9.4).toFixed(1) + ' ' + (cx + 7.2).toFixed(1) + ' ' + (cy - 6.0).toFixed(1)
+        + ' Q ' + (cx + 11.2).toFixed(1) + ' ' + (cy - 3.4).toFixed(1) + ' ' + (cx + 9.4).toFixed(1) + ' ' + (cy + 2.4).toFixed(1)
+        + ' Q ' + (cx + 6.8).toFixed(1) + ' ' + (cy + 8.6).toFixed(1) + ' ' + (cx - 1.0).toFixed(1) + ' ' + (cy + 7.6).toFixed(1)
+        + ' Q ' + (cx - 10.2).toFixed(1) + ' ' + (cy + 8.2).toFixed(1) + ' ' + (cx - 9.4).toFixed(1) + ' ' + (cy + 0.8).toFixed(1)
+        + ' Q ' + (cx - 10.4).toFixed(1) + ' ' + (cy - 2.4).toFixed(1) + ' ' + (cx - 8.6).toFixed(1) + ' ' + (cy - 3.6).toFixed(1) + ' Z';
+    }
+
+    function buildSmallDabCore(cx, cy) {
+      const x = cx + 1.1;
+      const y = cy + 0.9;
+      return 'M ' + (x - 6.2).toFixed(1) + ' ' + (y - 2.2).toFixed(1)
+        + ' Q ' + (x + 0.8).toFixed(1) + ' ' + (y - 6.6).toFixed(1) + ' ' + (x + 6.4).toFixed(1) + ' ' + (y - 3.4).toFixed(1)
+        + ' Q ' + (x + 8.0).toFixed(1) + ' ' + (y + 0.8).toFixed(1) + ' ' + (x + 4.8).toFixed(1) + ' ' + (y + 5.2).toFixed(1)
+        + ' Q ' + (x - 1.0).toFixed(1) + ' ' + (y + 6.4).toFixed(1) + ' ' + (x - 6.6).toFixed(1) + ' ' + (y + 3.8).toFixed(1)
+        + ' Q ' + (x - 8.2).toFixed(1) + ' ' + (y + 0.3).toFixed(1) + ' ' + (x - 6.2).toFixed(1) + ' ' + (y - 2.2).toFixed(1) + ' Z';
+    }
+
+    function ensurePillWashDefs() {
+      let dSvg = document.getElementById('rw-pill-wash-defs');
+      if (!dSvg) {
+        dSvg = mkEl('svg', {
+          id: 'rw-pill-wash-defs',
+          'class': 'rw-pill-wash-defs',
+          'aria-hidden': 'true',
+          focusable: 'false',
+        });
+        const defs = mkEl('defs');
+        const wf = mkEl('filter', {
+          id: 'rw-pill-cur-wash',
+          x: '-12%', y: '-24%', width: '124%', height: '148%',
+        });
+        wf.appendChild(mkEl('feTurbulence', {
+          type: 'fractalNoise', baseFrequency: '0.055', numOctaves: '2', seed: '9', result: 'n',
+        }));
+        wf.appendChild(mkEl('feDisplacementMap', {
+          in: 'SourceGraphic', in2: 'n', scale: '3.4',
+          xChannelSelector: 'R', yChannelSelector: 'G',
+        }));
+        defs.appendChild(wf);
+        dSvg.appendChild(defs);
+        document.body.appendChild(dSvg);
+      }
+      return dSvg;
+    }
+
+    let pillSyncRaf = 0;
+    function syncActivePillWashes() {
+      if (!document.body) return;
+      ensurePillWashDefs();
+      const activeSet = new Set();
+      document.querySelectorAll(ACTIVE_PILL_SELECTOR).forEach(function (el) {
+        if (!el || el.closest('svg') || el.matches(SKIP_SELECTOR)) return;
+        if (el.disabled || el.getAttribute('aria-disabled') === 'true') return;
+        activeSet.add(el);
+      });
+
+      document.querySelectorAll('.is-yuasa-pill-active').forEach(function (el) {
+        if (!activeSet.has(el)) {
+          el.classList.remove('is-yuasa-pill-active');
+          const oldSvg = el.querySelector(':scope > svg.rw-pill-cur-wash-svg');
+          if (oldSvg) oldSvg.remove();
+        }
+      });
+
+      activeSet.forEach(function (el, idx) {
+        const pal = resolvePalette(el);
+        if (!el.classList.contains('is-yuasa-pill-active')) {
+          el.classList.add('is-yuasa-pill-active');
+        }
+        const existing = el.querySelector(':scope > svg.rw-pill-cur-wash-svg');
+        if (existing && existing.getAttribute('data-fill') === pal.main) return;
+        if (existing) existing.remove();
+        const variant = idx % 3;
+        const wSvg = mkEl('svg', {
+          'class': 'rw-pill-cur-wash-svg',
+          viewBox: '0 0 120 34',
+          preserveAspectRatio: 'none',
+          'aria-hidden': 'true',
+          focusable: 'false',
+          'data-fill': pal.main,
+        });
+        const g = mkEl('g', { filter: 'url(#rw-pill-cur-wash)' });
+        g.appendChild(mkEl('path', {
+          'class': 'rw-pill-cur-outer',
+          d: buildPillSlabOuter(6, 5, 108, 24, variant),
+          fill: pal.main,
+        }));
+        g.appendChild(mkEl('path', {
+          'class': 'rw-pill-cur-core',
+          d: buildPillSlabCore(6, 5, 108, 24, variant),
+          fill: pal.main,
+        }));
+        g.appendChild(mkEl('ellipse', {
+          'class': 'rw-pill-cur-fleck',
+          cx: '115.2',
+          cy: '10.6',
+          rx: '2.1',
+          ry: '1.1',
+          transform: 'rotate(-16 115.2 10.6)',
+          fill: pal.main,
+        }));
+        wSvg.appendChild(g);
+        el.insertBefore(wSvg, el.firstChild);
+      });
+    }
+
+    function schedulePillSync() {
+      if (pillSyncRaf) return;
+      pillSyncRaf = window.requestAnimationFrame(function () {
+        pillSyncRaf = 0;
+        syncActivePillWashes();
+      });
+    }
+
+    function isInternalWashNode(node) {
+      if (!node || node.nodeType !== 1) return false;
+      if (node.id === 'rw-pill-wash-defs' || node.id === 'rw-yuasa-link-svg') return true;
+      if (node.classList && node.classList.contains('rw-pill-cur-wash-svg')) return true;
+      if (node.closest && (node.closest('#rw-yuasa-link-svg') || node.closest('#rw-pill-wash-defs') || node.closest('.rw-pill-cur-wash-svg'))) return true;
+      return false;
     }
 
     function getMergedLineRects(el, isBox) {
@@ -1514,59 +1736,26 @@
       };
     }
 
-    function buildMainSlash(rx, ry, rw, rh, variant, isBox, isLast) {
-      const padL = isBox ? 7 : 5;
-      const padR = isLast ? (isBox ? 9 : 8) : 4;
-      const padY = isBox ? 2.5 : 1.2;
-      const slant = (variant === 1 ? -1 : 1) * (isBox ? 3.0 : 2.2);
-      const flickY = isLast ? (variant === 0 ? -3.4 : variant === 1 ? 3.2 : -2.2) : 0;
-      const xL = rx - padL;
-      const xR = rx + rw + padR;
-      const cyMid = ry + rh * 0.5;
-      const txL = xL + (variant === 1 ? 2.6 : 0.7);
-      const tyL = ry - padY - slant * 0.42;
-      const bxL = xL + (variant === 1 ? 0.4 : 3.2);
-      const byL = ry + rh + padY - slant * 0.34;
-      const txR = Math.max(txL + 10, xR - (isLast ? 8.5 : 4.5));
-      const tyR = ry - padY + slant * 0.48 + (flickY < 0 ? -0.9 : 1.5);
-      const bxR = Math.max(bxL + 10, xR - (isLast ? 10.0 : 5.5));
-      const byR = ry + rh + padY + slant * 0.38 + (flickY > 0 ? 0.9 : -2.4);
-      const tipY = cyMid + slant * 0.32 + flickY;
-      const mx = (txL + txR) * 0.52;
-      const topCtrlY = (tyL + tyR) * 0.5 + (variant === 0 ? -2.4 : variant === 1 ? 1.5 : -2.0);
-      const botCtrlY = (byL + byR) * 0.5 + (variant === 0 ? 2.2 : variant === 1 ? -1.4 : 2.6);
-      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
-        + ' Q ' + mx.toFixed(1) + ' ' + topCtrlY.toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
-        + ' Q ' + (xR - 1.4).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
-        + ' Q ' + (xR - 2.6).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
-        + ' Q ' + mx.toFixed(1) + ' ' + botCtrlY.toFixed(1) + ' ' + bxL.toFixed(1) + ' ' + byL.toFixed(1)
-        + ' Q ' + (xL - 3.2).toFixed(1) + ' ' + (cyMid - slant * 0.2).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
-    }
-
-    function buildOverprintSlash(rx, ry, rw, rh, variant, isBox) {
-      const dx = variant === 1 ? -2.8 : 3.2;
-      const dy = variant === 2 ? -1.8 : 2.1;
-      const slant = (variant === 1 ? -1 : 1) * (isBox ? 3.0 : 2.2);
-      const oppSlant = -slant * 1.12;
-      const sh = Math.max(8, rh * 0.64);
-      const cy = ry + rh * 0.5 + dy;
-      const xL = rx + dx - 4.0;
-      const xR = rx + rw + dx + 5.0;
-      const txL = xL + 1.6;
-      const tyL = cy - sh * 0.5 - oppSlant * 0.45;
-      const byL = cy + sh * 0.5 - oppSlant * 0.34;
-      const txR = Math.max(txL + 9, xR - 6.0);
-      const tyR = cy - sh * 0.4 + oppSlant * 0.48;
-      const bxR = Math.max(xL + 9, xR - 7.5);
-      const byR = cy + sh * 0.34 + oppSlant * 0.4;
-      const tipY = cy + oppSlant * 0.44 + (variant === 1 ? -1.9 : 1.7);
-      const mx = (txL + txR) * 0.5;
-      return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
-        + ' Q ' + mx.toFixed(1) + ' ' + (Math.min(tyL, tyR) - 1.6).toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
-        + ' Q ' + (xR - 1.1).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
-        + ' Q ' + (xR - 2.1).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
-        + ' Q ' + mx.toFixed(1) + ' ' + (Math.max(byL, byR) + 1.5).toFixed(1) + ' ' + xL.toFixed(1) + ' ' + byL.toFixed(1)
-        + ' Q ' + (xL - 2.6).toFixed(1) + ' ' + (cy - oppSlant * 0.18).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+    function buildDelicateWisp(x, by, w, variant, isLast) {
+      const rw = Math.max(12, w);
+      const lift = variant === 1 ? 0.6 : (variant === 2 ? -0.5 : 0);
+      const x0 = x - 1.5;
+      const x1 = x + rw + (isLast ? 2.5 : 1.0);
+      const c1x = x0 + rw * 0.28;
+      const c2x = x0 + rw * 0.68;
+      const t0 = by - 3.0 + lift * 0.5;
+      const t1 = by - 4.8 - lift;
+      const t2 = by - 4.2 + lift * 0.6;
+      const t3 = by - 3.6 - (isLast ? 0.8 : 0);
+      const b3 = by + 1.2 - (isLast ? 0.3 : 0);
+      const b2 = by + 1.9 + lift * 0.4;
+      const b1 = by + 2.3 - lift * 0.5;
+      const b0 = by + 1.4 + lift * 0.3;
+      return 'M ' + x0.toFixed(1) + ' ' + t0.toFixed(1)
+        + ' C ' + c1x.toFixed(1) + ' ' + t1.toFixed(1) + ' ' + c2x.toFixed(1) + ' ' + t2.toFixed(1) + ' ' + x1.toFixed(1) + ' ' + t3.toFixed(1)
+        + ' L ' + (x1 - (isLast ? 2.2 : 0.8)).toFixed(1) + ' ' + b3.toFixed(1)
+        + ' C ' + c2x.toFixed(1) + ' ' + b2.toFixed(1) + ' ' + c1x.toFixed(1) + ' ' + b1.toFixed(1) + ' ' + (x0 + 1.2).toFixed(1) + ' ' + b0.toFixed(1)
+        + ' Z';
     }
 
     function clearActive() {
@@ -1575,7 +1764,7 @@
         boilTimer = null;
       }
       if (activeEl) {
-        activeEl.classList.remove('is-yuasa-link-hover', 'is-yuasa-box-hover', 'is-yuasa-icon-hover');
+        activeEl.classList.remove('is-yuasa-link-hover', 'is-yuasa-box-hover', 'is-yuasa-icon-hover', 'is-yuasa-pill-hover');
         activeEl = null;
       }
       if (svgEl) {
@@ -1587,8 +1776,10 @@
       clearActive();
       if (!isEligible(el)) return;
       const isIcon = isTopbarIcon(el);
-      const isBox = !isIcon && el.matches(BOX_SELECTOR);
-      const rects = isIcon
+      const isPill = !isIcon && el.matches(PILL_SELECTOR);
+      const isStep = isPill && isCompactStep(el);
+      const isBox = !isIcon && !isPill && el.matches(BOX_SELECTOR);
+      const rects = (isIcon || isPill)
         ? (function () {
             const ir = el.getBoundingClientRect();
             return [{ left: ir.left, top: ir.top, right: ir.right, bottom: ir.bottom, width: ir.width, height: ir.height }];
@@ -1597,7 +1788,7 @@
       if (!rects.length) return;
 
       activeEl = el;
-      el.classList.add(isIcon ? 'is-yuasa-icon-hover' : (isBox ? 'is-yuasa-box-hover' : 'is-yuasa-link-hover'));
+      el.classList.add(isIcon ? 'is-yuasa-icon-hover' : (isPill ? 'is-yuasa-pill-hover' : (isBox ? 'is-yuasa-box-hover' : 'is-yuasa-link-hover')));
 
       const host = el.closest('dialog[open]') || document.body;
       const svg = ensureSvg(host);
@@ -1622,6 +1813,8 @@
       const fh = Math.max(52, Math.round((maxY - minY) + 48));
 
       const defs = mkEl('defs');
+      const shapeScale = isIcon ? '3.6' : (isPill ? (isStep ? '2.8' : '4.2') : '2.3');
+      const boilScale = isIcon ? '1.3' : (isPill ? (isStep ? '1.1' : '1.5') : '1.0');
       [2, 11, 29].forEach(function (seed, fi) {
         const wf = mkEl('filter', {
           id: 'rw-yl-wash-' + fi,
@@ -1630,17 +1823,17 @@
           width: String(fw), height: String(fh),
         });
         wf.appendChild(mkEl('feTurbulence', {
-          type: 'fractalNoise', baseFrequency: '0.032', numOctaves: '2', seed: '9', result: 'shapeNoise',
+          type: 'fractalNoise', baseFrequency: '0.036', numOctaves: '2', seed: '9', result: 'shapeNoise',
         }));
         wf.appendChild(mkEl('feDisplacementMap', {
-          in: 'SourceGraphic', in2: 'shapeNoise', scale: '4.8',
+          in: 'SourceGraphic', in2: 'shapeNoise', scale: shapeScale,
           xChannelSelector: 'R', yChannelSelector: 'G', result: 'gouache',
         }));
         wf.appendChild(mkEl('feTurbulence', {
           type: 'turbulence', baseFrequency: '0.042', numOctaves: '2', seed: String(seed), result: 'boilNoise',
         }));
         wf.appendChild(mkEl('feDisplacementMap', {
-          in: 'gouache', in2: 'boilNoise', scale: '1.6',
+          in: 'gouache', in2: 'boilNoise', scale: boilScale,
           xChannelSelector: 'R', yChannelSelector: 'G',
         }));
         defs.appendChild(wf);
@@ -1657,7 +1850,8 @@
       const pal = resolvePalette(el);
       const clipG = mkEl('g', { id: 'rw-yl-clip-g', 'clip-path': 'url(#rw-yl-clip)' });
       const layer = mkEl('g', { id: 'rw-yl-layer', filter: 'url(#rw-yl-wash-0)' });
-      const grp = mkEl('g', { 'class': 'rw-yl-g is-painted' + (isIcon ? ' is-icon' : (isBox ? ' is-box' : '')) });
+      const isPillActive = isPill && el.matches(ACTIVE_PILL_SELECTOR);
+      const grp = mkEl('g', { 'class': 'rw-yl-g is-painted' + (isIcon ? ' is-icon' : (isPill ? (' is-pill' + (isPillActive ? ' is-active-hover' : '')) : (isBox ? ' is-box' : ''))) });
 
       if (isIcon) {
         const ir = rects[0];
@@ -1667,49 +1861,39 @@
         grp.appendChild(mkEl('path', { 'class': 'rw-yl-core', d: buildIconDabCore(cx, cy), fill: pal.main }));
         grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (cx + 13.8).toFixed(1), cy: (cy - 8.2).toFixed(1), rx: '2.2', ry: '1.15', transform: 'rotate(-20 ' + (cx + 13.8).toFixed(1) + ' ' + (cy - 8.2).toFixed(1) + ')', fill: pal.main }));
         grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (cx - 12.6).toFixed(1), cy: (cy + 8.0).toFixed(1), rx: '1.5', ry: '1.0', transform: 'rotate(16 ' + (cx - 12.6).toFixed(1) + ' ' + (cy + 8.0).toFixed(1) + ')', fill: pal.main }));
+      } else if (isPill) {
+        const pr = rects[0];
+        if (isStep) {
+          const cx = (pr.left + pr.right) * 0.5;
+          const cy = (pr.top + pr.bottom) * 0.5;
+          grp.appendChild(mkEl('path', { 'class': 'rw-yl-outer', d: buildSmallDabOuter(cx, cy), fill: pal.main }));
+          grp.appendChild(mkEl('path', { 'class': 'rw-yl-core', d: buildSmallDabCore(cx, cy), fill: pal.main }));
+          grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (cx + 9.4).toFixed(1), cy: (cy - 5.6).toFixed(1), rx: '1.6', ry: '0.9', transform: 'rotate(-18 ' + (cx + 9.4).toFixed(1) + ' ' + (cy - 5.6).toFixed(1) + ')', fill: pal.main }));
+        } else {
+          const pv = Math.round(pr.left + pr.top) % 3;
+          grp.appendChild(mkEl('path', { 'class': 'rw-yl-outer', d: buildPillSlabOuter(pr.left, pr.top, pr.width, pr.height, pv), fill: pal.main }));
+          grp.appendChild(mkEl('path', { 'class': 'rw-yl-core', d: buildPillSlabCore(pr.left, pr.top, pr.width, pr.height, pv), fill: pal.main }));
+          grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (pr.right + 4.8).toFixed(1), cy: (pr.top + pr.height * 0.30).toFixed(1), rx: '1.7', ry: '0.92', transform: 'rotate(' + (pv === 1 ? 14 : -14) + ' ' + (pr.right + 4.8).toFixed(1) + ' ' + (pr.top + pr.height * 0.30).toFixed(1) + ')', fill: pal.main }));
+          grp.appendChild(mkEl('ellipse', { 'class': 'rw-yl-fleck', cx: (pr.left - 3.6).toFixed(1), cy: (pr.top + pr.height * 0.74).toFixed(1), rx: '1.25', ry: '0.78', transform: 'rotate(' + (pv === 1 ? -10 : 12) + ' ' + (pr.left - 3.6).toFixed(1) + ' ' + (pr.top + pr.height * 0.74).toFixed(1) + ')', fill: pal.main }));
+        }
       } else {
         rects.forEach(function (r, li) {
           const isLast = li === rects.length - 1;
           const variant = li % 3;
           grp.appendChild(mkEl('path', {
             'class': 'rw-yl-outer',
-            d: buildMainSlash(r.left, r.top, r.width, r.height, variant, isBox, isLast),
+            d: buildDelicateWisp(r.left - 2, r.bottom - 0.8, Math.max(12, r.width + 4), variant, isLast),
             fill: pal.main,
           }));
-          grp.appendChild(mkEl('path', {
-            'class': 'rw-yl-core',
-            d: buildOverprintSlash(r.left, r.top, r.width, r.height, variant, isBox),
-            fill: pal.main,
-          }));
-          if (!isBox) {
-            const uy = r.bottom + 0.5;
-            grp.appendChild(mkEl('path', {
-              'class': 'rw-yl-line',
-              d: 'M ' + (r.left - 2).toFixed(1) + ' ' + uy.toFixed(1)
-                + ' Q ' + (r.left + r.width * 0.5).toFixed(1) + ' ' + (uy + 1.5).toFixed(1)
-                + ' ' + (r.right + 4).toFixed(1) + ' ' + (uy - 1.0).toFixed(1),
-              stroke: pal.ink,
-            }));
-          }
           if (isLast) {
-            const flickY = variant === 0 ? -3.4 : variant === 1 ? 3.2 : -2.2;
-            const deg = variant === 1 ? 14 : -12;
-            const flecks = [
-              { cx: r.right + (isBox ? 11 : 10), cy: r.top + r.height * 0.5 + flickY, frx: 2.2, fry: 1.15, rot: deg },
-              { cx: r.right + (isBox ? 14 : 13), cy: r.top + r.height * 0.5 + flickY * 1.45 + (variant === 0 ? -2.8 : 3.2), frx: 1.4, fry: 0.95, rot: -deg * 0.8 },
-            ];
-            if (isBox) {
-              flecks.push({ cx: r.left - 9, cy: r.top + (variant === 1 ? r.height + 2.8 : -2.8), frx: 1.7, fry: 1.0, rot: deg });
-            }
-            flecks.forEach(function (fl) {
-              grp.appendChild(mkEl('ellipse', {
-                'class': 'rw-yl-fleck',
-                cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
-                rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
-                transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
-                fill: pal.main,
-              }));
-            });
+            grp.appendChild(mkEl('ellipse', {
+              'class': 'rw-yl-fleck',
+              cx: (r.right + 5.0).toFixed(1),
+              cy: (r.bottom - 1.6).toFixed(1),
+              rx: '1.55', ry: '0.88',
+              transform: 'rotate(' + (variant === 1 ? 10 : -10) + ' ' + (r.right + 5.0).toFixed(1) + ' ' + (r.bottom - 1.6).toFixed(1) + ')',
+              fill: pal.main,
+            }));
           }
         });
       }
@@ -1763,8 +1947,50 @@
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) clearActive();
     });
-    window.addEventListener('rw-theme-change', mountTopbarCurrentDab);
+    window.addEventListener('rw-theme-change', function () {
+      mountTopbarCurrentDab();
+      syncActivePillWashes();
+    });
     mountTopbarCurrentDab();
+    syncActivePillWashes();
+    if (typeof MutationObserver === 'function' && document.body) {
+      const obs = new MutationObserver(function (mutations) {
+        let shouldSync = false;
+        for (let i = 0; i < mutations.length; i++) {
+          const m = mutations[i];
+          if (isInternalWashNode(m.target)) continue;
+          if (m.type === 'attributes') {
+            if (m.target && m.target.nodeType === 1 && m.target.matches && (m.target.matches(PILL_SELECTOR) || m.target.classList.contains('is-yuasa-pill-active'))) {
+              shouldSync = true;
+              break;
+            }
+            continue;
+          }
+          const added = m.addedNodes || [];
+          const removed = m.removedNodes || [];
+          let hasExt = false;
+          for (let j = 0; j < added.length; j++) {
+            if (!isInternalWashNode(added[j]) && added[j].nodeType === 1) { hasExt = true; break; }
+          }
+          if (!hasExt) {
+            for (let k = 0; k < removed.length; k++) {
+              if (!isInternalWashNode(removed[k]) && removed[k].nodeType === 1) { hasExt = true; break; }
+            }
+          }
+          if (hasExt) {
+            shouldSync = true;
+            break;
+          }
+        }
+        if (shouldSync) schedulePillSync();
+      });
+      obs.observe(document.body, {
+        subtree: true,
+        childList: true,
+        attributes: true,
+        attributeFilter: ['class'],
+      });
+    }
   }
 
   if (typeof document !== 'undefined') {

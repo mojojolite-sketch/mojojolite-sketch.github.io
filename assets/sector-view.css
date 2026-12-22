@@ -699,7 +699,7 @@ svg {
   border-color: var(--rule-strong);
   border-bottom: 1px solid var(--paper);
   color: var(--accent);
-  font-weight: 600;
+  font-weight: 400;
 }
 .landscape-stage-box {
   background: var(--paper);
@@ -1696,7 +1696,7 @@ svg {
   cursor: pointer;
 }
 .wk-range-btn:hover { border-color: var(--rule-strong); color: var(--accent); }
-.wk-range-btn.is-active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.wk-range-btn.is-active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 400; }
 .archive-more-bar {
   display: flex;
   align-items: center;

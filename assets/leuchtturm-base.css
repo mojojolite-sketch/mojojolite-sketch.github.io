@@ -2690,11 +2690,11 @@ dialog.visual-lightbox #vlb-img {
 }
 .rw-search-item:hover,
 .rw-search-item.is-active {
-  background: var(--paper-alt);
+  background: rgba(28, 33, 30, 0.038);
   text-decoration: none;
 }
 .rw-search-item.is-active {
-  box-shadow: inset 3px 0 0 var(--accent);
+  box-shadow: inset 2px 0 0 var(--accent);
 }
 .rw-search-row-top {
   display: flex;
@@ -3230,9 +3230,8 @@ details.ent-src-details > ul.md-ul {
 
 /* Site-Wide Masaaki Yuasa Gouache & Calligraphic Ink Link Hover Overlay */
 @keyframes rwYuasaLinkSlash {
-  0% { opacity: 0; transform: translateX(-8px) scaleX(0.58) skewX(-7deg); }
-  65% { opacity: 1; transform: translateX(1.5px) scaleX(1.02) skewX(1deg); }
-  100% { opacity: 1; transform: translateX(0) scaleX(1) skewX(0deg); }
+  0% { opacity: 0; transform: translateX(-4px) scaleX(0.76); }
+  100% { opacity: 1; transform: translateX(0) scaleX(1); }
 }
 .rw-yuasa-link-svg {
   position: fixed;
@@ -3251,20 +3250,14 @@ details.ent-src-details > ul.md-ul {
   transform-origin: left center;
 }
 .rw-yl-g.is-painted {
-  animation: rwYuasaLinkSlash 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: rwYuasaLinkSlash 160ms linear forwards;
 }
-.rw-yl-outer { opacity: 0.21; }
-.rw-yl-g.is-box .rw-yl-outer { opacity: 0.24; }
+.rw-yl-outer { opacity: 0.32; }
+.rw-yl-g.is-box .rw-yl-outer { opacity: 0.34; }
 .rw-yl-core { opacity: 0.18; }
-.rw-yl-g.is-box .rw-yl-core { opacity: 0.21; }
-.rw-yl-line {
-  fill: none;
-  stroke-width: 1.55px;
-  stroke-linecap: round;
-  opacity: 0.80;
-}
-.rw-yl-fleck { opacity: 0.38; }
-.rw-yl-g.is-box .rw-yl-fleck { opacity: 0.44; }
+.rw-yl-g.is-box .rw-yl-core { opacity: 0.20; }
+.rw-yl-fleck { opacity: 0.36; }
+.rw-yl-g.is-box .rw-yl-fleck { opacity: 0.40; }
 .is-yuasa-link-hover,
 .is-yuasa-link-hover:hover {
   text-decoration: none !important;
@@ -3277,6 +3270,53 @@ details.ent-src-details > ul.md-ul {
   box-shadow: none !important;
   text-decoration: none !important;
   color: #121514 !important;
+}
+.rw-pill-wash-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.is-yuasa-pill-active {
+  position: relative;
+  isolation: isolate;
+  border-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #121514 !important;
+}
+.rw-pill-cur-wash-svg {
+  position: absolute;
+  inset: -2px -5px;
+  width: calc(100% + 10px);
+  height: calc(100% + 4px);
+  max-width: none;
+  pointer-events: none;
+  z-index: -1;
+  mix-blend-mode: multiply;
+  overflow: visible;
+  transition: opacity 140ms ease;
+}
+.rw-pill-cur-outer { opacity: 0.22; }
+.rw-pill-cur-core { opacity: 0.16; }
+.rw-pill-cur-fleck { opacity: 0.34; }
+.is-yuasa-pill-active.is-yuasa-pill-hover > svg.rw-pill-cur-wash-svg {
+  opacity: 0;
+}
+.rw-yl-g.is-pill .rw-yl-outer { opacity: 0.22; }
+.rw-yl-g.is-pill .rw-yl-core { opacity: 0.17; }
+.rw-yl-g.is-pill .rw-yl-fleck { opacity: 0.36; }
+.rw-yl-g.is-pill.is-active-hover .rw-yl-outer { opacity: 0.28; }
+.rw-yl-g.is-pill.is-active-hover .rw-yl-core { opacity: 0.21; }
+.rw-yl-g.is-pill.is-active-hover .rw-yl-fleck { opacity: 0.44; }
+.is-yuasa-pill-hover,
+.is-yuasa-pill-hover:hover {
+  border-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #121514 !important;
+  text-decoration: none !important;
 }
 @media (prefers-reduced-motion: reduce) {
   .rw-yl-g.is-painted {

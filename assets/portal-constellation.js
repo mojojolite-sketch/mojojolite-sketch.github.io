@@ -185,7 +185,7 @@
       if (!litChips.length) return;
 
       var dDefs = el('defs');
-      createRawGouacheFilters(dDefs, 'pc-dock-wash', -36, -24, dw + 72, dh + 48, 5.8, 1.8);
+      createRawGouacheFilters(dDefs, 'pc-dock-wash', -36, -24, dw + 72, dh + 48, 6.4, 2.0);
       var washG = el('g', { id: 'pc-dock-wash-layer', filter: 'url(#pc-dock-wash-0)', 'pointer-events': 'none' });
 
       litChips.forEach(function (item) {
@@ -197,31 +197,31 @@
         var arm = Number(item.ch.getAttribute('data-arm') || 0);
         var color = ARM_VIVID[arm] || ARM_VIVID[0];
         var variant = item.idx % 3;
-        var flickY = variant === 0 ? -4.0 : variant === 1 ? 3.8 : -2.6;
         var g = el('g', { 'class': 'dock-wash-g is-painted' + (item.isPrimary ? ' is-primary' : '') });
         g.appendChild(el('path', {
           'class': 'dock-wash-outer',
-          d: buildYuasaMainSlash(rx, ry, rw, rh, variant, 7.5, 9.5, 2.8, dw + 8),
+          d: buildYuasaMainSlash(rx, ry, rw, rh, variant, 7, 9, 2.5, dw + 8),
           fill: color,
         }));
         g.appendChild(el('path', {
           'class': 'dock-wash-core',
-          d: buildYuasaOverprintSlash(rx, ry, rw, rh, variant, dw + 6),
+          d: buildYuasaOverprintSlash(rx, ry, rw, rh, variant, dw + 8),
           fill: color,
         }));
-        var deg = variant === 1 ? 14 : -12;
-        var flecks = [
-          { cx: Math.min(dw + 7, rx + rw + 11 + variant), cy: ry + rh * 0.5 + flickY, frx: 2.3, fry: 1.2, rot: deg },
-          { cx: Math.min(dw + 8, rx + rw + 14 - variant * 0.5), cy: ry + rh * 0.5 + flickY * 1.45 + (variant === 0 ? -3.0 : 3.6), frx: 1.4, fry: 0.95, rot: -deg * 0.8 },
-        ];
-        if (item.isPrimary) {
-          flecks.push({ cx: Math.max(-6, rx - 10), cy: ry + (variant === 1 ? rh + 3.0 : -3.0), frx: 1.8, fry: 1.0, rot: deg });
-        }
-        flecks.forEach(function (fl) {
+        var fx1 = Math.min(dw + 7, rx + rw + 6);
+        var fy1 = ry + rh * 0.35;
+        var fx2 = Math.max(-6, rx - 5);
+        var fy2 = ry + rh * 0.72;
+        [
+          { cx: fx1, cy: fy1, frx: 1.9, fry: 1.0, rot: variant === 1 ? 14 : -14 },
+          { cx: fx2, cy: fy2, frx: 1.35, fry: 0.85, rot: variant === 1 ? -10 : 12 },
+        ].forEach(function (fl) {
           g.appendChild(el('ellipse', {
             'class': 'dock-wash-fleck',
-            cx: fl.cx.toFixed(1), cy: fl.cy.toFixed(1),
-            rx: fl.frx.toFixed(1), ry: fl.fry.toFixed(1),
+            cx: fl.cx.toFixed(1),
+            cy: fl.cy.toFixed(1),
+            rx: fl.frx.toFixed(1),
+            ry: fl.fry.toFixed(1),
             transform: 'rotate(' + fl.rot + ' ' + fl.cx.toFixed(1) + ' ' + fl.cy.toFixed(1) + ')',
             fill: color,
           }));
@@ -265,23 +265,22 @@
       var cLayer = el('g', { 'class': 'cta-wash-layer', filter: 'url(#pc-cta-wash-0)', 'pointer-events': 'none' });
       var cg = el('g', { 'class': 'cta-wash-g is-painted' });
       var rx = 10;
+      var ry = 3;
       var rw = Math.max(80, cw - 20);
-      var ry = 4;
-      var rh = Math.max(18, ch - 8);
+      var rh = Math.max(24, ch - 6);
       cg.appendChild(el('path', {
         'class': 'cta-wash-outer',
-        d: buildYuasaMainSlash(rx, ry, rw, rh, 0, 6, 7, 1.8, cw - 5),
+        d: buildYuasaMainSlash(rx, ry, rw, rh, 0, 7, 9, 2.2, cw - 2),
         fill: color,
       }));
       cg.appendChild(el('path', {
         'class': 'cta-wash-core',
-        d: buildYuasaOverprintSlash(rx, ry, rw, rh, 0, cw - 6),
+        d: buildYuasaOverprintSlash(rx, ry, rw, rh, 0, cw - 3),
         fill: color,
       }));
       [
-        { cx: Math.max(3, Math.min(cw - 3, cw - 5)), cy: Math.max(3, Math.min(ch - 3, ch * 0.34)), frx: 2.3, fry: 1.2, rot: -14 },
-        { cx: Math.max(3, Math.min(cw - 3, cw - 8)), cy: Math.max(3, Math.min(ch - 3, ch * 0.72)), frx: 1.6, fry: 1.0, rot: 12 },
-        { cx: Math.max(3, Math.min(cw - 3, 5)), cy: Math.max(3, Math.min(ch - 3, ch * 0.28)), frx: 1.8, fry: 1.0, rot: -10 },
+        { cx: Math.max(3, Math.min(cw - 3, cw - 6)), cy: ch * 0.30, frx: 1.9, fry: 1.0, rot: -14 },
+        { cx: 6, cy: ch * 0.74, frx: 1.35, fry: 0.85, rot: 12 },
       ].forEach(function (fl) {
         cg.appendChild(el('ellipse', {
           'class': 'cta-wash-fleck',

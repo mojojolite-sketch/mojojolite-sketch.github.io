@@ -292,7 +292,7 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 12px;
   cursor: pointer;
-  padding: 2px 0;
+  padding: 2px 4px;
 }
 .pnp-close:hover { color: var(--ink); }
 .pnp-title {
@@ -860,12 +860,12 @@ svg.has-focus .cs-hub-lbl.is-active,
 .dock-wash-g.is-painted {
   animation: pcYuasaSlash 210ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
-.dock-wash-outer { mix-blend-mode: multiply; opacity: 0.22; }
-.dock-wash-core { mix-blend-mode: multiply; opacity: 0.20; }
-.dock-wash-fleck { mix-blend-mode: multiply; opacity: 0.36; }
+.dock-wash-outer { mix-blend-mode: multiply; opacity: 0.21; }
+.dock-wash-core { mix-blend-mode: multiply; opacity: 0.16; }
+.dock-wash-fleck { mix-blend-mode: multiply; opacity: 0.34; }
 .dock-wash-g.is-primary .dock-wash-outer { opacity: 0.28; }
-.dock-wash-g.is-primary .dock-wash-core { opacity: 0.25; }
-.dock-wash-g.is-primary .dock-wash-fleck { opacity: 0.46; }
+.dock-wash-g.is-primary .dock-wash-core { opacity: 0.21; }
+.dock-wash-g.is-primary .dock-wash-fleck { opacity: 0.44; }
 .sec-chip {
   position: relative;
   z-index: 2;
@@ -996,12 +996,12 @@ svg.has-focus .cs-hub-lbl.is-active,
 .cta-wash-g.is-painted {
   animation: pcYuasaSlash 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
-.cta-wash-outer { mix-blend-mode: multiply; opacity: 0.24; transition: opacity 150ms ease; }
-.cta-wash-core { mix-blend-mode: multiply; opacity: 0.22; transition: opacity 150ms ease; }
-.cta-wash-fleck { mix-blend-mode: multiply; opacity: 0.38; transition: opacity 150ms ease; }
-.pnp-sector-cta.is-hovered .cta-wash-outer { opacity: 0.32; }
-.pnp-sector-cta.is-hovered .cta-wash-core { opacity: 0.29; }
-.pnp-sector-cta.is-hovered .cta-wash-fleck { opacity: 0.50; }
+.cta-wash-outer { mix-blend-mode: multiply; opacity: 0.21; transition: opacity 150ms ease; }
+.cta-wash-core { mix-blend-mode: multiply; opacity: 0.16; transition: opacity 150ms ease; }
+.cta-wash-fleck { mix-blend-mode: multiply; opacity: 0.34; transition: opacity 150ms ease; }
+.pnp-sector-cta.is-hovered .cta-wash-outer { opacity: 0.29; }
+.pnp-sector-cta.is-hovered .cta-wash-core { opacity: 0.22; }
+.pnp-sector-cta.is-hovered .cta-wash-fleck { opacity: 0.44; }
 
 .cos-legend {
   display: flex;
@@ -1020,10 +1020,77 @@ svg.has-focus .cs-hub-lbl.is-active,
 .cl-bead-single { width: 7px; height: 7px; border-radius: 50%; background: #176b5e; display: inline-block; opacity: 0.36; }
 .cl-dot { width: 5px; height: 5px; border-radius: 50%; display: inline-block; opacity: 0.42; }
 
-.portal-node-panel { max-height: 640px; overflow-y: auto; padding-bottom: 24px; }
+.portal-node-panel { max-height: 640px; overflow-y: auto; padding-right: 14px; padding-bottom: 24px; scrollbar-gutter: stable; }
 .portal-node-panel .pnp-head { flex-wrap: nowrap; align-items: center; gap: 8px; }
 .portal-node-panel .pnp-meta { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.portal-node-panel .pnp-head-actions { flex-shrink: 0; white-space: nowrap; gap: 10px; }
+.portal-node-panel .pnp-head-actions { flex-shrink: 0; white-space: nowrap; gap: 10px; padding-right: 2px; }
+@media (max-width: 980px) {
+  .portal-node-panel { padding-right: 0; scrollbar-gutter: auto; }
+}
+
+/* Scheme A: pale full-height 2-layer gouache block behind portal H1 + matching hover block on topbar date */
+:root { --mast-gouache: #1aa384; }
+html[data-theme="cobalt"] { --mast-gouache: #2474d6; }
+html[data-theme="slate"] { --mast-gouache: #18a0b5; }
+html[data-theme="leuchtturm"] { --mast-gouache: #e54d34; }
+.folio-mast-title {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+.folio-mast-text {
+  position: relative;
+  z-index: 1;
+}
+.folio-mast-wisp {
+  position: absolute;
+  left: -8px;
+  right: -10px;
+  bottom: -2px;
+  width: calc(100% + 18px);
+  max-width: none;
+  height: 32px;
+  color: var(--mast-gouache, #1aa384);
+  opacity: 1;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+  overflow: visible;
+}
+.folio-mast-outer { opacity: 0.11; }
+.folio-mast-core { opacity: 0.08; }
+.folio-mast-fleck { opacity: 0.19; }
+.topbar-datum-val {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+.topbar-datum-wisp {
+  position: absolute;
+  left: -7px;
+  right: -7px;
+  top: -3px;
+  bottom: -3px;
+  width: calc(100% + 14px);
+  max-width: none;
+  height: calc(100% + 6px);
+  color: var(--mast-gouache, #1aa384);
+  opacity: 0;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: -1;
+  overflow: visible;
+  transition: opacity 160ms linear;
+}
+.topbar-datum-outer { opacity: 0.12; }
+.topbar-datum-core { opacity: 0.09; }
+.topbar-datum-fleck { opacity: 0.20; }
+.topbar-datum-val:hover .topbar-datum-wisp {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .topbar-datum-wisp { transition: none !important; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .cs-vec-glow, .cs-vec-core, .cs-hanko-ripple, .dock-wash-g, .cta-wash-g { animation: none !important; }

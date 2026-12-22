@@ -146,24 +146,24 @@ a:hover {
 }
 .wb-st-wash-outer {
   mix-blend-mode: multiply;
-  opacity: 0.21;
+  opacity: 0.30;
 }
 .wb-st-wash-core {
   mix-blend-mode: multiply;
-  opacity: 0.19;
+  opacity: 0.22;
 }
 .wb-st-wash-fleck {
   mix-blend-mode: multiply;
-  opacity: 0.34;
+  opacity: 0.38;
 }
 .wb-st-wash-g.is-primary .wb-st-wash-outer {
-  opacity: 0.27;
+  opacity: 0.44;
 }
 .wb-st-wash-g.is-primary .wb-st-wash-core {
-  opacity: 0.24;
+  opacity: 0.30;
 }
 .wb-st-wash-g.is-primary .wb-st-wash-fleck {
-  opacity: 0.44;
+  opacity: 0.50;
 }
 .wb-st-link-glow {
   fill: none;
@@ -1154,4 +1154,220 @@ a:hover {
   .wb-onto-toolbar {
     align-items: stretch;
   }
+}
+
+/* === Compact desktop top rhythm so svg#wb-st-svg stays <= 165px === */
+@media (min-width: 761px) {
+  .site-topbar { padding-top: 8px; padding-bottom: 8px; }
+  .wb-cv-section { padding: 6px 0 12px; }
+  .wb-cv-hero { margin-bottom: 4px; }
+  .wb-st-head { margin-top: 4px; margin-bottom: 4px; }
+}
+
+/* === Personal Benchmarks · Aligned to CV Spine, Scale (15.5 / 13 / 10.5px) & 212px Height === */
+.pbS-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.pbS-section {
+  --pb-en-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --pb-zh-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --pb-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  padding: 14px 0 16px;
+  font-weight: 400;
+  color: var(--ink);
+}
+.pbS-section *,
+.pbS-section *::before,
+.pbS-section *::after {
+  box-sizing: border-box;
+  font-weight: 400;
+}
+.pbS-section :where(button, a) {
+  font: inherit;
+  font-weight: 400;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: left;
+}
+.pbS-head .wb-kg-title {
+  font-family: var(--pb-en-serif);
+  font-size: 15.5px;
+  line-height: 1.3;
+  margin: 0;
+}
+.pbS-section button:focus:not(:focus-visible),
+.pbS-section a:focus:not(:focus-visible) {
+  outline: none;
+}
+.pbS-section button:focus-visible,
+.pbS-section a:focus-visible {
+  outline: 1.5px solid var(--ink);
+  outline-offset: 2px;
+}
+.pbS-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-bottom: 12px;
+}
+.pbS-body {
+  display: grid;
+  grid-template-columns: 188px minmax(0, 1fr);
+  gap: 0 21px;
+  align-items: start;
+}
+.pbS-spine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding-top: 2px;
+}
+.pbS-spine::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 11px;
+  bottom: 22px;
+  width: 1px;
+  background: var(--rule-strong);
+}
+.pbS-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 16px;
+  gap: 1px;
+  color: var(--ink);
+}
+.pbS-dot {
+  position: absolute;
+  left: 0.5px;
+  top: 5px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--c);
+  z-index: 1;
+  transition: background-color 140ms ease;
+}
+.pbS-item.is-active .pbS-dot { background: var(--c); }
+.pbS-item-name-wrap {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 2px;
+}
+.pbS-item-name {
+  position: relative;
+  z-index: 1;
+  font-family: var(--pb-en-serif);
+  font-size: 13px;
+  line-height: 1.25;
+  color: var(--ink-body);
+  white-space: nowrap;
+}
+.pbS-item:hover .pbS-item-name,
+.pbS-item.is-active .pbS-item-name { color: var(--ink); }
+.pbS-item-meta {
+  font-family: var(--pb-zh-sans);
+  font-size: 10.5px;
+  line-height: 1.32;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.pbS-wisp {
+  position: absolute;
+  left: -2px;
+  bottom: -2px;
+  width: calc(100% + 5px);
+  height: 8px;
+  opacity: 0;
+  mix-blend-mode: multiply;
+  transition: opacity 160ms linear;
+  pointer-events: none;
+  z-index: 0;
+}
+.pbS-wisp path,
+.pbS-wisp circle { fill: var(--c, #1d5c47); }
+.pbS-item:hover .pbS-wisp { opacity: 0.30; }
+.pbS-item.is-active .pbS-wisp { opacity: 0.48; }
+.pbS-stage { min-width: 0; }
+.pbS-context {
+  margin: 0 0 6px;
+  font-family: var(--pb-zh-sans);
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.pbS-chart-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.pbS-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--pb-mono);
+}
+.pbS-series { cursor: pointer; transition: opacity 160ms linear; }
+.pbS-series.is-dim { opacity: 0.16; }
+.pbS-halo { opacity: 0; transition: opacity 160ms linear; mix-blend-mode: multiply; pointer-events: none; }
+.pbS-series.is-lit .pbS-halo { opacity: 0.24; }
+.pbS-node-val { opacity: 0; transition: opacity 150ms linear; pointer-events: none; }
+.pbS-series.is-lit .pbS-node-val { opacity: 1; }
+.pbS-line-main { mix-blend-mode: multiply; }
+.pbS-whisper-bar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 6px;
+}
+.pbS-whisper {
+  margin: 0;
+  font-family: var(--pb-zh-sans);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 760px) {
+  .pbS-body { grid-template-columns: minmax(0, 1fr); gap: 10px 0; }
+  .pbS-spine {
+    flex-direction: row;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 18px;
+    padding: 2px 24px 4px 0;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%);
+  }
+  .pbS-spine::-webkit-scrollbar { display: none; }
+  .pbS-spine::before { display: none; }
+  .pbS-item { flex: 0 0 auto; min-height: 40px; justify-content: center; padding: 4px 0 4px 14px; }
+  .pbS-dot { top: 10px; transform: none; }
+  .pbS-svg { min-width: 580px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pbS-wisp, .pbS-dot, .pbS-series, .pbS-halo, .pbS-node-val { transition: none !important; }
 }
