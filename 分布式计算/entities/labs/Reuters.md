@@ -33,6 +33,6 @@
 
 关联文章：[《ING 5 亿美元数据中心贷款抛售与 Project Jupiter 不可抗力：AI 基建信贷定价裂变》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)
 
-> 追查结论摘要：观点：荷兰国际集团（ING）通过 BWIC 折价抛售 \$500M 纯数据中心贷款包（含 Project Jupiter 份额，二级报价已跌至 89–91 美分），叠加 Oracle 就新墨西哥州 Project Jupiter 发出不可抗力通知与马斯克公开质疑软银燃机违约，标志 AI 算力基建正从“无差别抢装”转入项目级电力审批与信用分化阶段。
+> 追查结论摘要：观点：ING折价抛售\$500M纯数据中心贷款，AI基建信贷步入分层定价，叠加Oracle发出不可抗力通知与软银燃机违约争议，电力审批与管线路权正重塑项目信用溢价。
 
 - [《ING 5 亿美元数据中心贷款抛售与 Project Jupiter 不可抗力：AI 基建信贷定价裂变》](../../blogs/%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md)：核实 ING \$500M 数据中心贷款 BWIC 拍卖（含 \$25M Project Jupiter 切片，报价 89–91 美分）、Oracle 不可抗力通知与四方延期利息传导模型；穿透 FERC ER27-126-000（77 台 GE Vernova 燃机共 9.91 GW MFO）、SB Energy S-1 招股书、FTC 马斯克收购 APR Energy（\>1.1 GW TM2500 车队）与 GEV 26Q3 SRA 槽位结构，论证「软银燃机违约」实指砍掉 16 台 TM2500 高价过渡电源或 SRA 槽位展期，而真正风险在于空气许可、气源管线与项目融资三无导致的 12–24 个月并网延期。

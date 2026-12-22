@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 [本地原件归档](../../../raw/e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba) · 固定材料版本 `digest-material-e593a16c8e68d6e666e3e93eae1fb7e07929d2bbbae021268b8e368b082fbdba@1` · [一手原站](https://github.com/MiniMax-AI/MFlashKV) · [触发线索（AI寒武纪）](https://mp.weixin.qq.com/s/iRcUqM8pmK4M2zQzw1HCJg)
 
 ## 观点
-- 观点：MFlashKV 将稀疏注意力的「何时选块」与「选块粒度」转为联合训练变量，以 420B token 续训与 14.2 倍 FP4 压缩换取 1.5 层确定性异步读盘窗口，在 1,920 并发跑出全 HBM 峰值 1.39 倍吞吐；但开源仅含底层 I/O 引擎与三家 SSD 白名单。
+- 观点：==MFlashKV 将稀疏注意力的「何时选块」与「选块粒度」转为联合训练变量，以 420B token 续训与 14.2 倍 FP4 压缩==换取 1.5 层确定性异步读盘窗口，在 1,920 并发跑出全 HBM 峰值 1.39 倍吞吐；但开源仅含底层 I/O 引擎与三家 SSD 白名单。
 - 定义：MFlashKV 是 MiniMax 联合北大与国科大提出的模型-存储协同稀疏注意力引擎，取消主机 DRAM KV 层，将历史 KV 卸载至分布式 NVMe SSD，HBM 仅留 FP4 索引、首尾块与 exact-LRU 热池。
 - 背景与归属：2026-12-07 开源 `MiniMax-AI/MFlashKV`（MIT）与 35 页报告，依托 3 万亿参数 MiniMax-M4 验证，绕开 HBM（\$220/GB）转向 SSD（\$1.25/GB）。
 

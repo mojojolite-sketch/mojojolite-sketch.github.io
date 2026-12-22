@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 [本地原件归档](../../../raw/ec57e74b4c59a687b91670909f077cec5461746b07e97b9cc849c9d6125319b3) · 固定材料版本 `digest-material-ec57e74b4c59a687b91670909f077cec5461746b07e97b9cc849c9d6125319b3@1` · [一手原站](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) · [触发线索（晚点再听LaterCast）](https://mp.weixin.qq.com/s/xp8Kjky3qJL6BpP9MyfiZQ)
 
 ## 观点
-- 观点：Anthropic 将软件工程的稀缺约束从手写代码迁移至可验证信号（Oracle）与 CPU 沙盒底座，借代理闭环半年内完成 Messages API 迁 Rust 与 Managed Agents 重构，并同步推动版本控制与研发组织向 AI 原生形态演进。
+- 观点：==Anthropic 将软件工程的稀缺约束从手写代码迁移至可验证信号（Oracle）与 CPU 沙盒底座，借代理闭环半年内完成 Messa==ges API 迁 Rust 与 Managed Agents 重构，并同步推动版本控制与研发组织向 AI 原生形态演进。
 - 定义：Claude Platform 工程负责人 Katelyn Lesse 复盘 2026 年 Anthropic 平台架构重构、Scion 代码基建、PR 风险分类与无手写代码面试体系。
 - 背景与归属：基于 The Pragmatic Engineer 2026-11-25 访谈（Gergely Orosz 对话 Katelyn Lesse）及官方工程博客；依托内部无限算力与高资深比团队。
 

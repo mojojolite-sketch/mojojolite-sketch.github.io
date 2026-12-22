@@ -32,7 +32,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 
 ## 观点
 
-- 观点：CPU-ARC 将前沿模型离线推理轨迹编译为 Python 语义函数网络，在线仅靠本地 CPU 与微调 1B 小模型复用，按云 API 价折算降本 16.3×–291.1× 且 AIME '25/'26 反超 Opus 4.5，但需 13–90 次调用回本且缺端侧延迟实测。
+- 观点：==CPU-ARC 将前沿推理轨迹编译为 Python 语义函数，云价折算降本 16.3×–291.1×==，在线仅靠本地 CPU 与微调 1B 小模型复用且 AIME '25/'26 反超 Opus 4.5，但需 13–90 次调用回本且缺端侧延迟实测。
 - 定义：NVIDIA LPR Lab 混合式系统级缓存（SLC）框架（arXiv:2611.09891v1，2026-11-06），解耦求解与执行，属 Project Moonshot LFI 计划。
 - 背景与归属：作者 Peter Belcak、Greg Heinrich、Saurav Muralidharan、Shizhe Diao、Pavlo Molchanov；目标 <\$1,000、40 W、>=15 tok/s 端侧系统；代码权重未开源。
 
@@ -41,7 +41,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 ![触发稿配图 · Gaurav 关于构建成本与回本次数的推文卡](assets/auto_web_be551686_fig2.webp)
 <!-- primary-visual-gallery:end -->
 
-## 旧范式痛点与系统级缓存基线对照
+## 旧范式痛点与工程基线对照
 
 大模型推理高成本源于将「任务求解（探索推理路径）」与「方案执行（代入参数算结果）」混为一谈，同类查询每次从零重算。论文 Table 1 以 MATH-500 典型题说明：原题问「How many positive whole-number divisors does 196 have?」（2^2 × 7^2，得 9 个）；句法重述（Rephrased，equiparametric）改问「Find how many positive integers evenly divide 196」，参数重设（Reparameterized，equiphrasal）替换为 144（2^4 × 3^2，得 15 个），底层推理步骤一致。
 
@@ -50,11 +50,15 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "lead_sidek
 - 单体式缓存（Monolithic caching）：含临时前缀缓存（ephemeral prefix caching）、程序化对话缓存（programmatic conversation caching）与语义查询匹配（semantic query matching），存 KV 缓存（注意力历史 token 显存张量）或 Mamba 隐藏状态，显存带宽贵且对微小扰动脆弱。
 - 模块化缓存（Modular caching）：将上下文拆为逻辑步骤再喂给大模型加速，仍需大模型完整重跑推理。
 
+CPU-ARC 引入代理式推理缓存（Reasoning Caching，将大模型离线探索出的推理轨迹固化为可复用的轻量执行单元），通过一次性高额离线编译换取高频在线极低成本执行，将求解与执行彻底解耦。
+
 ## 语义函数原语、五阶段构建与 O(1) 编译
 
 CPU-ARC 将可复用逻辑封装为签名 `Context -> dict[str, Any]` 的 Python 语义函数（结合确定性代码与受控小模型调用的执行单元），以自然语言描述与示例检索绑定依赖，运行时仅暴露七类受控原语：`load`、`do`、`narrate`（审计轨迹）、`lm`、`extract`、`convert`/`smart_convert`（`ast.literal_eval` 校验）与 `invoke_tool`。
 
 离线由 Builder（开启 4,096 tokens 思考的 Claude Opus 4.5）按五阶段合成：输入输出隔离、逻辑分解、参数识别、自底向上规划（fine/medium/coarse）及迭代实现与双阶段验证（含 `narrate()` 密度校验、子函数单测、原参数核对与 N 轮 Target 抽取往返测试）。在线调用（IS1–IS4）在本地 CPU 运行：先用 300M Embedding Gemma（768 维）在 CPU FAISS（近似最近邻向量检索库）命中入口模板（低相似度或异常回落云端 Source），再由 SFT 微调 Llama 3.2 1B（20% 真实日志经 Opus 4.5 扩增 10 倍合成数据，用 `trl` `SFTTrainer` 以 BFloat16、lr=2e-5 微调）抽取结构化参数并执行函数网络；函数图稳定后可静态编译为 O(1) Python 模块，剥离嵌入模型与向量库。
+
+- 前沿模型每次重算同类长推理成本高且易在末步算错 → Builder 离线将轨迹编译为 Python 语义函数并由 1B 小模型抽参执行 → ==7/8 基准持平或反超 Source，云 API 折算降本 16.3×–291.1×==。
 
 ## 八项基准实测与回本阈值
 
@@ -72,6 +76,8 @@ CPU-ARC 将可复用逻辑封装为签名 `Context -> dict[str, Any]` 的 Python
 | SciBench | 85.2% → 88.2% | 97.5% / 98.8% / 96.4% | \$0.0434 / \$0.0005（83.0×） | \$1.2572（29.0×） |
 
 Builder 单条耗 16.46 万–59.77 万输入 tokens（需同邻域调用 13–90 次回本）；复杂题如 GPQA Diamond 单次 Extractor 耗 18,175 输入 tokens、Target 输出 4,519 tokens，降本倍数低于纯算术题。
+
+- 离线 Builder 单条编译耗资 \$0.85–\$1.78（12.1×–83.7× Source 价） → 仅当同邻域高频复用跨越 13–90 次阈值方可摊薄成本 → ==适合稳定核算与合规流程，开放创造或工具频变场景易回落云端==。
 
 ## 工程边界与可复现条件
 

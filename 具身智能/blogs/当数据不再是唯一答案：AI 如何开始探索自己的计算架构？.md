@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：在数据、损失与优化配方保持不变的前提下，MetaCircle AI 用元模型搜出的信号分流与时序差分（Δt）计算图替换 MLP、ViT 与 U-Net，跨三类世界模型以更少或同等参数取得平均 49.6% 指标提升，但元模型本身未开源且未经真机验证。
+- 观点：==在数据、损失与优化配方保持不变的前提下，MetaCircle AI 用元模型搜出的信号分流与时序差分（Δt）计算图替换 MLP、ViT==与 U-Net，跨三类世界模型以更少或同等参数取得平均 49.6% 指标提升，但元模型本身未开源且未经真机验证。
 - 定义：由 MetaCircle AI 联合复旦大学物理系与清华大学 AI 学院研究者发起的受控架构消融实验，覆盖控制类（SuperMimic）、表征类（V-JEPA）与生成类（DIAMOND）三类世界模型。
 - 背景与归属：依据 MetaCircle AI 2026-11 研究博客（作者 Bangzhe Huang、Ziming Liu）与开源仓库 `MetaCircleAI/supermimic-speedrun` 整理；团队正开发闭源元模型并对外征集任务，搜索算力成本未公开。
 

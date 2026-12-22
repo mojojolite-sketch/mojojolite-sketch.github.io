@@ -514,7 +514,7 @@
             '<circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.5"/>' +
             '<line x1="10.7" y1="10.7" x2="14" y2="14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>' +
           '</svg>' +
-          '<input type="search" id="rw-omnibox-input' + suffix + '" class="rw-omnibox-input" placeholder="检索全站 ⌘K" autocomplete="off" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop' + suffix + '" />' +
+          '<input type="search" id="rw-omnibox-input' + suffix + '" class="rw-omnibox-input" placeholder="检索全站 ⌘K" autocomplete="off" enterkeyhint="search" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="检索全站 (⌘K)" aria-expanded="false" aria-controls="rw-omnibox-drop' + suffix + '" />' +
           '<button type="button" class="rw-omnibox-clear" id="rw-omnibox-clear' + suffix + '" aria-label="清空检索" hidden>×</button>' +
         '</div>' +
         '<div class="rw-omnibox-drop" id="rw-omnibox-drop' + suffix + '" hidden>' +
@@ -542,11 +542,31 @@
         lastMatches: [],
       };
 
+      function syncPlaceholder() {
+        if (!inst.inputEl) return;
+        const isNarrow = typeof window !== 'undefined' && window.innerWidth <= 760;
+        if (isNarrow && !inst.isOpen) {
+          inst.inputEl.placeholder = '检索';
+        } else if (isNarrow && inst.isOpen) {
+          inst.inputEl.placeholder = '检索全站导读、主体或赛道…';
+        } else {
+          inst.inputEl.placeholder = '检索全站 ⌘K';
+        }
+      }
+
       function syncInputControls() {
         const hasVal = Boolean(inst.inputEl && inst.inputEl.value);
         if (inst.clearEl) inst.clearEl.hidden = !hasVal;
         if (inst.kbdEl) inst.kbdEl.hidden = inst.isOpen || hasVal;
+        syncPlaceholder();
       }
+      window.addEventListener('resize', syncPlaceholder, { passive: true });
+      syncPlaceholder();
+      wrap.querySelector('.rw-omnibox-bar')?.addEventListener('click', function (ev) {
+        if (ev.target.closest('.rw-omnibox-clear')) return;
+        if (!inst.isOpen) openDrop(false);
+        else inst.inputEl?.focus();
+      });
 
       function syncScopeButtons() {
         wrap.querySelectorAll('[data-rw-scope]').forEach(function (x) {
@@ -683,11 +703,30 @@
         }).join('');
       }
 
+      function syncDropViewportPos() {
+        if (!inst.isOpen || !inst.dropEl || !inst.boxEl) return;
+        const barEl = inst.boxEl.querySelector('.rw-omnibox-bar') || inst.boxEl;
+        const rect = barEl.getBoundingClientRect();
+        const vv = window.visualViewport;
+        const vh = vv ? vv.height : window.innerHeight;
+        const vTop = vv ? vv.offsetTop : 0;
+        const topPx = Math.max(44, Math.round(rect.bottom + 6));
+        const maxH = Math.max(160, Math.round(vh + vTop - topPx - 12));
+        inst.dropEl.style.setProperty('--rw-drop-top', topPx + 'px');
+        inst.dropEl.style.setProperty('--rw-drop-maxh', maxH + 'px');
+      }
+      if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', syncDropViewportPos, { passive: true });
+        window.visualViewport.addEventListener('scroll', syncDropViewportPos, { passive: true });
+      }
+      window.addEventListener('resize', syncDropViewportPos, { passive: true });
+
       function openDrop(selectText) {
         inst.isOpen = true;
         inst.boxEl.classList.add('is-open');
         inst.dropEl.hidden = false;
         inst.dropEl.style.display = '';
+        syncDropViewportPos();
         if (inst.inputEl) {
           inst.inputEl.setAttribute('aria-expanded', 'true');
           if (document.activeElement !== inst.inputEl) inst.inputEl.focus();
@@ -1214,6 +1253,19 @@
       violet: { main: '#6d5bd0', ink: '#4b3ba6' },
       cobalt: { main: '#2474d6', ink: '#1a4f9c' },
     };
+    const SECTOR_YUASA = {
+      '具身智能': { main: '#1aa384', ink: '#146e5b' },
+      'AI训练与数据': { main: '#1696a8', ink: '#0d6873' },
+      '分布式计算': { main: '#2474d6', ink: '#1a4f9c' },
+      '视频与传感器分析': { main: '#3d6b99', ink: '#264b70' },
+      'AI应用与开发工具': { main: '#e59a16', ink: '#9e6208' },
+      'AI产业与商业': { main: '#d97818', ink: '#944f0a' },
+      '宏观与金融': { main: '#b8861e', ink: '#7c570c' },
+      'AI医药': { main: '#e54d34', ink: '#b3321d' },
+      'Longevity': { main: '#c84b6a', ink: '#8f2c46' },
+      'BookList': { main: '#6d5bd0', ink: '#4b3ba6' },
+    };
+    const SECTOR_NAMES = Object.keys(SECTOR_YUASA);
 
     const reducedMotion = Boolean(
       window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -1322,18 +1374,60 @@
       });
     }
 
+    function matchSectorText(raw) {
+      if (!raw) return '';
+      let txt = String(raw);
+      try { txt = decodeURIComponent(txt); } catch (_e) {}
+      for (let i = 0; i < SECTOR_NAMES.length; i++) {
+        if (txt.indexOf(SECTOR_NAMES[i]) >= 0) return SECTOR_NAMES[i];
+      }
+      return '';
+    }
+
+    function resolveSectorPalette(el) {
+      const href = String(el.getAttribute('href') || '');
+      let sec = matchSectorText(href);
+      if (!sec) {
+        const dsEl = el.closest('[data-sector]');
+        if (dsEl) sec = matchSectorText(dsEl.getAttribute('data-sector'));
+      }
+      if (!sec) {
+        const tr = el.closest('tr');
+        const rSec = tr ? tr.querySelector('.r-sec') : null;
+        if (rSec) sec = matchSectorText(rSec.textContent);
+      }
+      if (!sec) {
+        const row = el.closest('.pnp-art-row, .feed-row, .dispatch-article, .ent-hub-card');
+        if (row) {
+          const metaEl = row.querySelector('.pnp-art-meta, .feed-sec, .dispatch-meta, .ent-hub-meta');
+          if (metaEl) sec = matchSectorText(metaEl.textContent);
+        }
+      }
+      if (!sec && typeof window !== 'undefined' && window.location) {
+        sec = matchSectorText(window.location.pathname || '');
+      }
+      return (sec && SECTOR_YUASA[sec]) ? SECTOR_YUASA[sec] : null;
+    }
+
     function resolvePalette(el) {
       if (isTopbarIcon(el)) return resolveTopbarIconPalette(el);
       const toneHost = el.closest('[data-tone]');
       const toneKey = toneHost ? toneHost.getAttribute('data-tone') : '';
       if (toneKey && TONE_YUASA[toneKey]) return TONE_YUASA[toneKey];
-      const theme = document.documentElement.getAttribute('data-theme') || 'pine';
-      const th = THEME_YUASA[theme] || THEME_YUASA.pine;
       const href = String(el.getAttribute('href') || '');
       const isExt = el.getAttribute('target') === '_blank'
         || /^https?:\/\//i.test(href)
         || el.matches('.rail-actions a, .pnp-head-actions a, .dispatch-foot a, .wb-cv-link, .wb-cv-copy');
-      return isExt ? { main: th.ext, ink: th.extInk } : { main: th.main, ink: th.ink };
+      if (isExt) {
+        const themeExt = document.documentElement.getAttribute('data-theme') || 'pine';
+        const thExt = THEME_YUASA[themeExt] || THEME_YUASA.pine;
+        return { main: thExt.ext, ink: thExt.extInk };
+      }
+      const secPal = resolveSectorPalette(el);
+      if (secPal) return secPal;
+      const theme = document.documentElement.getAttribute('data-theme') || 'pine';
+      const th = THEME_YUASA[theme] || THEME_YUASA.pine;
+      return { main: th.main, ink: th.ink };
     }
 
     function isEligible(el) {

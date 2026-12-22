@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 
 ## 观点
 
-- 观点：Game2Player 以「Builder 环境封装 + VLM/代码双玩家除错」将游戏轨迹边际成本从 \$54.7/h 压至 \$0.13/h，但仍依赖闭源强模型且限于暂停时钟回合制。
+- 观点：==Game2Player 以「Builder 环境封装 + VLM/代码双玩家除错」将游戏轨迹边际成本从 \$54.7/h 压至 \$0.==13/h，但仍依赖闭源强模型且限于暂停时钟回合制。
 - 定义：UIUC/UCSB 视觉智能体游戏扩展框架（arXiv:2611.24154v1），以双接口 State API 隔离探针与可见观测。
 - 背景与归属：2026-11-18 论文，开源代码与 4B/9B 模型。
 

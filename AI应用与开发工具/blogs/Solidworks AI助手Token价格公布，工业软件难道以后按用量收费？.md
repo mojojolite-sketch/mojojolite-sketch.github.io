@@ -31,7 +31,7 @@ origin_domain: "other"
 
 ## 观点
 
-- 观点：Dassault Systèmes 借 Blue Tokens（25,000 枚年度包 \$1,250，单枚 \$0.05）把三大 Virtual Companions 引入 800 万+ SOLIDWORKS 工程师，开启「席位订阅 + AI 结果扣费」双轨试验，但单次技能价目未明、仍处 Early Access 且严禁抓客户数据训练，短期对 €6.4B 体量拉动有限。
+- 观点：==达索借 Blue Tokens 为 800 万+ SOLIDWORKS 工程师引入 AI 伴侣==（25,000 枚年度包 \$1,250、单枚 \$0.05），开启「席位订阅 + 结果扣费」双轨试验，但单次技能价目未明、仍处 Early Access 且严禁抓客户数据训练，短期对 €6.4B 体量拉动有限。
 - 定义：达索系统在 3DEXPERIENCE 与 OUTSCALE 主权云为 SOLIDWORKS 推出的三大 AI 伴侣（AURA、LEO、MARIE）及租户共享点数 Blue Tokens。
 - 背景与归属：综合达索官方商城、CEO Manish Kumar 访谈（2026-10-07）、GoEngineer 实测（2026-09-04）与 Q3 2026 财报核验。
 
@@ -39,13 +39,25 @@ origin_domain: "other"
 ![原站图表 · Virtual Companions \> Dassault Systèmes](assets/auto_web_bbb50933_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
+## 旧范式痛点与工程基线对照
+
+工业 CAD 软件在引入生成式 AI 时，两类旧基线方案均存在明显工程与商业摩擦：其一是传统桌面端预测式 AI（如 SOLIDWORKS 既有 Command Predictor），仅能基于历史点击模式推荐下一步单条命令，缺乏物理规律约束与多步推理能力，面对大型机械装配体加载卡顿或跨零件材料核算仍须资深专家逐件手工排查；其二是通用云端 AI 常见的「按输入输出 Token 字数计费 + 客户数据回流训练」范式，前者在复杂图纸与多轮迭代中极易导致企业预算不可控，后者则直接触碰航空航天、汽车与医疗器械客户的图纸知识产权红线。
+
+针对上述断层，达索系统在 3DEXPERIENCE 平台与自建 OUTSCALE 主权云上推出三大 Virtual Companions（云端智能工程伴侣，分别是负责项目文档与知识检索的 AURA、聚焦大型机械装配体诊断/宏生成与仿真优化的 LEO，以及专注材料科学属性推理的 MARIE），并配套推出按任务结果复杂度分档扣费的租户共享点数 Blue Tokens，将「免费桌面单步命令辅助」与「云端重推理伴侣」清晰切割。
+
 ## Blue Tokens 定价条款、三伴侣架构与隐私精度权衡
 
-2026-07-23，SOLIDWORKS（覆盖超 800 万工程师，CEO 兼研发 VP Manish Kumar）携 19 项 competencies 在 3DEXPERIENCE 平台与自建 OUTSCALE 主权云上线三大 Virtual Companions（须升级至 SOLIDWORKS Design 2026 SP3.0 及以上）：AURA 负责项目文档与工程知识检索，LEO 聚焦大型机械装配体诊断、宏生成与仿真优化，MARIE 专注材料科学属性推理。商业化上，Blue Tokens 直购包为 25,000 枚/年、定价 \$1,250（不含税，\$0.05/枚），绑定五项刚性条款：12 个月到期清零不结转、默认自动续费、售出不可退订、企业租户级共享，且仅限 25 国通过 Public Cloud 直购。
+2026-07-23，SOLIDWORKS（覆盖超 800 万工程师，CEO 兼研发 VP Manish Kumar）携 19 项 competencies 正式上线三大 Virtual Companions（须升级至 SOLIDWORKS Design 2026 SP3.0 及以上）。商业化上，Blue Tokens 直购包为 25,000 枚/年、定价 \$1,250（不含税，\$0.05/枚），绑定五项刚性条款：12 个月到期清零不结转、默认自动续费、售出不可退订、企业租户级共享，且仅限 25 国通过 Public Cloud 直购。
 
-为降低存量客户试用摩擦，每个活跃 SOLIDWORKS 许可一次性赠送 2,000 枚 Blue Tokens，叠加 3DSwymer 赠送 100 枚合 2,100 枚（不按年刷新）；同时桌面端既有传统预测式 AI（如 Command Predictor）继续免费且不耗 Token，将「单步命令辅助」与「云端重推理伴侣」清晰切割。渠道商 GoEngineer 于 2026-09-04 的实测确认该体系仍处 Early Access 阶段。
+为降低存量客户试用摩擦，每个活跃 SOLIDWORKS 许可一次性赠送 2,000 枚 Blue Tokens，叠加 3DSwymer 赠送 100 枚合 2,100 枚（不按年刷新）；同时桌面端既有传统预测式 AI（如 Command Predictor）继续免费且不耗 Token。渠道商 GoEngineer 于 2026-09-04 的实测确认该体系仍处 Early Access 阶段。
 
-在计量与技术架构上，达索采用按任务结果复杂度分档扣费（Low / Moderate / High 三档定性消耗），规避按输入输出 Token 字数计费带来的预算不可控，但商城与渠道文档均未明示三档对应的精确点数。Manish Kumar 在 2026-10-07 访谈中强调，新一代伴侣已从早期仅预测下一步命令的模式跃迁至锚定真实物理规律的 ReAct 推理循环（thinking model）：以 LEO 为例，其可先诊断大型装配体卡顿根因，再自动执行导入紧固件去螺纹（defeaturing）与子装配体 SpeedPaks 轻量化，实测加载最高提速 10×。同期 SOLIDWORKS 2027 核心 CAD 亦同步补齐 Fastener Pattern Assistance、Large Design Review 编辑保存优化、Sheet Metal Stamp on Bend、UV Unwrapping 与多实体组草图约束等客户高频诉求。但在数据合规上，达索严禁抓取客户私有 CAD 模型训练通用模型，仅用自有与合成数据训练；Manish Kumar 坦言这条隐私红线限制了开箱即用精度上限，须待后续开放企业私域微调接口方能大幅跃升。对大型制造业客户而言，这一取舍短期内虽然牺牲了跨行业异形件的一次通过率，却避免了核心图纸与工艺知识产权外泄风险，也是航空航天、汽车与医疗器械客户采购工业 AI 时最关注的前提条件。在合规边界明确的前提下，后续能否开放客户租户级私域微调与明码扣费表，将直接决定付费包复购率。
+在计量与技术架构上，达索采用按任务结果复杂度分档扣费（Low / Moderate / High 三档定性消耗），规避按字数计费带来的预算不可控，但商城与渠道文档均未明示三档对应的精确点数。Manish Kumar 在 2026-10-07 访谈中强调，新一代伴侣已跃迁至锚定真实物理规律的 ReAct 推理循环（thinking model）：以 LEO 为例，其可先诊断大型装配体卡顿根因，再自动执行导入紧固件去螺纹（defeaturing）与子装配体 SpeedPaks 轻量化，实测加载最高提速 10×。同期 SOLIDWORKS 2027 基础 CAD 亦同步补齐 Fastener Pattern Assistance、Large Design Review 编辑保存优化、Sheet Metal Stamp on Bend、UV Unwrapping 与多实体组草图约束等客户高频诉求。
+
+- 大型机械装配体加载卡顿需资深专家手工排查 → LEO 以 ReAct 物理推理循环自动去螺纹并建 SpeedPaks 轻量化 → ==实测装配体加载最高提速 10×，按结果复杂度分三档扣费==。
+
+但在数据合规上，达索严禁抓取客户私有 CAD 模型训练通用模型，仅用自有与合成数据训练；Manish Kumar 坦言这条隐私红线限制了开箱即用精度上限，须待后续开放企业私域微调接口方能大幅跃升。对大型制造业客户而言，这一取舍短期内虽然牺牲了跨行业异形件的一次通过率，却避免了机密图纸与工艺知识产权外泄风险，也是航空航天、汽车与医疗器械客户采购工业 AI 时最关注的前提条件。在合规边界明确的前提下，后续能否开放客户租户级私域微调与明码扣费表，将直接决定付费包复购率。
+
+- 达索严禁抓取客户私有 CAD 模型训练通用模型 → 守住军工汽车医疗图纸合规红线但限制开箱异形件一次通过率 → ==付费包复购率取决于后续开放租户私域微调与明码扣费表==。
 
 ## Q3 2026 财报底座与云转型成色
 
@@ -59,7 +71,7 @@ origin_domain: "other"
 
 ## 交叉核查与口径边界
 
-本工作台核查确认 Blue Tokens 商城条款、Manish Kumar 访谈与 Q3 2026 财报核心数字均有一手支撑；边界在于达索未公开单次技能精确扣费表与 Blue Tokens 独立营收，且投资者关系站 403、帮助中心 JS 壳与官方说明页超时导致部分细则待补。本工作台推断，工业软件短期将以「席位年费保底 + 高算力仿真/AI 伴侣按量叠加」演进，短期难以颠覆席位制基本盘。
+本工作台核查确认 Blue Tokens 商城条款、Manish Kumar 访谈与 Q3 2026 财报主要数字均有一手支撑；边界在于达索未公开单次技能精确扣费表与 Blue Tokens 独立营收，且投资者关系站 403、帮助中心 JS 壳与官方说明页超时导致部分细则待补。本工作台推断，工业软件短期将以「席位年费保底 + 高算力仿真/AI 伴侣按量叠加」演进，短期难以颠覆席位制基本盘。
 
 ---
 

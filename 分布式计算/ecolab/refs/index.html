@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <title>Ecolab Inc. (NYSE: ECL) — /w Tearsheet</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -303,7 +303,12 @@
       font-size: 12px;
     }
     a.src-link:hover { text-decoration: underline; }
-  </style>
+    /* ts-mobile-20261222 */
+  @media (max-width: 760px) {
+    body { overflow-x: clip; padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(14px, env(safe-area-inset-right)); padding-bottom: max(32px, env(safe-area-inset-bottom)); }
+    table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  }
+</style>
 </head>
 <body>
   <div class="container">

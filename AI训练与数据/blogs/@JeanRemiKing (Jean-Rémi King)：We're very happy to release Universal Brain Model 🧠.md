@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "pretraining_arch_scaling", "pattern_id": "jepa_late
 [本地原件归档](../../../raw/f6fc592e6d001d87c7b7fe4471f745ccacb21a0aceb2d081d42af5476c288928) · 固定材料版本 `digest-material-f6fc592e6d001d87c7b7fe4471f745ccacb21a0aceb2d081d42af5476c288928@1` · [一手原站](https://aidemos.atmeta.com/universal-brain/) · [触发线索（X (@JeanRemiKing)）](https://x.com/JeanRemiKing/status/2130621090518974743)
 
 ## 观点
-- 观点：Meta FAIR 联合欧洲多家神经机构发布多模态脑信号基础模型 Universal Brain Model，基于 113,100 小时五类异构脑记录训练并在 NeuralBench 全部五类设备夺冠，但当前仅开源 1.6M–85M 小参数版本、采用非商业许可且精神与神经疾病诊断仍接近随机。
+- 观点：==Meta FAIR 联合欧洲多家神经机构发布多模态脑信号基础模型 Universal Brain Model，基于 113,100 小时==五类异构脑记录训练并在 NeuralBench 全部五类设备夺冠，但当前仅开源 1.6M–85M 小参数版本、采用非商业许可且精神与神经疾病诊断仍接近随机。
 - 定义：Universal Brain Model 是非自回归 Transformer 多模态脑信号基础模型，借设备专属投影层与统一三维空间编码，将五类脑记录映射至同一表征空间。
 - 背景与归属：Meta FAIR 的 Jean-Rémi King 与 Hubert Banville 等联合 ENS-PSL、CNRS、Inria 与 UCSD 发布，采用 CC BY-NC 4.0 非商业许可。
 

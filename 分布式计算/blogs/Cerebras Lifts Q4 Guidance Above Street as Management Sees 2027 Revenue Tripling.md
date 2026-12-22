@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "wafer_sram_nea
 
 ## 观点
 
-- 观点：Cerebras Systems 2026Q3 法定 GAAP 营收 2.108 亿美元（+55% YoY）、毛利率 20.0%、营利率 -106.3%；剔除客户权证摊销与机房代付后 Core 营收 2.309 亿美元（+70% YoY）、毛利率 41.0%、营利率 -14.3%；期末 RPO 261 亿美元，但背负 85 亿美元未开始机房租赁。
+- 观点：==Cerebras Systems 2026Q3 法定 GAAP 营收 2.108 亿美元（+55% YoY）、毛利率 20.0%、营利率== -106.3%；剔除客户权证摊销与机房代付后 Core 营收 2.309 亿美元（+70% YoY）、毛利率 41.0%、营利率 -14.3%；期末 RPO 261 亿美元，但背负 85 亿美元未开始机房租赁。
 - 定义：解析 Cerebras（NASDAQ: CBRS）2026Q3 Form 8-K 与 Form 10-Q 会计口径差异、Q4 指引（3.10–3.30 亿美元）及 700 MW 海外基建绑定结构。
 - 背景与归属：Cerebras 2026-11-12 SEC 法定披露（CIK 0002021728，2026-05 IPO 净募 62.33 亿美元）；管理层偏重 Non-GAAP Core 指标与 2027 翻三倍前景。
 

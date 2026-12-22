@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：上海交大 MVIG、上海创智学院与穹彻智能（Noematrix）推出 UniFlowWAM，在公开底座 LDA-1B 上增设独立 3D 场景流专家并以十目标角色网格训练，部署时以占位符替代流输入实现零深度相机推理，将 ALOHA 真机四任务均值拉至 87.0%（领先 π0.5 18.5 个百分点），但目前限于 1,200 小时中训与单任务 50 条演示微调。
+- 观点：==上海交大 MVIG、上海创智学院与穹彻智能（Noematrix）推出 UniFlowWAM，在公开底座 LDA-1B 上增设独立 3D==场景流专家并以十目标角色网格训练，部署时以占位符替代流输入实现零深度相机推理，将 ALOHA 真机四任务均值拉至 87.0%（领先 π0.5 18.5 个百分点），但目前限于 1,200 小时中训与单任务 50 条演示微调。
 - 定义：拆解 arXiv:2610.30991 在三专家 MMDiT、MotionCrafter 4D VAE 与零流推理上的增量架构改动及跨基准实证。
 - 背景与归属：论文由 Jialin Tian、Zhuofan Li 等主笔，卢策吾与杨立辛指导，2026-10-22 发布，署名 MVIG@SJTU、SII 与穹彻智能。
 

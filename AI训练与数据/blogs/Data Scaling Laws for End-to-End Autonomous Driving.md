@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 ## 观点
 
-- 观点：NVIDIA Research 通过 8,192 小时工业级实测揭示纯模仿学习端到端智驾双重边界——开环精度遵循幂律但 8,192 小时后每提 5% FDE 需增约 273,000 小时数据（ResNet-50 省 63% 数据），而 DRIVE Sim 闭环 MDBF 在 256 小时即停滞于 1 公里，突破须转向闭环交互与世界模型纠偏。
+- 观点：==NVIDIA Research 通过 8,192 小时工业级实测揭示纯模仿学习端到端智驾双重边界——开环精度遵循幂律但 8,192 小时==后每提 5% FDE 需增约 273,000 小时数据（ResNet-50 省 63% 数据），而 DRIVE Sim 闭环 MDBF 在 256 小时即停滞于 1 公里，突破须转向闭环交互与世界模型纠偏。
 - 定义：端到端自动驾驶数据缩放律实证基准（arXiv:2504.04338），采用单帧三相机 ResNet 与 H3 地理围栏切分。
 - 背景与归属：NVIDIA Research 联合高校（CVPR 2025 WAD）；为其转向 Cosmos 与 Alpamayo 闭环后训练提供实证依据。
 

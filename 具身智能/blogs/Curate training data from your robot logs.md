@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 
 ## 观点
 
-- 观点：具身数据基建竞争正转向「低成本从混杂真机日志中筛出高纯度失败样本并锁定模型—数据版本血缘」；Foxglove 借原位 MCAP 指针切片（Datasets）与确定性脚本+视觉 Agent 复核（Automations）打通采集到训练闭环，在 100 条 DROID 实测中 17 分钟对齐 204 事件并纠出 17/38 薄物误报，但仅限云端部署且超额单价未明。
+- 观点：==具身数据基建竞争正转向「低成本从混杂真机日志中筛出高纯度失败样本并锁定模型—数据版本血缘」==；Foxglove 借原位 MCAP 指针切片（Datasets）与确定性脚本+视觉 Agent 复核（Automations）打通采集到训练闭环，在 100 条 DROID 实测中 17 分钟对齐 204 事件并纠出 17/38 薄物误报，但仅限云端部署且超额单价未明。
 - 定义：Foxglove 面向具身智能训练准备推出的两大平台组件——原位零拷贝版本化数据集 Datasets 与脚本/视觉混合质检管线 Automations。
 - 背景与归属：综合 Foxglove 2026-11-19 官方直播（Lev Lazinskiy、Raphael Levy、Mike）与三篇 11-17 工程博文核验；属平台方商业发布。
 

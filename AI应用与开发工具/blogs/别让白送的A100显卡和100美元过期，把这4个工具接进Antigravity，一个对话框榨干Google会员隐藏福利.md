@@ -32,7 +32,7 @@ origin_domain: "other"
 
 ## 观点
 
-- 观点：Google AI 个人 `@gmail.com` 订阅打包 Gemini 4、Colab CCUs、Flow 积分与最高 US\$100/月赠金，配合 Antigravity 与四类 CLI/MCP 工具可压低个人原型成本，但预付激活、不可共享与反爬限制使其难作企业底座。
+- 观点：==Google AI 个人 `@gmail.com` 订阅打包 Gemini 4、Colab CCUs、Flow 积分与最高 US\$10==0/月赠金，配合 Antigravity 与四类 CLI/MCP 工具可压低个人原型成本，但预付激活、不可共享与反爬限制使其难作企业底座。
 - 定义：Google AI Plus/Pro/Ultra 个人配额、GDP 赠金与四套代理工具链实操拆解。
 - 背景与归属：综合 Google One、GDP、Workspace CLI 文档与 GitHub 核验；微信标题「白送 A100 和 100 美元」属夸大。
 

@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/a64913401d33312dafcdaa104ea98299f5ef478729b8186bf164ccb778837638) · 固定材料版本 `digest-material-a64913401d33312dafcdaa104ea98299f5ef478729b8186bf164ccb778837638@1` · [一手原站](https://www.youtube.com/watch?v=JPt21ArQ8Ec)
 
 ## 观点
-- 观点：Y Combinator 剑桥机器人专场四组产学研实践共同表明，纯靠堆叠人类遥操或宽域随机化已触及收益瓶颈，前沿大模型正退居为系统编排与探索编码层，但在记忆过载、高接触灵巧接口、物理参数对齐与长程电机发热漂移上仍存在硬工程断点。
+- 观点：==Y Combinator 剑桥机器人专场四组产学研实践共同表明，纯靠堆叠人类遥操或宽域随机化已触及收益瓶颈，前沿大模型正退居为系统编排与==探索编码层，但在记忆过载、高接触灵巧接口、物理参数对齐与长程电机发热漂移上仍存在硬工程断点。
 - 定义：本次 YC Paper Club 剑桥专场集中检视大模型、世界模型、VLA（视觉-语言-动作端到端控制模型）与双足人形在在线探索编码、技能编排、工业遥操闭环与 Real-to-Sim 动力学对齐四条路径上的真实进展。
 - 背景与归属：YC Ankit Gupta 2026-11-18 剑桥活动录像，讲者含 Yilun Du、Waddle Labs、Tutor Intelligence（累计融资 \$1.17 亿）与 MIT Nolan Fey。
 

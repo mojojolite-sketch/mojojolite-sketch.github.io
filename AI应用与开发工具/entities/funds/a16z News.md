@@ -72,7 +72,7 @@
 
 关联文章：[《Dropbox 3.5 亿美元收购 Tigris 复盘：Agent 云三层楔子、零拷贝分叉与 YCSB 基准核查》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)
 
-> 追查结论摘要：观点：Dropbox 以 \$350M 全现金收购多云对象存储新锐 Tigris Data，借其“存储随计算迁移”零出站费架构与 O(1) 零拷贝分叉能力，切入 DBX Agent Cloud 三层楔子；实测显示 Tigris 小对象读写显著快于 AWS S3 与 Cloudflare R2，但官方 YCSB 宣传页因误贴 R2 写入行将读性能优势从约 25 倍夸大至 86.6 倍。
+> 追查结论摘要：观点：Dropbox 斥资 3.5 亿美元现金收购 Tigris Data 切入智能体有状态存储底座
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

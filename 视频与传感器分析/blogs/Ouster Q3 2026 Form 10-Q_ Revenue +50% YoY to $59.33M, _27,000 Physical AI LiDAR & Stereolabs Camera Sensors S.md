@@ -25,7 +25,7 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5) · 固定材料版本 `digest-material-f0cb95e7958902a5f5b0001a63005a4b7470c23246ec12b8b8204dd0580ba7d5@1` · [一手原站](https://www.sec.gov/edgar/browse/?CIK=0001816581)
 
 ## 观点
-- 观点：非车规物理 AI 传感器厂商 Ouster（NYSE: OUST）2026 Q3 营收 \$59.33M（同比 +50%，含约 \$3M 专利授权），出货超 27,000 台（双目视觉占比超 73%、数字 LiDAR 约 27%），守住 47% Non-GAAP 毛利率（GAAP 43%）。
+- 观点：==非车规物理 AI 传感器厂商 Ouster（NYSE: OUST）2026 Q3 营收 \$59.33M（同比 +50%，含约 \$3M== 专利授权），出货超 27,000 台（双目视觉占比超 73%、数字 LiDAR 约 27%），守住 47% Non-GAAP 毛利率（GAAP 43%）。
 - 定义：数字 LiDAR 与并购 Stereolabs 整合的双目深度视觉相机共同构成工业移动机器人传感底座。
 - 背景与归属：Ouster 2026-11-06 SEC Form 10-Q 法定报表。
 

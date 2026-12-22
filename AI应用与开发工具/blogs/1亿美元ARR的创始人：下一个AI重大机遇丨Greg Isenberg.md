@@ -29,13 +29,9 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 ## 观点
 
-- 观点：Gamma 联创兼 CPO Jon Noronha 复盘其跨越 \$1 亿 ARR 的方法论指出，基座模型能力迅速趋同且代差缩至数月，独立 AI 应用的真实壁垒全在围绕主观审美搭建的 Agent Harness——由约 20 个模型、约 200 次调用构成的云端沙盒、98% 上下文提示工程与小时级在线 A/B 实验飞轮组成。
+- 观点：==Gamma 联创兼 CPO Jon Noronha 复盘其跨越 \$1 亿 ARR 的方法论指出，基座模型能力迅速趋同且代差缩至数月，独==立 AI 应用的真实壁垒全在围绕主观审美搭建的 Agent Harness——由约 20 个模型、约 200 次调用构成的云端沙盒、98% 上下文提示工程与小时级在线 A/B 实验飞轮组成。
 - 定义：Agent Harness 指包裹在基础大模型外围的执行沙盒、工具连接器、Generative UI 与 Visual QA 反馈闭环，专门补齐高审美演示文稿与网页成品的最后一公里。
 - 背景与归属：源自 Greg Isenberg（LCA 联创）2026-10-29 YouTube 专访前 Optimizely 从业者 Jon Noronha；本期由 Anthropic 赞助，LCA 曾与 Gamma 存在商业合作。
-
-<!-- primary-visual-gallery:begin -->
-![原论文 p.6 · ⇣ 关注我，每天为你更新硅谷最新的 AI 创业／科技播客总结，让你与前沿保持同频 ⇣](assets/auto_pdf_df833472_p6.webp)
-<!-- primary-visual-gallery:end -->
 
 ## 从硬编码流水线跃迁至 200 次调用 Agent Sandbox
 

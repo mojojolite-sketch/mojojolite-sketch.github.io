@@ -1,0 +1,2010 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>TB08 · Personal Benchmarks Overview</title>
+  <style>
+    :root {
+      --paper: #f8f7f2;
+      --paper-warm: #f2f0e8;
+      --ink: #181715;
+      --ink-mid: #47443e;
+      --ink-muted: #78736a;
+      --rule: #c9c4b8;
+      --rule-light: #e0dcd2;
+      --accent: #6d5bd0;
+      --accent-soft: rgba(109, 91, 208, 0.08);
+      --accent-tint: rgba(109, 91, 208, 0.16);
+      --blocked-ink: #9c4a3e;
+      --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, "Hiragino Mincho ProN", "Songti SC", "STSong", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Monaco, Consolas, monospace;
+      --ease-ink: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+      line-height: 1.45;
+    }
+
+    /* Subtle broadsheet paper fiber grain via inline data SVG */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    .sheet {
+      position: relative;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 20px 28px 24px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Printmaking corner registration marks */
+    .reg-mark {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      pointer-events: none;
+    }
+    .reg-mark::before,
+    .reg-mark::after {
+      content: "";
+      position: absolute;
+      background: var(--ink-muted);
+    }
+    .reg-mark::before { width: 14px; height: 1px; top: 0; left: 0; }
+    .reg-mark::after { width: 1px; height: 14px; top: 0; left: 0; }
+    .reg-tl { top: 10px; left: 10px; }
+    .reg-tr { top: 10px; right: 10px; transform: scaleX(-1); }
+
+    /* Broadsheet double rules */
+    .double-rule {
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+      height: 4px;
+      width: 100%;
+    }
+
+    /* ---------- Masthead ---------- */
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      padding: 6px 0 14px;
+    }
+
+    .masthead-kicker {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-mid);
+      margin-bottom: 4px;
+    }
+
+    .kicker-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+      transition: background-color 260ms var(--ease-ink), transform 260ms var(--ease-ink);
+    }
+
+    .masthead-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.2vw, 42px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.06;
+      color: var(--ink);
+    }
+
+    .masthead-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+      flex-shrink: 0;
+      text-align: right;
+    }
+
+    .masthead-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-mid);
+    }
+
+    .meta-sep {
+      color: var(--rule);
+    }
+
+    .status-strip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .crosshair-svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* ---------- 5-Category Suite Switcher ---------- */
+    .switcher {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      border-bottom: 1.5px solid var(--ink);
+      background: var(--paper);
+    }
+
+    .suite-tab {
+      position: relative;
+      text-align: left;
+      padding: 12px 14px 13px;
+      border-right: 1px solid var(--rule);
+      transition: background-color 180ms var(--ease-ink), color 180ms var(--ease-ink);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .suite-tab:last-child {
+      border-right: 0;
+    }
+
+    .suite-tab::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1.5px;
+      height: 4px;
+      background: var(--tab-color, var(--ink));
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 240ms var(--ease-ink);
+    }
+
+    .suite-tab:hover {
+      background: var(--tab-soft, rgba(24, 23, 21, 0.04));
+    }
+
+    .suite-tab:hover::after {
+      transform: scaleX(0.38);
+    }
+
+    .suite-tab[aria-selected="true"] {
+      background: var(--tab-soft, rgba(24, 23, 21, 0.06));
+    }
+
+    .suite-tab[aria-selected="true"]::after {
+      transform: scaleX(1);
+    }
+
+    .tab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+
+    .tab-idx {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pigment-swatch {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      flex-shrink: 0;
+    }
+
+    .tab-delta {
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-mid);
+    }
+
+    .suite-tab[aria-selected="true"] .tab-delta {
+      color: var(--tab-color, var(--ink));
+      font-weight: 700;
+    }
+
+    .tab-zh {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .tab-en {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .suite-tab[aria-selected="true"] .tab-en {
+      color: var(--ink-mid);
+    }
+
+    /* ---------- Main Asymmetric Broadsheet Grid ---------- */
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.48fr) minmax(320px, 1fr);
+      border-bottom: 1.5px solid var(--ink);
+    }
+
+    .col-chart {
+      padding: 18px 24px 18px 0;
+      border-right: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .col-detail {
+      padding: 18px 0 18px 24px;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      position: relative;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-mid);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .lg-base {
+      width: 9px;
+      height: 9px;
+      border: 1.5px solid var(--ink);
+      background: var(--paper);
+      transform: rotate(45deg);
+    }
+
+    .lg-harness {
+      width: 12px;
+      height: 7px;
+      background: var(--ink);
+    }
+
+    .lg-gold {
+      width: 0;
+      height: 11px;
+      border-left: 1.5px dashed var(--ink);
+    }
+
+    /* ---------- Chart Rows (SVG Drafting Tracks) ---------- */
+    .chart-axis-top {
+      display: grid;
+      grid-template-columns: 158px minmax(0, 1fr) 86px;
+      align-items: center;
+      gap: 12px;
+      padding: 0 8px 6px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .axis-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chart-rows {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .chart-row {
+      display: grid;
+      grid-template-columns: 158px minmax(0, 1fr) 86px;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--rule-light);
+      border-left: 3px solid transparent;
+      text-align: left;
+      width: 100%;
+      transition: background-color 180ms var(--ease-ink), border-color 180ms var(--ease-ink);
+    }
+
+    .chart-row:last-child {
+      border-bottom: 0;
+    }
+
+    .chart-row:hover {
+      background: var(--row-soft, rgba(24, 23, 21, 0.035));
+      border-left-color: var(--row-color, var(--ink));
+    }
+
+    .chart-row.is-active {
+      background: var(--row-soft, rgba(24, 23, 21, 0.055));
+      border-left-color: var(--row-color, var(--ink));
+    }
+
+    .row-label {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 0;
+    }
+
+    .row-title-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .row-zh {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .row-en {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .row-metric {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-mid);
+      margin-top: 1px;
+    }
+
+    .row-track-wrap {
+      width: 100%;
+      height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    .row-track-svg {
+      width: 100%;
+      height: 44px;
+      display: block;
+      overflow: visible;
+    }
+
+    .row-readout {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .readout-delta {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .chart-row.is-active .readout-delta {
+      color: var(--row-color, var(--ink));
+    }
+
+    .readout-sub {
+      font-size: 10px;
+      color: var(--ink-muted);
+    }
+
+    /* Compact gain summary strip underneath chart */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      margin-top: 12px;
+      padding-top: 10px;
+      gap: 12px;
+    }
+
+    .sum-cell {
+      border-right: 1px solid var(--rule-light);
+      padding-right: 10px;
+    }
+
+    .sum-cell:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .sum-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .sum-val {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+
+    .sum-val.is-accent {
+      color: var(--accent);
+    }
+
+    .sum-note {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* ---------- Live Detail Panel ---------- */
+    .detail-accent-bar {
+      height: 3px;
+      width: 100%;
+      background: var(--accent);
+      margin-bottom: 12px;
+      transition: background-color 260ms var(--ease-ink);
+    }
+
+    .detail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .detail-kicker {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 3px;
+    }
+
+    .detail-title-group {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .detail-zh {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .detail-en {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-style: italic;
+      color: var(--ink-mid);
+    }
+
+    .status-stamp {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 7px;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .status-stamp[data-status="active"] {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .status-stamp[data-status="pilot"] {
+      border-color: #a66c00;
+      color: #8f5c00;
+      background: rgba(229, 154, 22, 0.12);
+    }
+
+    .status-stamp[data-status="calibrating"] {
+      border-color: var(--accent);
+      border-style: dashed;
+      color: var(--accent);
+      background: rgba(200, 75, 106, 0.08);
+    }
+
+    .detail-kv-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--rule-light);
+      font-size: 12.5px;
+    }
+
+    .kv-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .kv-val {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink);
+      text-align: right;
+    }
+
+    .metric-trio {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      padding: 12px 0;
+      border-bottom: 1px solid var(--rule);
+      gap: 10px;
+    }
+
+    .trio-col {
+      border-right: 1px solid var(--rule-light);
+      padding-right: 8px;
+    }
+
+    .trio-col:last-child {
+      border-right: 0;
+      padding-right: 0;
+    }
+
+    .trio-head {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .trio-num {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+      margin-top: 2px;
+      color: var(--ink);
+    }
+
+    .trio-num.is-accent {
+      color: var(--accent);
+    }
+
+    .trio-num.is-null {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .trio-sub {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-mid);
+      word-break: break-word;
+    }
+
+    /* Kinetic vector mini-ruler inside detail panel */
+    .detail-ruler-wrap {
+      padding: 10px 0 8px;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .detail-ruler-svg {
+      width: 100%;
+      height: 54px;
+      display: block;
+    }
+
+    .highlights-block {
+      padding-top: 10px;
+      flex: 1;
+    }
+
+    .highlights-head {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .highlights-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .highlights-list li {
+      display: grid;
+      grid-template-columns: 14px minmax(0, 1fr);
+      gap: 6px;
+      align-items: start;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.42;
+      color: var(--ink);
+    }
+
+    .hl-tick {
+      display: inline-block;
+      width: 8px;
+      height: 2px;
+      background: var(--accent);
+      margin-top: 8px;
+    }
+
+    .detail-hint {
+      margin-top: 12px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--rule-light);
+      padding-top: 7px;
+    }
+
+    /* ---------- 5-Model x 3-Arm Matrix ---------- */
+    .matrix-section {
+      padding: 16px 0 18px;
+    }
+
+    .matrix-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .matrix-title-line {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .matrix-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-mid);
+    }
+
+    .matrix-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .availability-note {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+    }
+
+    .mode-toggle {
+      display: inline-flex;
+      border: 1px solid var(--ink);
+    }
+
+    .mode-btn {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      color: var(--ink-mid);
+      transition: background-color 160ms var(--ease-ink), color 160ms var(--ease-ink);
+    }
+
+    .mode-btn + .mode-btn {
+      border-left: 1px solid var(--ink);
+    }
+
+    .mode-btn[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .matrix-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table.matrix {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.matrix th,
+    table.matrix td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--rule-light);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    table.matrix thead th {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-mid);
+      border-bottom: 1px solid var(--ink);
+      white-space: nowrap;
+    }
+
+    table.matrix tbody tr:hover td {
+      background: rgba(24, 23, 21, 0.028);
+    }
+
+    table.matrix tbody tr.is-blocked td {
+      color: var(--blocked-ink);
+    }
+
+    .model-name-cell {
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .model-meta {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    .family-tag {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      margin-right: 7px;
+      vertical-align: middle;
+      background: var(--ink);
+    }
+
+    .family-tag.is-gemini {
+      background: var(--accent);
+    }
+
+    .family-tag.is-claude {
+      background: transparent;
+      border: 1.5px solid var(--blocked-ink);
+    }
+
+    .cell-score {
+      position: relative;
+      text-align: right;
+      min-width: 112px;
+    }
+
+    .cell-score-inner {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3px;
+      min-width: 72px;
+    }
+
+    .score-num {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .score-num.is-best {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .score-bar-track {
+      width: 72px;
+      height: 3px;
+      background: var(--rule-light);
+      position: relative;
+    }
+
+    .score-bar-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      background: var(--accent);
+      transition: width 260ms var(--ease-ink);
+    }
+
+    .cell-unmeasured {
+      text-align: right;
+      color: var(--ink-muted);
+      opacity: 0.72;
+    }
+
+    .cell-blocked {
+      text-align: right;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      color: var(--blocked-ink);
+      background-image: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 5px,
+        rgba(156, 74, 62, 0.075) 5px,
+        rgba(156, 74, 62, 0.075) 6px
+      );
+    }
+
+    .status-pill {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border: 1px solid var(--rule);
+      color: var(--ink-mid);
+      white-space: nowrap;
+    }
+
+    .status-pill.is-ready {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .status-pill.is-blocked {
+      border-color: var(--blocked-ink);
+      border-style: dashed;
+      color: var(--blocked-ink);
+      background: rgba(156, 74, 62, 0.06);
+    }
+
+    /* All-5-suites compact matrix headers */
+    table.matrix.is-all th.suite-group-head {
+      text-align: center;
+      border-left: 1px solid var(--rule);
+      padding: 7px 6px 5px;
+      cursor: pointer;
+    }
+
+    table.matrix.is-all th.suite-group-head.is-active-col {
+      background: var(--accent-soft);
+      border-top: 2px solid var(--accent);
+      color: var(--ink);
+    }
+
+    table.matrix.is-all th.sub-arm-head {
+      text-align: right;
+      font-size: 9.5px;
+      font-weight: 500;
+      padding: 4px 6px 6px;
+      color: var(--ink-muted);
+    }
+
+    table.matrix.is-all th.sub-arm-head.is-col-start,
+    table.matrix.is-all td.is-col-start {
+      border-left: 1px solid var(--rule);
+    }
+
+    table.matrix.is-all td.is-active-col,
+    table.matrix.is-all th.sub-arm-head.is-active-col {
+      background: var(--accent-soft);
+    }
+
+    table.matrix.is-all td.compact-cell {
+      padding: 8px 6px;
+      font-size: 11px;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    table.matrix.is-all td.compact-cell.is-best {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* ---------- Live Status Footer ---------- */
+    .footer {
+      margin-top: auto;
+      border-top: 1.5px solid var(--ink);
+      padding-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px 24px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-mid);
+    }
+
+    .footer-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 18px;
+    }
+
+    .footer-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-key {
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .footer-val {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .footer-blocked {
+      color: var(--blocked-ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Subtle kinetic entry for detail switch */
+    @keyframes inkReveal {
+      from { opacity: 0.45; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .is-switching {
+      animation: inkReveal 210ms var(--ease-ink);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media (max-width: 1040px) {
+      .sheet {
+        padding: 16px 18px 20px;
+      }
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+      .col-chart {
+        padding: 16px 0 18px;
+        border-right: 0;
+        border-bottom: 1px solid var(--rule);
+      }
+      .col-detail {
+        padding: 16px 0 18px;
+      }
+      .switcher {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .suite-tab {
+        border-bottom: 1px solid var(--rule-light);
+      }
+      .suite-tab:nth-child(2n) {
+        border-right: 0;
+      }
+      .suite-tab:last-child {
+        grid-column: span 2;
+        border-right: 0;
+        border-bottom: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .masthead {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .masthead-right {
+        align-items: flex-start;
+        text-align: left;
+      }
+      .chart-axis-top,
+      .chart-row {
+        grid-template-columns: 120px minmax(0, 1fr) 68px;
+        gap: 8px;
+      }
+      .summary-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .sum-cell:nth-child(2n) {
+        border-right: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <span class="reg-mark reg-tl" aria-hidden="true"></span>
+    <span class="reg-mark reg-tr" aria-hidden="true"></span>
+
+    <!-- Hidden reusable SVG patterns for mineral printmaking hatching -->
+    <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+      <defs>
+        <pattern id="hatch-cal" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="7" stroke="#c84b6a" stroke-opacity="0.34" stroke-width="1.2" />
+        </pattern>
+        <pattern id="hatch-ink" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+          <line x1="0" y1="0" x2="0" y2="6" stroke="#181715" stroke-opacity="0.14" stroke-width="1" />
+        </pattern>
+      </defs>
+    </svg>
+
+    <header class="masthead">
+      <div>
+        <div class="masthead-kicker">
+          <span class="kicker-dot" id="masthead-dot"></span>
+          <span id="masthead-task">TB08</span>
+          <span class="meta-sep">/</span>
+          <span id="masthead-schema">tb08_data.v1</span>
+        </div>
+        <h1 class="masthead-title" id="masthead-title">Personal Benchmarks Overview</h1>
+      </div>
+
+      <div class="masthead-right">
+        <div class="masthead-meta">
+          <span id="masthead-updated">UPDATED 2026-12-22</span>
+          <span class="meta-sep">·</span>
+          <span id="masthead-active-readout">3 ACTIVE / 1 PILOT / 1 CALIBRATING</span>
+          <svg class="crosshair-svg" viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="10" cy="10" r="6" fill="none" stroke="#181715" stroke-width="1" />
+            <line x1="10" y1="1" x2="10" y2="19" stroke="#181715" stroke-width="0.9" />
+            <line x1="1" y1="10" x2="19" y2="10" stroke="#181715" stroke-width="0.9" />
+          </svg>
+        </div>
+        <div class="status-strip" id="masthead-status-strip">
+          <span>5 SUITES</span>
+          <span class="meta-sep">·</span>
+          <span>5 MODELS × 3 ARMS</span>
+          <span class="meta-sep">·</span>
+          <span>KEYS ←/→ OR 1–5</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="double-rule" aria-hidden="true"></div>
+
+    <!-- 5-Category Suite Switcher -->
+    <nav class="switcher" id="suite-switcher" role="tablist" aria-label="Benchmark suites"></nav>
+
+    <!-- Main Broadsheet Two-Column Split -->
+    <main class="main-grid">
+      <section class="col-chart" aria-label="Primary metric comparison across all 5 suites">
+        <div class="section-head">
+          <span class="eyebrow">01 / Primary Metric Comparison</span>
+          <div class="legend" aria-label="Chart legend">
+            <span class="legend-item"><span class="lg-base"></span>Baseline</span>
+            <span class="legend-item"><span class="lg-harness"></span>Harness</span>
+            <span class="legend-item"><span class="lg-gold"></span>Gold Ceiling</span>
+          </div>
+        </div>
+
+        <div class="chart-axis-top" aria-hidden="true">
+          <span>SUITE / METRIC</span>
+          <div class="axis-ticks">
+            <span>0.00</span>
+            <span>0.25</span>
+            <span>0.50</span>
+            <span>0.75</span>
+            <span>1.00</span>
+          </div>
+          <span style="text-align:right">GAIN (Δ)</span>
+        </div>
+
+        <div class="chart-rows" id="chart-rows"></div>
+
+        <div class="summary-strip" id="summary-strip"></div>
+      </section>
+
+      <aside class="col-detail" id="detail-panel" aria-live="polite" aria-label="Selected suite details">
+        <!-- Populated dynamically -->
+      </aside>
+    </main>
+
+    <!-- 5-Model x 3-Arm Comparison Matrix -->
+    <section class="matrix-section" aria-label="Model by arm comparison matrix">
+      <div class="matrix-header">
+        <div class="matrix-title-line">
+          <span class="eyebrow">02 / Model × Arm Matrix</span>
+          <span class="matrix-sub" id="matrix-sub">Showing: 写短句 · Writing-Voice</span>
+        </div>
+        <div class="matrix-controls">
+          <span class="availability-note" id="matrix-availability">3 ready · 2 blocked_auth</span>
+          <div class="mode-toggle" role="group" aria-label="Matrix view mode">
+            <button type="button" class="mode-btn" id="btn-mode-selected" aria-pressed="true">Selected Suite</button>
+            <button type="button" class="mode-btn" id="btn-mode-all" aria-pressed="false">All 5 Suites</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="matrix-wrap" id="matrix-container"></div>
+    </section>
+
+    <!-- Live Status Footer -->
+    <footer class="footer" id="status-footer">
+      <div class="footer-group">
+        <span class="footer-item">
+          <span class="footer-key">Cohort</span>
+          <span class="footer-val" id="footer-cohort"></span>
+        </span>
+        <span class="meta-sep">|</span>
+        <span class="footer-item">
+          <span class="footer-key">Updated</span>
+          <span class="footer-val" id="footer-updated"></span>
+        </span>
+        <span class="meta-sep">|</span>
+        <span class="footer-item">
+          <span class="pigment-swatch" id="footer-dot"></span>
+          <span class="footer-key">Active Suite</span>
+          <span class="footer-val" id="footer-active-suite"></span>
+        </span>
+      </div>
+      <div class="footer-blocked" id="footer-blocked"></div>
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {
+      "schema_version": "tb08_data.v1",
+      "task_id": "TB08",
+      "title": "Personal Benchmarks Overview",
+      "updated_at": "2026-12-22",
+      "suites": [
+        {
+          "id": "source_bench",
+          "label": "选信源",
+          "en_label": "Source Bench",
+          "color": "#e54d34",
+          "primary_metric": "NDCG@10",
+          "baseline_label": "tier_now",
+          "baseline_score": 0.5129,
+          "harness_label": "calibrated_prior",
+          "harness_score": 0.6648,
+          "gold_ceiling": 1.0,
+          "sample_summary": "797 total / 652 eval items / 12 days",
+          "highlights": [
+            "false_suppression: 23.01% → 2.61% (replay 5.22%)",
+            "catalyst_recall: 72.31% → 94.0% (replay 92.0%)",
+            "noise@10: 1.33 → 0.50"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "blog_bench",
+          "label": "压长文",
+          "en_label": "Thin-Book Blog",
+          "color": "#2474d6",
+          "primary_metric": "Pareto Score",
+          "baseline_label": "full17_baseline",
+          "baseline_score": 0.1154,
+          "harness_label": "v4.2_mapreduce",
+          "harness_score": 0.5138,
+          "gold_ceiling": 1.0,
+          "sample_summary": "29 runs · Full-17 cohort (n=17)",
+          "highlights": [
+            "Atomic Recall: 78.9% → 92.5%",
+            "Unanchored Padding: 23.47% → 1.71%",
+            "Faithfulness: 73.1% → 97.1% · comp_x: 28.13x → 14.89x"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "writing_bench",
+          "label": "写短句",
+          "en_label": "Writing-Voice",
+          "color": "#6d5bd0",
+          "primary_metric": "Hygiene / Pareto",
+          "baseline_label": "R0_no_skill",
+          "baseline_score": 0.1216,
+          "harness_label": "R3_v1.2",
+          "harness_score": 0.9267,
+          "gold_ceiling": 0.9752,
+          "sample_summary": "Wave 2 (n=12: 8 dev / 4 holdout) · Gold conn 0.60/1k",
+          "highlights": [
+            "R0 0.1216 → R2 0.9033 / R3 0.9267 vs Gold 0.9752",
+            "Holdout vs Gold: R2 100.0% / R3 50.0% (over-constraint signal)",
+            "Wave A hygiene: Carbon 0.9540/0.9366/0.9644 · Neon 0.9574/0.9262/0.9470 · Helium 0.9644/0.9435/0.9644"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "v_grade",
+          "label": "补认知",
+          "en_label": "V-Grade Pilot",
+          "color": "#e59a16",
+          "primary_metric": "1 - ΔV/100",
+          "baseline_label": "pilot_v1",
+          "baseline_score": 0.525,
+          "harness_label": "pilot_v3",
+          "harness_score": 0.881,
+          "gold_ceiling": 1.0,
+          "sample_summary": "golden12 · 615 indexed blogs / 4681 entity keys",
+          "highlights": [
+            "Top6 recall: 5/6 (83.3%)",
+            "Flag Pilot V1→V2→V3 (V2 reader): ΔV 47.5 → 37.6 → 11.9",
+            "gap_concepts: 46 → 38 → 11 · fidelity: 70.3 → 91.7 → 82.7 · viewpoint_chars: 444.3 → 577.7 → 376.2"
+          ],
+          "status": "pilot"
+        },
+        {
+          "id": "taste_bench",
+          "label": "审页面",
+          "en_label": "UI Taste v2.1",
+          "color": "#c84b6a",
+          "primary_metric": "L0 & Blind Winrate",
+          "baseline_label": "default_arm0",
+          "baseline_score": null,
+          "harness_label": "full_arm2",
+          "harness_score": null,
+          "gold_ceiling": 1.0,
+          "sample_summary": "12 clean pairs (6 dev / 6 holdout) · n=8 tasks (5 utility / 3 expressive)",
+          "highlights": [
+            "L0 v2 gate: 7 deterministic checks",
+            "Admitted VLM judge: Gemini Carbon (Medium) 12/12 (100.0%)",
+            "Sweep v1 status: running TB08 3 models x 3 arms"
+          ],
+          "status": "calibrating"
+        }
+      ],
+      "model_matrix": [
+        {
+          "model_id": "gemini_carbon",
+          "label": "Gemini Carbon",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9540", "slim": "0.9366", "full": "0.9644" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "gemini_neon",
+          "label": "Gemini Neon",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9574", "slim": "0.9262", "full": "0.9470" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "gemini_helium",
+          "label": "Gemini Helium",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9644", "slim": "0.9435", "full": "0.9644" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "claude_opus_5_5",
+          "label": "Claude Opus 5.5",
+          "family": "claude",
+          "status": "blocked_auth",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "blocked", "slim": "blocked", "full": "blocked" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "claude_sonnet",
+          "label": "Claude Sonnet",
+          "family": "claude",
+          "status": "blocked_auth",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "blocked", "slim": "blocked", "full": "blocked" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        }
+      ],
+      "footer": {
+        "cohort": "TB08 · Personal Evaluation Ledger",
+        "updated_at": "2026-12-22",
+        "blocked_note": "Claude Opus 5.5 / Sonnet: blocked_auth (claude auth status loggedIn=false)"
+      }
+    };
+
+    const state = {
+      activeSuiteId: "writing_bench",
+      matrixMode: "selected" // "selected" | "all"
+    };
+
+    function hexToRgba(hex, alpha) {
+      const clean = hex.replace("#", "");
+      const r = parseInt(clean.slice(0, 2), 16);
+      const g = parseInt(clean.slice(2, 4), 16);
+      const b = parseInt(clean.slice(4, 6), 16);
+      return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getActiveSuite() {
+      return DATA.suites.find(s => s.id === state.activeSuiteId) || DATA.suites[0];
+    }
+
+    function formatDelta(suite) {
+      if (suite.baseline_score === null || suite.harness_score === null) return "PENDING";
+      const d = suite.harness_score - suite.baseline_score;
+      return `${d >= 0 ? "+" : ""}${d.toFixed(4)}`;
+    }
+
+    function formatScore(val) {
+      return val === null || val === undefined ? "null" : String(val);
+    }
+
+    function applyAccentTokens(suite) {
+      const root = document.documentElement;
+      root.style.setProperty("--accent", suite.color);
+      root.style.setProperty("--accent-soft", hexToRgba(suite.color, 0.08));
+      root.style.setProperty("--accent-tint", hexToRgba(suite.color, 0.16));
+    }
+
+    function renderMastheadCounts() {
+      const counts = { active: 0, pilot: 0, calibrating: 0 };
+      DATA.suites.forEach(s => { counts[s.status] = (counts[s.status] || 0) + 1; });
+      document.getElementById("masthead-task").textContent = DATA.task_id;
+      document.getElementById("masthead-schema").textContent = DATA.schema_version;
+      document.getElementById("masthead-title").textContent = DATA.title;
+      document.getElementById("masthead-updated").textContent = `UPDATED ${DATA.updated_at}`;
+      document.getElementById("masthead-active-readout").textContent =
+        `${counts.active} ACTIVE / ${counts.pilot} PILOT / ${counts.calibrating} CALIBRATING`;
+    }
+
+    function renderSwitcher() {
+      const container = document.getElementById("suite-switcher");
+      container.innerHTML = DATA.suites.map((suite, i) => {
+        const isActive = suite.id === state.activeSuiteId;
+        const idx = String(i + 1).padStart(2, "0");
+        const deltaText = suite.baseline_score === null
+          ? suite.status.toUpperCase()
+          : formatDelta(suite);
+        return `
+          <button
+            type="button"
+            class="suite-tab"
+            role="tab"
+            id="tab-${suite.id}"
+            aria-selected="${isActive}"
+            data-suite-id="${suite.id}"
+            style="--tab-color:${suite.color};--tab-soft:${hexToRgba(suite.color, 0.085)}"
+          >
+            <div class="tab-top">
+              <span class="tab-idx">
+                <span class="pigment-swatch" style="background:${suite.color}"></span>
+                <span>${idx}</span>
+              </span>
+              <span class="tab-delta">${escapeHtml(deltaText)}</span>
+            </div>
+            <div class="tab-zh">${escapeHtml(suite.label)}</div>
+            <div class="tab-en">${escapeHtml(suite.en_label)}</div>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".suite-tab").forEach(btn => {
+        btn.addEventListener("click", () => selectSuite(btn.dataset.suiteId));
+      });
+    }
+
+    function buildTrackSvg(suite, isActive) {
+      const W = 400;
+      const H = 44;
+      const padL = 8;
+      const padR = 8;
+      const span = W - padL - padR;
+      const x = v => padL + Math.max(0, Math.min(1, v)) * span;
+      const yMid = 22;
+
+      const ticks = [0, 0.25, 0.5, 0.75, 1.0].map(t => {
+        const tx = x(t);
+        const stroke = (t === 0 || t === 1) ? "#b8b2a6" : "#dedad0";
+        return `<line x1="${tx}" y1="6" x2="${tx}" y2="${H - 6}" stroke="${stroke}" stroke-width="1" />`;
+      }).join("");
+
+      const goldX = x(suite.gold_ceiling);
+      const goldLine = `
+        <line x1="${goldX}" y1="5" x2="${goldX}" y2="${H - 5}" stroke="#181715" stroke-width="1.3" stroke-dasharray="3 2.5" opacity="${isActive ? 0.95 : 0.6}" />
+      `;
+
+      if (suite.baseline_score === null || suite.harness_score === null) {
+        return `
+          <svg class="row-track-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+            ${ticks}
+            <rect x="${padL}" y="13" width="${span}" height="18" fill="url(#hatch-cal)" stroke="${suite.color}" stroke-opacity="${isActive ? 0.85 : 0.45}" stroke-width="1" stroke-dasharray="4 3" />
+            ${goldLine}
+            <text x="${padL + span / 2}" y="25.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="${suite.color}" font-weight="700" letter-spacing="0.06em">CALIBRATING · NULL SCORES</text>
+          </svg>
+        `;
+      }
+
+      const bx = x(suite.baseline_score);
+      const hx = x(suite.harness_score);
+      const fillOpacity = isActive ? 0.96 : 0.62;
+      const washOpacity = isActive ? 0.22 : 0.10;
+      const arrowTip = hx - 6;
+
+      return `
+        <svg class="row-track-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          ${ticks}
+          <!-- Base drafting rail -->
+          <line x1="${padL}" y1="${yMid}" x2="${padL + span}" y2="${yMid}" stroke="#d5d0c4" stroke-width="1" />
+          <!-- Baseline translucent bar -->
+          <rect x="${padL}" y="${yMid - 4}" width="${Math.max(0, bx - padL)}" height="8" fill="#181715" fill-opacity="${isActive ? 0.14 : 0.08}" />
+          <!-- Mineral gouache gain ribbon from baseline to harness -->
+          <rect x="${Math.min(bx, hx)}" y="${yMid - 7}" width="${Math.abs(hx - bx)}" height="14" fill="${suite.color}" fill-opacity="${washOpacity}" />
+          <!-- Kinetic trajectory vector -->
+          <line x1="${bx}" y1="${yMid}" x2="${Math.max(bx, arrowTip)}" y2="${yMid}" stroke="${suite.color}" stroke-width="${isActive ? 2.6 : 1.9}" stroke-opacity="${fillOpacity}" />
+          <!-- Baseline hollow diamond marker -->
+          <rect x="${bx - 4.2}" y="${yMid - 4.2}" width="8.4" height="8.4" fill="#f8f7f2" stroke="#181715" stroke-width="1.5" transform="rotate(45 ${bx} ${yMid})" />
+          <!-- Harness solid pigment stamp -->
+          <polygon points="${hx},${yMid - 7.5} ${hx + 5.5},${yMid} ${hx},${yMid + 7.5} ${hx - 5.5},${yMid}" fill="${suite.color}" fill-opacity="${fillOpacity}" stroke="#181715" stroke-width="0.9" />
+          <!-- Inline value callouts -->
+          <text x="${bx}" y="11" text-anchor="${suite.baseline_score < 0.15 ? 'start' : 'middle'}" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="#5b574f">${suite.baseline_score}</text>
+          <text x="${hx}" y="${H - 4}" text-anchor="${suite.harness_score > 0.88 ? 'end' : 'middle'}" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="${isActive ? suite.color : '#181715'}">${suite.harness_score}</text>
+          ${goldLine}
+        </svg>
+      `;
+    }
+
+    function renderChart() {
+      const container = document.getElementById("chart-rows");
+      container.innerHTML = DATA.suites.map(suite => {
+        const isActive = suite.id === state.activeSuiteId;
+        const deltaStr = formatDelta(suite);
+        const subStr = suite.baseline_score === null
+          ? `gold ${suite.gold_ceiling}`
+          : `vs ${suite.gold_ceiling}`;
+
+        return `
+          <button
+            type="button"
+            class="chart-row ${isActive ? 'is-active' : ''}"
+            data-suite-id="${suite.id}"
+            style="--row-color:${suite.color};--row-soft:${hexToRgba(suite.color, 0.065)}"
+            aria-pressed="${isActive}"
+          >
+            <div class="row-label">
+              <div class="row-title-line">
+                <span class="pigment-swatch" style="background:${suite.color}"></span>
+                <span class="row-zh">${escapeHtml(suite.label)}</span>
+              </div>
+              <span class="row-en">${escapeHtml(suite.en_label)}</span>
+              <span class="row-metric">${escapeHtml(suite.primary_metric)}</span>
+            </div>
+
+            <div class="row-track-wrap">
+              ${buildTrackSvg(suite, isActive)}
+            </div>
+
+            <div class="row-readout">
+              <span class="readout-delta">${escapeHtml(deltaStr)}</span>
+              <span class="readout-sub">${escapeHtml(subStr)}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".chart-row").forEach(btn => {
+        btn.addEventListener("click", () => selectSuite(btn.dataset.suiteId));
+      });
+
+      const active = getActiveSuite();
+      const hasScores = active.baseline_score !== null && active.harness_score !== null;
+      const gap = hasScores ? (active.gold_ceiling - active.harness_score).toFixed(4) : "—";
+      const pctOfGold = hasScores
+        ? `${((active.harness_score / active.gold_ceiling) * 100).toFixed(1)}%`
+        : "—";
+
+      document.getElementById("summary-strip").innerHTML = `
+        <div class="sum-cell">
+          <div class="sum-label">Baseline</div>
+          <div class="sum-val">${hasScores ? escapeHtml(active.baseline_score) : "null"}</div>
+          <div class="sum-note">${escapeHtml(active.baseline_label)}</div>
+        </div>
+        <div class="sum-cell">
+          <div class="sum-label">Harness</div>
+          <div class="sum-val is-accent">${hasScores ? escapeHtml(active.harness_score) : "null"}</div>
+          <div class="sum-note">${escapeHtml(active.harness_label)}</div>
+        </div>
+        <div class="sum-cell">
+          <div class="sum-label">Δ Gain</div>
+          <div class="sum-val">${escapeHtml(formatDelta(active))}</div>
+          <div class="sum-note">${escapeHtml(active.primary_metric)}</div>
+        </div>
+        <div class="sum-cell">
+          <div class="sum-label">Gap to Gold</div>
+          <div class="sum-val">${escapeHtml(gap)}</div>
+          <div class="sum-note">${pctOfGold} of ${escapeHtml(active.gold_ceiling)}</div>
+        </div>
+      `;
+    }
+
+    function buildDetailRulerSvg(suite) {
+      const W = 380;
+      const H = 54;
+      const padL = 10;
+      const padR = 10;
+      const span = W - padL - padR;
+      const x = v => padL + Math.max(0, Math.min(1, v)) * span;
+      const y = 30;
+
+      const tickLines = [0, 0.25, 0.5, 0.75, 1.0].map(t => `
+        <line x1="${x(t)}" y1="${y - 4}" x2="${x(t)}" y2="${y + 4}" stroke="#b8b2a6" stroke-width="1" />
+        <text x="${x(t)}" y="${H - 2}" text-anchor="${t === 0 ? 'start' : t === 1 ? 'end' : 'middle'}" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#78736a">${t.toFixed(2)}</text>
+      `).join("");
+
+      const goldX = x(suite.gold_ceiling);
+      if (suite.baseline_score === null || suite.harness_score === null) {
+        return `
+          <svg class="detail-ruler-svg" viewBox="0 0 ${W} ${H}" aria-label="Calibrating scale">
+            <line x1="${padL}" y1="${y}" x2="${padL + span}" y2="${y}" stroke="#181715" stroke-width="1" />
+            ${tickLines}
+            <rect x="${padL}" y="${y - 8}" width="${span}" height="16" fill="url(#hatch-cal)" stroke="${suite.color}" stroke-width="1" stroke-dasharray="4 3" />
+            <line x1="${goldX}" y1="8" x2="${goldX}" y2="${y + 8}" stroke="#181715" stroke-width="1.2" stroke-dasharray="3 2" />
+            <text x="${padL}" y="13" font-family="ui-monospace, Menlo, monospace" font-size="9.5" fill="${suite.color}" font-weight="700">BASELINE & HARNESS: UNMEASURED (NULL)</text>
+            <text x="${goldX}" y="13" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#181715">GOLD ${suite.gold_ceiling}</text>
+          </svg>
+        `;
+      }
+
+      const bx = x(suite.baseline_score);
+      const hx = x(suite.harness_score);
+      const midArc = (bx + hx) / 2;
+
+      return `
+        <svg class="detail-ruler-svg" viewBox="0 0 ${W} ${H}" aria-label="Baseline to harness trajectory">
+          <line x1="${padL}" y1="${y}" x2="${padL + span}" y2="${y}" stroke="#181715" stroke-width="1" />
+          ${tickLines}
+          <!-- Expressive drafting arc showing jump -->
+          <path d="M ${bx} ${y - 3} Q ${midArc} 4 ${hx} ${y - 6}" fill="none" stroke="${suite.color}" stroke-width="1.5" stroke-dasharray="3 2" />
+          <rect x="${bx}" y="${y - 5}" width="${Math.max(0, hx - bx)}" height="10" fill="${suite.color}" fill-opacity="0.26" />
+          <line x1="${bx}" y1="${y}" x2="${hx}" y2="${y}" stroke="${suite.color}" stroke-width="2.6" />
+          <line x1="${goldX}" y1="10" x2="${goldX}" y2="${y + 8}" stroke="#181715" stroke-width="1.2" stroke-dasharray="3 2" />
+          <circle cx="${bx}" cy="${y}" r="4.5" fill="#f8f7f2" stroke="#181715" stroke-width="1.6" />
+          <circle cx="${hx}" cy="${y}" r="5" fill="${suite.color}" stroke="#181715" stroke-width="1" />
+          <text x="${midArc}" y="11" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="${suite.color}">${escapeHtml(formatDelta(suite))}</text>
+        </svg>
+      `;
+    }
+
+    function renderDetail() {
+      const panel = document.getElementById("detail-panel");
+      const suite = getActiveSuite();
+      const idx = DATA.suites.findIndex(s => s.id === suite.id) + 1;
+
+      const highlightsHtml = suite.highlights.map(line => `
+        <li>
+          <span class="hl-tick" aria-hidden="true"></span>
+          <span>${escapeHtml(line)}</span>
+        </li>
+      `).join("");
+
+      panel.innerHTML = `
+        <div class="detail-accent-bar"></div>
+        <div class="detail-header">
+          <div>
+            <div class="detail-kicker">
+              <span class="pigment-swatch" style="background:${suite.color}"></span>
+              <span>SUITE ${String(idx).padStart(2, "0")} / ${String(DATA.suites.length).padStart(2, "0")}</span>
+              <span>·</span>
+              <span>${escapeHtml(suite.id)}</span>
+            </div>
+            <div class="detail-title-group">
+              <h2 class="detail-zh">${escapeHtml(suite.label)}</h2>
+              <span class="detail-en">${escapeHtml(suite.en_label)}</span>
+            </div>
+          </div>
+          <span class="status-stamp" data-status="${escapeHtml(suite.status)}">${escapeHtml(suite.status)}</span>
+        </div>
+
+        <div class="detail-kv-row">
+          <span class="kv-label">Primary Metric</span>
+          <span class="kv-val">${escapeHtml(suite.primary_metric)}</span>
+        </div>
+        <div class="detail-kv-row">
+          <span class="kv-label">Sample Summary</span>
+          <span class="kv-val">${escapeHtml(suite.sample_summary)}</span>
+        </div>
+
+        <div class="metric-trio">
+          <div class="trio-col">
+            <div class="trio-head">Baseline</div>
+            <div class="trio-num ${suite.baseline_score === null ? 'is-null' : ''}">${escapeHtml(formatScore(suite.baseline_score))}</div>
+            <div class="trio-sub">${escapeHtml(suite.baseline_label)}</div>
+          </div>
+          <div class="trio-col">
+            <div class="trio-head">Harness</div>
+            <div class="trio-num ${suite.harness_score === null ? 'is-null' : 'is-accent'}">${escapeHtml(formatScore(suite.harness_score))}</div>
+            <div class="trio-sub">${escapeHtml(suite.harness_label)}</div>
+          </div>
+          <div class="trio-col">
+            <div class="trio-head">Gold Ceiling</div>
+            <div class="trio-num">${escapeHtml(suite.gold_ceiling)}</div>
+            <div class="trio-sub">ceiling ref</div>
+          </div>
+        </div>
+
+        <div class="detail-ruler-wrap">
+          ${buildDetailRulerSvg(suite)}
+        </div>
+
+        <div class="highlights-block">
+          <div class="highlights-head">Highlights</div>
+          <ul class="highlights-list">${highlightsHtml}</ul>
+        </div>
+
+        <div class="detail-hint">
+          <span>Active pigment: ${escapeHtml(suite.color)}</span>
+          <span>Click any row or press ←/→</span>
+        </div>
+      `;
+
+      panel.classList.remove("is-switching");
+      void panel.offsetWidth;
+      panel.classList.add("is-switching");
+    }
+
+    function parseNumeric(val) {
+      if (typeof val !== "string") return null;
+      const n = Number(val);
+      return Number.isFinite(n) ? n : null;
+    }
+
+    function renderMatrix() {
+      const container = document.getElementById("matrix-container");
+      const subEl = document.getElementById("matrix-sub");
+      const availEl = document.getElementById("matrix-availability");
+      const active = getActiveSuite();
+
+      const readyCount = DATA.model_matrix.filter(m => m.status === "ready").length;
+      const blockedCount = DATA.model_matrix.filter(m => m.status === "blocked_auth").length;
+      availEl.textContent = `${readyCount} ready · ${blockedCount} blocked_auth`;
+
+      document.getElementById("btn-mode-selected").setAttribute("aria-pressed", String(state.matrixMode === "selected"));
+      document.getElementById("btn-mode-all").setAttribute("aria-pressed", String(state.matrixMode === "all"));
+
+      if (state.matrixMode === "selected") {
+        subEl.textContent = `Showing: ${active.label} · ${active.en_label} (${active.id})`;
+
+        const rowsHtml = DATA.model_matrix.map(model => {
+          const arms = model[active.id] || { default: "—", slim: "—", full: "—" };
+          const nums = [arms.default, arms.slim, arms.full].map(parseNumeric).filter(v => v !== null);
+          const maxNum = nums.length ? Math.max(...nums) : null;
+          const minNum = nums.length ? Math.min(...nums) : null;
+          const spreadStr = (maxNum !== null && minNum !== null)
+            ? (maxNum - minNum).toFixed(4)
+            : "—";
+
+          const armCells = ["default", "slim", "full"].map(armKey => {
+            const raw = arms[armKey];
+            if (raw === "blocked") {
+              return `<td class="cell-blocked" title="blocked_auth">blocked</td>`;
+            }
+            const num = parseNumeric(raw);
+            if (num === null) {
+              return `<td class="cell-unmeasured" title="unmeasured in tb08_data.json">${escapeHtml(raw)}</td>`;
+            }
+            const isBest = maxNum !== null && num === maxNum;
+            const widthPct = Math.max(0, Math.min(100, num * 100)).toFixed(1);
+            return `
+              <td class="cell-score">
+                <div class="cell-score-inner">
+                  <span class="score-num ${isBest ? 'is-best' : ''}">${escapeHtml(raw)}</span>
+                  <div class="score-bar-track" aria-hidden="true">
+                    <div class="score-bar-fill" style="width:${widthPct}%;opacity:${isBest ? 1 : 0.45}"></div>
+                  </div>
+                </div>
+              </td>
+            `;
+          }).join("");
+
+          const statusClass = model.status === "blocked_auth" ? "is-blocked" : "is-ready";
+          return `
+            <tr class="${model.status === 'blocked_auth' ? 'is-blocked' : ''}">
+              <td class="model-name-cell">
+                <span class="family-tag is-${escapeHtml(model.family)}" aria-hidden="true"></span>${escapeHtml(model.label)}
+                <span class="model-meta">${escapeHtml(model.model_id)} · ${escapeHtml(model.family)}</span>
+              </td>
+              <td><span class="status-pill ${statusClass}">${escapeHtml(model.status)}</span></td>
+              ${armCells}
+              <td style="text-align:right;color:var(--ink-mid)">${escapeHtml(spreadStr)}</td>
+            </tr>
+          `;
+        }).join("");
+
+        container.innerHTML = `
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Status</th>
+                <th style="text-align:right">Default</th>
+                <th style="text-align:right">Slim</th>
+                <th style="text-align:right">Full</th>
+                <th style="text-align:right">Spread (Δ)</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        `;
+      } else {
+        subEl.textContent = "Showing: All 5 Suites × 3 Arms (click suite column header to focus)";
+
+        const suiteGroupHeaders = DATA.suites.map(s => {
+          const isAct = s.id === state.activeSuiteId;
+          return `
+            <th
+              colspan="3"
+              class="suite-group-head ${isAct ? 'is-active-col' : ''}"
+              data-suite-id="${s.id}"
+              title="Focus ${escapeHtml(s.label)} (${escapeHtml(s.en_label)})"
+            >
+              <span class="pigment-swatch" style="background:${s.color};margin-right:5px;vertical-align:middle"></span>${escapeHtml(s.label)}
+            </th>
+          `;
+        }).join("");
+
+        const subArmHeaders = DATA.suites.map(s => {
+          const isAct = s.id === state.activeSuiteId;
+          return `
+            <th class="sub-arm-head is-col-start ${isAct ? 'is-active-col' : ''}">Def</th>
+            <th class="sub-arm-head ${isAct ? 'is-active-col' : ''}">Slim</th>
+            <th class="sub-arm-head ${isAct ? 'is-active-col' : ''}">Full</th>
+          `;
+        }).join("");
+
+        const rowsHtml = DATA.model_matrix.map(model => {
+          const statusClass = model.status === "blocked_auth" ? "is-blocked" : "is-ready";
+          const suiteCells = DATA.suites.map(s => {
+            const isAct = s.id === state.activeSuiteId;
+            const arms = model[s.id] || { default: "—", slim: "—", full: "—" };
+            const nums = [arms.default, arms.slim, arms.full].map(parseNumeric).filter(v => v !== null);
+            const maxNum = nums.length ? Math.max(...nums) : null;
+
+            return ["default", "slim", "full"].map((armKey, i) => {
+              const raw = arms[armKey];
+              const colStart = i === 0 ? "is-col-start" : "";
+              const actClass = isAct ? "is-active-col" : "";
+              if (raw === "blocked") {
+                return `<td class="compact-cell cell-blocked ${colStart} ${actClass}">blocked</td>`;
+              }
+              const num = parseNumeric(raw);
+              if (num === null) {
+                return `<td class="compact-cell cell-unmeasured ${colStart} ${actClass}">${escapeHtml(raw)}</td>`;
+              }
+              const isBest = maxNum !== null && num === maxNum;
+              return `<td class="compact-cell ${isBest ? 'is-best' : ''} ${colStart} ${actClass}">${escapeHtml(raw)}</td>`;
+            }).join("");
+          }).join("");
+
+          return `
+            <tr class="${model.status === 'blocked_auth' ? 'is-blocked' : ''}">
+              <td class="model-name-cell">
+                <span class="family-tag is-${escapeHtml(model.family)}" aria-hidden="true"></span>${escapeHtml(model.label)}
+              </td>
+              <td><span class="status-pill ${statusClass}">${escapeHtml(model.status)}</span></td>
+              ${suiteCells}
+            </tr>
+          `;
+        }).join("");
+
+        container.innerHTML = `
+          <table class="matrix is-all">
+            <thead>
+              <tr>
+                <th rowspan="2">Model</th>
+                <th rowspan="2">Status</th>
+                ${suiteGroupHeaders}
+              </tr>
+              <tr>${subArmHeaders}</tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        `;
+
+        container.querySelectorAll("th.suite-group-head").forEach(th => {
+          th.addEventListener("click", () => selectSuite(th.dataset.suiteId));
+        });
+      }
+    }
+
+    function renderFooter() {
+      const suite = getActiveSuite();
+      document.getElementById("footer-cohort").textContent = DATA.footer.cohort;
+      document.getElementById("footer-updated").textContent = DATA.footer.updated_at;
+      document.getElementById("footer-dot").style.background = suite.color;
+      document.getElementById("footer-active-suite").textContent = `${suite.label} (${suite.en_label}) · ${suite.status}`;
+      document.getElementById("footer-blocked").textContent = DATA.footer.blocked_note;
+    }
+
+    function renderAll() {
+      const suite = getActiveSuite();
+      applyAccentTokens(suite);
+      renderSwitcher();
+      renderChart();
+      renderDetail();
+      renderMatrix();
+      renderFooter();
+    }
+
+    function selectSuite(suiteId) {
+      if (!DATA.suites.some(s => s.id === suiteId)) return;
+      state.activeSuiteId = suiteId;
+      renderAll();
+    }
+
+    document.getElementById("btn-mode-selected").addEventListener("click", () => {
+      state.matrixMode = "selected";
+      renderMatrix();
+    });
+
+    document.getElementById("btn-mode-all").addEventListener("click", () => {
+      state.matrixMode = "all";
+      renderMatrix();
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+      const idx = DATA.suites.findIndex(s => s.id === state.activeSuiteId);
+      if (e.key === "ArrowRight") {
+        selectSuite(DATA.suites[(idx + 1) % DATA.suites.length].id);
+      } else if (e.key === "ArrowLeft") {
+        selectSuite(DATA.suites[(idx - 1 + DATA.suites.length) % DATA.suites.length].id);
+      } else if (["1", "2", "3", "4", "5"].includes(e.key)) {
+        selectSuite(DATA.suites[Number(e.key) - 1].id);
+      }
+    });
+
+    renderMastheadCounts();
+    renderAll();
+  </script>
+</body>
+</html>

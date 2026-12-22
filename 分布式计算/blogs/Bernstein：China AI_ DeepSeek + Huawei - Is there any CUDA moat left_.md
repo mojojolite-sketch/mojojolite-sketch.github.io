@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_lo
 [本地原件归档](../../../raw/b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca) · 固定材料版本 `digest-material-b0fc4e47377b53dad9f3e3220e3e035a21e5deb8e838c71bcd0ade7c0a3b97ca@1` · [一手原站](https://www.bernsteinresearch.com/report/china-ai-deepseek-huawei-cuda-moat-2026-12-03)
 
 ## 观点
-- 观点：Bernstein 借 DeepSeek-V4.1-Flash 2 小时实测判定中国推理侧 CUDA 护城河瓦解：昇腾 950DT 单卡产值达 GB200 的 37%（1.85 倍于 20% FP8 算力），叠加国内 3x 整机溢价使华为 ROI 达 105% 反超 66%，但无溢价下持平且 5x HBM 使国内硬件成本高美国 2.5 倍。
+- 观点：==Bernstein 借 DeepSeek-V4.1-Flash 2 小时实测判定中国推理侧 CUDA 护城河瓦解：昇腾 950DT 单卡==产值达 GB200 的 37%（1.85 倍于 20% FP8 算力），叠加国内 3x 整机溢价使华为 ROI 达 105% 反超 66%，但无溢价下持平且 5x HBM 使国内硬件成本高美国 2.5 倍。
 - 定义：解析非 CUDA 算力栈在长上下文高缓存 MoE 推理的软硬协同、单位经济账、溢价敏感性与 UB-Mesh 训练前景。
 - 背景与归属：Bernstein（Qingyuan Lin 等）2026-12-03 发布；交叉核验 DeepInfer、TileLang、华为与 NVIDIA 官方规格。
 

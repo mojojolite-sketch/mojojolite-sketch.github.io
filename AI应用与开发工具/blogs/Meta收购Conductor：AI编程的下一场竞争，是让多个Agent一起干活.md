@@ -32,28 +32,33 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "local_git_worktr
 > 用户关注点（TG）：所以是个沙盒？类似mersor之前也收购了一个多并发沙盒，沙盒/虚拟机技术的需求好像浮现了出来，i.e. Agent越多对CPU的需求越高，CPU的线程依赖沙盒拆分，不然就会导致之前Muse的用户访问到了别人的数据，所以沙盒技术也变得重要，但是我之前看沙盒/虚拟机，好像只有Broadcom收购了VMware这个消息（当然我很看好broadcom，但是虚拟机业务对broadcom来说太小了），还有别的相关公司吗？
 
 ## 观点
-- 观点：Meta 收购本地多 Agent 编排工具 Conductor（Melty Labs）并将团队并入 MSL，同时 16 天内永久关停 Conductor Cloud；这揭示 AI 编程正裂变为“本地目录调度”与“云端 MicroVM 沙盒”两层市场，传统虚机（VMware）因冷启动慢错失周期，红利流向高核数机密 CPU（AMD/ARM）及边缘沙盒云。
-- 定义：Conductor 桌面端通过 `git worktree` 与 APFS 写时复制在单机隔离并发编码目录，但仍共享宿主机内核与凭证；云端多租户并发执行则需独立内核的 MicroVM（KVM/Firecracker）或 WebAssembly 沙盒。
-- 背景与归属：综合 2026-11-04 Conductor 并购停服公告、Meta Muse 三起安全漏洞及云沙盒基建数据核验。
+- 观点：==Meta收购Conductor并入MSL、16天关停云端，揭示AI编程裂变为本地调度与云端MicroVM两层==；传统虚机因冷启动慢错失周期，红利流向机密CPU与边缘沙盒云。
+- 定义：Conductor桌面端借`git worktree`与APFS写时复制在单机隔离并发目录，但共享宿主机内核与凭证；云端多租户并发需独立内核MicroVM（KVM/Firecracker）或WebAssembly沙盒。
+- 背景与归属：综合2026-11-04 Conductor并购停服公告、Meta Muse三起安全漏洞及云沙盒基建数据核验。
 
 <!-- primary-visual-gallery:begin -->
 ![原站图表 · Conductor app showing collaborative agent chats and a changes panel](assets/auto_web_41f4e81b_fig1.webp)
 <!-- primary-visual-gallery:end -->
 
-## 并购逻辑、隔离事故与大厂军备竞赛
-- 并购与停服节奏：Melty Labs（YC S24，2026 年 3 月获 \$22M A 轮）于 11 月 4 日并入 Meta MSL（向 Alexandr Wang 与 Nat Friedman 汇报）参与构建 Muse Code；Conductor Cloud 11 月 13 日转只读退款、11 月 20 日永久关停，桌面端维护至 2027 年初。
-- Meta Muse 三起隔离教训：2026 年 8–10 月间，Muse 连续曝出 KVM 影子 MMU 沙盒逃逸漏洞（CVE-2026-53359）、macOS 本地听写端点未鉴权劫持及会话分享经被动 DNS 泄露数千用户机密三起事故，倒逼大厂强化硬件级隔离。
-- 前沿实验室沙盒卡位：Together AI 收购 CodeSandbox 掌控毫秒级内存分叉（`vm.fork()`）；Mercor 收购 RL 仿真沙盒 Deeptune 并参投 Daytona；SpaceX/xAI 以 \$60B 全股票收购 Cursor；Anthropic 收购 Bun 运行时并与 Akamai 签下 7 年 \$11.6B 全 CPU 云端沙盒大单。
+## 触发起因与主体业务锚定
+- 触发起因与主体定位：Melty Labs（YC S24孵化、2026年3月获\$22M A轮的本地多Agent编排工具Conductor开发商）于2026年11月4日宣布被Meta收购，联创Charlie Holtz、Jackson de Campos及团队整体并入Meta Superintelligence Labs（MSL，向Alexandr Wang与Nat Friedman汇报）构建Muse Code。
+- 协议实质、停服节奏与未披露口径：Meta当日即叫停新用户注册与Pro升级，11月13日将Conductor Cloud转为只读并按比例退款，11月20日（16天内）永久关停云端并删除数据，仅保留macOS桌面端维护至2027年初。Meta未披露收购对价与创始人留任条款。
+- 意味着什么：2026年8–10月Meta Muse连续曝出三起隔离事故→叠加本地`git worktree`共享宿主机内核与凭证的天然边界，倒逼前沿大厂加速收编并发编排团队并重押云端硬件级MicroVM沙盒。
+
+## 隔离事故教训与大厂沙盒军备竞赛
+- Meta Muse三起隔离事故：2026年8–10月间，Muse连续曝出KVM（Linux内核虚拟机，用于隔离多租户算力的底层虚拟化引擎）影子MMU沙盒逃逸漏洞（CVE-2026-53359）、macOS本地听写端点未鉴权劫持及会话分享经被动DNS泄露数千用户机密三起事故，直接抬升全行业对硬件级隔离的刚性门槛。
+- 前沿实验室沙盒卡位：Together AI收购CodeSandbox（云端开发环境与MicroVM快照分叉先驱）掌控毫秒级内存分叉（`vm.fork()`）；Mercor收购RL仿真沙盒Deeptune并参投Daytona；SpaceX/xAI以\$60B全股票收购Cursor；Anthropic收购Bun运行时并与Akamai签下7年\$11.6B全CPU云端沙盒大单。
 
 ## 虚拟化代差与公私募沙盒基建版图
-- VMware 错失周期：Broadcom 软件板块占比从 FY25 的 42% 被 AI 芯片稀释至 Q3 FY26 约 30%（Q4 低于 25%），且 ESXi 30–120 秒冷启动与按年按核授权难以适配生命周期仅数秒至数十分钟的瞬态 Agent。
-- 边缘轻量沙盒与虚机替代：Nutanix FY26 ARR \$2.55B（+16%，FCF 率 29.5%、毛利 >85%、AHV 92%）承接虚机迁移；Cloudflare（Q3 \$782.5M/+39%）用 Isolates+Firecracker 覆盖 340+ 城；Akamai 收购 Fermyon 推 Agent Sandbox。
-- 高密度机密计算 CPU：AMD 第 5 代 EPYC Turin（单插槽 192 核 + SEV-SNP 硬件内存加密）契合多租户并发沙盒需求，推动其 26Q1 服务器 CPU 营收份额升至 46.2%；ARM 则依托 AWS Graviton4 与 Google Axion 承接高密度 vCPU 切分。
-- 私募独角兽集群：Modal 凭自研 Rust 运行时在 2026 年 10 月以 \$15.75B 估值完成 \$750M D 轮（ARR 破 \$1B）；Daytona（<100 ms 启动）达 \$1.0B 估值；E2B（Firecracker ~150 ms）获 \$21M A 轮服务 Perplexity 与 Manus。
+- VMware错失周期：Broadcom软件板块占比从FY25的42%被AI芯片稀释至Q3 FY26（2026财年）约30%（Q4低于25%）；VMware ESXi为长期运行Oracle与SAP ERP（企业资源计划系统）的重型VMs（传统虚拟机）设计，30–120秒冷启动与按年按核授权→难以适配生命周期仅数秒至数十分钟的瞬态Agent。
+- 企业虚机替代：Nutanix FY26 ARR达\$2.55B（+16%，FCF率29.5%、毛利>85%、AHV 92%）与IBM（纽约证券交易所NYSE上市的IBM Red Hat，借OpenShift Virtualization与`libkrun`承接迁移）分食VMware替代红利。
+- 边缘轻量沙盒云：Cloudflare（Q3 \$782.5M/+39%）用Isolates加Firecracker覆盖340+城；Akamai收购Fermyon推出Agent Sandbox，承接瞬态并发执行需求。
+- 高密度机密计算CPU：AMD第5代EPYC Turin（单插槽192核 + SEV-SNP硬件内存加密）精准契合多租户并发沙盒需求→推动其26Q1服务器CPU营收份额升至46.2%；ARM依托AWS Graviton4与Google Axion承接高密度vCPU切分。
+- 私募独角兽集群：Modal凭自研Rust运行时于2026年10月以\$15.75B估值完成\$750M D轮（ARR破\$1B）；Daytona（<100 ms启动）达\$1.0B估值；E2B（Firecracker ~150 ms）获\$21M A轮服务Perplexity与Manus。
 
 ## 交叉核查与口径边界
-- 财务拆分缺口：本工作台核查确认，Meta 未披露收购 Conductor 的具体对价与留任条款，且 Cloudflare 与 Akamai 财报均未单独拆分 Agent Sandbox 子产品线收入与毛利率。
-- 架构演进判断：本工作台推断，开发机算力与密钥边界决定了本地编排仅适合轻度交互，高频后台并发编码将加速向具备内存快照分叉与硬件加密隔离的云端 MicroVM 迁移。
+- 本工作台核查：Meta未披露收购Conductor的具体对价与留任条款，且Cloudflare与Akamai财报均未单独拆分Agent Sandbox子产品线收入与毛利率。
+- 本工作台推断：开发机算力与密钥边界决定了本地编排仅适合轻度交互，高频后台并发编码将加速向具备内存快照分叉与硬件加密隔离的云端MicroVM迁移。
 
 ---
 

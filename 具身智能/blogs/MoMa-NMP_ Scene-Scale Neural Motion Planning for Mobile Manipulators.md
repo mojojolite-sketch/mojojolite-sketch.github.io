@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：CMU 的 MoMa-NMP 在部分观测房间尺度移动操作中以 12 Hz 在线神经规划反超传统规划器（未见真机 77.5% vs cuRobo 28.8%、RRTConnect 21.3%），依托 666 万条高间隙轨迹合成与 16,384 环境特权蒸馏，但锁定手部姿态且缺自碰撞评测，仍局限于无接触避障。
+- 观点：==CMU 的 MoMa-NMP 在部分观测房间尺度移动操作中以 12 Hz 在线神经规划反超传统规划器（未见真机 77.5% vs cuR==obo 28.8%、RRTConnect 21.3%），依托 666 万条高间隙轨迹合成与 16,384 环境特权蒸馏，但锁定手部姿态且缺自碰撞评测，仍局限于无接触避障。
 - 定义：PointNet++ 与 8.70M Transformer 构成的 10-DoF 全身神经运动规划器。
 - 背景与归属：CMU（Adam Kan 等，Deepak Pathak 团队）2026-11-23 预印本（arXiv:2611.29913v1），代码与数据未开源。
 

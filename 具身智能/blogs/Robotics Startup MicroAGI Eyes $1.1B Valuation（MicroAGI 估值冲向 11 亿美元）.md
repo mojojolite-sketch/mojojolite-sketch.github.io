@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "human_egocentric_
 [本地原件归档](../../../raw/70b0e860f356fa472f92064a11af3c04bb487da39ec3b211e4f5cdfe80b6ad25) · 固定材料版本 `digest-material-70b0e860f356fa472f92064a11af3c04bb487da39ec3b211e4f5cdfe80b6ad25@1` · [一手原站](https://www.microagi.ai/articles/introducing-atlas) · [触发线索（Robot Frontline）](https://mp.weixin.qq.com/s/rhpWSWi4qY_0IskVV7F71Q)
 
 ## 观点
-- 观点：MicroAGI 以「非遥操数采 + 硬件中立部署」冲刺 \$1.1B 投前估值，但 \$1 亿年化收入运行率未经独立审计且首批全自主工业部署排至 2027 年 Q1。
+- 观点：==MicroAGI 以「非遥操数采 + 硬件中立部署」冲刺 \$1.1B 投前估值，但 \$1 亿年化收入运行率未经独立审计且首批全自主工==业部署排至 2027 年 Q1。
 - 定义：德国具身智能公司，旗下 Shift 采集第一视角人工作业视频变现，Atlas 面向欧洲大厂提供跨本体微调、仿真与按效租赁部署。
 - 背景与归属：核自 MicroAGI、Deutsche Telekom/T-Systems 公告及 Semafor、Dealroom 报道（BI 与 TNW 受阻）；利益披露：官方与投资方正处于新一轮融资洽谈窗口。
 

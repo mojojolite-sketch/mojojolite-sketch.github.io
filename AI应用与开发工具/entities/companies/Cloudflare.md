@@ -72,7 +72,7 @@
 
 关联文章：[《Dropbox 3.5 亿美元收购 Tigris 复盘：Agent 云三层楔子、零拷贝分叉与 YCSB 基准核查》](../../blogs/%E4%B8%80%E5%AE%B6%E5%8F%AA%E8%9E%8D%E4%BA%86%202500%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%9A%84%E5%85%AC%E5%8F%B8%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%20Dropbox%203.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B9%B0%E8%B5%B0%EF%BC%9FTigris%20%E5%88%B0%E5%BA%95%E5%80%BC%E4%BB%80%E4%B9%88%EF%BC%9F.md)
 
-> 追查结论摘要：观点：Dropbox 以 \$350M 全现金收购多云对象存储新锐 Tigris Data，借其“存储随计算迁移”零出站费架构与 O(1) 零拷贝分叉能力，切入 DBX Agent Cloud 三层楔子；实测显示 Tigris 小对象读写显著快于 AWS S3 与 Cloudflare R2，但官方 YCSB 宣传页因误贴 R2 写入行将读性能优势从约 25 倍夸大至 86.6 倍。
+> 追查结论摘要：观点：Dropbox 斥资 3.5 亿美元现金收购 Tigris Data 切入智能体有状态存储底座
 
 ### 💬 追问与核查：《Meta 收购 Conductor 与多 Agent 沙盒基建：本地 Wor…》
 
@@ -80,7 +80,7 @@
 
 关联文章：[《Meta 收购 Conductor 与多 Agent 沙盒基建：本地 Worktree 边界及云端 MicroVM 版图》](../../blogs/Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md)
 
-> 追查结论摘要：观点：Meta 收购本地多 Agent 编排工具 Conductor（Melty Labs）并将团队并入 MSL，同时 16 天内永久关停 Conductor Cloud；这揭示 AI 编程正裂变为“本地目录调度”与“云端 MicroVM 沙盒”两层市场，传统虚机（VMware）因冷启动慢错失周期，红利流向高核数机密 CPU（AMD/ARM）及边缘沙盒云。
+> 追查结论摘要：观点：Meta收购Conductor并入MSL、16天关停云端，揭示AI编程裂变为本地调度与云端MicroVM两层；传统虚机因冷启动慢错失周期，红利流向机密CPU与边缘沙盒云。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

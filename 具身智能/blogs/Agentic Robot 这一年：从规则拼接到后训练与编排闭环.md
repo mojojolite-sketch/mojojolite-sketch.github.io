@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7) · 固定材料版本 `digest-material-f6122b3cd47df4fe9b1412524db6a8b0fb71fa04d929550cc6f1b79096e7dfe7@1` · [一手原站](https://yusenthebot.github.io/blog/posts/agentic-robot-evolution/)
 
 ## 观点
-- 观点：2026 年具身智能演进从脆弱的 VLM 规则拼接转向通用大模型编排与开源小模型后训练闭环，在保持泛化同时将控制延迟压进亚秒级。
+- 观点：==2026 年具身智能演进从脆弱的 VLM 规则拼接转向通用大模型编排与开源小模型后训练闭环，在保持泛化同时将控制延迟压进亚秒级==。
 - 定义：Robot-Use Agent（RUA）经终端、3D 工具或动作队列驱动机械臂，以仿真强化学习与轻量 OOD 热交接补齐延迟与长程鲁棒性缺口。
 - 背景与归属：Yusen Xie（ZENO AI 合伙人）一线工程与论文综述；利益披露：作者具分层编排工程实践立场。
 

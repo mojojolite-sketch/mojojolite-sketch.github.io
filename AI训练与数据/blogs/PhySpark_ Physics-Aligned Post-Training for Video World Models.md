@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "compute_boun
 [本地原件归档](../../../raw/a968289ebe29024ed307d9f4f51be062fe36e88fbdcd5b7e167bae70adb11bf0) · 固定材料版本 `digest-material-a968289ebe29024ed307d9f4f51be062fe36e88fbdcd5b7e167bae70adb11bf0@1` · [一手原站](https://arxiv.org/html/2612.08573v1) · [触发线索（Yuke Zhu）](https://arxiv.org/abs/2612.08573v1)
 
 ## 观点
-- 观点：PhySpark 以 11.29 小时合成物理仿真加守恒律后训练，令 16B 视频世界模型在刚体基准追平 64B 旗舰并迁移至冻结骨干机器人策略（+8.6 pp）；但刚体单域微调损害流体、热学与光学先验，且缺真机验证。
+- 观点：==PhySpark 以 11.29 小时合成物理仿真加守恒律后训练，令 16B 视频世界模型在刚体基准追平 64B 旗舰并迁移至冻结骨干机==器人策略（+8.6 pp）；但刚体单域微调损害流体、热学与光学先验，且缺真机验证。
 - 定义：PhySpark（arXiv:2612.08573v1）让共享 DiT 联合去噪 RGB 潜空间与 4D 几何 VAE 编码的 3D 点状态，借定向注意力注入守恒律，推理期零 3D 分支。
 - 背景与归属：Deming Li（JHU/NVIDIA 实习）与 Shuang Wu、Yuke Zhu、Yilun Du、Hongyuan Yuan 等 NVIDIA 团队于 2026-12-05 发布，与 NVIDIA 生态高度绑定。
 

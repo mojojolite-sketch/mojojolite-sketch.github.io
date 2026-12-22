@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/0f2eb3a6cb8751f67b038f2eae300fe5aec55df8d1489b04b6fc05ac148c7031) · 固定材料版本 `digest-material-0f2eb3a6cb8751f67b038f2eae300fe5aec55df8d1489b04b6fc05ac148c7031@1` · [一手原站](https://arxiv.org/abs/2612.13193) · [触发线索（human five）](https://mp.weixin.qq.com/s/x7pVsOKQ9SHEVNSzlMIheQ)
 
 ## 观点
-- 观点：Robota-RSI 在冻结大模型权重前提下，通过三阶段自动进化共享策略与确定性 Native Tools，以低得多的推理账单放大跨模型与跨平台操作成功率，但固定工具库在复杂接触任务上仍受限。
+- 观点：==Robota-RSI 在冻结大模型权重前提下，通过三阶段自动进化共享策略与确定性 Native Tools，以低得多的推理账单放大跨模型==与跨平台操作成功率，但固定工具库在复杂接触任务上仍受限。
 - 定义：NVIDIA 提出的 Robot-Use Agents 外部运行框架递归自我改进体系，产出跨任务共享接口 Robota-Harness（arXiv:2612.13193）。
 - 背景与归属：NVIDIA 14 位作者（Han Cai 通讯，Yuke Zhu、Linxi Fan、Song Han 参与）2026-12-08 发布；利益披露：NVIDIA 同时研发 GR00T 2、Cosmos 与 cuRobo，源码标注两周后开源。
 

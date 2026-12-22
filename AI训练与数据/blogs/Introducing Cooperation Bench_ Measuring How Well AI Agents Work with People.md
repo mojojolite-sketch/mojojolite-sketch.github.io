@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "rl_environment_loop", "pattern_id": "interactive_si
 [本地原件归档](../../../raw/f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d) · 固定材料版本 `digest-material-f86e0be8c5778e37416f8e88028a25052ed6af14ea7b25725b015b9db823513d@1` · [一手原站](https://labs.scale.com/blog/cooperation-bench)
 
 ## 观点
-- 观点：Cooperation Bench 将智能体评测推进至跨人异步协作、权限红线与中途变更，22 款前沿模型在 75 题上的连续三次全过率（pass^3）最高仅 38.7%，且 32% 的有效跑次触发禁止项惩罚。
+- 观点：==Cooperation Bench 将智能体评测推进至跨人异步协作、权限红线与中途变更，22 款前沿模型在 75 题上的连续三次全过率（==pass^3）最高仅 38.7%，且 32% 的有效跑次触发禁止项惩罚。
 - 定义：Scale AI Labs（SEAL）于 2026-12 发布的动态职场协作基准与开源强化学习环境 AgentEnv，在模拟物业公司内以 75 项多角色任务检验智能体协同与合规边界。
 - 背景与归属：依据 Scale AI Labs 官方博客、Hugging Face 榜单及 AgentEnv 仓库整理；基准服务于 Scale AI 定制多角色强化学习环境商业化，且模拟同事与终态裁判均使用 Anthropic Claude 家族模型。
 

@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 观点
 
-- 观点：Amazon 2026Q3 财报证实 AWS 借企业上云与 Anthropic/OpenAI 算力吞吐重回 39.3% 高增速（营业利润率 38.7%），代价是全年约 \$220B 现金 CapEx 与 -\$42.36B 的 TTM 自由现金流。
+- 观点：==Amazon 2026Q3 财报证实 AWS 借企业上云与 Anthropic/OpenAI 算力吞吐重回 39.3% 高增速（营业利润==率 38.7%），代价是全年约 \$220B 现金 CapEx 与 -\$42.36B 的 TTM 自由现金流。
 - 定义：拆解 Amazon（NASDAQ: AMZN，CIK 0001018724）2026-10-29 业绩公告及 10-30 Form 10-Q（0001018724-26-000040）。
 - 背景与归属：发行人法定季报，处于美股超大规模云厂 CapEx 飙升与 FCF 转负窗口。
 

@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 ## 观点
 
-- 观点：YC 在内部托管 50+ 个 OpenClaw 风格代理遭遇治理碎片化后自研 QM，截至 2026-12-04 获 16,211 stars 与 2,017 forks（服务端 v0.1.20、桌面端 0.1.7），但仅公开设计上限与安全限制，缺实测吞吐与留存数据。
+- 观点：==YC 内部托管 50+ 代理遭遇治理碎片化后开源 QM，获 16,211 stars 与 2,017 forks==（服务端 v0.1.20、桌面端 0.1.7），但仅公开设计上限与安全限制，缺实测吞吐与留存数据。
 - 定义：YC Labs 基于 MIT 协议开源的自托管团队级代理编排框架 QM（Quartermaster，仓库 yc-software/qm），以 Scope 隔离、Postgres 持久化队列与云端沙盒承接多人协作。
 - 背景与归属：主源为 YC Labs 工程师 Josh France（Head of YC Labs）与 Regan Bell（MTS）2026-11-28 Full Stack 视频、官方文档站与 GitHub 仓库，文档推荐第三方托管商 Agent37。
 
@@ -41,7 +41,7 @@ QM（Quartermaster）的工程切入点在于把代理编排重构为一套团�
 
 ## 身份、持久状态与前端协同层（Core + Postgres + Surfaces）
 
-QM 的核心服务端采用 Node >=24.22.1 与 TypeScript（基于轻量级 Web 框架 Fastify）构建，底层依赖关系型数据库 Postgres（通过 `pg` 驱动与基于数据库实现的持久任务队列 `pg-boss`）存储会话记录、内置笔记记忆与异步任务状态。系统支持无数据库模式启动，但未接入 Postgres 时全部状态仅存于内存，服务重启即会丢失。
+QM 的主控服务端采用 Node >=24.22.1 与 TypeScript（基于轻量级 Web 框架 Fastify）构建，底层依赖关系型数据库 Postgres（PostgreSQL，通过 `pg` 驱动与基于数据库实现的持久任务队列 `pg-boss`）存储会话记录、内置笔记记忆与异步任务状态。系统支持无数据库模式启动，但未接入 Postgres 时全部状态仅存于内存，服务重启即会丢失。
 
 在交互界面层（Surfaces），QM 同时覆盖 Slack（基于官方框架 `@slack/bolt`）、Vite + Lit 构建的 Web UI 以及独立客户端 QM Desktop 0.1.7。为解决同一员工跨平台身份割裂的问题，系统引入 Principal Links（主体身份关联机制，将同一用户在不同系统中的账号映射到统一内部标识），把企业邮箱、Slack 账号与外部 IdP（身份提供商，负责统一登录认证的目录服务）合并为单一身份主体。在代理执行引擎上，QM 保持可插拔设计，默认采用 Pi（`@earendil-works/pi-ai` 与 `pi-coding-agent`），同时支持按需切换至 OpenCode、Codex 或 Claude Code 循环引擎。
 
@@ -49,13 +49,17 @@ QM 的核心服务端采用 Node >=24.22.1 与 TypeScript（基于轻量级 Web 
 
 为兼顾团队共享与个人隐私，QM 将运行边界划分为四类作用域（Scope，将用户、频道或项目的数据与执行权限框定在独立边界内的逻辑容器）：Personal（个人）、Channel/Group（频道或群组）、Project（项目）与 Organization（组织），默认全部处于 Isolated（严格隔离）模式。管理员或用户开启 Opt-in Open 后，可在指定边界内共享文件与技能脚本，但个人记忆库与原始密钥池始终禁止跨区流转。
 
-在算力执行层，`src/sandbox/` 模块将控制面与底层容器或微虚拟机完全解耦，实现按 Scope 绑定的持久化云端计算机（Per-scope Sandbox）。初始化向导原生支持 Docker（监听 8082 端口）、Fly.io 与 AWS（基于 ARM64 架构的 ECS Fargate 容器与 Lambda MicroVM 微虚拟机）；源码与架构决策记录（ADRs）则进一步接入了 E2B（定制模板 `qm-sandbox` 配置 8 vCPU 与 8 GiB 内存，单实例最长存活参数 `E2B_MAX_LIFETIME_SEC=3600`）、Modal、Porter、Render、Sprites、smolmachines、Superserve 以及官方推荐的第三方托管商 Agent37（单次 `exec` 命令执行上限 280 s，空闲 5 分钟后自动休眠并仅计磁盘存储费用）。
+在算力执行层，`src/sandbox/` 模块将控制面与底层容器或微虚拟机完全解耦，实现按 Scope 绑定的持久化云端计算机（Per-scope Sandbox）。初始化向导原生支持 Docker（监听 8082 端口）、Fly.io 与 AWS（基于 ARM64 架构的 ECS Fargate 容器与 Lambda MicroVM 微虚拟机）；源码与架构决策记录（ADRs）则进一步接入了 E2B（定制模板 `qm-sandbox` 配置 8 vCPU 与 8 GiB 内存，单实例最长存活参数 `E2B_MAX_LIFETIME_SEC=3600`）、Modal、Porter、Render、Sprites、smolmachines、云端沙盒托管商 Superserve 以及官方推荐的第三方托管商 Agent37（单次 `exec` 命令执行上限 280 s，空闲 5 分钟后自动休眠并仅计磁盘存储费用）。
 
 在凭证安全处理上，QM 设计了两套关键的工程隔离路径。其一，当共享对话需要调用除 `AGENT_CREDENTIAL_TOKEN` 之外的个人凭据或外部连接器密钥时，Core 会强制把该次执行路由至回合级一次性 `scratch` 计算机（仅服务于单轮工具调用的临时隔离环境，回合结束即彻底销毁），防止明文凭证残留在共享磁盘上。其二，定时任务与 Webhook 触发的后台作业统一落入独立的 `job-<id>` 计算机中运行，执行期间跳过磁盘快照保存，并在结束后由后台清理进程 `reaper` 回收资源。
+
+- 50+ 单用户常驻代理共用团队频道引发权限混杂与密钥泄露 → QM 划分四类 Scope 并把含个人凭据的共享调用路由至回合级一次性 `scratch` 计算机 → ==阻断明文凭证残留共享盘，但运行态内存明文与浏览器旁路尚未根治==。
 
 ## 多代理池（Swarms）与模型网关治理
 
 针对复杂并行协作场景，`docs/swarms.md` 规定了多代理池（Swarms，由主控节点并行调度多个子代理分头执行子任务的协同机制）的默认资源边界：人工发起的 Swarm 默认上限为 16 个代理，单轮执行超时阈值 `turnMs=900,000 ms`（即 15 分钟），每轮消息发件箱（outbox）最多调度 16 个挂起任务，并由 4 个并发槽位进行流量调节。为防止状态污染与越权继承，每个子代理（worker）启动时都会获得一台全新空白沙盒，既不继承父代理的本地文件，也不继承父级已获得的审批权限，仅通过共享的 `forumSandboxId` 看板计算机交换阶段性产出。
+
+- 多代理并行协作易触发状态污染与提示词注入自我审批 → Swarm 子代理启用全新空白沙盒（默认上限 16 代理、单轮 15 分钟）且审批锁死在人类 Web Portal → ==阻断越权继承与自我放行，但默认命令策略为空仍可被编码绕过==。
 
 在模型路由与成本管控侧，内置的 ModelGateway（模型网关，统一代理多厂商大模型 API 请求并执行计费审计的中间层）兼容 LiteLLM 的 `/v1/models` 与 `/model_group/info` 接口，每 5 分钟自动刷新可用模型列表。网关会在每次上游请求中自动注入五类追踪标头：`x-qm-session-id`（会话标识）、经 HMAC-SHA256 算法生成的 32 位 `x-qm-actor` 哈希（脱敏后的触发人标识）、`x-qm-scope`（作用域）、`x-qm-origin`（触发来源）以及 `x-qm-purpose`（细分 16 类调用用途，涵盖 `turn`、`compaction`、`judge`、`security_screen`、`sandbox` 等），借此实现精细化预算归因与日、月消费封顶。模型后端同时兼容本地推理框架 Ollama 以及 OpenAI Ultrafast 档位（标价为基准 6x，在 2027-02-28 之前按 3x 计费）。
 
@@ -65,7 +69,7 @@ QM 的核心服务端采用 Node >=24.22.1 与 TypeScript（基于轻量级 Web 
 
 与此同时，官方文档坦承了四项尚未根治的安全软肋：默认安装下 Command policy 命令策略规则为空，且基于文本匹配的校验可被命令编码或先落盘脚本再执行的方式绕过；沙盒运行期间注入的凭证在内存或环境中仍以明文形态存在；Browser runner（无头浏览器执行器）会绕过常规命令审批链与出站 egress 代理；系统管理员在触发审计日志记录的前提下，无需二次同意即可读取会话原文。这些公开限制意味着，QM 现阶段适合在内部受控团队中自托管，尚不适合直接开放给高风险外部多租户环境。
 
-| 框架或底座 | 核心架构与运行位置 | 在团队代理栈中的生态定位 | 相对 QM 的工程取舍与现状 |
+| 框架或底座 | 架构与运行位置 | 在团队代理栈中的生态定位 | 相对 QM 的工程取舍与现状 |
 | :--- | :--- | :--- | :--- |
 | QM（YC Labs） | Postgres 状态面 + 按 Scope 隔离云端沙盒 | 团队级多端身份、预算网关与协作控制面 | 承接 50+ 团队治理，但引入云运维与凭证隔离复杂度 |
 | Conductor / Melty Labs | macOS 本地 git worktree + APFS 写时复制 | 个人与小团队本地并行编码工作区 | 轻量免云端运维，Conductor Cloud 已于 2026-11-20 随 Meta 收购关停 |

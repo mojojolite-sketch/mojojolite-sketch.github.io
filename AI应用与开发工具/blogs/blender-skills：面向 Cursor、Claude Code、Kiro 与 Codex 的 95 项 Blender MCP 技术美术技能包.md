@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 [本地原件归档](../../../raw/c9ece14919a3fcdb774f3f96e21633203addb46fa751017964f506b5d1b83880) · 固定材料版本 `digest-material-c9ece14919a3fcdb774f3f96e21633203addb46fa751017964f506b5d1b83880@1` · [一手原站](https://github.com/arjun988/blender-skills) · [触发线索（X (@xqliu)）](https://x.com/xqliu/status/2132679545287307348)
 
 ## 观点
-- 观点：blender-skills 向三维软件外延的提效本质是技术美术 SOP 预编码，沙盒实测压缩建模耗时 37%，但受限于单桥接与二维截图验收。
+- 观点：==blender-skills 向三维软件外延的提效本质是技术美术 SOP 预编码，沙盒实测压缩建模耗时 37%，但受限于单桥接与二维截图验收==。
 - 定义：含 95 项 SKILL.md 与 175+ 规范文档、经 BlenderMCP 驱动 Blender 3.0+ 的跨宿主技术美术技能包。
 - 背景与归属：Arjun Shukla（@arjun988）MIT 开源仓库（7.9k Stars）；利益披露：合入 Meshy 官方贡献付费 API 技能 meshy-3d。
 

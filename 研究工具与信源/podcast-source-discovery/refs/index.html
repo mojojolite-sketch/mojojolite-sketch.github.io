@@ -2,7 +2,7 @@
 <html lang="zh-CN" data-theme="paper" data-mode="light" data-style="80">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="generator" content="Answer me with HTML 0.4.14">
 <title>播客信源发现 · 候选池与人物网络</title>
@@ -625,6 +625,11 @@ html[data-theme="paper"] .am-head h1 { font-weight: 600; letter-spacing: 0; }
 html[data-theme="paper"] .am-md p, html[data-theme="paper"] .am-md li, html[data-theme="paper"] .am-md blockquote, html[data-theme="paper"] .am-intro { font-size: 15.5px; line-height: 1.75; }
 html[data-theme="paper"] .am-md p { margin-bottom: 12px; }
 html[data-theme="paper"] .am-md table { font-family: var(--font-sans); }
+  /* ts-mobile-20261222 */
+  @media (max-width: 760px) {
+    body { overflow-x: clip; padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(14px, env(safe-area-inset-right)); padding-bottom: max(32px, env(safe-area-inset-bottom)); }
+    table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  }
 </style>
 </head>
 <body>

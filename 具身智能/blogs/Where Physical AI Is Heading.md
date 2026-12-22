@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：TU Delft 研究者 Alex Zheng（@AIex_3）基于旧金山三周面对面访谈（Physical Intelligence、General Intuition 等十余家团队）揭示物理 AI 四大瓶颈——类人灵巧手约 30 万次抓握寿命限制、Pi 向算力与 API 底座转型、美中算力分化，以及单工位部署失败成本低于人工薪资的 RaaS 护城河。
+- 观点：==TU Delft 研究者 Alex Zheng（@AIex_3）基于旧金山三周面对面访谈（Physical Intelligence、G==eneral Intuition 等十余家团队）揭示物理 AI 四大瓶颈——类人灵巧手约 30 万次抓握寿命限制、Pi 向算力与 API 底座转型、美中算力分化，以及单工位部署失败成本低于人工薪资的 RaaS 护城河。
 - 定义：欧洲具身研究者围绕数据合成（仿真与 FLORA 奖励）、硬件寿命、算力规模律与 RaaS 商业化的产业观察报告。
 - 背景与归属：Alex Zheng（前 DFKI、TU Delft）2026-10/11 旧金山闭门访谈综合；单人三周样本，非同行评审实证。
 

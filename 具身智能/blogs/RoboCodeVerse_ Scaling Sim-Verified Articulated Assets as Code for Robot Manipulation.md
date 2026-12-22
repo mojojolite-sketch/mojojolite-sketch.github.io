@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：耶鲁与南加州大学等提出 RoboCodeVerse，用规划与编码大模型将单句描述编译为 Blender 几何与 URDF 运动树，每轮接入 MuJoCo 五重物理测试返修，将通过率由 7.5% 推至 51.0% 并带动点云策略与 π0.5 真机零样本大涨，但增益集中于前 300 资产且真机仅验单台微波炉。
+- 观点：==耶鲁与南加州大学等提出 RoboCodeVerse，用规划与编码大模型将单句描述编译为 Blender 几何与 URDF 运动树，每轮接==入 MuJoCo 五重物理测试返修，将通过率由 7.5% 推至 51.0% 并带动点云策略与 π0.5 真机零样本大涨，但增益集中于前 300 资产且真机仅验单台微波炉。
 - 定义：面向机器人操作的仿真闭环 3D 关节资产编码框架（arXiv:2612.10470v1），专攻“外观逼真但关节卡死”的可操作性鸿沟（operability gap）。
 - 背景与归属：Yale Ziyao Zeng、USC Xinlei Yu 与 Yunhao Ge 联合 DeepMind、NVIDIA 与 Meta 发布，依赖 Gemini API，19,849 资产按 Apache 2.0 开源（链接见文末）。
 

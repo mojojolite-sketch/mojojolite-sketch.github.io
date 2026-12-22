@@ -25,7 +25,7 @@ origin_domain: "sec"
 
 ## 观点
 
-- 观点：Airship AI 2026Q3 营收增 429% 至 \\$6.23M、毛利率 56.2%、经营现金流转正（+\\$384K，9M26 +\\$963K）且股东权益转正至 +\\$1.54M，在手积压 \\$28.3M；但 \\$9.62M GAAP 净利系衍生负债重估所致，且 75% 营收属当季交易型交付。
+- 观点：==Airship AI 2026Q3 营收增 429% 至 \\$6.23M、毛利率 56.2%、经营现金流转正（+\\$384K，9M2==6 +\\$963K）且股东权益转正至 +\\$1.54M，在手积压 \\$28.3M；但 \\$9.62M GAAP 净利系衍生负债重估所致，且 75% 营收属当季交易型交付。
 - 定义：Airship AI（NASDAQ: AISP）面向 DHS 与联邦执法的存量传感器叠加 Agentic AI 软件层（Ask Airship）Q3 业绩公告。
 - 背景与归属：核验 SEC EDGAR Form 8-K（CIK 0001842566）；受联邦涉密合同限制未拆单部局金额。
 
@@ -41,7 +41,7 @@ origin_domain: "sec"
 
 ## 二、口径纠偏与跨赛道对账（本工作台核查）
 
-本工作台核查了 Form 8-K Exhibit 99.1 的会计分项，并与库内【AI产业与商业】先前归档的 [Airship AI Q3 2026 Form 10-Q 与 \$29.0M DHS 合同拆解](../../AI产业与商业/blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md) 逐项比对：
+本工作台核查了 Form 8-K Exhibit 99.1 的会计分项，并与库内【AI产业与商业】先前归档的 Airship AI Q3 2026 Form 10-Q 与 \$29.0M DHS 合同拆解（`../../AI产业与商业/blogs/Airship%20AI%20Q3%202026%20Form%2010-Q%20%26%20%2429.0M%20DHS%20Firm-Fixed-Price%20Award_%20Validated%20Backlog%20Reaches%20Record%20%2430.6M.md`） 逐项比对：
 
 | 核查项目 | 浅层快报/标题常见口径 | SEC Form 8-K Ex. 99.1 与 10-Q 一手实证 | 核查结论与跨赛道锚定 |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ origin_domain: "sec"
 
 ## 横向对比
 
-在「视频与传感器分析」赛道（锚点 F1/F2）中，将 Airship AI（Form 8-K）与同赛道刚入库的 [Ouster Q3 2026 Form 10-Q](Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md) 进行同季横向对比：
+在「视频与传感器分析」赛道（锚点 F1/F2）中，将 Airship AI（Form 8-K）与同赛道刚入库的 Ouster Q3 2026 Form 10-Q（`Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md`） 进行同季横向对比：
 
 | 对比维度 | Airship AI（NASDAQ: AISP · 2026 Q3 8-K） | Ouster + Stereolabs（NASDAQ: OUST · 2026 Q3 10-Q） |
 | --- | --- | --- |

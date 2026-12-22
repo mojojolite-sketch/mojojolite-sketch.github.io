@@ -29,21 +29,14 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 观点
 
-- 观点：清研精准推出车规级第一视角数采套件 Tsing-Ego PRO 与 RIL 中试体系，==真正壁垒在于过去 8 年借汽车 EOL/HIL 沉淀的 95% 国内 OEM 产线准入接口，但 5D 脑电采集在工厂连续佩戴中存在冗余与失真风险，1:1 物理工位复现亦隐含重资产毛利压力==。
+- 观点：清研精准推出车规级第一视角数采套件 Tsing-Ego PRO 与 RIL 中试体系，==真正壁垒在于过去 8 年借汽车 EOL/HIL 沉淀的 95% 国内 OEM 产线准入接口，但 5D 脑电采集在工厂连续佩戴中存在冗余与失真风险，1:1== 物理工位复现亦隐含重资产毛利压力。
 - 定义：面向强电磁车间的 8 目硬同步数采套件，及在仿真与主产线间搭建 1:1 受控真实工位的 RIL 中试体系。
 - 背景与归属：核自清研精准官网与 SAECCE 2026 报道；2018 年清华孵化、李克强院士任首席科学家、董汉创立，7 家车企系股东加持。
 
 <!-- primary-visual-gallery:begin -->
-![原论文 p.1 · 把具身数采带进真实工厂！清研精准发布车规级Tsing-Ego PRO](assets/auto_pdf_e2df3608_p1.webp)
-![原论文 p.2 · 具身数据走进工厂，](assets/auto_pdf_e2df3608_p2.webp)
 ![原论文 p.4 · 在传输层，Tsing-Ego PRO采用GMSL2车规级链路与器件，针对工业现场的电磁干扰环境设](assets/auto_pdf_e2df3608_p4.webp)
-![原论文 p.5 · 清研精准的车规级能力，来自多年工程化能力与现场交付：设备抗干扰、连续稳定运行、数据完](assets/auto_pdf_e2df3608_p5.webp)
-![原论文 p.6 · 设备还内置80TOPS端侧算力，可支撑采集数据的实时处理与快速响应。同步异常、存储不足、](assets/auto_pdf_e2df3608_p6.webp)
 ![原论文 p.7 · 清研精准将这套产品能力概括为六个字：准、稳、轻、智、易、省。](assets/auto_pdf_e2df3608_p7.webp)
-![原论文 p.8 · “省”则指向工业数采更现实的一笔账——减少废片、返工和后期清洗，让单位采集时间产生更多](assets/auto_pdf_e2df3608_p8.webp)
 ![原论文 p.9 · Tsing-Ego PRO从产线中来，也希望让数据最终重新回到产线中发挥价值。](assets/auto_pdf_e2df3608_p9.webp)
-![原论文 p.11 · 目前，Tsing-Ego PRO和Tsing-Glove已开放预订。据清研精准介绍，首批合作客户还将获得三](assets/auto_pdf_e2df3608_p11.webp)
-![原论文 p.12 · 智东西AI媒体矩阵品牌。机器人前瞻，机器人产业新媒体，专注报道全球机器人创新，…](assets/auto_pdf_e2df3608_p12.webp)
 <!-- primary-visual-gallery:end -->
 
 ## 逆向进厂路径与车规级数采/中试实操拆解

@@ -27,7 +27,7 @@ origin_domain: "sec"
 
 ## 观点
 
-- 观点：Nuvve Holding Corp.（OTCQB: NVVE）本份 SEC Form 8-K 实为高成本商户现金预支（MCA）融资，与商业销售订单无关；公司净融得 48 万美元却须偿付 70 万美元且由 CEO 个人兜底，核心校车项目应收款已提前质押给 Tellus，折射出极端流动性承压。
+- 观点：==Nuvve Holding Corp.（OTCQB: NVVE）本份 SEC Form 8-K 实为高成本商户现金预支（MCA）融资，与==商业销售订单无关；公司净融得 48 万美元却须偿付 70 万美元且由 CEO 个人兜底，核心校车项目应收款已提前质押给 Tellus，折射出极端流动性承压。
 - 定义：未来营收预售融资协议（Purchase and Sale of Future Receipts / MCA）指企业以折价预售未来特定比例营业收款权益换取即时营运现金的短期过桥融资。
 - 背景与归属：Nuvve Holding（CIK 0001836875）2026-12-09 披露 Form 8-K 及 Exhibit 10.1，由 CEO Gregory Poilasne 提供个人担保。
 

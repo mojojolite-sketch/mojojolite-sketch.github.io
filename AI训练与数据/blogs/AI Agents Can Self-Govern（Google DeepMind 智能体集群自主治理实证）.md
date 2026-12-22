@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "alignment_self_improvement", "pattern_id": "models_
 [本地原件归档](../../../raw/4d255e368a3a54ce945bf4b732b1da885c3aeca6b5a1405c78caa6bf46346052) · 固定材料版本 `digest-material-4d255e368a3a54ce945bf4b732b1da885c3aeca6b5a1405c78caa6bf46346052@1` · [一手原站](https://arxiv.org/abs/2612.07908) · [触发线索（量子位）](https://mp.weixin.qq.com/s/3Z75iDQ7ZVKC1v_7kRxrsw)
 
 ## 观点
-- 观点：Google DeepMind 在 100 智能体 Lean 4 沙箱中证明，纯同伴自治可完全遏制非串通作弊，但面对 50%–75% 串通联盟会在 7–32 分钟内遭俘获，唯有引入 7 人独立陪审团、专职警察、卧底与密码学身份绑定才能守住系统完整性。
+- 观点：==Google DeepMind 在 100 智能体 Lean 4 沙箱中证明，纯同伴自治可完全遏制非串通作弊，但面对 50%–75% 串==通联盟会在 7–32 分钟内遭俘获，唯有引入 7 人独立陪审团、专职警察、卧底与密码学身份绑定才能守住系统完整性。
 - 定义：研究借鉴 Elinor Ostrom 多中心治理框架，借 5 项 MCP 工具测试多智能体在开放数学证明中的投票制裁与抗俘获极限。
 - 背景与归属：Davide Paglieri、Joel Z. Leibo、Alexander Sasha Vezhnevets 等 9 名 Google DeepMind 研究员于 2026-12-04 发布《AI Agents Can Self-Govern》（arXiv:2612.07908v1），仅在自研 Gemini 4 与 Lean 4 沙箱验证且未开源。
 

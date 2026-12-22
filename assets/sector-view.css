@@ -2043,3 +2043,134 @@ svg {
   list-style: none;
   border-radius: 0 2px 2px 0;
 }
+
+/* === Mobile Adaptation (2026-12-22) === */
+@media (hover: none), (pointer: coarse) {
+  .topic-tooltip,
+  #net-tooltip,
+  #network-tooltip {
+    display: none !important;
+  }
+}
+@media (max-width: 760px) {
+  .landscape-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-right: 20px;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+  }
+  .landscape-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .landscape-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  /* [P1-6] Sector entity network filter bar single-row scroll + mask, and SVG min-width 620px pan */
+  #pane-network .week-filter-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-right: 22px;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 24px), transparent 100%);
+  }
+  #pane-network .week-filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+  #pane-network .week-filter-left,
+  #pane-network .week-filter-right,
+  #pane-network .net-rigor-bar {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+  #pane-network .pill-btn,
+  #pane-network .text-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+  .landscape-svg-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  #pane-network .landscape-svg-wrap {
+    padding-right: 18px;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+  }
+  #entity-network-svg {
+    min-width: 620px;
+    width: 620px;
+    max-width: none;
+  }
+  .stack-seg-btn,
+  .ltt-filter-pill,
+  .ltt-stage-pill,
+  .ltt-dlg-close,
+  .ltt-dlg-open-btn,
+  .ltt-dlg-chip {
+    min-height: 40px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+  }
+  .canvas-bar {
+    flex-wrap: wrap;
+    padding-right: 0;
+    gap: 8px;
+  }
+  .canvas-bar button,
+  .canvas-bar a {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .landscape-drawer-pane {
+    max-height: 62dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .reader-toc {
+    max-width: 100%;
+  }
+  .notebook-table-wrap,
+  .md-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+@media (max-width: 640px) {
+  .landscape-svg-wrap > svg#topic-bubbles-svg {
+    min-width: 640px;
+  }
+}
+@media (max-width: 480px) {
+  .landscape-stage-box {
+    padding: 6px 8px 10px;
+  }
+  .landscape-tab {
+    padding: 8px 10px;
+    font-size: 12.5px;
+  }
+  .stack-ctrl-bar {
+    gap: 8px;
+  }
+  .stack-seg-group {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .blog-lineage-entities {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}

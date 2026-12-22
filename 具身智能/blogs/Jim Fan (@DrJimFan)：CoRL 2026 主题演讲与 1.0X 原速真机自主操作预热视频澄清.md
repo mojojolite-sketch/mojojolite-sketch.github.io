@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：Jim Fan 在 CoRL 2026 将具身竞争基准由静态 VLM 刷榜拉向「World-Action Model 机载实时闭环速率」，依托 DreamDojo（44k 小时）、DreamZero（14B 7 Hz）到 GR00T 2 Turbo（2B 124 ms）确立英伟达软硬协同标准；但 50 项任务经 >=80% 预筛选且长程 MTBF 未公开。
+- 观点：==Jim Fan 在 CoRL 2026 将具身竞争基准由静态 VLM 刷榜拉向「World-Action Model 机载实时闭环速率」==，依托 DreamDojo（44k 小时）、DreamZero（14B 7 Hz）到 GR00T 2 Turbo（2B 124 ms）确立英伟达软硬协同标准；但 50 项任务经 >=80% 预筛选且长程 MTBF 未公开。
 - 定义：NVIDIA GEAR Lab 发布的 System 2 慢思考规划（Astra + WAM API）与 System 1 机载 2B WAM 实时执行闭环架构拆解。
 - 背景与归属：追踪 @DrJimFan（NVIDIA GEAR Lab 联合负责人）CoRL 2026 发布，核验官方页与 arXiv 论文；具硬件生态推广立场。
 
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 | :--- | :--- | :--- | :--- | :--- |
 | [DreamDojo (arXiv:2602.06949)](https://arxiv.org/abs/2602.06949) | 2026-02-06 | 44k 小时第一视角人类视频（DreamDojo-HV） | 用连续潜动作（Continuous Latent Actions）作为无标签人类视频的统一代理控制信号 | 自蒸馏管线实现 10.81 FPS 实时交互像素世界模拟，支持在线遥操作评估与规划 |
 | [DreamZero (arXiv:2602.15922)](https://arxiv.org/abs/2602.15922) | 2026-02-17 | 异构机器人轨迹 + 10–20 min 人类/跨本体纯视频 | 14B 自回归视频扩散模型联合建模未来视觉帧与连续动作，替代静态 VLA | 服务器多卡优化达到 7 Hz 闭环控制；跨任务泛化较 VLA 提升 >2×，跨本体相对提升 >42%，30 min 闲玩数据即可适配新本体 |
-| [NVIDIA GR00T 2 / Turbo](https://research.nvidia.com/labs/gear/gr00t-2/) | 2026-11-04 | 402,730h 第一视角人类视频 + 23,500h 遥操作 + 10,184h UMI（合计 436,414h） | 抛弃 [GR00T N1](GR00T%20N1%20%26%20N1.5_%20An%20Open%20Foundation%20Model%20for%20Generalist%20Humanoid%20Robots%20%28arXiv_2503.14734%29.md) 离线 VQ-VAE 伪标签，改用统一序列条件掩码流匹配 | 参数从 14B 压缩至 2B，机载 Jetson Thor 延迟 124 ms；50 项任务 0-Shot 40%、1-Shot 71%、5-Shot 95% |
+| [NVIDIA GR00T 2 / Turbo](https://research.nvidia.com/labs/gear/gr00t-2/) | 2026-11-04 | 402,730h 第一视角人类视频 + 23,500h 遥操作 + 10,184h UMI（合计 436,414h） | 抛弃 GR00T N1（`GR00T%20N1%20%26%20N1.5_%20An%20Open%20Foundation%20Model%20for%20Generalist%20Humanoid%20Robots%20%28arXiv_2503.14734%29.md`） 离线 VQ-VAE 伪标签，改用统一序列条件掩码流匹配 | 参数从 14B 压缩至 2B，机载 Jetson Thor 延迟 124 ms；50 项任务 0-Shot 40%、1-Shot 71%、5-Shot 95% |
 
 ## 三、原位口径复核与社交传播边界（本工作台核查与推断）
 

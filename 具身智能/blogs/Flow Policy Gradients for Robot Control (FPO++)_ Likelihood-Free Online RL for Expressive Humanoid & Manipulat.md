@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：FPO++ 以「CFM 损失差 ELBO 代理 + 分样本比率裁剪 + ASPO 非对称信赖域」打通连续动作空间流匹配策略的无似然在线 RL，打破单峰高斯 PPO 瓶颈，成为 S0 全身运控与 VLA/WAM 动作头后训练新原语；工业上限取决于高保真接触仿真与真机安全重置管线。
+- 观点：==FPO++ 以「CFM 损失差 ELBO 代理 + 分样本比率裁剪 + ASPO 非对称信赖域」打通连续动作空间流匹配策略的无似然在线==RL，打破单峰高斯 PPO 瓶颈，成为 S0 全身运控与 VLA/WAM 动作头后训练新原语；工业上限取决于高保真接触仿真与真机安全重置管线。
 - 定义：面向流匹配机器人动作策略的无似然在线强化学习算法（arXiv:2602.02481），规避 CNF ODE 雅可比散度积分与方差爆炸。
 - 背景与归属：Amazon FAR 联合 UC Berkeley、Stanford、CMU、HKU 发表（CoRL 2026 Oral，开源 `BrentYi/fpo`）；切入 VLA 后训练痛点。
 
@@ -44,7 +44,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 ## 高斯 PPO 的表达天花板与 CNF 似然计算的工程死结
 - 标准在线策略梯度算法（如 PPO）依赖可微闭式动作对数似然 $\log \pi_\theta(a|s)$ 来计算重要性采样比率 $r_t(\theta) = \pi_\theta(a_t|s_t) / \pi_{\hat{\theta}}(a_t|s_t)$ 与策略熵正则项。为保证 $\log \pi_\theta$ 可解析求导，传统机器人 RL 几乎被锁死在对角高斯分布（Unimodal Diagonal Gaussian）上——当面对存在对称绕障、双臂协同或欠条件控制目标（Under-conditioned targets，如仅给定骨盆根节点速度而未指定四肢姿态）时，单峰高斯分布被迫在多条合法轨迹间取均值，造成动作抖动或物理失效。
 - 相对地，Flow Matching 与扩散策略通过沿学习速度场 $v_\theta$ 对高斯噪声做多步积分（如 10 步采样），天然能够表征多峰、高度非凸且跨时间步强相关的连续动作块（Action Chunk）。但要按连续归一化流（CNF）公式计算精确对数似然，必须沿整条 ODE 积分路径累计散度（Divergence）积分；工程上只能依赖 Hutchinson 迹估计器近似或穿透多步求解器反向传播，不仅带来高昂算力开销与高方差估计噪声，还极易在多步长程控制中引发梯度爆炸。
-- ✅ 物理与系统复核（本工作台核查）：本工作台核查确认。VLA / WAM 主流基座（如 [GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 的 Cosmos-Predict2.5-2B。动作头与 π0.5/π0.7 流匹配动作专家）普遍采用 5–10 步离散流积分输出高频动作块；若强行在 RL 阶段做全 ODE 雅可比迹求解，单步更新显存与耗时将成倍放大，无法匹配 Isaac Lab 万级并行环境或真机快速后训练节奏。
+- ✅ 物理与系统复核（本工作台核查）：本工作台核查确认。VLA / WAM 主流基座（如 GR00T 2（`GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md`） 的 Cosmos-Predict2.5-2B。动作头与 π0.5/π0.7 流匹配动作专家）普遍采用 5–10 步离散流积分输出高频动作块；若强行在 RL 阶段做全 ODE 雅可比迹求解，单步更新显存与耗时将成倍放大，无法匹配 Isaac Lab 万级并行环境或真机快速后训练节奏。
 
 ## 用 CFM 损失差值替代精确密度比（Likelihood-Free Proxy）
 - 基于扩散模型变分下界（ELBO，Kingma & Gao, 2023）与流匹配目标的等价联系，FPO / Flow Policy Optimization 放弃计算精确 $\log \pi_\theta(a|s)$，改为针对同一条采样动作轨迹与状态。分别评估新策略 $\theta$ 与旧策略 $\hat{\theta}$ 的条件流匹配（Conditional Flow Matching, CFM）回归误差 $\mathcal{L}_{\text{CFM}}$，并以指数化损失差构造密度比代理 $\hat{r}_{\theta,\hat{\theta}}$。这一步将原本耦合在多步 ODE 积分路径上的似然求导，彻底降维成无须穿透采样求解器的单步向量场回归对比。
@@ -74,8 +74,8 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 | 技术路线 | 代表工作 | 在线 RL / 后训练机制 | 解决的核心痛点 | 工程局限与与 FPO++ 的互补性 |
 | :--- | :--- | :--- | :--- | :--- |
 | 端到端流策略在线梯度优化 | FPO++（arXiv:2602.02481，Amazon FAR / UC Berkeley） | CFM 损失差 ELBO 代理 + 分样本裁剪（$N=8$）+ ASPO 非对称信赖域 | 无需对 ODE 求雅可比散度即可直接对多峰流匹配策略做从零训练与在线 RL 微调 | 集中于连续动作头本身优化，未自带跨分钟长程视觉记忆或大规模人类视频预训练主干 |
-| 瓶颈表征抽提轻量在线 RL | Physical Intelligence π0.7 / RLT（[导读](Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md)） | 从 Gemma-3 4B VLA 抽提紧凑 RL Token，外挂轻量 Actor-Critic 头真机分钟级微调 | 冻结庞大 VLA 主干保泛化，避开全参数 RL 高显存与遗忘风险 | 仍受限于轻量头本身的分布表达形式，若直接以 FPO++ 优化 π 的流匹配动作专家可避免高斯瓶颈 |
-| 大规模人类视频 WAM + 离线奖励过滤 | NVIDIA GR00T 2 / X-Adapt（[导读](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md)） | 402,730 小时人类视频掩码流匹配预训练 + FLORA-Rewarder-27B 离线标注 + 50 Hz SONIC 小脑 | 解决 X-Adapt / Ego4WAM 跨本体动作迁移与端侧 124 ms 闭环 | 偏重预训练与少数演示监督微调（5-Shot 95% 依赖预筛选池），S0/S1 在线对抗纠偏可接入 FPO++ 补全 |
+| 瓶颈表征抽提轻量在线 RL | Physical Intelligence π0.7 / RLT（导读（`Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md`）） | 从 Gemma-3 4B VLA 抽提紧凑 RL Token，外挂轻量 Actor-Critic 头真机分钟级微调 | 冻结庞大 VLA 主干保泛化，避开全参数 RL 高显存与遗忘风险 | 仍受限于轻量头本身的分布表达形式，若直接以 FPO++ 优化 π 的流匹配动作专家可避免高斯瓶颈 |
+| 大规模人类视频 WAM + 离线奖励过滤 | NVIDIA GR00T 2 / X-Adapt（导读（`GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md`）） | 402,730 小时人类视频掩码流匹配预训练 + FLORA-Rewarder-27B 离线标注 + 50 Hz SONIC 小脑 | 解决 X-Adapt / Ego4WAM 跨本体动作迁移与端侧 124 ms 闭环 | 偏重预训练与少数演示监督微调（5-Shot 95% 依赖预筛选池），S0/S1 在线对抗纠偏可接入 FPO++ 补全 |
 
 - 本工作台推断：在具身智能分层架构中，FPO++ 既可作为 S0 全身运控小脑（对标或升级 SONIC / BeyondMimic）的无似然多峰 RL 引擎，也能直接嵌入 S1 / S2 跨本体动作专家（如 GR00T 2 / X-Adapt / Ego4WAM 的流匹配解码头），把离线行为克隆或人类视频预训练后的“最后一公里真机/高保真仿真纠偏”变成低方差在线 RL 闭环。
 

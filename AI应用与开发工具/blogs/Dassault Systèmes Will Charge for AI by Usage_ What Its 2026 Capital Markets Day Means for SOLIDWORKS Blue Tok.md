@@ -27,7 +27,7 @@ origin_domain: "other"
 
 ## 观点
 
-- 观点：达索系统在 2026 CMD 确立「保留席位许可 + AI 按用量叠加计费」框架，官方商店 Blue Tokens 定价 25,000 Tokens/年 \$1,250（\$0.05/Token，12 个月作废、自动续费且不可退），高耗 Token 技能倒逼设计数据上云，但单次 Skill 价目表与生效日仍未公开。
+- 观点：==达索系统在 2026 CMD 确立「保留席位许可 + AI 按用量叠加计费」框架，官方商店 Blue Tokens 定价 25,000==Tokens/年 \$1,250（\$0.05/Token，12 个月作废、自动续费且不可退），高耗 Token 技能倒逼设计数据上云，但单次 Skill 价目表与生效日仍未公开。
 - 定义：Dassault Systèmes 2026 Capital Markets Day 战略目标（2029 营收 >€8B、EPS €1.80）及 SOLIDWORKS Virtual Companions 用量计费机制。
 - 背景与归属：综合达索官方商店条款与 SolidBoris 现场解析核验；GlobeNewswire 完整稿 403 且 SolidBoris 具关联插件导流立场。
 

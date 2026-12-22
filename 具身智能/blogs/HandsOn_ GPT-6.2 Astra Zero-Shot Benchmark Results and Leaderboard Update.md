@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 ## 观点
 
-- 观点：66 任务各 10 次试验、100 次调用封顶（`medium` 推理）下，GPT-6.2 Astra 录得 Core-50 9.20%（46/500）、Transfer-16 3.13%（5/160）、All 66 7.73%（51/660，280 次触上限，660 局与 1,980 视频审完）。边界在于等 API 时仿真暂停、仅跑单硬件与 `PhysX`，未披露费用。
+- 观点：==66 任务各 10 次试验、100 次调用封顶（`medium` 推理）下，GPT-6.2 Astra 录得 Core-50 9.20%==（46/500）、Transfer-16 3.13%（5/160）、All 66 7.73%（51/660，280 次触上限，660 局与 1,980 视频审完）。边界在于等 API 时仿真暂停、仅跑单硬件与 `PhysX`，未披露费用。
 - 定义：清华 C3I 与 Nature Will 在 TsinghuaC3I/HandsOn 发布的 `gpt-6.2-astra` 零样本灵巧操作评测及 `1ba76dd` 榜单更新。
 - 背景与归属：HandsOn 团队 2026-11-28 发布并于 11-30 升级规则，自研 Natura-1 与 OpenAI API 及开源 VLA/WAM 直接对照。
 

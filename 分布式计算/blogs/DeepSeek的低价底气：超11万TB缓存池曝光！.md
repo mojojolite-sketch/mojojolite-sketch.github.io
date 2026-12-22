@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "disaggreg
 [本地原件归档](../../../raw/5b03568238b4e74e9f4e345d2b8050a19fbb313a4fba0542fc6c910080c50b09) · 固定材料版本 `digest-material-5b03568238b4e74e9f4e345d2b8050a19fbb313a4fba0542fc6c910080c50b09@1` · [一手原站](https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md) · [触发线索（智猩猩AI）](https://mp.weixin.qq.com/s/wzVUUF6XSo-aIN25jLL84g)
 
 ## 观点
-- 观点：DeepSeek V4.1 Flash 缓存命中输入低至 \$0.003/百万 Token（较未命中低 50 倍），源于 CED 非对称激活与 1/8 SSD 压缩，叠加 100 PiB 独立 3FS 缓存池、10+2 纠删码与 GDR 预取耦合；推理壁垒已外溢至存算分离调度。
+- 观点：==DeepSeek V4.1 Flash 缓存命中输入低至 \$0.003/百万 Token（较未命中低 50 倍），源于 CED 非对称==激活与 1/8 SSD 压缩，叠加 100 PiB 独立 3FS 缓存池、10+2 纠删码与 GDR 预取耦合；推理壁垒已外溢至存算分离调度。
 - 定义：系统以 DeepInfer 与 100 PiB 级 3FS SSD 缓存池为底座，按 VE、Prefill 与 Decode 三阶段分离部署，经前缀哈希链复用上下文。
 - 背景与归属：据 DeepSeek-AI 部署 Q&A、DeepInfer 文档与定价指南；2026-10-20 开源 DeepInfer（Apache 2.0）与 deepseek-recipe（MIT），闭源保留 kvcache-store 与线上调度。
 

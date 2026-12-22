@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 观点
 
-- 观点：HandsOn 增量库释放 10,000 条 Newton + Wuji Hand 2 原始 Zarr 轨迹（50 项 Core 任务各 200 条、7,077,577 步、191.07 GB，MIT 协议），但未含预渲染视频与官方划分、不可沿用 PhysX `EEF52` 统计，且 `handson.evaluation` 尚未跑通 Core-50 闭环打分。
+- 观点：==HandsOn 增量库释放 10,000 条 Newton + Wuji Hand 2 原始 Zarr 轨迹（50 项 Core 任务各== 200 条、7,077,577 步、191.07 GB，MIT 协议），但未含预渲染视频与官方划分、不可沿用 PhysX `EEF52` 统计，且 `handson.evaluation` 尚未跑通 Core-50 闭环打分。
 - 定义：清华 C3I 实验室与自然意志在 HandsOn（arXiv:2610.26765）后追加释放的 NVIDIA Newton 后端与 20 自由度 Wuji Hand 2 灵巧操作原始轨迹库。
 - 背景与归属：核查 Hugging Face `Cyan666/HandsOn-Datasets` 与 `TsinghuaC3I/HandsOn` 仓库；补齐主论文单一 PhysX + Wuji1 局限。
 
@@ -43,7 +43,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 - ✅ 规模、引擎版本与完整性校验：10,000 条轨迹覆盖 Core-50 全部 50 个任务（`tasks/01` 至 `tasks/50` 每任务 200 条），其中 49 个任务共 9,800 条采自 `nvidia_newton_v1`，Task 09（`t09_insert_peg` 插孔任务）单独贡献 200 条 `nvidia_newton_cross_gpu_v2` 轨迹。仓库随包提供 `selection.jsonl`（10,000 条）、`candidates.jsonl`（11,678 条）、`SELECTION.json`、`SHARDS.json` 与 `RELEASE_COMPLETE.json`，筛选器校验时长与 `step_count / data_fps` 误差在 2 微秒以内。并逐片回读 Hub LFS SHA256 与源文件 MD5（筛选清单 SHA256 为 `a9b2aa504d09fc8a26669a73cc18264d98b8f3e528cff42637c2cc113552d704`）。
 - ⚠️ 最短时长确定性筛选的分布偏差：筛选规则为在每个任务内按 `collection_meta.json:duration_seconds` 升序排列、相同耗时按原始 episode ID 字典序取前 200 条（不截断、不填充、不插值、不重复）。虽然所有入选源记录均标注 `task_outcome=success`，但文档明确提醒该规则人为截短了任务耗时分布（属确定性截断筛选，非随机抽样），且未分配官方 `train/validation` 划分，使用者训练前必须按采集会话（collection session）自行切分并仅在训练集重算归一化统计。
-- ✅ Wuji Hand 2 硬件与模型谱系（核自 [docs/robot-assets.md](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md) 与。[wuji-technology/wuji-description](https://github.com/wuji-technology/wuji-description)）：HandsOn 资产目录内嵌的 `wuji2` 为 Wuji Hand 2 beta1 MJCF 左右手描述（20 主动自由度，每指 4 独立微电驱直驱，MIT 协议，锁定提交 8271644）。对应硬件整手自重 580–600 g、公开参考价 14,600–16,000 美元（详见本库。[Unitree Dex5-S 横向对账](Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md)）。无际科技上游开源仓库目前已区分 Hand 2.1（无指尖触觉）与 Hand 2.2（五指尖增配触觉垫，分 Bare / Cover / Glove 三种包覆形态），而 HandsOn 本次释放的视觉外观模型（Wuji2 v14）采用覆盖 30 个关节的十段连续针织指套与照片反推掌面贴图——文档明确声明该指套层仅随原生连杆位姿作几何形变，属于视觉外观映射，不参与布料动力学或真实接触物理求解。
+- ✅ Wuji Hand 2 硬件与模型谱系（核自 [docs/robot-assets.md](https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/robot-assets.md) 与。[wuji-technology/wuji-description](https://github.com/wuji-technology/wuji-description)）：HandsOn 资产目录内嵌的 `wuji2` 为 Wuji Hand 2 beta1 MJCF 左右手描述（20 主动自由度，每指 4 独立微电驱直驱，MIT 协议，锁定提交 8271644）。对应硬件整手自重 580–600 g、公开参考价 14,600–16,000 美元（详见本库。Unitree Dex5-S 横向对账（`Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md`））。无际科技上游开源仓库目前已区分 Hand 2.1（无指尖触觉）与 Hand 2.2（五指尖增配触觉垫，分 Bare / Cover / Glove 三种包覆形态），而 HandsOn 本次释放的视觉外观模型（Wuji2 v14）采用覆盖 30 个关节的十段连续针织指套与照片反推掌面贴图——文档明确声明该指套层仅随原生连杆位姿作几何形变，属于视觉外观映射，不参与布料动力学或真实接触物理求解。
 
 ## 二、离线渲染管线与「采集—渲染—评测」三套环境割裂核查
 

@@ -1,0 +1,1711 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Personal Benchmarks Overview · TB08</title>
+  <style>
+    :root {
+      --bg: #f5f5f2;
+      --surface: #ffffff;
+      --surface-subtle: #fafaf8;
+      --surface-muted: #f0f0ec;
+      --ink: #15171a;
+      --ink-secondary: #525860;
+      --ink-muted: #838992;
+      --border: #dfe1dc;
+      --border-strong: #c8cbc4;
+      --baseline-bar: #9aa1ab;
+      --gold-line: #15171a;
+      --ready-bg: #eaf5ee;
+      --ready-ink: #1b6e3c;
+      --ready-border: #bfe3cc;
+      --pilot-bg: #fef5e6;
+      --pilot-ink: #9a6106;
+      --pilot-border: #f3d7a3;
+      --calib-bg: #fbeeed;
+      --calib-ink: #9e2f48;
+      --calib-border: #ecc1cb;
+      --blocked-bg: #fff2f0;
+      --blocked-ink: #b4342a;
+      --blocked-border: #f2c5c0;
+      --active-accent: #e54d34;
+      --radius: 8px;
+      --radius-sm: 5px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      --font-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Monaco, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-shell {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 24px 24px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Top Header */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      letter-spacing: 0.02em;
+    }
+
+    .tag-mono {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .header-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .stat-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 11px;
+      display: flex;
+      flex-direction: column;
+      min-width: 122px;
+    }
+
+    .stat-pill .stat-k {
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .stat-pill .stat-v {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 1. 5-Category Suite Switcher */
+    .suite-switcher {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .suite-tab {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 11px 13px;
+      text-align: left;
+      cursor: pointer;
+      position: relative;
+      transition: border-color 0.14s ease, box-shadow 0.14s ease, transform 0.1s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      overflow: hidden;
+    }
+
+    .suite-tab::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 3px;
+      background: var(--suite-color, var(--border));
+      opacity: 0.35;
+      transition: opacity 0.14s ease, height 0.14s ease;
+    }
+
+    .suite-tab:hover {
+      border-color: var(--border-strong);
+    }
+
+    .suite-tab:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    .suite-tab.is-selected {
+      border-color: var(--suite-color);
+      box-shadow: 0 2px 10px rgba(20, 23, 28, 0.06);
+      background: #ffffff;
+    }
+
+    .suite-tab.is-selected::before {
+      opacity: 1;
+      height: 4px;
+    }
+
+    .suite-tab-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .suite-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .suite-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--suite-color);
+      flex-shrink: 0;
+    }
+
+    .suite-zh {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .suite-en {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .suite-tab-score {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      padding-top: 4px;
+      border-top: 1px dashed var(--border);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .suite-tab-metric {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      color: var(--ink-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      text-transform: lowercase;
+      white-space: nowrap;
+    }
+
+    .status-active, .status-ready {
+      background: var(--ready-bg);
+      color: var(--ready-ink);
+      border-color: var(--ready-border);
+    }
+
+    .status-pilot {
+      background: var(--pilot-bg);
+      color: var(--pilot-ink);
+      border-color: var(--pilot-border);
+    }
+
+    .status-calibrating {
+      background: var(--calib-bg);
+      color: var(--calib-ink);
+      border-color: var(--calib-border);
+    }
+
+    .status-blocked_auth {
+      background: var(--blocked-bg);
+      color: var(--blocked-ink);
+      border-color: var(--blocked-border);
+    }
+
+    /* 2. Main Split: Primary Metric Comparison + Live Detail Panel */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .panel-header {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .panel-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .panel-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--ink);
+    }
+
+    .panel-subtitle {
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    .legend-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .swatch-baseline {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--baseline-bar);
+      display: inline-block;
+    }
+
+    .swatch-harness {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--active-accent);
+      display: inline-block;
+    }
+
+    .swatch-gold {
+      width: 2px;
+      height: 12px;
+      background: var(--gold-line);
+      display: inline-block;
+    }
+
+    /* Chart Rows */
+    .chart-body {
+      padding: 10px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .scale-header {
+      display: grid;
+      grid-template-columns: 165px 1fr 124px;
+      gap: 12px;
+      padding: 0 10px 4px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--surface-muted);
+    }
+
+    .scale-ticks {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .chart-row {
+      display: grid;
+      grid-template-columns: 165px 1fr 124px;
+      gap: 12px;
+      align-items: center;
+      padding: 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+
+    .chart-row:hover {
+      background: var(--surface-subtle);
+      border-color: var(--border);
+    }
+
+    .chart-row:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 1px;
+    }
+
+    .chart-row.is-selected {
+      background: var(--surface-subtle);
+      border-color: var(--row-color);
+      box-shadow: inset 3px 0 0 var(--row-color);
+    }
+
+    .row-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .row-title-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .row-zh {
+      font-weight: 650;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .row-en {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .row-metric-name {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .track-wrap {
+      position: relative;
+      height: 30px;
+      display: flex;
+      align-items: center;
+    }
+
+    .track-bg {
+      position: relative;
+      width: 100%;
+      height: 14px;
+      background: var(--surface-muted);
+      border-radius: 3px;
+      overflow: visible;
+    }
+
+    .track-gridline {
+      position: absolute;
+      top: -4px;
+      bottom: -4px;
+      width: 1px;
+      background: rgba(0, 0, 0, 0.06);
+      pointer-events: none;
+    }
+
+    .bar-harness {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      border-radius: 3px;
+      background: var(--row-color);
+      opacity: 0.88;
+      transition: width 0.25s ease;
+    }
+
+    .bar-baseline {
+      position: absolute;
+      left: 0;
+      top: 3px;
+      bottom: 3px;
+      border-radius: 2px 0 0 2px;
+      background: #434952;
+      border-right: 2px solid #ffffff;
+      z-index: 2;
+      transition: width 0.25s ease;
+    }
+
+    .marker-gold {
+      position: absolute;
+      top: -5px;
+      bottom: -5px;
+      width: 2px;
+      background: var(--gold-line);
+      z-index: 3;
+    }
+
+    .marker-gold::after {
+      content: "";
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold-line);
+    }
+
+    .track-calibrating {
+      position: absolute;
+      inset: 0;
+      border-radius: 3px;
+      background: repeating-linear-gradient(
+        -45deg,
+        #f5e8eb,
+        #f5e8eb 6px,
+        #fcf6f7 6px,
+        #fcf6f7 12px
+      );
+      border: 1px dashed var(--calib-border);
+      display: flex;
+      align-items: center;
+      padding: 0 8px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--calib-ink);
+    }
+
+    .row-numbers {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      gap: 2px;
+    }
+
+    .num-main {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .num-sub {
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+
+    .delta-pos {
+      color: #166c39;
+      font-weight: 600;
+    }
+
+    /* Live Detail Panel */
+    .detail-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .detail-Banner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .detail-suite-heading {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .detail-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .detail-zh {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .detail-en {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .detail-id {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .metric-cards-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .metric-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .metric-box.is-harness {
+      border-color: var(--active-accent);
+      background: #ffffff;
+    }
+
+    .metric-role {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .metric-val {
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metric-label-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .meta-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .meta-item.full-span {
+      grid-column: 1 / -1;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .meta-k {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .meta-v {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .highlights-section {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .section-kicker {
+      font-size: 11.5px;
+      font-weight: 650;
+      color: var(--ink-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .highlights-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .highlights-list li {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--ink);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--active-accent);
+      border-radius: 4px;
+      padding: 7px 10px;
+      word-break: break-word;
+    }
+
+    /* 3. 5-Model x 3-Arm Matrix */
+    .matrix-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .segmented-control {
+      display: inline-flex;
+      background: var(--surface-muted);
+      padding: 2px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .seg-btn.is-active {
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    }
+
+    .matrix-suite-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .mini-suite-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--ink-secondary);
+      font-size: 11.5px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .mini-suite-pill.is-active {
+      background: var(--ink);
+      color: #ffffff;
+      border-color: var(--ink);
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .matrix-table th,
+    .matrix-table td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .matrix-table thead th {
+      background: var(--surface-subtle);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .matrix-table thead tr.suite-group-header th {
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      font-size: 12px;
+      text-transform: none;
+      color: var(--ink);
+    }
+
+    .matrix-table th.arm-col,
+    .matrix-table td.arm-cell {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .matrix-table th.group-divider,
+    .matrix-table td.group-divider {
+      border-left: 1px solid var(--border);
+    }
+
+    .matrix-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .matrix-table tbody tr:hover {
+      background: var(--surface-subtle);
+    }
+
+    .matrix-table tbody tr.row-blocked {
+      background: #fcf9f8;
+    }
+
+    .matrix-table tbody tr.row-blocked:hover {
+      background: #faf3f2;
+    }
+
+    .model-cell-inner {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .family-tag {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      padding: 1px 5px;
+      border-radius: 3px;
+      background: var(--surface-muted);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .model-name {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .cell-unmeasured {
+      color: var(--ink-muted);
+    }
+
+    .cell-blocked {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 4px;
+      background: var(--blocked-bg);
+      color: var(--blocked-ink);
+      border: 1px solid var(--blocked-border);
+    }
+
+    .cell-score {
+      font-weight: 600;
+      color: var(--ink);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .cell-score.is-peak {
+      background: #eaf5ee;
+      color: #145e32;
+      border: 1px solid #bfe3cc;
+    }
+
+    .matrix-footnote {
+      padding: 9px 16px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      border-radius: 0 0 var(--radius) var(--radius);
+    }
+
+    /* 4. Live Status Footer */
+    .status-footer {
+      margin-top: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 11px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+    }
+
+    .footer-left,
+    .footer-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-item strong {
+      font-weight: 600;
+      color: var(--ink);
+      font-family: var(--font-mono);
+    }
+
+    .footer-sep {
+      color: var(--border-strong);
+    }
+
+    .blocked-alert {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--blocked-ink);
+      background: var(--blocked-bg);
+      border: 1px solid var(--blocked-border);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 980px) {
+      .suite-switcher {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .page-shell {
+        padding: 14px;
+      }
+      .suite-switcher {
+        grid-template-columns: 1fr;
+      }
+      .scale-header,
+      .chart-row {
+        grid-template-columns: 125px 1fr 96px;
+        gap: 8px;
+      }
+      .metric-cards-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Header -->
+    <header class="topbar">
+      <div class="title-block">
+        <div class="eyebrow">
+          <span class="tag-mono" id="hdr-task-id">TB08</span>
+          <span id="hdr-schema">tb08_data.v1</span>
+          <span>·</span>
+          <span id="hdr-cohort">TB08 · Personal Evaluation Ledger</span>
+        </div>
+        <h1 id="hdr-title">Personal Benchmarks Overview</h1>
+      </div>
+      <div class="header-stats">
+        <div class="stat-pill">
+          <span class="stat-k">Suites</span>
+          <span class="stat-v" id="stat-suites-summary">5 total (3 active)</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-k">Model Matrix</span>
+          <span class="stat-v" id="stat-models-summary">3 ready / 2 blocked</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-k">Updated At</span>
+          <span class="stat-v" id="stat-updated">2026-12-22</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- 1. 5-Category Suite Switcher -->
+    <nav class="suite-switcher" id="suite-switcher" aria-label="Benchmark Suite Switcher"></nav>
+
+    <!-- 2. Primary Metric Comparison + Live Suite Detail Panel -->
+    <section class="workspace-grid" aria-label="Primary Metric Comparison and Suite Detail">
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title-group">
+            <h2 class="panel-title">Primary Metric Comparison</h2>
+            <span class="panel-subtitle">Baseline vs. Harness vs. Gold Ceiling across all 5 suites (click any suite to inspect)</span>
+          </div>
+          <div class="legend-bar">
+            <span class="legend-item"><span class="swatch-baseline"></span>Baseline</span>
+            <span class="legend-item"><span class="swatch-harness" id="legend-harness-swatch"></span>Harness</span>
+            <span class="legend-item"><span class="swatch-gold"></span>Gold Ceiling</span>
+          </div>
+        </div>
+        <div class="chart-body">
+          <div class="scale-header">
+            <span>Suite / Metric</span>
+            <div class="scale-ticks">
+              <span>0.00</span>
+              <span>0.25</span>
+              <span>0.50</span>
+              <span>0.75</span>
+              <span>1.00</span>
+            </div>
+            <span style="text-align:right;">Base → Harness</span>
+          </div>
+          <div id="comparison-rows"></div>
+        </div>
+      </div>
+
+      <aside class="panel" id="detail-panel" aria-live="polite">
+        <div class="panel-header">
+          <div class="panel-title-group">
+            <h2 class="panel-title">Live Suite Detail</h2>
+            <span class="panel-subtitle" id="detail-panel-sub">Selected benchmark telemetry &amp; highlights</span>
+          </div>
+          <span class="status-badge" id="detail-status-badge">active</span>
+        </div>
+        <div class="detail-body" id="detail-body"></div>
+      </aside>
+    </section>
+
+    <!-- 3. 5-Model x 3-Arm Comparison Matrix -->
+    <section class="panel" aria-label="Model Arm Comparison Matrix">
+      <div class="panel-header">
+        <div class="panel-title-group">
+          <h2 class="panel-title">5-Model × 3-Arm Comparison Matrix</h2>
+          <span class="panel-subtitle" id="matrix-subtitle">Default / Slim / Full arm scores by model</span>
+        </div>
+        <div class="matrix-controls">
+          <div class="matrix-suite-pills" id="matrix-suite-pills"></div>
+          <div class="segmented-control" role="tablist" aria-label="Matrix Scope">
+            <button type="button" class="seg-btn is-active" id="btn-mode-selected" data-mode="selected">Selected Suite</button>
+            <button type="button" class="seg-btn" id="btn-mode-all" data-mode="all">All 5 Suites</button>
+          </div>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="matrix-table" id="matrix-table"></table>
+      </div>
+      <div class="matrix-footnote">
+        <span>Legend: <strong>—</strong> unmeasured cell · <strong>blocked</strong> / <strong>blocked_auth</strong> authentication gated</span>
+        <span id="matrix-active-indicator">Viewing: 选信源 (Source Bench)</span>
+      </div>
+    </section>
+
+    <!-- 4. Live Status Footer -->
+    <footer class="status-footer" aria-label="Evaluation Ledger Status Footer">
+      <div class="footer-left">
+        <span class="footer-item">Cohort: <strong id="ftr-cohort"></strong></span>
+        <span class="footer-sep">|</span>
+        <span class="footer-item">Updated: <strong id="ftr-updated"></strong></span>
+        <span class="footer-sep">|</span>
+        <span class="footer-item">Active Suite: <strong id="ftr-active-suite"></strong> <span class="status-badge" id="ftr-active-status"></span></span>
+      </div>
+      <div class="footer-right">
+        <span class="blocked-alert" id="ftr-blocked-note"></span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const TB08_DATA = {
+      "schema_version": "tb08_data.v1",
+      "task_id": "TB08",
+      "title": "Personal Benchmarks Overview",
+      "updated_at": "2026-12-22",
+      "suites": [
+        {
+          "id": "source_bench",
+          "label": "选信源",
+          "en_label": "Source Bench",
+          "color": "#e54d34",
+          "primary_metric": "NDCG@10",
+          "baseline_label": "tier_now",
+          "baseline_score": 0.5129,
+          "harness_label": "calibrated_prior",
+          "harness_score": 0.6648,
+          "gold_ceiling": 1.0,
+          "sample_summary": "797 total / 652 eval items / 12 days",
+          "highlights": [
+            "false_suppression: 23.01% → 2.61% (replay 5.22%)",
+            "catalyst_recall: 72.31% → 94.0% (replay 92.0%)",
+            "noise@10: 1.33 → 0.50"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "blog_bench",
+          "label": "压长文",
+          "en_label": "Thin-Book Blog",
+          "color": "#2474d6",
+          "primary_metric": "Pareto Score",
+          "baseline_label": "full17_baseline",
+          "baseline_score": 0.1154,
+          "harness_label": "v4.2_mapreduce",
+          "harness_score": 0.5138,
+          "gold_ceiling": 1.0,
+          "sample_summary": "29 runs · Full-17 cohort (n=17)",
+          "highlights": [
+            "Atomic Recall: 78.9% → 92.5%",
+            "Unanchored Padding: 23.47% → 1.71%",
+            "Faithfulness: 73.1% → 97.1% · comp_x: 28.13x → 14.89x"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "writing_bench",
+          "label": "写短句",
+          "en_label": "Writing-Voice",
+          "color": "#6d5bd0",
+          "primary_metric": "Hygiene / Pareto",
+          "baseline_label": "R0_no_skill",
+          "baseline_score": 0.1216,
+          "harness_label": "R3_v1.2",
+          "harness_score": 0.9267,
+          "gold_ceiling": 0.9752,
+          "sample_summary": "Wave 2 (n=12: 8 dev / 4 holdout) · Gold conn 0.60/1k",
+          "highlights": [
+            "R0 0.1216 → R2 0.9033 / R3 0.9267 vs Gold 0.9752",
+            "Holdout vs Gold: R2 100.0% / R3 50.0% (over-constraint signal)",
+            "Wave A hygiene: Carbon 0.9540/0.9366/0.9644 · Neon 0.9574/0.9262/0.9470 · Helium 0.9644/0.9435/0.9644"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "v_grade",
+          "label": "补认知",
+          "en_label": "V-Grade Pilot",
+          "color": "#e59a16",
+          "primary_metric": "1 - ΔV/100",
+          "baseline_label": "pilot_v1",
+          "baseline_score": 0.525,
+          "harness_label": "pilot_v3",
+          "harness_score": 0.881,
+          "gold_ceiling": 1.0,
+          "sample_summary": "golden12 · 615 indexed blogs / 4681 entity keys",
+          "highlights": [
+            "Top6 recall: 5/6 (83.3%)",
+            "Flag Pilot V1→V2→V3 (V2 reader): ΔV 47.5 → 37.6 → 11.9",
+            "gap_concepts: 46 → 38 → 11 · fidelity: 70.3 → 91.7 → 82.7 · viewpoint_chars: 444.3 → 577.7 → 376.2"
+          ],
+          "status": "pilot"
+        },
+        {
+          "id": "taste_bench",
+          "label": "审页面",
+          "en_label": "UI Taste v2.1",
+          "color": "#c84b6a",
+          "primary_metric": "L0 & Blind Winrate",
+          "baseline_label": "default_arm0",
+          "baseline_score": null,
+          "harness_label": "full_arm2",
+          "harness_score": null,
+          "gold_ceiling": 1.0,
+          "sample_summary": "12 clean pairs (6 dev / 6 holdout) · n=8 tasks (5 utility / 3 expressive)",
+          "highlights": [
+            "L0 v2 gate: 7 deterministic checks",
+            "Admitted VLM judge: Gemini Carbon (Medium) 12/12 (100.0%)",
+            "Sweep v1 status: running TB08 3 models x 3 arms"
+          ],
+          "status": "calibrating"
+        }
+      ],
+      "model_matrix": [
+        {
+          "model_id": "gemini_carbon",
+          "label": "Gemini Carbon",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9540", "slim": "0.9366", "full": "0.9644" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "gemini_neon",
+          "label": "Gemini Neon",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9574", "slim": "0.9262", "full": "0.9470" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "gemini_helium",
+          "label": "Gemini Helium",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9644", "slim": "0.9435", "full": "0.9644" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "claude_opus_5_5",
+          "label": "Claude Opus 5.5",
+          "family": "claude",
+          "status": "blocked_auth",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "blocked", "slim": "blocked", "full": "blocked" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "claude_sonnet",
+          "label": "Claude Sonnet",
+          "family": "claude",
+          "status": "blocked_auth",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "blocked", "slim": "blocked", "full": "blocked" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        }
+      ],
+      "footer": {
+        "cohort": "TB08 · Personal Evaluation Ledger",
+        "updated_at": "2026-12-22",
+        "blocked_note": "Claude Opus 5.5 / Sonnet: blocked_auth (claude auth status loggedIn=false)"
+      }
+    };
+
+    const state = {
+      selectedSuiteId: TB08_DATA.suites[0].id,
+      matrixMode: "selected" // "selected" | "all"
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatExactScore(val) {
+      if (val === null || val === undefined) return "null";
+      return String(val);
+    }
+
+    function formatDelta(base, harness) {
+      if (base === null || harness === null) return null;
+      const diff = harness - base;
+      const sign = diff >= 0 ? "+" : "";
+      return sign + diff.toFixed(4).replace(/0+$/, "").replace(/\.$/, ".0");
+    }
+
+    function getSelectedSuite() {
+      return TB08_DATA.suites.find(s => s.id === state.selectedSuiteId) || TB08_DATA.suites[0];
+    }
+
+    function initStaticHeader() {
+      document.getElementById("hdr-task-id").textContent = TB08_DATA.task_id;
+      document.getElementById("hdr-schema").textContent = TB08_DATA.schema_version;
+      document.getElementById("hdr-cohort").textContent = TB08_DATA.footer.cohort;
+      document.getElementById("hdr-title").textContent = TB08_DATA.title;
+      document.getElementById("stat-updated").textContent = TB08_DATA.updated_at;
+
+      const counts = TB08_DATA.suites.reduce((acc, s) => {
+        acc[s.status] = (acc[s.status] || 0) + 1;
+        return acc;
+      }, {});
+      document.getElementById("stat-suites-summary").textContent =
+        `${TB08_DATA.suites.length} (${counts.active || 0} active · ${counts.pilot || 0} pilot · ${counts.calibrating || 0} calib)`;
+
+      const readyModels = TB08_DATA.model_matrix.filter(m => m.status === "ready").length;
+      const blockedModels = TB08_DATA.model_matrix.filter(m => m.status === "blocked_auth").length;
+      document.getElementById("stat-models-summary").textContent =
+        `${readyModels} ready / ${blockedModels} blocked_auth`;
+
+      document.getElementById("ftr-cohort").textContent = TB08_DATA.footer.cohort;
+      document.getElementById("ftr-updated").textContent = TB08_DATA.footer.updated_at;
+      document.getElementById("ftr-blocked-note").textContent = TB08_DATA.footer.blocked_note;
+    }
+
+    function renderSuiteSwitcher() {
+      const container = document.getElementById("suite-switcher");
+      container.innerHTML = TB08_DATA.suites.map((suite) => {
+        const isSelected = suite.id === state.selectedSuiteId;
+        const scoreSummary = (suite.baseline_score !== null && suite.harness_score !== null)
+          ? `${formatExactScore(suite.baseline_score)} → ${formatExactScore(suite.harness_score)}`
+          : "pending sweep";
+        return `
+          <button
+            type="button"
+            class="suite-tab ${isSelected ? "is-selected" : ""}"
+            style="--suite-color: ${escapeHtml(suite.color)}"
+            data-suite-id="${escapeHtml(suite.id)}"
+            aria-pressed="${isSelected}"
+          >
+            <div class="suite-tab-top">
+              <div class="suite-name-wrap">
+                <span class="suite-dot"></span>
+                <span class="suite-zh">${escapeHtml(suite.label)}</span>
+              </div>
+              <span class="status-badge status-${escapeHtml(suite.status)}">${escapeHtml(suite.status)}</span>
+            </div>
+            <div class="suite-en">${escapeHtml(suite.en_label)}</div>
+            <div class="suite-tab-score">
+              <span class="suite-tab-metric">${escapeHtml(suite.primary_metric)}</span>
+              <span>${escapeHtml(scoreSummary)}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".suite-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectSuite(btn.getAttribute("data-suite-id"));
+        });
+      });
+    }
+
+    function renderComparisonChart() {
+      const container = document.getElementById("comparison-rows");
+      const activeSuite = getSelectedSuite();
+      document.documentElement.style.setProperty("--active-accent", activeSuite.color);
+      document.getElementById("legend-harness-swatch").style.background = activeSuite.color;
+
+      container.innerHTML = TB08_DATA.suites.map(suite => {
+        const isSelected = suite.id === state.selectedSuiteId;
+        const hasScores = suite.baseline_score !== null && suite.harness_score !== null;
+        const basePct = hasScores ? Math.max(0, Math.min(100, suite.baseline_score * 100)) : 0;
+        const harnessPct = hasScores ? Math.max(0, Math.min(100, suite.harness_score * 100)) : 0;
+        const goldPct = Math.max(0, Math.min(100, suite.gold_ceiling * 100));
+        const deltaStr = formatDelta(suite.baseline_score, suite.harness_score);
+
+        const trackInner = hasScores
+          ? `
+            <span class="track-gridline" style="left:25%"></span>
+            <span class="track-gridline" style="left:50%"></span>
+            <span class="track-gridline" style="left:75%"></span>
+            <div class="bar-harness" style="width:${harnessPct}%" title="Harness (${escapeHtml(suite.harness_label)}): ${suite.harness_score}"></div>
+            <div class="bar-baseline" style="width:${basePct}%" title="Baseline (${escapeHtml(suite.baseline_label)}): ${suite.baseline_score}"></div>
+            <div class="marker-gold" style="left:${goldPct}%" title="Gold ceiling: ${suite.gold_ceiling}"></div>
+          `
+          : `
+            <div class="track-calibrating" title="Sweep v1 running · Gold ceiling: ${suite.gold_ceiling}">
+              calibrating · scores null (gold ${formatExactScore(suite.gold_ceiling)})
+            </div>
+            <div class="marker-gold" style="left:${goldPct}%" title="Gold ceiling: ${suite.gold_ceiling}"></div>
+          `;
+
+        const numbersHtml = hasScores
+          ? `
+            <span class="num-main">${formatExactScore(suite.baseline_score)} → ${formatExactScore(suite.harness_score)}</span>
+            <span class="num-sub"><span class="delta-pos">${escapeHtml(deltaStr)}</span> · gold ${formatExactScore(suite.gold_ceiling)}</span>
+          `
+          : `
+            <span class="num-main">— → —</span>
+            <span class="num-sub">null · gold ${formatExactScore(suite.gold_ceiling)}</span>
+          `;
+
+        return `
+          <div
+            class="chart-row ${isSelected ? "is-selected" : ""}"
+            style="--row-color: ${escapeHtml(suite.color)}"
+            data-suite-id="${escapeHtml(suite.id)}"
+            role="button"
+            tabindex="0"
+            aria-label="${escapeHtml(suite.label)} ${escapeHtml(suite.en_label)} comparison row"
+          >
+            <div class="row-meta">
+              <div class="row-title-line">
+                <span class="suite-dot" style="background:${escapeHtml(suite.color)}"></span>
+                <span class="row-zh">${escapeHtml(suite.label)}</span>
+                <span class="row-en">${escapeHtml(suite.en_label)}</span>
+              </div>
+              <span class="row-metric-name">${escapeHtml(suite.primary_metric)}</span>
+            </div>
+            <div class="track-wrap">
+              <div class="track-bg">${trackInner}</div>
+            </div>
+            <div class="row-numbers">${numbersHtml}</div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".chart-row").forEach(row => {
+        row.addEventListener("click", () => selectSuite(row.getAttribute("data-suite-id")));
+        row.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectSuite(row.getAttribute("data-suite-id"));
+          }
+        });
+      });
+    }
+
+    function renderDetailPanel() {
+      const suite = getSelectedSuite();
+      const badge = document.getElementById("detail-status-badge");
+      badge.className = `status-badge status-${suite.status}`;
+      badge.textContent = suite.status;
+
+      const hasScores = suite.baseline_score !== null && suite.harness_score !== null;
+      const deltaStr = formatDelta(suite.baseline_score, suite.harness_score);
+      const ceilingPct = hasScores
+        ? ((suite.harness_score / suite.gold_ceiling) * 100).toFixed(1) + "% of gold"
+        : "calibrating sweep";
+
+      const detailBody = document.getElementById("detail-body");
+      detailBody.innerHTML = `
+        <div class="detail-Banner">
+          <div class="detail-suite-heading">
+            <div class="detail-title-row">
+              <span class="suite-dot" style="width:10px;height:10px;background:${escapeHtml(suite.color)}"></span>
+              <span class="detail-zh">${escapeHtml(suite.label)}</span>
+              <span class="detail-en">${escapeHtml(suite.en_label)}</span>
+            </div>
+            <span class="detail-id">id: ${escapeHtml(suite.id)} · primary_metric: ${escapeHtml(suite.primary_metric)}</span>
+          </div>
+        </div>
+
+        <div class="metric-cards-row">
+          <div class="metric-box">
+            <span class="metric-role">Baseline</span>
+            <span class="metric-val">${suite.baseline_score !== null ? escapeHtml(formatExactScore(suite.baseline_score)) : "— (null)"}</span>
+            <span class="metric-label-sub" title="${escapeHtml(suite.baseline_label)}">${escapeHtml(suite.baseline_label)}</span>
+          </div>
+          <div class="metric-box is-harness" style="border-color:${escapeHtml(suite.color)}">
+            <span class="metric-role">Harness</span>
+            <span class="metric-val">${suite.harness_score !== null ? escapeHtml(formatExactScore(suite.harness_score)) : "— (null)"}</span>
+            <span class="metric-label-sub" title="${escapeHtml(suite.harness_label)}">${escapeHtml(suite.harness_label)}</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-role">Gold Ceiling</span>
+            <span class="metric-val">${escapeHtml(formatExactScore(suite.gold_ceiling))}</span>
+            <span class="metric-label-sub">${hasScores ? `${escapeHtml(deltaStr)} (${escapeHtml(ceilingPct)})` : escapeHtml(ceilingPct)}</span>
+          </div>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-item">
+            <span class="meta-k">Primary Metric</span>
+            <span class="meta-v">${escapeHtml(suite.primary_metric)}</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-k">Suite Status</span>
+            <span class="meta-v">${escapeHtml(suite.status)}</span>
+          </div>
+          <div class="meta-item full-span">
+            <span class="meta-k">Sample Summary</span>
+            <span class="meta-v">${escapeHtml(suite.sample_summary)}</span>
+          </div>
+        </div>
+
+        <div class="highlights-section">
+          <span class="section-kicker">Key Highlights (${suite.highlights.length})</span>
+          <ul class="highlights-list">
+            ${suite.highlights.map(h => `<li style="border-left-color:${escapeHtml(suite.color)}">${escapeHtml(h)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+    }
+
+    function formatMatrixCell(val, peakVal) {
+      if (val === "blocked") {
+        return `<span class="cell-blocked">blocked</span>`;
+      }
+      if (val === "—" || val === null || val === undefined) {
+        return `<span class="cell-unmeasured">—</span>`;
+      }
+      const num = parseFloat(val);
+      const isPeak = !Number.isNaN(num) && peakVal !== null && Math.abs(num - peakVal) < 1e-9;
+      return `<span class="cell-score ${isPeak ? "is-peak" : ""}">${escapeHtml(val)}</span>`;
+    }
+
+    function computeSuitePeak(suiteId) {
+      let max = null;
+      TB08_DATA.model_matrix.forEach(m => {
+        const record = m[suiteId];
+        if (!record) return;
+        ["default", "slim", "full"].forEach(arm => {
+          const n = parseFloat(record[arm]);
+          if (!Number.isNaN(n)) {
+            if (max === null || n > max) max = n;
+          }
+        });
+      });
+      return max;
+    }
+
+    function renderModelMatrix() {
+      const suite = getSelectedSuite();
+      const pillsContainer = document.getElementById("matrix-suite-pills");
+      pillsContainer.innerHTML = TB08_DATA.suites.map(s => {
+        const active = state.matrixMode === "selected" && s.id === state.selectedSuiteId;
+        return `
+          <button
+            type="button"
+            class="mini-suite-pill ${active ? "is-active" : ""}"
+            data-suite-id="${escapeHtml(s.id)}"
+          >
+            <span class="suite-dot" style="width:6px;height:6px;background:${escapeHtml(s.color)}"></span>
+            ${escapeHtml(s.label)}
+          </button>
+        `;
+      }).join("");
+
+      pillsContainer.querySelectorAll(".mini-suite-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.matrixMode = "selected";
+          updateModeButtons();
+          selectSuite(btn.getAttribute("data-suite-id"));
+        });
+      });
+
+      const table = document.getElementById("matrix-table");
+      const indicator = document.getElementById("matrix-active-indicator");
+      const subtitle = document.getElementById("matrix-subtitle");
+
+      if (state.matrixMode === "selected") {
+        const peak = computeSuitePeak(suite.id);
+        subtitle.textContent = `5 models × 3 arms (Default / Slim / Full) for ${suite.label} (${suite.en_label}) · metric: ${suite.primary_metric}`;
+        indicator.textContent = `Viewing selected suite: ${suite.label} (${suite.en_label})`;
+
+        table.innerHTML = `
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Family</th>
+              <th>Auth / Status</th>
+              <th class="arm-col group-divider">Default</th>
+              <th class="arm-col">Slim</th>
+              <th class="arm-col">Full</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${TB08_DATA.model_matrix.map(model => {
+              const cells = model[suite.id] || { default: "—", slim: "—", full: "—" };
+              const isBlocked = model.status === "blocked_auth";
+              return `
+                <tr class="${isBlocked ? "row-blocked" : ""}">
+                  <td>
+                    <div class="model-cell-inner">
+                      <span class="model-name">${escapeHtml(model.label)}</span>
+                    </div>
+                  </td>
+                  <td><span class="family-tag">${escapeHtml(model.family)}</span></td>
+                  <td><span class="status-badge status-${escapeHtml(model.status)}">${escapeHtml(model.status)}</span></td>
+                  <td class="arm-cell group-divider">${formatMatrixCell(cells.default, peak)}</td>
+                  <td class="arm-cell">${formatMatrixCell(cells.slim, peak)}</td>
+                  <td class="arm-cell">${formatMatrixCell(cells.full, peak)}</td>
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        `;
+      } else {
+        subtitle.textContent = "Complete 5-model × 3-arm ledger across all 5 benchmark suites";
+        indicator.textContent = "Viewing all 5 suites (15 arm columns)";
+        const peaks = {};
+        TB08_DATA.suites.forEach(s => { peaks[s.id] = computeSuitePeak(s.id); });
+
+        table.innerHTML = `
+          <thead>
+            <tr class="suite-group-header">
+              <th rowspan="2" style="text-align:left;">Model</th>
+              <th rowspan="2" style="text-align:left;">Status</th>
+              ${TB08_DATA.suites.map(s => `
+                <th colspan="3" class="group-divider">
+                  <span class="suite-dot" style="display:inline-block;width:7px;height:7px;margin-right:4px;background:${escapeHtml(s.color)}"></span>
+                  ${escapeHtml(s.label)} <span style="color:var(--ink-muted);font-weight:400;">(${escapeHtml(s.en_label)})</span>
+                </th>
+              `).join("")}
+            </tr>
+            <tr>
+              ${TB08_DATA.suites.map(() => `
+                <th class="arm-col group-divider">Def</th>
+                <th class="arm-col">Slim</th>
+                <th class="arm-col">Full</th>
+              `).join("")}
+            </tr>
+          </thead>
+          <tbody>
+            ${TB08_DATA.model_matrix.map(model => {
+              const isBlocked = model.status === "blocked_auth";
+              return `
+                <tr class="${isBlocked ? "row-blocked" : ""}">
+                  <td>
+                    <div class="model-cell-inner">
+                      <span class="model-name">${escapeHtml(model.label)}</span>
+                      <span class="family-tag">${escapeHtml(model.family)}</span>
+                    </div>
+                  </td>
+                  <td><span class="status-badge status-${escapeHtml(model.status)}">${escapeHtml(model.status)}</span></td>
+                  ${TB08_DATA.suites.map(s => {
+                    const cells = model[s.id] || { default: "—", slim: "—", full: "—" };
+                    const pk = peaks[s.id];
+                    return `
+                      <td class="arm-cell group-divider">${formatMatrixCell(cells.default, pk)}</td>
+                      <td class="arm-cell">${formatMatrixCell(cells.slim, pk)}</td>
+                      <td class="arm-cell">${formatMatrixCell(cells.full, pk)}</td>
+                    `;
+                  }).join("")}
+                </tr>
+              `;
+            }).join("")}
+          </tbody>
+        `;
+      }
+    }
+
+    function renderLiveFooter() {
+      const suite = getSelectedSuite();
+      document.getElementById("ftr-active-suite").textContent = `${suite.label} (${suite.en_label})`;
+      const statusEl = document.getElementById("ftr-active-status");
+      statusEl.className = `status-badge status-${suite.status}`;
+      statusEl.textContent = suite.status;
+    }
+
+    function updateModeButtons() {
+      document.getElementById("btn-mode-selected").classList.toggle("is-active", state.matrixMode === "selected");
+      document.getElementById("btn-mode-all").classList.toggle("is-active", state.matrixMode === "all");
+    }
+
+    function selectSuite(suiteId) {
+      if (!TB08_DATA.suites.some(s => s.id === suiteId)) return;
+      state.selectedSuiteId = suiteId;
+      renderAll();
+    }
+
+    function renderAll() {
+      renderSuiteSwitcher();
+      renderComparisonChart();
+      renderDetailPanel();
+      renderModelMatrix();
+      renderLiveFooter();
+    }
+
+    document.getElementById("btn-mode-selected").addEventListener("click", () => {
+      state.matrixMode = "selected";
+      updateModeButtons();
+      renderModelMatrix();
+    });
+
+    document.getElementById("btn-mode-all").addEventListener("click", () => {
+      state.matrixMode = "all";
+      updateModeButtons();
+      renderModelMatrix();
+    });
+
+    initStaticHeader();
+    renderAll();
+  </script>
+</body>
+</html>

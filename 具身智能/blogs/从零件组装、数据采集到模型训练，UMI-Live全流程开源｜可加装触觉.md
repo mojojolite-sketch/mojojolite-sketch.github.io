@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 观点
 
-- 观点：UMI-Live 验证了仅用 \$1,930/对 的开源消费级硬件与异步五阶段服务端流水线，可在不占真机工位下规模产出双手数据，掺入 5%–10% 真机遥操混训即可拉升双臂成功率，但缺触觉模态与零样本消融。
+- 观点：==UMI-Live 验证了仅用 \$1,930/对 的开源消费级硬件与异步五阶段服务端流水线，可在不占真机工位下规模产出双手数据，掺入 5==%–10% 真机遥操混训即可拉升双臂成功率，但缺触觉模态与零样本消融。
 - 定义：arXiv:2610.39385（CoRL 2026 UMI Arena Workshop）由 Yale、CMU、AfterQuery、UPenn 与 Harvard 联合开源，含双手视觉—LiDAR 套件与 39.705 小时数据集。
 - 背景与归属：Govind Velamoor、Adrian Lin 等 2026-10-29 发布，代码托管 GitHub AfterQuery-Research/umi-live，数据托管 Hugging Face brandonyang/umi-live-dataset。
 

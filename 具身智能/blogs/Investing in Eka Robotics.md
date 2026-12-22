@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "tactile_force_fe
 
 ## 观点
 
-- 观点：Eka Robotics 在实验室上料与料箱拣选基准录得最高 1,500 次/小时（约人工 2.5 倍）及 <=1 kg 物体超 95% 抓取成功率，并将定制力感知硬件、VFA 策略与仿真大规模 RL 失败恢复绑成闭环；但真实产线连续 8 小时稼动率、BOM 成本与 \$150M 融资/\$1.45B 估值成交文件尚未落地验证。
+- 观点：==Eka Robotics 在实验室上料与料箱拣选基准录得最高 1,500 次/小时（约人工 2.5 倍）及 <=1 kg 物体超 95%== 抓取成功率，并将定制力感知硬件、VFA 策略与仿真大规模 RL 失败恢复绑成闭环；但真实产线连续 8 小时稼动率、BOM 成本与 \$150M 融资/\$1.45B 估值成交文件尚未落地验证。
 - 定义：剑桥具身公司 Eka Robotics 以 Vision-Force-Action（VFA）软硬协同与物理仿真 RL 攻克接触密集型抓取与装配缺口。
 - 背景与归属：主源为 a16z 合伙人 Raghu Raghuram 与 Yoko Li 2026-10-20 领投 Series A 备忘录，具领投方立场；融资金额与估值引自 TechCrunch/PitchBook。
 

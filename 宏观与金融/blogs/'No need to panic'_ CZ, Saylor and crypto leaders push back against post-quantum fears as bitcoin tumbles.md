@@ -27,7 +27,7 @@ origin_domain: "x"
 [本地原件归档](../../../raw/17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980) · 固定材料版本 `digest-material-17b1261771deef56e782c8f43895a01c5035e45f295068ada6efba8c13faa980@1` · [一手原站](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · [触发线索（Shaun Maguire）](https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700)
 
 ## 观点
-- 观点：2026 年 12 月初比特币因九巨头后量子密码（PQC）声明与高管模糊发帖急挫逾 15%，本质是一次信息披露失范引爆的情绪与杠杆踩踏，目前尚无椭圆曲线签名（ECDSA / Schnorr）实测破译证据；Michael Saylor 48 小时内被迫撤回「丢失币退出流通」表态，暴露出 30%–35% 已暴露公钥存量币的治理折价。
+- 观点：==2026 年 12 月初比特币因九巨头后量子密码（PQC）声明与高管模糊发帖急挫逾 15%，本质是一次信息披露失范引爆的情绪与杠杆踩踏==目前尚无椭圆曲线签名（ECDSA / Schnorr）实测破译证据；Michael Saylor 48 小时内被迫撤回「丢失币退出流通」表态，暴露出 30%–35% 已暴露公钥存量币的治理折价。
 - 定义：后量子密码危机沟通与链上治理响应，指加密生态区分面向 RSA/PKI 的远期标准迁移与区块链签名即时破译威胁，并协调托管安全与产权共识的过程。
 - 背景与归属：综合 Anthropic 官网九巨头联合声明、BNB Chain 博客（BEP-713 / BEP-736）、Strategy 执行主席 Michael Saylor、Sequoia 合伙人 Shaun Maguire 与 CZ 公开表态；利益披露见正文。
 

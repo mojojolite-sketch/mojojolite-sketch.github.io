@@ -25,7 +25,7 @@ origin_domain: "other"
 
 ## 观点
 
-- 观点：iPhone Air 2 与 iPhone 18 传闻的核心信号在于 5.6mm 超薄机身下的 Z 向光学物理极限与标准版 Sony IMX904 换代可能：新增 48MP 超广角倒逼相机凸台由 3.45mm 上探至 3.8mm，但早期配件 CAD 距 2027 春季量产仍存修订变量。
+- 观点：==iPhone Air 2 与 iPhone 18 传闻的核心信号在于 5.6mm 超薄机身下的 Z 向光学物理极限与标准版 Sony I==MX904 换代可能：新增 48MP 超广角倒逼相机凸台由 3.45mm 上探至 3.8mm，但早期配件 CAD 距 2027 春季量产仍存修订变量。
 - 定义：针对 2026-11 曝光的 iPhone Air 2 与标准版 iPhone 18 相机凸台加厚传闻，对照 Apple 一代量产规格的光学堆叠与物理可行性核查。
 - 背景与归属：穿透二手汇总 MacRumors（2026-11-24）至上游 Engadget CAD 独家披露（Filipe Espósito，2026-11-23）、Apple 一代规格（Model A3260）、Jeff Pu 研报与 Sonny Dickson 机模。
 

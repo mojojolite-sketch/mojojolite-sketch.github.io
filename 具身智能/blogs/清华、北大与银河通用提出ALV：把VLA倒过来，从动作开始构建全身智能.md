@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8) · 固定材料版本 `digest-material-e265cf8aa968a2a1ca2997d8f82b7863ec444b4de3f7d15b7ab74dd82d98b8a8@1` · [一手原站](https://arxiv.org/abs/2611.37854v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/kuPzuoctuGFo19P4i87lRg)
 
 ## 观点
-- 观点：ALV 将全身跟踪器物理可执行性前移为四流 RVQ 动作潜空间的构造约束，按 Action、Language、Vision 倒序预训练显著压低跌倒率并抬升少样本 VLA 迁移上限，但视觉后训练代码与数据尚未开源。
+- 观点：==ALV 将全身跟踪器物理可执行性前移为四流 RVQ 动作潜空间的构造约束，按 Action、Language、Vision 倒序预训练显==著压低跌倒率并抬升少样本 VLA 迁移上限，但视觉后训练代码与数据尚未开源。
 - 定义：ALV（arXiv:2611.37854）是面向人形机器人的自底向上全身智能框架，先学可执行动作词表，再学语言条件流式重规划策略，最后迁移至视觉条件全身控制。
 - 背景与归属：清华大学、北京大学与商业具身企业银河通用（Galbot）2026-11-27 联合发布（通讯作者 He Wang、Li Yi），开源了 Action 分词器与 Language 阶段代码（Apache 2.0）。
 

@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 ## 观点
 
-- 观点：HandsOn（18,000 条人类遥操、56 小时三视角、10 类主流策略）是目前覆盖最全的纯仿真灵巧操作基准之一，其 29.1%（Core-50）与 0.4%（Transfer-16）实测天花板证伪了开源 VLA/WAM 在高自由度工具操作（2.9%）与精密插装（2.2%）的泛化成熟度；但“5 臂 6 手”尚停留在资产目录，全部公开打分锁死 ROKAE AR5-08 + Wuji Hand 1。
+- 观点：==HandsOn（18,000 条人类遥操、56 小时三视角、10 类主流策略）是目前覆盖最全的纯仿真灵巧操作基准之一，其 29.1%（C==ore-50）与 0.4%（Transfer-16）实测天花板证伪了开源 VLA/WAM 在高自由度工具操作（2.9%）与精密插装（2.2%）的泛化成熟度；但“5 臂 6 手”尚停留在资产目录，全部公开打分锁死 ROKAE AR5-08 + Wuji Hand 1。
 - 定义：HandsOn（arXiv:2610.26765，2026-10-19）基于 Isaac Sim 5.1/PhysX 构建 66 项五指灵巧手桌面任务（50 项 Core-50 + 16 项零示范 Transfer-16）。
 - 背景与归属：清华 C3I（Tianwei Luo）、北京自然意志（丁宁 Ning Ding）、北邮与北大联合发布；主硬件与自然意志 Natura-1 同源。
 
@@ -65,7 +65,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 ## 二、关键数据核查、口径纠偏与合规/工程边界
 
-- 场景与利益标注：HandsOn 由 Nature Will（2026 年 1 月成立的纯软件具身大脑创业公司）研发团队与清华大学 C3I 实验室联合发布，通讯作者丁宁同时担任清华大学电子工程系助理教授与 Nature Will 创始人。且平台主实验硬件（ROKAE AR5-08 + Wuji Hand 1）与 Nature Will 同月发布的技术报告 [NW-TR-2026-001](行动的意志｜Natura-1%20物理通用基础模型.md) 真机平台一致；本工作台对照论文 HTML 原文与 GitHub 文档逐项核实以下边界。
+- 场景与利益标注：HandsOn 由 Nature Will（2026 年 1 月成立的纯软件具身大脑创业公司）研发团队与清华大学 C3I 实验室联合发布，通讯作者丁宁同时担任清华大学电子工程系助理教授与 Nature Will 创始人。且平台主实验硬件（ROKAE AR5-08 + Wuji Hand 1）与 Nature Will 同月发布的技术报告 NW-TR-2026-001（`行动的意志｜Natura-1%20物理通用基础模型.md`） 真机平台一致；本工作台对照论文 HTML 原文与 GitHub 文档逐项核实以下边界。
 
 ## 多机械臂 / 多灵巧手支持实情核查（宣称目录 vs 实际可跑与已测边界）
 
@@ -104,7 +104,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "real_world_benchm
 
 结合论文表 1 对照基准（DexJoCo、DexVerse、Bench2Dex、LabDex、DexMimicGen `DMG`、SPD，以及 LIBERO、CALVIN、DexArt、RoboDojo、RoboTwin；基线算法覆盖 `ACT`、`BC-RNN`、`DP`、`VLA`、`WAM`）及本工作台已跟踪项目，HandsOn 的方法论坐标与局限清晰可辨：
 
-| 对比维度 | HandsOn (本文 · arXiv:2610.26765) | [Nature Will · Natura-1 (NW-TR-2026-001)](行动的意志｜Natura-1%20物理通用基础模型.md) | [Sharpa · UVTA (arXiv:2609.34182)](触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？.md) | DexMimicGen (DMG) / DexVerse / Bench2Dex / SPD (表 1 对照) |
+| 对比维度 | HandsOn (本文 · arXiv:2610.26765) | Nature Will · Natura-1 (NW-TR-2026-001)（`行动的意志｜Natura-1%20物理通用基础模型.md`） | Sharpa · UVTA (arXiv:2609.34182)（`触觉灵巧操作杀出一匹黑马：人类触觉数据终于被规模化地用起来了？.md`） | DexMimicGen (DMG) / DexVerse / Bench2Dex / SPD (表 1 对照) |
 | :--- | :--- | :--- | :--- | :--- |
 | 评测载体与物理场 | NVIDIA Isaac Sim 5.1 (PhysX)，纯视觉 RGB + 本体关节状态（无触觉传感器反馈） | 真机评测（ROKAE AR5 + Wuji 20-DoF 手）配 12 维度闭源打分集 | 真机评测（Sharpa Wave 22-DoF 视触觉灵巧手 + 穿戴触觉动捕手套） | 仿真为主（DexJoCo 11 任务、DexVerse 100 任务、Bench2Dex 26 任务、DMG 9 任务、SPD 6 场景） |
 | 数据规模与收集机制 | 18,000 条仿真人类遥操（56h，3 视角）；GitHub 追加 10,000 条 Newton/Wuji2 原始轨迹 | 100 万小时第一人称人类视频 + 少量未公开小时数真机后训练 | 人类穿戴式视触觉手套外骨骼直采 + SharpaDex v1.0 (300h) | 人类遥操 1,100–3,180 条（DMG 靠 60 条种子生成 21,000 条；SPD 约 2,000 条） |

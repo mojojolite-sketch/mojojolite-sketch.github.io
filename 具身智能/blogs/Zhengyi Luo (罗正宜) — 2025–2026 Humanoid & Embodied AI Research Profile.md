@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 观点
 
-- 观点：罗正宜团队 2025–2026 研究序列证明，人形机器人全身控制胜负手已转向「大规模动捕运动先验（SONIC/BFM-Zero）× 像素级视觉强化学习微调（VIRAL/Doorman/PLD）」的分层组合；底层先验跨越 ~100M 帧门槛即可冻结复用，商业落地速度取决于上层 Pixel-to-Action 长程接触稳定性。
+- 观点：==罗正宜团队 2025–2026 研究序列证明，人形机器人全身控制胜负手已转向「大规模动捕运动先验（SONIC/BFM-Zero）× 像素==级视觉强化学习微调（VIRAL/Doorman/PLD）」的分层组合；底层先验跨越 ~100M 帧门槛即可冻结复用，商业落地速度取决于上层 Pixel-to-Action 长程接触稳定性。
 - 定义：CMU 与 NVIDIA GEAR Lab 研究员罗正宜主导或共著的贯通动力学对齐、离散潜空间全身先验与纯视觉真机操控的论文序列。
 - 背景与归属：源自罗正宜个人主页及其顶会论文序列（Science Robotics/CVPR/ICLR/ICCV/RSS/ICRA）；存在正面指标展示偏差。
 
@@ -42,7 +42,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 一、技术演进主线：从真机动力学对齐到百万级规模化全身运动先验
 
-罗正宜的 2025–2026 研究工作完整串联了人形机器人（Humanoid）从底层仿真动力学校准走向视觉端到端操控的四层架构升级，详情可与库内既有访谈导读 [专访罗正宜：关于SONIC全身控制框架的访谈](专访罗正宜%EF%BC%9A关于SONIC全身控制框架的访谈.md) 交叉对照：
+罗正宜的 2025–2026 研究工作完整串联了人形机器人（Humanoid）从底层仿真动力学校准走向视觉端到端操控的四层架构升级，详情可与库内既有访谈导读 专访罗正宜：关于SONIC全身控制框架的访谈（`专访罗正宜%EF%BC%9A关于SONIC全身控制框架的访谈.md`） 交叉对照：
 
 ## 物理对齐与统一运动底座（2025 前序）
 - HOVER（ICRA 2025，[arXiv:2410.21229](https://arxiv.org/abs/2410.21229)）：通过多模式 DAgger 蒸馏将根速度跟踪、关节角跟踪与末端运动学控制统一进单一策略，在 Unitree H1 与 Unitree G1 机载端以 100 Hz 频率运行，往返延迟 15–25 ms（仿真物理子步 1000 Hz）。
@@ -50,7 +50,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 - UniPhys（ICCV 2025 Highlight，[arXiv:2504.12540](https://arxiv.org/abs/2504.12540)）与 PDC（CVPR 2025 Humanoid Agents Workshop Best Paper。[arXiv:2505.12278](https://arxiv.org/abs/2505.12278)）：前者探索基于 Diffusion 的规划与控制统一模型，后者确立感知即接口（Perception-as-Interface）纯视觉主动注视框架（策略 30 Hz、仿真 120 Hz）。
 
 ## 规模化全身运动基础模型（2025–2026 拐点）
-- SONIC（Science Robotics 2026 年 8 月，[arXiv:2511.07820](https://arxiv.org/abs/2511.07820)）：将全身运动跟踪从单任务小策略扩增至 1.2M–42M 参数规模，吃进 700 小时、33 类动作、超 100M 帧人类动捕数据并消耗 9,000–21,000 GPU-hours 分布式 PPO 训练；通过 FSQ 统一离散潜空间，让手柄、VR、人类视频与 GR00T N1.5 等 VLA 上层规划直接驱动同一套冻结底层控制器，详见库内 [专访罗正宜：关于SONIC全身控制框架的访谈](专访罗正宜%EF%BC%9A关于SONIC全身控制框架的访谈.md)。
+- SONIC（Science Robotics 2026 年 8 月，[arXiv:2511.07820](https://arxiv.org/abs/2511.07820)）：将全身运动跟踪从单任务小策略扩增至 1.2M–42M 参数规模，吃进 700 小时、33 类动作、超 100M 帧人类动捕数据并消耗 9,000–21,000 GPU-hours 分布式 PPO 训练；通过 FSQ 统一离散潜空间，让手柄、VR、人类视频与 GR00T N1.5 等 VLA 上层规划直接驱动同一套冻结底层控制器，详见库内 专访罗正宜：关于SONIC全身控制框架的访谈（`专访罗正宜%EF%BC%9A关于SONIC全身控制框架的访谈.md`）。
 - BFM-Zero（ICLR 2026，[arXiv:2511.04131](https://arxiv.org/abs/2511.04131)）：基于无监督 RL 与 Forward-Backward (FB) 潜表示构建可提示行为基础模型（Promptable BFM），在 Unitree G1 上实现零样本追踪/目标到达与少样本适配；后续 2026 年 InterEvolve 测试时演化框架在其底座上将 G1 目标条件任务成功率从 8% 抬升至 86.5%。
 
 ## 纯视觉 Pixel-to-Action 真机操控（CVPR & ICLR 2026）

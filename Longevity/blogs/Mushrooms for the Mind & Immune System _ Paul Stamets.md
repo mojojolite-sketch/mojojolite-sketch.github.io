@@ -28,7 +28,7 @@ origin_domain: "podcast"
 
 ## 观点
 
-- 观点：Paul Stamets 相关真菌证据存在显著断层：Saxe et al. (2026) 双盲 RCT（N=90）仅在新冠血清阴性亚组观察到 FoTv 短期疫苗副作用下降（p<0.026），同层组间交互未达显著（p>0.303）且缺中和与感染终点；Doar et al. (2026) 仅停留在商业产品体外 PBMC 层面，神经认知与口服治疗全文亦受 403 拦截。
+- 观点：==Paul Stamets 相关真菌证据存在显著断层：Saxe et al. (2026) 双盲 RCT（N=90）仅在新冠血清阴性亚组观==察到 FoTv 短期疫苗副作用下降（p<0.026），同层组间交互未达显著（p>0.303）且缺中和与感染终点；Doar et al. (2026) 仅停留在商业产品体外 PBMC 层面，神经认知与口服治疗全文亦受 403 拦截。
 - 定义：围绕应用真菌学家 Paul Stamets 及其关联企业 Fungi Perfecti / Host Defense 菌丝体产品的播客与临床/体外文献复核。
 - 背景与归属：综合 Huberman Lab Show Notes（2026-11-16）、Saxe et al. (BMC Immunology 2026) 与 Doar et al. (2026) 核验；存在明确商业供药与作者隶属利益关联。
 

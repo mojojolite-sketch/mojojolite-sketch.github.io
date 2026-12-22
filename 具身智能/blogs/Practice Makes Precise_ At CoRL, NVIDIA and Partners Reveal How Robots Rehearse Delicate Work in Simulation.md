@@ -28,13 +28,13 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 
 ## 观点
 
-- 观点：NVIDIA 在 CoRL 2026 借 Isaac Lab 3.0（v3.0.0）多后端解耦接口与 Linux Foundation 托管的 Newton（v1.8.0）引擎，将 MuJoCo-Warp、VBD/MPM 柔体与 Skild AI STEEL 收口为统一云端 GPU 仿真排练底座，相对旧版 PhysX 实现最高 2.5x 吞吐提升；但底层绑定 CUDA 13.0 且产线 MTBF 尚待验证。
+- 观点：==NVIDIA 在 CoRL 2026 借 Isaac Lab 3.0（v3.0.0）多后端解耦接口与 Linux Foundation==托管的 Newton（v1.8.0）引擎，将 MuJoCo-Warp、VBD/MPM 柔体与 Skild AI STEEL 收口为统一云端 GPU 仿真排练底座，相对旧版 PhysX 实现最高 2.5x 吞吐提升；但底层绑定 CUDA 13.0 且产线 MTBF 尚待验证。
 - 定义：NVIDIA 面向物理接触与灵巧操作的解耦仿真—强化学习全栈（含 AlphaNIST、Video to Data 与 DexBench/VABAR）。
 - 背景与归属：NVIDIA CoRL 2026 官方博客交叉核查 GitHub 源码仓；具锚定云端 GPU 与 Warp 生态立场。
 
 ## 一、场景与利益标注及一手穿透边界
 
-- 场景与利益标注：本文主源为 NVIDIA 在 CoRL 2026（2026-11-09）发布的官方生态主题博客，并由本工作台直连 GitHub API 交叉核验 `isaac-sim/IsaacLab`（`v3.0.0`，8,679 Stars / 4,018 Forks）与 `newton-physics/newton`（`v1.8.0`，5,968 Stars / 780 Forks）实时开源工程规格。商业激励必须前置剥离：Isaac Lab 3.0 与 Newton 虽然均采用开源协议且支持 Kit-less 轻量化运行，但两者在 GPU 内核层深度绑定 `NVIDIA Warp`（Turing 架构算力 7.5+ 及 CUDA 13.0 / PyTorch 2.11 生态）；NVIDIA 并不直接售卖通用机器人整机，其开放物理仿真栈与工业基准的商业飞轮，旨在把高频并行 RL 排练与视频转仿真算力留在自家数据中心 GPU 上。并向上游策略层（如 [GR00T 2](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 20 亿参数 World Action Model。简称 WAM）输送高质量合成轨迹。
+- 场景与利益标注：本文主源为 NVIDIA 在 CoRL 2026（2026-11-09）发布的官方生态主题博客，并由本工作台直连 GitHub API 交叉核验 `isaac-sim/IsaacLab`（`v3.0.0`，8,679 Stars / 4,018 Forks）与 `newton-physics/newton`（`v1.8.0`，5,968 Stars / 780 Forks）实时开源工程规格。商业激励必须前置剥离：Isaac Lab 3.0 与 Newton 虽然均采用开源协议且支持 Kit-less 轻量化运行，但两者在 GPU 内核层深度绑定 `NVIDIA Warp`（Turing 架构算力 7.5+ 及 CUDA 13.0 / PyTorch 2.11 生态）；NVIDIA 并不直接售卖通用机器人整机，其开放物理仿真栈与工业基准的商业飞轮，旨在把高频并行 RL 排练与视频转仿真算力留在自家数据中心 GPU 上。并向上游策略层（如 GR00T 2（`GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md`） 20 亿参数 World Action Model。简称 WAM）输送高质量合成轨迹。
 
 ## 1. Isaac Lab 3.0：Agentic 环境编排与多后端解耦架构
 - 架构重构与 Kit-less 脱壳：核查 `isaac-sim/IsaacLab` `v3.0.0`（2026-10-20 发布）源码说明可见，3.0 版本引入基于工厂模式的统一任务 API，将任务逻辑与物理引擎、渲染器及可视化器完全解耦。开发者无需安装庞大臃肿的 Isaac Sim（6.2）桌面套件。仅通过 `uv run isaaclab train` 即可按需切换参数组合（如 `physics=newton_mjwarp` / `ovphysx` / `isaacsim_physx`、`renderer=newton_renderer` / `ovrtx` / `isaacsim_rtx`、`--viz newton_gl` / `viser` / `rerun` / `kit`）。在内存层通过 `ProxyArray` 为 PyTorch 与 Warp 提供零拷贝 `.torch` / `.warp` 张量视图并原生支持 CUDA Graph。

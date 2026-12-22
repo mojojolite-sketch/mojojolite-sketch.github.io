@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ## 观点
 
-- 观点：Coding Agent 跨语言 Token 成本差异主要由编译报错拉锯、工具链脚手架困惑（infra confusion）与过测后冗余重构驱动，最终代码长度影响有限；评估低资源语言真实账单须计入长 Primer 重读与多轮 Cache Input 膨胀。
+- 观点：==Coding Agent 跨语言 Token 成本差异主要由编译报错拉锯、工具链脚手架困惑（infra confusion）与过测后冗余==重构驱动，最终代码长度影响有限；评估低资源语言真实账单须计入长 Primer 重读与多轮 Cache Input 膨胀。
 - 定义：东北大学与韦尔斯利学院实证研究（arXiv:2607.22807），在 MiniLCB 100 题量化 5 模型跨 Python、Java、Rust 与 OCaml 的 Output Token 成本。
 - 背景与归属：学术实证论文，无商业利益；采用单一脚手架 `mini-swe-agent` 与竞赛单文件题，主表仅计 Output Tokens。
 

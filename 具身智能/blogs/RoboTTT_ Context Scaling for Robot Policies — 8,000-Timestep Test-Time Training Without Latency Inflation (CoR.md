@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 观点
 
-- 观点：RoboTTT 在 GR00T-N1.7 全部 16 层 DiT 中植入两层 MLP 测试时训练（TTT）快权重，以恒定 30 Hz 端侧延迟将上下文推至 8,000 步（5 分钟），真机成功率由 1K 的 43.9% 升至 8K 的 71.5%，但在 5 分钟十阶段 Gear Bot 仅获 2/10 且预训练耗用 16 张 GB200。
+- 观点：==RoboTTT 在 GR00T-N1.7 全部 16 层 DiT 中植入两层 MLP 测试时训练（TTT）快权重，以恒定 30 Hz 端==侧延迟将上下文推至 8,000 步（5 分钟），真机成功率由 1K 的 43.9% 升至 8K 的 71.5%，但在 5 分钟十阶段 Gear Bot 仅获 2/10 且预训练耗用 16 张 GB200。
 - 定义：面向 VLA 具身策略的测试时训练长上下文架构（arXiv:2607.15275），对比 Physical Intelligence π0.7 MEM 记忆路径。
 - 背景与归属：NVIDIA GEAR Lab 联合 Stanford 与 UT Austin（CoRL 2026 Best Paper Finalist）；基于 GB200 与 RTX 5090 验证，服务 NVIDIA 生态。
 

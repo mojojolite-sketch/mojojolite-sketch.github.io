@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 [本地原件归档](../../../raw/cd46a5fea7b43c9a32f101f5c3e03fdee8c5053b0dcf95966090b01140e4a806) · 固定材料版本 `digest-material-cd46a5fea7b43c9a32f101f5c3e03fdee8c5053b0dcf95966090b01140e4a806@1` · [一手原站](https://sources.news/p/aws-ceo-matt-garman-1-trillion) · [触发线索（Sources (Alex Heath)）](https://www.youtube.com/shorts/TSOaX8xHHUY)
 
 ## 观点
-- 观点：AWS 的增长引擎正转向「推理负载拉动本地存量系统上云」与「阶梯式基建期权纪律」的双重耦合，而决定企业级 Agent 放量天花板的关键在自动化推理确定性护栏。
+- 观点：==AWS 的增长引擎正转向「推理负载拉动本地存量系统上云」与「阶梯式基建期权纪律」的双重耦合，而决定企业级 Agent 放量天花板的关键在==自动化推理确定性护栏。
 - 定义：AWS 面向长周期自主 Agent 的全栈框架，以自研芯片 Trainium 外销、Bedrock 多模型平台、土地电力阶梯开支及自动化推理数学证明护栏承接企业推理需求。
 - 背景与归属：Sources（Alex Heath，2026-11-10 完整专访、12-05 切片重发）专访 AWS CEO Matt Garman；亚马逊投资并绑定 Anthropic/OpenAI，节目由 Granola、Atlassian、Mercury 赞助。
 

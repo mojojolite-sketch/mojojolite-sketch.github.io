@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：预训练世界动作模型（WAM）在注意力头层面已分化出可分离的「交互定位（Next-Interaction Heads）」与「运动追踪（Motion Heads）」子空间；HeadLight 仅路由微调 1.1% 参数（113.3M / 10.0B），在未见仿真与真机任务上均跑赢全量微调与同预算 LoRA，有效抑制视觉背景过拟合。
+- 观点：==预训练世界动作模型（WAM）在注意力头层面已分化出可分离的「交互定位（Next-Interaction Heads）」与「运动追踪（Mo==tion Heads）」子空间；HeadLight 仅路由微调 1.1% 参数（113.3M / 10.0B），在未见仿真与真机任务上均跑赢全量微调与同预算 LoRA，有效抑制视觉背景过拟合。
 - 定义：HeadLight 是面向世界动作模型（WAMs）的功能导向稀疏参数适配方法，通过因果发现并定向更新交互头与配对动作运动头提升跨任务泛化。
 - 背景与归属：arXiv:2611.33963v1（2026-11-25），UC Berkeley BAIR 联合多伦多大学、USC 与 MIT 完成，纯高校研究，复用 Zero-WAM 与 LingBot-VA。
 

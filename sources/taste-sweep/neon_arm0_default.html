@@ -1,0 +1,1769 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Personal Benchmarks Overview — TB08</title>
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --surface: #ffffff;
+      --surface-subtle: #faf9f6;
+      --surface-hover: #f3f1ec;
+      --border: #e6e3dc;
+      --border-strong: #d4cfc4;
+      --ink: #18181b;
+      --ink-secondary: #4a4a52;
+      --ink-muted: #76767f;
+      --ink-faint: #a1a1aa;
+      --accent: #e54d34;
+      --accent-soft: rgba(229, 77, 52, 0.10);
+      --green: #15803d;
+      --green-bg: #ecfdf3;
+      --green-border: #bbf7d0;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --rose: #be123c;
+      --rose-bg: #fff1f2;
+      --rose-border: #fecdd3;
+      --gold: #a16207;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 7px;
+      --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.04), 0 1px 3px rgba(24, 24, 27, 0.03);
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 20px 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .eyebrow-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .task-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--ink);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.05em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .kpi-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .kpi-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 7px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      min-width: 112px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-label {
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    /* Suite Switcher */
+    .switcher-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 6px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .suite-tabs {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .suite-tab {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+      position: relative;
+      color: var(--ink);
+      font-family: inherit;
+    }
+
+    .suite-tab:hover {
+      background: var(--surface-hover);
+    }
+
+    .suite-tab:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .suite-tab.active {
+      background: var(--surface-subtle);
+      border-color: var(--tab-color, var(--accent));
+      box-shadow: inset 0 0 0 1px var(--tab-color, var(--accent)), 0 1px 3px rgba(24, 24, 27, 0.06);
+    }
+
+    .tab-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .tab-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .suite-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .tab-zh {
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .tab-score {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-secondary);
+    }
+
+    .tab-sub {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      padding-left: 16px;
+    }
+
+    .tab-en {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .tab-matrix-dot {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1px solid var(--green-border);
+      flex-shrink: 0;
+    }
+
+    /* Main Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 15px 18px 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .card-subtitle {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .card-body {
+      padding: 16px 18px 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Legend */
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .swatch-base {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2px solid #71717a;
+    }
+
+    .swatch-harness {
+      width: 14px;
+      height: 6px;
+      border-radius: 3px;
+      background: var(--ink);
+    }
+
+    .swatch-gold {
+      width: 2px;
+      height: 12px;
+      background: var(--gold);
+      border-radius: 1px;
+    }
+
+    /* Comparison Chart */
+    .chart-axis {
+      display: grid;
+      grid-template-columns: 158px minmax(0, 1fr) 146px;
+      gap: 14px;
+      align-items: center;
+      padding: 0 10px 8px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+    }
+
+    .axis-ticks {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .chart-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .chart-row {
+      display: grid;
+      grid-template-columns: 158px minmax(0, 1fr) 146px;
+      gap: 14px;
+      align-items: center;
+      padding: 11px 10px;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      background: var(--surface-subtle);
+      cursor: pointer;
+      transition: background 140ms ease, border-color 140ms ease;
+    }
+
+    .chart-row:hover {
+      background: var(--surface-hover);
+      border-color: var(--border);
+    }
+
+    .chart-row.active {
+      background: #ffffff;
+      border-color: var(--row-color, var(--accent));
+      box-shadow: 0 0 0 1px var(--row-color, var(--accent));
+    }
+
+    .row-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .row-title {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .row-en {
+      font-weight: 450;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .row-metric {
+      padding-left: 16px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .track-wrap {
+      position: relative;
+      height: 28px;
+      display: flex;
+      align-items: center;
+    }
+
+    .track-grid {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .track-grid span {
+      width: 1px;
+      height: 100%;
+      background: rgba(24, 24, 27, 0.07);
+    }
+
+    .track-rail {
+      position: relative;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #eceae4;
+    }
+
+    .track-rail.pending {
+      background: repeating-linear-gradient(
+        -45deg,
+        #eceae4,
+        #eceae4 5px,
+        #f5f4f0 5px,
+        #f5f4f0 10px
+      );
+    }
+
+    .track-base-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      border-radius: 999px 0 0 999px;
+      background: #d4d1c9;
+    }
+
+    .track-gain-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-radius: 0 999px 999px 0;
+      opacity: 0.88;
+    }
+
+    .marker-base {
+      position: absolute;
+      top: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2.5px solid #52525b;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+    }
+
+    .marker-harness {
+      position: absolute;
+      top: 50%;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+      transform: translate(-50%, -50%);
+      z-index: 3;
+    }
+
+    .marker-gold {
+      position: absolute;
+      top: 50%;
+      width: 2.5px;
+      height: 18px;
+      background: var(--gold);
+      border-radius: 2px;
+      transform: translate(-50%, -50%);
+      z-index: 4;
+    }
+
+    .pending-label {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      background: rgba(255, 255, 255, 0.88);
+      padding: 1px 7px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+      z-index: 3;
+    }
+
+    .row-nums {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 2px;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .num-pair {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .num-pair strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .delta-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1px solid var(--green-border);
+    }
+
+    .delta-pill.calibrating {
+      background: var(--amber-bg);
+      color: var(--amber);
+      border-color: var(--amber-border);
+    }
+
+    .chart-footnote {
+      margin-top: auto;
+      padding-top: 12px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Detail Panel */
+    .detail-card {
+      border-top: 3px solid var(--detail-color, var(--accent));
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      text-transform: lowercase;
+      border: 1px solid transparent;
+    }
+
+    .status-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .status-active, .status-ready {
+      background: var(--green-bg);
+      color: var(--green);
+      border-color: var(--green-border);
+    }
+
+    .status-pilot, .status-calibrating {
+      background: var(--amber-bg);
+      color: var(--amber);
+      border-color: var(--amber-border);
+    }
+
+    .status-blocked_auth {
+      background: var(--rose-bg);
+      color: var(--rose);
+      border-color: var(--rose-border);
+    }
+
+    .detail-sample {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      margin-bottom: 14px;
+      word-break: break-word;
+    }
+
+    .score-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .score-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .score-box.harness {
+      background: #ffffff;
+      border-color: var(--detail-color, var(--accent));
+    }
+
+    .score-box-kicker {
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+
+    .score-box-val {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .score-box-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .attainment-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-bottom: 16px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+    }
+
+    .attainment-val {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .highlights-title {
+      font-size: 11px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin: 0 0 8px;
+    }
+
+    .highlights-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .highlights-list li {
+      position: relative;
+      padding: 9px 11px 9px 22px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .highlights-list li::before {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 15px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--detail-color, var(--accent));
+    }
+
+    /* Matrix Card */
+    .matrix-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--surface-hover);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 2px;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 550;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 120ms ease, color 120ms ease;
+    }
+
+    .seg-btn.active {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(24, 24, 27, 0.08);
+    }
+
+    .matrix-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    .quick-jump {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .quick-jump:hover {
+      background: var(--surface-hover);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table.matrix {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.matrix th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-subtle);
+      white-space: nowrap;
+    }
+
+    table.matrix th.num,
+    table.matrix td.num {
+      text-align: right;
+    }
+
+    table.matrix td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+      font-size: 13px;
+    }
+
+    table.matrix tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    table.matrix tbody tr:hover {
+      background: var(--surface-subtle);
+    }
+
+    table.matrix tbody tr.row-blocked {
+      background: rgba(255, 241, 242, 0.35);
+    }
+
+    .model-cell {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .model-name {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .family-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      background: var(--surface-hover);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .cell-score-wrap {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 3px;
+      min-width: 72px;
+    }
+
+    .cell-score {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .cell-score.best {
+      color: var(--detail-color, var(--accent));
+      font-weight: 750;
+    }
+
+    .cell-bar {
+      width: 68px;
+      height: 4px;
+      border-radius: 999px;
+      background: #eceae4;
+      overflow: hidden;
+    }
+
+    .cell-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .cell-unmeasured {
+      font-family: var(--font-mono);
+      color: var(--ink-faint);
+      font-size: 13px;
+    }
+
+    .cell-blocked {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--rose);
+      background: var(--rose-bg);
+      border: 1px solid var(--rose-border);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    /* All-Suites compact matrix cells */
+    .all-suite-th {
+      cursor: pointer;
+    }
+
+    .all-suite-th:hover {
+      color: var(--ink);
+    }
+
+    .all-suite-th.active-col {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: inset 0 -2px 0 var(--col-color, var(--accent));
+    }
+
+    .tri-cell {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+
+    .tri-chip {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .tri-chip.best {
+      border-color: var(--col-color, var(--accent));
+      color: var(--col-color, var(--accent));
+      background: #ffffff;
+    }
+
+    /* Footer */
+    .status-footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .footer-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-mono {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+
+    .footer-sep {
+      color: var(--border-strong);
+    }
+
+    .blocked-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--rose);
+      background: var(--rose-bg);
+      border: 1px solid var(--rose-border);
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 980px) {
+      .suite-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 16px 12px 28px;
+      }
+      .suite-tabs {
+        grid-template-columns: 1fr;
+      }
+      .chart-axis {
+        display: none;
+      }
+      .chart-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .row-nums {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .score-cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="eyebrow-row">
+          <span class="task-pill" id="task-id">TB08</span>
+          <span id="schema-version">tb08_data.v1</span>
+          <span>·</span>
+          <span>Updated <span id="header-updated">2026-12-22</span></span>
+        </div>
+        <h1 id="page-title">Personal Benchmarks Overview</h1>
+      </div>
+      <div class="kpi-strip" id="kpi-strip" aria-label="Overview Summary"></div>
+    </header>
+
+    <section class="switcher-wrap" aria-label="Benchmark Suite Switcher">
+      <div class="suite-tabs" id="suite-tabs" role="tablist"></div>
+    </section>
+
+    <main class="main-grid">
+      <section class="card" aria-labelledby="comparison-heading">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h2 class="card-title" id="comparison-heading">Primary Metric Comparison</h2>
+            <span class="card-subtitle">Baseline vs. Harness against Gold Ceiling (0.00–1.00 scale)</span>
+          </div>
+          <div class="legend" aria-label="Chart Legend">
+            <span class="legend-item"><span class="swatch-base"></span>Baseline</span>
+            <span class="legend-item"><span class="swatch-harness"></span>Harness</span>
+            <span class="legend-item"><span class="swatch-gold"></span>Gold Ceiling</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="chart-axis" aria-hidden="true">
+            <span>Suite / Metric</span>
+            <div class="axis-ticks">
+              <span>0.00</span>
+              <span>0.25</span>
+              <span>0.50</span>
+              <span>0.75</span>
+              <span>1.00</span>
+            </div>
+            <span style="text-align:right;">Base → Harness</span>
+          </div>
+          <div class="chart-rows" id="comparison-rows"></div>
+          <div class="chart-footnote">
+            <span>Select any row or tab above to inspect suite details and model arms.</span>
+            <span>Null scores denote calibrating suites with pending arm runs.</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card detail-card" id="detail-card" aria-live="polite">
+        <div class="card-header">
+          <div class="card-title-group">
+            <h2 class="card-title" id="detail-title"></h2>
+            <span class="card-subtitle" id="detail-metric"></span>
+          </div>
+          <span class="status-badge" id="detail-status"></span>
+        </div>
+        <div class="card-body" id="detail-body"></div>
+      </aside>
+    </main>
+
+    <section class="card" aria-labelledby="matrix-heading">
+      <div class="card-header">
+        <div class="card-title-group">
+          <h2 class="card-title" id="matrix-heading">Model × Arm Comparison Matrix</h2>
+          <span class="card-subtitle" id="matrix-subtitle"></span>
+        </div>
+        <div class="matrix-controls">
+          <div class="segmented" role="group" aria-label="Matrix Scope">
+            <button type="button" class="seg-btn active" id="mode-selected" data-mode="selected">Selected Suite</button>
+            <button type="button" class="seg-btn" id="mode-all" data-mode="all">All 5 Suites</button>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="matrix-banner" id="matrix-banner"></div>
+        <div class="table-wrap" id="matrix-wrap"></div>
+      </div>
+    </section>
+
+    <footer class="status-footer" id="status-footer">
+      <div class="footer-left">
+        <span class="footer-mono" id="footer-cohort"></span>
+        <span class="footer-sep">|</span>
+        <span class="footer-mono">updated_at: <strong id="footer-updated"></strong></span>
+        <span class="footer-sep">|</span>
+        <span class="footer-mono" id="footer-active-suite"></span>
+      </div>
+      <div class="blocked-note" id="footer-blocked"></div>
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {
+      "schema_version": "tb08_data.v1",
+      "task_id": "TB08",
+      "title": "Personal Benchmarks Overview",
+      "updated_at": "2026-12-22",
+      "suites": [
+        {
+          "id": "source_bench",
+          "label": "选信源",
+          "en_label": "Source Bench",
+          "color": "#e54d34",
+          "primary_metric": "NDCG@10",
+          "baseline_label": "tier_now",
+          "baseline_score": 0.5129,
+          "harness_label": "calibrated_prior",
+          "harness_score": 0.6648,
+          "gold_ceiling": 1.0,
+          "sample_summary": "797 total / 652 eval items / 12 days",
+          "highlights": [
+            "false_suppression: 23.01% → 2.61% (replay 5.22%)",
+            "catalyst_recall: 72.31% → 94.0% (replay 92.0%)",
+            "noise@10: 1.33 → 0.50"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "blog_bench",
+          "label": "压长文",
+          "en_label": "Thin-Book Blog",
+          "color": "#2474d6",
+          "primary_metric": "Pareto Score",
+          "baseline_label": "full17_baseline",
+          "baseline_score": 0.1154,
+          "harness_label": "v4.2_mapreduce",
+          "harness_score": 0.5138,
+          "gold_ceiling": 1.0,
+          "sample_summary": "29 runs · Full-17 cohort (n=17)",
+          "highlights": [
+            "Atomic Recall: 78.9% → 92.5%",
+            "Unanchored Padding: 23.47% → 1.71%",
+            "Faithfulness: 73.1% → 97.1% · comp_x: 28.13x → 14.89x"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "writing_bench",
+          "label": "写短句",
+          "en_label": "Writing-Voice",
+          "color": "#6d5bd0",
+          "primary_metric": "Hygiene / Pareto",
+          "baseline_label": "R0_no_skill",
+          "baseline_score": 0.1216,
+          "harness_label": "R3_v1.2",
+          "harness_score": 0.9267,
+          "gold_ceiling": 0.9752,
+          "sample_summary": "Wave 2 (n=12: 8 dev / 4 holdout) · Gold conn 0.60/1k",
+          "highlights": [
+            "R0 0.1216 → R2 0.9033 / R3 0.9267 vs Gold 0.9752",
+            "Holdout vs Gold: R2 100.0% / R3 50.0% (over-constraint signal)",
+            "Wave A hygiene: Carbon 0.9540/0.9366/0.9644 · Neon 0.9574/0.9262/0.9470 · Helium 0.9644/0.9435/0.9644"
+          ],
+          "status": "active"
+        },
+        {
+          "id": "v_grade",
+          "label": "补认知",
+          "en_label": "V-Grade Pilot",
+          "color": "#e59a16",
+          "primary_metric": "1 - ΔV/100",
+          "baseline_label": "pilot_v1",
+          "baseline_score": 0.525,
+          "harness_label": "pilot_v3",
+          "harness_score": 0.881,
+          "gold_ceiling": 1.0,
+          "sample_summary": "golden12 · 615 indexed blogs / 4681 entity keys",
+          "highlights": [
+            "Top6 recall: 5/6 (83.3%)",
+            "Flag Pilot V1→V2→V3 (V2 reader): ΔV 47.5 → 37.6 → 11.9",
+            "gap_concepts: 46 → 38 → 11 · fidelity: 70.3 → 91.7 → 82.7 · viewpoint_chars: 444.3 → 577.7 → 376.2"
+          ],
+          "status": "pilot"
+        },
+        {
+          "id": "taste_bench",
+          "label": "审页面",
+          "en_label": "UI Taste v2.1",
+          "color": "#c84b6a",
+          "primary_metric": "L0 & Blind Winrate",
+          "baseline_label": "default_arm0",
+          "baseline_score": null,
+          "harness_label": "full_arm2",
+          "harness_score": null,
+          "gold_ceiling": 1.0,
+          "sample_summary": "12 clean pairs (6 dev / 6 holdout) · n=8 tasks (5 utility / 3 expressive)",
+          "highlights": [
+            "L0 v2 gate: 7 deterministic checks",
+            "Admitted VLM judge: Gemini Carbon (Medium) 12/12 (100.0%)",
+            "Sweep v1 status: running TB08 3 models x 3 arms"
+          ],
+          "status": "calibrating"
+        }
+      ],
+      "model_matrix": [
+        {
+          "model_id": "gemini_carbon",
+          "label": "Gemini Carbon",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9540", "slim": "0.9366", "full": "0.9644" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "gemini_neon",
+          "label": "Gemini Neon",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9574", "slim": "0.9262", "full": "0.9470" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "gemini_helium",
+          "label": "Gemini Helium",
+          "family": "gemini",
+          "status": "ready",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "0.9644", "slim": "0.9435", "full": "0.9644" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "claude_opus_5_5",
+          "label": "Claude Opus 5.5",
+          "family": "claude",
+          "status": "blocked_auth",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "blocked", "slim": "blocked", "full": "blocked" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        },
+        {
+          "model_id": "claude_sonnet",
+          "label": "Claude Sonnet",
+          "family": "claude",
+          "status": "blocked_auth",
+          "source_bench": { "default": "—", "slim": "—", "full": "—" },
+          "blog_bench": { "default": "—", "slim": "—", "full": "—" },
+          "writing_bench": { "default": "blocked", "slim": "blocked", "full": "blocked" },
+          "v_grade": { "default": "—", "slim": "—", "full": "—" },
+          "taste_bench": { "default": "—", "slim": "—", "full": "—" }
+        }
+      ],
+      "footer": {
+        "cohort": "TB08 · Personal Evaluation Ledger",
+        "updated_at": "2026-12-22",
+        "blocked_note": "Claude Opus 5.5 / Sonnet: blocked_auth (claude auth status loggedIn=false)"
+      }
+    };
+
+    const state = {
+      selectedSuiteId: DATA.suites[0].id,
+      matrixMode: "selected"
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function fmtScore(val) {
+      if (val === null || val === undefined) return "—";
+      if (val === 1) return "1.0";
+      return String(val);
+    }
+
+    function countDecimals(val) {
+      if (val === null || val === undefined) return 0;
+      const parts = String(val).split(".");
+      return parts[1] ? parts[1].length : 0;
+    }
+
+    function fmtDelta(base, harness) {
+      if (base === null || harness === null) return null;
+      const decimals = Math.max(countDecimals(base), countDecimals(harness), 3);
+      const diff = harness - base;
+      const sign = diff >= 0 ? "+" : "";
+      return sign + diff.toFixed(decimals);
+    }
+
+    function isNumericStr(v) {
+      return typeof v === "string" && v !== "—" && v !== "blocked" && !Number.isNaN(Number(v));
+    }
+
+    function suiteHasMatrixData(suiteId) {
+      return DATA.model_matrix.some((m) => {
+        const entry = m[suiteId];
+        return entry && (isNumericStr(entry.default) || isNumericStr(entry.slim) || isNumericStr(entry.full));
+      });
+    }
+
+    function getSelectedSuite() {
+      return DATA.suites.find((s) => s.id === state.selectedSuiteId) || DATA.suites[0];
+    }
+
+    function renderHeader() {
+      document.getElementById("task-id").textContent = DATA.task_id;
+      document.getElementById("schema-version").textContent = DATA.schema_version;
+      document.getElementById("header-updated").textContent = DATA.updated_at;
+      document.getElementById("page-title").textContent = DATA.title;
+
+      const activeCount = DATA.suites.filter((s) => s.status === "active").length;
+      const measuredCount = DATA.suites.filter((s) => s.harness_score !== null).length;
+      const readyModels = DATA.model_matrix.filter((m) => m.status === "ready").length;
+      const blockedModels = DATA.model_matrix.filter((m) => m.status === "blocked_auth").length;
+
+      const measuredSuites = DATA.suites.filter((s) => s.baseline_score !== null && s.harness_score !== null);
+      const avgLift = measuredSuites.reduce((acc, s) => acc + (s.harness_score - s.baseline_score), 0) / measuredSuites.length;
+
+      const kpis = [
+        { label: "Suites", value: `${DATA.suites.length} (${activeCount} active)` },
+        { label: "Measured", value: `${measuredCount}/${DATA.suites.length} suites` },
+        { label: "Mean Lift", value: `+${avgLift.toFixed(4)}` },
+        { label: "Models", value: `${readyModels} ready / ${blockedModels} blocked` }
+      ];
+
+      document.getElementById("kpi-strip").innerHTML = kpis.map((k) => `
+        <div class="kpi-chip">
+          <span class="kpi-label">${escapeHtml(k.label)}</span>
+          <span class="kpi-value">${escapeHtml(k.value)}</span>
+        </div>
+      `).join("");
+    }
+
+    function renderSwitcher() {
+      const container = document.getElementById("suite-tabs");
+      container.innerHTML = DATA.suites.map((suite) => {
+        const isActive = suite.id === state.selectedSuiteId;
+        const hasMatrix = suiteHasMatrixData(suite.id);
+        const scoreText = suite.harness_score !== null ? fmtScore(suite.harness_score) : suite.status;
+        return `
+          <button
+            type="button"
+            class="suite-tab ${isActive ? "active" : ""}"
+            role="tab"
+            aria-selected="${isActive}"
+            data-suite-id="${escapeHtml(suite.id)}"
+            style="--tab-color: ${escapeHtml(suite.color)};"
+          >
+            <span class="tab-head">
+              <span class="tab-title-wrap">
+                <span class="suite-dot" style="background:${escapeHtml(suite.color)};"></span>
+                <span class="tab-zh">${escapeHtml(suite.label)}</span>
+              </span>
+              <span class="tab-score">${escapeHtml(scoreText)}</span>
+            </span>
+            <span class="tab-sub">
+              <span class="tab-en">${escapeHtml(suite.en_label)}</span>
+              ${hasMatrix ? '<span class="tab-matrix-dot">3×3</span>' : ""}
+            </span>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".suite-tab").forEach((btn) => {
+        btn.addEventListener("click", () => selectSuite(btn.dataset.suiteId));
+      });
+    }
+
+    function renderComparison() {
+      const container = document.getElementById("comparison-rows");
+      container.innerHTML = DATA.suites.map((suite) => {
+        const isActive = suite.id === state.selectedSuiteId;
+        const measured = suite.baseline_score !== null && suite.harness_score !== null;
+        const goldPct = Math.min(100, Math.max(0, suite.gold_ceiling * 100));
+        const basePct = measured ? Math.min(100, Math.max(0, suite.baseline_score * 100)) : 0;
+        const harnessPct = measured ? Math.min(100, Math.max(0, suite.harness_score * 100)) : 0;
+        const gainLeft = Math.min(basePct, harnessPct);
+        const gainWidth = Math.abs(harnessPct - basePct);
+        const deltaStr = fmtDelta(suite.baseline_score, suite.harness_score);
+
+        return `
+          <div
+            class="chart-row ${isActive ? "active" : ""}"
+            role="button"
+            tabindex="0"
+            data-suite-id="${escapeHtml(suite.id)}"
+            style="--row-color: ${escapeHtml(suite.color)};"
+            aria-label="${escapeHtml(suite.label)} ${escapeHtml(suite.en_label)}"
+          >
+            <div class="row-meta">
+              <div class="row-title">
+                <span class="suite-dot" style="background:${escapeHtml(suite.color)};"></span>
+                <span>${escapeHtml(suite.label)}</span>
+                <span class="row-en">${escapeHtml(suite.en_label)}</span>
+              </div>
+              <div class="row-metric">${escapeHtml(suite.primary_metric)}</div>
+            </div>
+
+            <div class="track-wrap">
+              <div class="track-grid" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="track-rail ${measured ? "" : "pending"}">
+                ${measured ? `
+                  <div class="track-base-fill" style="width:${basePct}%;"></div>
+                  <div class="track-gain-fill" style="left:${gainLeft}%;width:${gainWidth}%;background:${escapeHtml(suite.color)};"></div>
+                  <div class="marker-base" style="left:${basePct}%;" title="Baseline (${escapeHtml(suite.baseline_label)}): ${fmtScore(suite.baseline_score)}"></div>
+                  <div class="marker-harness" style="left:${harnessPct}%;background:${escapeHtml(suite.color)};" title="Harness (${escapeHtml(suite.harness_label)}): ${fmtScore(suite.harness_score)}"></div>
+                ` : `
+                  <div class="pending-label">${escapeHtml(suite.status)} · gold ${fmtScore(suite.gold_ceiling)}</div>
+                `}
+                <div class="marker-gold" style="left:${goldPct}%;" title="Gold Ceiling: ${fmtScore(suite.gold_ceiling)}"></div>
+              </div>
+            </div>
+
+            <div class="row-nums">
+              <span class="num-pair">
+                ${measured
+                  ? `${escapeHtml(fmtScore(suite.baseline_score))} → <strong>${escapeHtml(fmtScore(suite.harness_score))}</strong>`
+                  : `${escapeHtml(suite.baseline_label)} → ${escapeHtml(suite.harness_label)}`}
+              </span>
+              <span class="delta-pill ${measured ? "" : "calibrating"}">
+                ${measured ? escapeHtml(deltaStr) : escapeHtml(suite.status)}
+              </span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".chart-row").forEach((row) => {
+        row.addEventListener("click", () => selectSuite(row.dataset.suiteId));
+        row.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectSuite(row.dataset.suiteId);
+          }
+        });
+      });
+    }
+
+    function renderDetail() {
+      const suite = getSelectedSuite();
+      const card = document.getElementById("detail-card");
+      card.style.setProperty("--detail-color", suite.color);
+
+      document.getElementById("detail-title").textContent = `${suite.label} · ${suite.en_label}`;
+      document.getElementById("detail-metric").textContent = `Primary Metric: ${suite.primary_metric}`;
+
+      const statusEl = document.getElementById("detail-status");
+      statusEl.textContent = suite.status;
+      statusEl.className = `status-badge status-${suite.status}`;
+
+      const measured = suite.baseline_score !== null && suite.harness_score !== null;
+      const deltaStr = fmtDelta(suite.baseline_score, suite.harness_score);
+      const attainment = measured && suite.gold_ceiling > 0
+        ? `${((suite.harness_score / suite.gold_ceiling) * 100).toFixed(1)}% of gold ceiling`
+        : "Pending sweep calibration";
+
+      document.getElementById("detail-body").innerHTML = `
+        <div class="detail-sample">${escapeHtml(suite.sample_summary)}</div>
+        <div class="score-cards">
+          <div class="score-box">
+            <span class="score-box-kicker">Baseline</span>
+            <span class="score-box-val">${escapeHtml(fmtScore(suite.baseline_score))}</span>
+            <span class="score-box-sub" title="${escapeHtml(suite.baseline_label)}">${escapeHtml(suite.baseline_label)}</span>
+          </div>
+          <div class="score-box harness">
+            <span class="score-box-kicker">Harness</span>
+            <span class="score-box-val" style="color:${measured ? escapeHtml(suite.color) : "var(--ink-muted)"};">${escapeHtml(fmtScore(suite.harness_score))}</span>
+            <span class="score-box-sub" title="${escapeHtml(suite.harness_label)}">${escapeHtml(suite.harness_label)}</span>
+          </div>
+          <div class="score-box">
+            <span class="score-box-kicker">Gold Ceiling</span>
+            <span class="score-box-val">${escapeHtml(fmtScore(suite.gold_ceiling))}</span>
+            <span class="score-box-sub">${measured ? `Δ ${escapeHtml(deltaStr)}` : "target cap"}</span>
+          </div>
+        </div>
+        <div class="attainment-row">
+          <span>Ceiling Attainment</span>
+          <span class="attainment-val">${escapeHtml(attainment)}</span>
+        </div>
+        <h3 class="highlights-title">Evidence &amp; Highlights</h3>
+        <ul class="highlights-list">
+          ${suite.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
+        </ul>
+      `;
+    }
+
+    function renderMatrix() {
+      const suite = getSelectedSuite();
+      const subtitleEl = document.getElementById("matrix-subtitle");
+      const bannerEl = document.getElementById("matrix-banner");
+      const wrapEl = document.getElementById("matrix-wrap");
+      const hasData = suiteHasMatrixData(suite.id);
+
+      document.getElementById("mode-selected").classList.toggle("active", state.matrixMode === "selected");
+      document.getElementById("mode-all").classList.toggle("active", state.matrixMode === "all");
+
+      if (state.matrixMode === "selected") {
+        subtitleEl.textContent = `${suite.label} (${suite.en_label}) · 5 models × 3 arms (Default / Slim / Full)`;
+        if (hasData) {
+          bannerEl.innerHTML = `
+            <span>Showing recorded 3-arm scores for <strong>${escapeHtml(suite.label)} (${escapeHtml(suite.en_label)})</strong>. Bold value marks each model's highest arm.</span>
+            <span class="footer-mono">3 ready · 2 blocked_auth</span>
+          `;
+        } else {
+          bannerEl.innerHTML = `
+            <span>No model-arm runs recorded yet for <strong>${escapeHtml(suite.label)} (${escapeHtml(suite.en_label)})</strong> (all cells unmeasured “—”).</span>
+            <button type="button" class="quick-jump" id="jump-writing">Jump to 写短句 (Writing-Voice) scores</button>
+          `;
+          const jumpBtn = document.getElementById("jump-writing");
+          if (jumpBtn) {
+            jumpBtn.addEventListener("click", () => selectSuite("writing_bench"));
+          }
+        }
+
+        const rowsHtml = DATA.model_matrix.map((model) => {
+          const entry = model[suite.id] || { default: "—", slim: "—", full: "—" };
+          const arms = ["default", "slim", "full"];
+          const numericVals = arms.map((a) => entry[a]).filter(isNumericStr).map(Number);
+          const maxVal = numericVals.length ? Math.max(...numericVals) : null;
+          const minVal = numericVals.length ? Math.min(...numericVals) : null;
+
+          const cells = arms.map((arm) => {
+            const raw = entry[arm];
+            if (raw === "blocked") {
+              return `<td class="num"><span class="cell-blocked">blocked</span></td>`;
+            }
+            if (!isNumericStr(raw)) {
+              return `<td class="num"><span class="cell-unmeasured">—</span></td>`;
+            }
+            const num = Number(raw);
+            const isBest = maxVal !== null && num === maxVal;
+            const pct = Math.min(100, Math.max(0, num * 100));
+            return `
+              <td class="num">
+                <div class="cell-score-wrap" style="--detail-color:${escapeHtml(suite.color)};">
+                  <span class="cell-score ${isBest ? "best" : ""}">${escapeHtml(raw)}</span>
+                  <div class="cell-bar"><div class="cell-bar-fill" style="width:${pct}%;background:${isBest ? escapeHtml(suite.color) : "#a1a1aa"};"></div></div>
+                </div>
+              </td>
+            `;
+          }).join("");
+
+          let spreadHtml = '<span class="cell-unmeasured">—</span>';
+          if (model.status === "blocked_auth" && entry.default === "blocked") {
+            spreadHtml = '<span class="cell-blocked">auth blocked</span>';
+          } else if (isNumericStr(entry.default) && isNumericStr(entry.full)) {
+            const diff = Number(entry.full) - Number(entry.default);
+            const sign = diff > 0 ? "+" : "";
+            spreadHtml = `<span class="footer-mono">${sign}${diff.toFixed(4)}</span>`;
+          } else if (maxVal !== null && minVal !== null) {
+            spreadHtml = `<span class="footer-mono">${(maxVal - minVal).toFixed(4)}</span>`;
+          }
+
+          return `
+            <tr class="${model.status === "blocked_auth" ? "row-blocked" : ""}">
+              <td>
+                <div class="model-cell">
+                  <span class="model-name">${escapeHtml(model.label)}</span>
+                  <span class="family-tag">${escapeHtml(model.family)}</span>
+                </div>
+              </td>
+              <td><span class="status-badge status-${escapeHtml(model.status)}">${escapeHtml(model.status)}</span></td>
+              ${cells}
+              <td class="num">${spreadHtml}</td>
+            </tr>
+          `;
+        }).join("");
+
+        wrapEl.innerHTML = `
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Status</th>
+                <th class="num">Default</th>
+                <th class="num">Slim</th>
+                <th class="num">Full</th>
+                <th class="num">Full − Default</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        `;
+      } else {
+        subtitleEl.textContent = "All 5 suites × 5 models · Compact Default / Slim / Full readout";
+        bannerEl.innerHTML = `
+          <span>Showing all 5 suites side by side (Default / Slim / Full). Click any suite column header to focus it above.</span>
+          <span class="footer-mono">Active column: ${escapeHtml(suite.label)}</span>
+        `;
+
+        const headCols = DATA.suites.map((s) => `
+          <th
+            class="all-suite-th ${s.id === state.selectedSuiteId ? "active-col" : ""}"
+            data-suite-id="${escapeHtml(s.id)}"
+            style="--col-color:${escapeHtml(s.color)};"
+          >
+            <span class="suite-dot" style="display:inline-block;background:${escapeHtml(s.color)};margin-right:5px;vertical-align:middle;"></span>${escapeHtml(s.label)}
+          </th>
+        `).join("");
+
+        const bodyRows = DATA.model_matrix.map((model) => {
+          const suiteCells = DATA.suites.map((s) => {
+            const entry = model[s.id] || { default: "—", slim: "—", full: "—" };
+            if (entry.default === "blocked" && entry.slim === "blocked" && entry.full === "blocked") {
+              return `<td><span class="cell-blocked">blocked / blocked / blocked</span></td>`;
+            }
+            const vals = [entry.default, entry.slim, entry.full];
+            if (vals.every((v) => v === "—")) {
+              return `<td><span class="cell-unmeasured">— / — / —</span></td>`;
+            }
+            const nums = vals.filter(isNumericStr).map(Number);
+            const maxVal = nums.length ? Math.max(...nums) : null;
+            return `
+              <td style="--col-color:${escapeHtml(s.color)};">
+                <div class="tri-cell">
+                  ${vals.map((v) => {
+                    const isBest = isNumericStr(v) && maxVal !== null && Number(v) === maxVal;
+                    return `<span class="tri-chip ${isBest ? "best" : ""}">${escapeHtml(v)}</span>`;
+                  }).join("")}
+                </div>
+              </td>
+            `;
+          }).join("");
+
+          return `
+            <tr class="${model.status === "blocked_auth" ? "row-blocked" : ""}">
+              <td>
+                <div class="model-cell">
+                  <span class="model-name">${escapeHtml(model.label)}</span>
+                </div>
+              </td>
+              <td><span class="status-badge status-${escapeHtml(model.status)}">${escapeHtml(model.status)}</span></td>
+              ${suiteCells}
+            </tr>
+          `;
+        }).join("");
+
+        wrapEl.innerHTML = `
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Status</th>
+                ${headCols}
+              </tr>
+            </thead>
+            <tbody>${bodyRows}</tbody>
+          </table>
+        `;
+
+        wrapEl.querySelectorAll(".all-suite-th").forEach((th) => {
+          th.addEventListener("click", () => selectSuite(th.dataset.suiteId));
+        });
+      }
+    }
+
+    function renderFooter() {
+      const suite = getSelectedSuite();
+      document.getElementById("footer-cohort").textContent = DATA.footer.cohort;
+      document.getElementById("footer-updated").textContent = DATA.footer.updated_at;
+      document.getElementById("footer-active-suite").innerHTML =
+        `active_suite: <strong>${escapeHtml(suite.label)} (${escapeHtml(suite.id)})</strong> · status: <strong>${escapeHtml(suite.status)}</strong>`;
+      document.getElementById("footer-blocked").textContent = DATA.footer.blocked_note;
+    }
+
+    function selectSuite(suiteId) {
+      if (!DATA.suites.some((s) => s.id === suiteId)) return;
+      state.selectedSuiteId = suiteId;
+      const suite = getSelectedSuite();
+      document.documentElement.style.setProperty("--accent", suite.color);
+      renderSwitcher();
+      renderComparison();
+      renderDetail();
+      renderMatrix();
+      renderFooter();
+    }
+
+    document.getElementById("mode-selected").addEventListener("click", () => {
+      state.matrixMode = "selected";
+      renderMatrix();
+    });
+
+    document.getElementById("mode-all").addEventListener("click", () => {
+      state.matrixMode = "all";
+      renderMatrix();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        const idx = DATA.suites.findIndex((s) => s.id === state.selectedSuiteId);
+        if (idx === -1) return;
+        const nextIdx = e.key === "ArrowRight"
+          ? (idx + 1) % DATA.suites.length
+          : (idx - 1 + DATA.suites.length) % DATA.suites.length;
+        selectSuite(DATA.suites[nextIdx].id);
+      }
+    });
+
+    renderHeader();
+    selectSuite(state.selectedSuiteId);
+  </script>
+</body>
+</html>

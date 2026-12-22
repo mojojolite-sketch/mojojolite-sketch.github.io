@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 观点
 
-- 观点：AWS 借「企业为跑通 Agent 被迫将本地核心数据库迁云」的拉力，10 年维度（约 18.5% CAGR）迈向 1 万亿美元年营收具扎实底座，但访谈淡化了 \$578B RPO 中 OpenAI 与 Anthropic 占超 42.9% 及举债依赖；未来 18–24 个月胜负手在 Trainium 履约与 2027 年形式化验证 Agent 落地。
+- 观点：==AWS 借「企业为跑通 Agent 被迫将本地核心数据库迁云」的拉力，10 年维度（约 18.5% CAGR）迈向 1 万亿美元年营收具==扎实底座，但访谈淡化了 \$578B RPO 中 OpenAI 与 Anthropic 占超 42.9% 及举债依赖；未来 18–24 个月胜负手在 Trainium 履约与 2027 年形式化验证 Agent 落地。
 - 定义：Sources 对 AWS CEO Matt Garman 深度专访拆解，对照 Amazon 2026Q3 Form 10-Q 穿透万亿飞轮、装卡节奏与全栈战略。
 - 背景与归属：Alex Heath（Sources / Apple Podcasts，2026-11-10）西雅图专访叠加 SEC 10-Q；受访者具合规筑墙公关激励。
 

@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 [本地原件归档](../../../raw/6887097a8b261fde1566f152c2e970d41b2c407fb93972bcb2831f67fc88e0c8) · 固定材料版本 `digest-material-6887097a8b261fde1566f152c2e970d41b2c407fb93972bcb2831f67fc88e0c8@1` · [一手原站](https://arxiv.org/abs/2612.06090) · [触发线索（human five）](https://mp.weixin.qq.com/s/39SvA2PpD8A9w9XYzXiIjQ)
 
 ## 观点
-- 观点：SageVLA-A2 验证了「32 帧视觉历史 + 显式文本进度推理 + FDM/IDM 双向未来图像自回归」对单权重泛化的杠杆效应，真机零样本均分 80.7%（π0.5 为 40.9%）；但零样本限于已见双臂平台，RoboDojo/WET-OP 低于 30% 及 764.5 ms 延迟仍是门槛。
+- 观点：==SageVLA-A2 验证了「32 帧视觉历史 + 显式文本进度推理 + FDM/IDM 双向未来图像自回归」对单权重泛化的杠杆效应，真==机零样本均分 80.7%（π0.5 为 40.9%）；但零样本限于已见双臂平台，RoboDojo/WET-OP 低于 30% 及 764.5 ms 延迟仍是门槛。
 - 定义：上海 AI 实验室开源的统一多模态自回归具身基座，以 Qwen3.5-4B 配 825M 流匹配动作专家（MoT 架构），将视觉历史、文本推理、IBQ 未来图像与 FAST 动作联合训练。
 - 背景与归属：arXiv:2612.06090（2026-12-03），负责人马浩翔，通讯姚木、张伟楠，CC BY-NC-SA 4.0 开源；利益披露：InternRobotics 团队发布，真机基于自建环境。
 

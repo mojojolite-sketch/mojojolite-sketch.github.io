@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 [本地原件归档](../../../raw/c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654) · 固定材料版本 `digest-material-c6f1bcb6d99d80a10ee03de0b047c533b6a55b761aecc635d5dd8bdad433f654@1` · [一手原站](https://research.nvidia.com/labs/gear/gr00t-2/)
 
 ## 观点
-- 观点：NVIDIA GEAR Lab 发布的 GR00T 2 通过单一扩散 Transformer 联合预测未来视频与机器人动作，把 40.27 万小时人类第一视角视频转化为可跨本体迁移的物理先验，在未见任务的零样本（40%）与 5-Shot 少样本微调（95%）上形成跃迁；轻量版 GR00T 2 Turbo 进一步在 Unitree G1 机载 Jetson Thor 上跑出 124 ms 实时全身闭环。
+- 观点：==NVIDIA GEAR Lab 发布的 GR00T 2 通过单一扩散 Transformer 联合预测未来视频与机器人动作，把 40.2==7 万小时人类第一视角视频转化为可跨本体迁移的物理先验，在未见任务的零样本（40%）与 5-Shot 少样本微调（95%）上形成跃迁；轻量版 GR00T 2 Turbo 进一步在 Unitree G1 机载 Jetson Thor 上跑出 124 ms 实时全身闭环。
 - 定义：GR00T 2 是基于视频基模构建的世界动作模型（WAM，即同时预测环境未来画面与动作序列的具身模型），配套轻量端侧版 GR00T 2 Turbo。
 - 背景与归属：NVIDIA Research GEAR Lab 2026-11 官方技术页与白皮书，代码与权重计划 2026 年 12 月开源。
 

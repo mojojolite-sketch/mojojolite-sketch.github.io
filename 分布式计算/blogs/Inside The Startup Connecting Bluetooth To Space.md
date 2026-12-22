@@ -26,7 +26,7 @@ origin_domain: "youtube"
 [本地原件归档](../../../raw/2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213) · 固定材料版本 `digest-material-2a7cab875558923a6dc2d0b1c91e6ec0434e7c72f96b666f486391f29270a213@1` · [一手原站](https://www.youtube.com/watch?v=O2NZbIlHUB4)
 
 ## 观点
-- 观点：Hubble Network 通过固件升级让商用低功耗蓝牙芯片直连低轨卫星，叠加 1 亿+ 手机地面被动扫描网，将低值资产追踪硬件成本压至传统蜂窝方案约 1/10 且降耗约 90%，但现有 6 颗在轨小星仍需 +20 dBm 发射功率，4 dBm 纽扣电池直连需等 2027 年 MuSat XL。
+- 观点：==Hubble Network 通过固件升级让商用低功耗蓝牙芯片直连低轨卫星，叠加 1 亿+ 手机地面被动扫描网，将低值资产追踪硬件成本压==至传统蜂窝方案约 1/10 且降耗约 90%，但现有 6 颗在轨小星仍需 +20 dBm 发射功率，4 dBm 纽扣电池直连需等 2027 年 MuSat XL。
 - 定义：蓝牙直连卫星物联网指省去专有卫星调制解调器与网关，仅靠固件与 SDK 改造 BLE 广播协议，借星载相控阵与消费级手机地面网协同回传位置与 13 bytes 遥测短包。
 - 背景与归属：2026-12-04 YC《Built to a Billion》访谈，对话 Hubble Network（累计融资 \$300M）联创 Alex Haro 与 CTO Ben Wild。
 

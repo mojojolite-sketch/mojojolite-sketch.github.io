@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/3887ceb2d7df791cd3fc575310ef50a09bdb31ae4d1f11733cbcbd75d94646e2) · 固定材料版本 `digest-material-3887ceb2d7df791cd3fc575310ef50a09bdb31ae4d1f11733cbcbd75d94646e2@1` · [一手原站](https://arxiv.org/abs/2611.11854) · [触发线索（机器人产业应用 INNOLINK）](https://mp.weixin.qq.com/s/ohrODmivbaebVThu_TYsLw)
 
 ## 观点
-- 观点：DASH 借助三进程异步总线、冻结 VLM 加独立 ResNet-152 视觉编码器、均匀错帧训练与小数累积插值，将 VLA 控制频率稳态锁在 20 Hz，但 8B 主干未延续 4B 收益。
+- 观点：==DASH 借助三进程异步总线、冻结 VLM 加独立 ResNet-152 视觉编码器、均匀错帧训练与小数累积插值，将 VLA 控制频率稳==态锁在 20 Hz，但 8B 主干未延续 4B 收益。
 - 定义：DASH（arXiv:2611.11854）是面向灵巧人形机器人双手操作（Dexterous Humanoid / Humanoid Manipulation）的快慢异步 VLA 框架，主打控制频率与 VLM 规模解耦的延迟无关扩展（Latency-Agnostic Scaling）。
 - 背景与归属：XPENG Robotics（占 5/7 作者）与 University of Washington 2026-11 联合预印本（HTML 原文公开），未经同行评审，未开源代码且未披露真机具体型号。
 

@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 [本地原件归档](../../../raw/0e0d7f1d1dceadbaacd0b19b914b71098d664037355e15b944c8612aef13a2c2) · 固定材料版本 `digest-material-0e0d7f1d1dceadbaacd0b19b914b71098d664037355e15b944c8612aef13a2c2@1` · [一手原站](https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html) · [触发线索（X (@bfl\_ai)）](https://x.com/bfl_ai/status/2130936846410518746)
 
 ## 观点
-- 观点：视觉基模公司 Black Forest Labs（FLUX 系列开发商）宣布收购苏黎世全栈机器人公司 mimic robotics 并更名为 Black Forest Labs Robotics，打通前沿视觉模型与工厂机器人部署。
+- 观点：==视觉基模公司 Black Forest Labs（FLUX 系列开发商）宣布收购苏黎世全栈机器人公司 mimic robotics 并更==名为 Black Forest Labs Robotics，打通前沿视觉模型与工厂机器人部署。
 - 定义：本次并购将 FLUX 视觉基础模型与 mimic 灵巧手及工厂集成业务合一。
 - 背景与归属：Black Forest Labs 2026-12-10 官方 X 公告，含招聘导向。
 

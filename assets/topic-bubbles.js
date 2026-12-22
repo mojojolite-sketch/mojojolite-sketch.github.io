@@ -1685,7 +1685,10 @@
             }
           }
         });
+        dot.setAttribute('stroke', 'transparent');
+        dot.setAttribute('stroke-width', '8');
         dot.addEventListener('mouseenter', function () {
+          if (typeof window !== 'undefined' && window.matchMedia && !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
           var rayVec = showDotHoverRays(b, dot, dx, dy, bk.id);
           if (!topicTip) return;
           var lkLabels = (b.linkedBuckets || [])

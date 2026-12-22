@@ -32,7 +32,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：英伟达 LPR 与 GEAR 实验室推出 VFlash（FPD），在冻结 4B VLM 主干上外挂 537M 双向扩散草稿器，将机器人 3D 轨迹、检测框与智驾路径从逐 Token 投机校验改为单步并行生成加确定性几何校验，在 Jetson Thor 达成 5.1 倍端到端提速并将 3D 轨迹误差压低 18%–61%，但离散紧致框高精度定位与长程点追踪仍存退化。
+- 观点：==英伟达 LPR 与 GEAR 实验室推出 VFlash（FPD），在冻结 4B VLM 主干上外挂 537M 双向扩散草稿器，将机器人==3D 轨迹、检测框与智驾路径从逐 Token 投机校验改为单步并行生成加确定性几何校验，在 Jetson Thor 达成 5.1 倍端到端提速并将 3D 轨迹误差压低 18%–61%，但离散紧致框高精度定位与长程点追踪仍存退化。
 - 定义：Flash Primitive Decoding（FPD）在自然语言段沿用 DFlash 投机解码，触发 Tool Call 后切换为双向扩散单步并行产出整块几何原语并执行单次 Prefill 同步 KV Cache。
 - 背景与归属：基于英伟达 LPR 与 GEAR Lab（Jim Fan、Zhiding Yu、Yu-Cheng Chou 等）发布的 VFlash 技术论文及 TensorRT-Edge-LLM 边缘端实测基准梳理。
 

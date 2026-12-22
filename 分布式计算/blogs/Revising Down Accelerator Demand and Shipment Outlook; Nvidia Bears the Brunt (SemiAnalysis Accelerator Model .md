@@ -32,14 +32,22 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 > 用户关注点（TG）：收录这个
 
 ## 观点
+- 观点：==SemiAnalysis下修2027–2030E全球AI加速卡名义支出19%至41%（2030E降至\$923B）==与新增功耗（2030E降34%至80.7 GW），Nvidia 2030E计算营收砍66%，Broadcom ASIC仅降11%，Amazon Trainium零下修。
+- 定义：独立半导体研究机构SemiAnalysis（Myron Xie、Ivan Chiam于2026年11月13日发布）对比11月2日版专有Accelerator & HBM Model的全面修订（题为Revising Down Accelerator Demand and Shipment Outlook; Nvidia Bears the Brunt），映射AI基建从债务军备竞赛转向电力与融资质量筛选的拐点。
+- 背景与归属：第三方付费机构研究（非SEC注册投资顾问），文末披露作者及附属投资实体可能持有相关公司头寸，远期降价与ASIC替代斜率高度依赖专有模型假设。
 
-- 观点：SemiAnalysis 下修 2027–2030E 全球 AI 加速卡名义支出（-19% 至 -41%，2030E 降至 \$923B）与新增功耗（2030E -34% 至 80.7 GW），Nvidia 2030E 计算营收砍 66%，Broadcom ASIC 仅降 11%，Amazon Trainium 零下修。
-- 定义：SemiAnalysis（Myron Xie、Ivan Chiam，2026-11-13）对比 11-02 版专有 Accelerator & HBM Model 的全面修订，映射 AI 算力从债务军备竞赛转向电力与融资质量筛选的拐点。
-- 背景与归属：独立第三方付费研究（非 SEC 注册投顾），文末披露作者及附属基金可能持有相关公司头寸，远期降价与 ASIC 份额排序高度依赖专有假设。
+## 触发起因与主体业务锚定
+2026年11月13日，SemiAnalysis罕见发布大幅度模型下修，直指市场此前按线性外推编制的2027至2030年AI算力资本开支预测已脱离现实约束。此次下修（Down Accelerator Demand与Shipment Outlook，即对加速卡需求与出货前景的系统性调降）由三股力量共同触发：首先，2026年第三季度前沿大模型实验室净新增年化经常性收入（ARR）增速放缓，倒逼生态重估总词元收入对算力折旧的覆盖能力；其次，债市与股市同步收紧，缺乏超大规模云厂商（Hyperscaler）承购担保的数据中心（Datacenter，指承载高密度AI集群的土地、电力与土建机房壳体）与算力融资项目面临信用冻结；第三，美国中期选举出现「Blue Wave」结果，导致原定2027下半年至2028上半年投运的5.8 GW美国数据中心电力审批推迟（前两项为主导诱因）。
 
-## 三重下修动因、HBM 通缩传导与「量稳于价」
+在主体业务定位与冲击传导上，模型引入了「每瓦/每美元性能（perf/W、perf/TCO）叠加全案融资兜底能力」的双重筛网，导致五大算力平台遭遇高度非对称的分化。作为通用GPU霸主，英伟达（Nvidia，承受本轮下修最大冲击，即Nvidia Bears the Brunt）由于在前沿实验室多平台堆栈中居于边际位置，且对长尾新兴云（Neocloud）敞口最高，其未来旗舰架构费曼（Feynman，英伟达继Rubin之后的新一代AI GPU架构及Ultra/Next衍生代际）被迫同时承受出货砍单与毛利率压缩。定制芯片巨头博通（Broadcom，主导谷歌TPU、OpenAI与Anthropic高端AI ASIC设计并具备债权融资背书能力）凭借顶级能耗比与全案融资兜底，成为本轮下修中最抗跌的赢家。联发科（MediaTek，台湾IC设计大厂，承接谷歌TPU v9/v10及字节跳动ASIC设计，但不替客户采购HBM且缺乏整站融资兜底）则因融资短板与封装良率风险遭遇大幅砍单。AMD依托Meta与OpenAI认股权证绑定及Anthropic优惠定价稳住中盘；亚马逊自研Trainium则凭借自有数据中心管线、低物料成本（BOM）与战略补贴实现近两年零下修。未披露口径方面，模型未公开各云厂具体单卡协议折扣与债务利率阈值，且明确声明下修幅度不计入黄仁勋辞任CEO带来的额外管理层过渡下行风险。
 
-下修源于三因：Q3 前沿实验室净新增 ARR 放缓、债股收紧压缩缺云厂承购项目、以及美国中期选举「Blue Wave」致 5.8 GW 数据中心电力推迟（前两项为主导）。名义支出大砍很大程度来自 HBM 降价传导与 Nvidia 毛利率下压，，而不是物理出货坍塌：2026–2030E 逻辑硅片出货面积仅下修 17%（2030E 仍达 139k m²，五年增近 5.8 倍，Nvidia 占削减量 66%）；2030E HBM 位需求仅降 12% 至 9.6 EB。功耗端 2030E 削减 -42,065 MW 中，出货减少仅占 39.4%，主动下调单芯系统功耗上限（Feynman Next 12.2→6.0 kW、MI700 16.0→6.7 kW）占 60.6%。
+本轮模型重构的财务与物理传导可提炼为三条因果链：
+- 前沿实验室Q3净新增ARR放缓叠加无云厂承购项目融资冻结 → 算力需求从全面扩张转向perf/TCO与融资兜底筛选 → ==Nvidia 2027–2030E计算营收被砍22%至66%，Broadcom ASIC汇总仅降11%==
+- HBM供需趋缓触发内存降价并叠加Nvidia主动让利 → 名义资本开支2030E骤降41%至\$923B → ==逻辑硅片出货面积仅降17%（2030E仍达139k m²、五年增近5.8倍），HBM位需求仅降12%至9.6 EB==
+- 电网容量成为硬约束迫使芯片路线图压降单芯功耗上限 → 2030E削减-42,065 MW中单芯功耗收敛占60.6%（出货减少仅占39.4%） → ==Feynman Next由12.2 kW降至6.0 kW、MI700由16.0 kW降至6.7 kW==
+
+## HBM通缩传导、硅片「量稳于价」与功耗收敛
+拆解名义支出大砍的内部结构可见，2027至2030年资本开支下修很大程度上源于HBM高带宽内存价格通缩向BOM成本的传导，以及英伟达从Feynman世代起被迫下调加价率以应对竞争，物理硅片与存储位需求的扩张趋势依然稳健。具体来看，2026至2030E全球逻辑硅片出货面积（不含HBM与中介层）仅下修17%，2030E仍达139千平方米，五年累计增长近5.8倍（其中英伟达独自承担了66%的面积削减量）；全供应商HBM位需求2030E仅微降12%至9.6 EB（1 EB等于10亿GB）。在电力需求侧，2030E新增加速卡功耗下修34%至80.7 GW（总计削减42,065 MW），但其中60.6%来自芯片路线图主动收敛单芯系统综合功耗（All-in Chip Power），出货量减少仅贡献39.4%，使得修订后的部署规模能够匹配全球（除中国外）2027至2029年的实际电网供给上限。
 
 ![图 1：2022–2030E 全球 AI 加速卡资本开支修订对比（新版 vs 前版，十亿美元）](assets/semianalysis-accelerator-model-20261113/p04_fig01.png)
 ![图 2：SK hynix HBM 各世代 2027–2030 年单 Gb 价格变动（美元/Gb 与降幅百分比）](assets/semianalysis-accelerator-model-20261113/p04_fig02.png)
@@ -52,11 +60,14 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 ![图 9：2026–2030 年分平台加速卡功耗下修分解：总量变化 vs 出货量贡献 vs 单芯片功耗收敛（MW）](assets/semianalysis-accelerator-model-20261113/p07_fig09.png)
 ![图 10：2027–2030 年各主力芯片 SKU 综合系统功耗（All-in Chip Power）修订对比（W）](assets/semianalysis-accelerator-model-20261113/p08_fig10.png)
 
-## 五大平台非对称洗牌与季度曲线
+## 五大平台非对称洗牌与季度排产曲线
+分平台细项修订清晰勾勒出2026至2030年的产业链重新排位。英伟达在2027E至2030E计算营收分别下调22%、39%、56%、66%（功耗口径下调14%、35%、50%、59%），降幅覆盖GPU、Groq LPU与独立CPU；Feynman均价由\$110k降至\$78k（降29.3%），Feynman Ultra由\$175k降至\$98k（降44.2%），Feynman Next由\$191k降至\$118k。叠加长尾Neocloud信用脆弱性及RASA法案拟将远程调用GPU纳入出口管制的合规阴影，英伟达全公司单季营收在2Q27触及\$146.90B峰值后回落，4Q30数据中心计算营收收于\$66.99B。短期排产上，3Q26约10万颗Vera Rubin L6主板推迟至4Q26（2026全年约98万颗不变），3Q26由额外13万颗GB300填补，4Q26则削减26万颗GB300与15万颗H200，对应3Q26总营收\$109.1B、4Q26总营收\$125.3B；此外ODM模型同步削减微软2027年200台Vera Rubin机架订单。
+
+博通2026至2030年汇总ASIC营收仅微降11%，且主因HBM降价传导。其三大支柱项目（谷歌TPU、OpenAI、Anthropic）兼具高能耗比与债权融资背书：OpenAI项目虽在2029年削减1 GW二代Serrano，但2030年三代Gen 3大幅上调26%至56%，推动博通3Q30单季ASIC营收冲至\$83.26B；Anthropic的700 MW TPU因德州机房暂停（Crusoe/Goodnight推迟275 MW、Nexus Hubbard 330 MW未获批）由2027年顺延至2028年，初创芯片MatX需求亦被调减。联发科因不代采HBM，营收变动纯粹反映砍单：受EMIB-T封装良率风险影响，TPU v9（Humufish）2028至2029年生命周期削减47万颗；面向Anthropic外售的TPU v9i（Triggerfish）因缺融资兜底被砍42%，致3Q28至4Q29营收降9%至36%，后续TPU v10t（Icefish）放量顺延至2030年，仅ByteDance ASIC保持零下修。AMD凭借Meta与OpenAI认股权证及Anthropic优惠价守住推理性价比第二顺位，2027年功耗持平（营收降11%），2028至2030E营收降29%、35%、32%（功耗降23%、55%、57%），且4Q26提前拉货2.5万颗MI400与3万颗Meta定制MI450-MC，4Q30稳步扩至\$22.63B。亚马逊Trainium在2027至2028年保持0 MW零下修，2029年将Trainium4切换至Trainium5延寿并放缓Trainium6爬坡。
 
 | 算力平台 | perf/TCO 与融资定位 | 2027–2030E 修订幅度 | 关键排产与客户博弈 |
 | --- | --- | --- | --- |
-| Nvidia | 实验室外围 + 长尾 Neocloud 与 RASA 敞口 | 计算营收砍 22%–66%；Feynman ASP 降 29.3%–44.2% | 2Q27 全公司峰值 \$146.90B 后下行至 4Q30 计算 \$66.99B |
+| Nvidia | 实验室边际平台 + 长尾 Neocloud 与 RASA 敞口 | 计算营收砍 22%–66%；Feynman ASP 降 29.3%–44.2% | 2Q27 全公司峰值 \$146.90B 后下行至 4Q30 计算 \$66.99B |
 | Broadcom | 顶级 perf/W + 全案债权融资兜底 | 2026–2030 汇总 ASIC 营收仅降 11% | OAI Gen 3 2030 上调 26%–56%，3Q30 单季冲至 \$83.26B |
 | MediaTek | 无融资兜底 + EMIB-T 良率风险 | Triggerfish 生命周期砍 42%；3Q28–4Q29 营收降 9%–36% | Icefish 延至 2030 放量；ByteDance ASIC 零下修 |
 | AMD | Meta/OAI 权证绑定 + Anthropic 优惠价 | 2027 功耗持平；2028–2030 营收降 29%–35% | 4Q26 提前拉货 MI400/MI450-MC，4Q30 稳扩至 \$22.63B |
@@ -68,8 +79,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 ![图 14：AMD 2026Q1–2030Q4 分代际 MI 系列 GPU 与 Thunderball 出货量及营收预测表](assets/semianalysis-accelerator-model-20261113/p14_fig14.png)
 
 ## 交叉核查与口径边界
-
-本工作台核查确认 GW/MW 跨表精确自洽，且与站内 Anthropic S-1/A（\$8,954 亿算力承诺中 \$2,138 亿附融资/并网先决条件、直租重签 Broadcom/GCP/AWS）及 AI CDS 信贷收紧实况高度咬合；但模型单边压低 Nvidia（Feynman Ultra ASP 腰斩 44.2%）并隐含 Broadcom OAI Gen 3 零良率延误的完美执行假设。本工作台推断，其 2029–2030 年 ASIC 替代斜率应作高斜率情景测试，而不是既定终局。
+本工作台核查确认，上述GW与MW功耗拆分在跨表核算上完全自洽，且与Anthropic S-1/A披露的\$8,954亿算力承诺（其中\$2,138亿附带融资与并网先决条件，并优先直租重签Broadcom、GCP与AWS）及AI信用违约互换（CDS）收紧的真实市场动态高度咬合；此外模型同步将TPU v9i（Whalefish）更名为TPU v8i Max，并将B300 1200W TDP调整为1100W（综合系统功耗不变）。需警惕两处模型假设偏置：报告单边压低英伟达远期定价（假设Feynman Ultra ASP大幅削减44.2%），同时对博通OpenAI Gen 3隐含了零良率延误的完美执行假设。本工作台推断，该报告2029至2030年的ASIC替代斜率宜作为高斜率压力情景测试参考，不宜直接视作不可逆的产业终局。
 
 ---
 

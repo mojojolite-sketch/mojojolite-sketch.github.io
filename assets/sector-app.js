@@ -229,6 +229,34 @@ function findBlog(ref) {
 }
 
 const readerDialog = document.getElementById('reader-dialog');
+(function initSectorReaderMobileToc() {
+  const rdSidebar = document.getElementById('rd-sidebar');
+  const rdTocList = document.getElementById('rd-toc-list');
+  if (!rdSidebar || !rdTocList) return;
+  const syncMask = () => {
+    const more = (rdTocList.scrollHeight - rdTocList.scrollTop - rdTocList.clientHeight) > 4;
+    rdTocList.classList.toggle('has-more-below', more);
+  };
+  rdTocList.addEventListener('scroll', syncMask, { passive: true });
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'reader-toc-toggle';
+  btn.setAttribute('aria-expanded', 'false');
+  btn.innerHTML = '<span>章节目录与关联</span><span class="reader-toc-caret" aria-hidden="true">▾</span>';
+  btn.addEventListener('click', () => {
+    const open = !rdSidebar.classList.contains('is-mobile-open');
+    rdSidebar.classList.toggle('is-mobile-open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) requestAnimationFrame(syncMask);
+  });
+  rdSidebar.insertBefore(btn, rdSidebar.firstChild);
+  rdTocList.addEventListener('click', () => {
+    if (window.innerWidth <= 760) {
+      rdSidebar.classList.remove('is-mobile-open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
 
 function pickDefaultOrbitFocusEntity(blog, entities, networkEdges) {
   if (!Array.isArray(entities) || entities.length === 0) return null;
@@ -4482,6 +4510,13 @@ renderArchive();
         halo.setAttribute('r', String(Math.round((r + 4.5) * 10) / 10));
         g.appendChild(halo);
       }
+      const hitC = document.createElementNS(NS, 'circle');
+      hitC.setAttribute('class', 'net-node-hit');
+      hitC.setAttribute('cx', cxStr);
+      hitC.setAttribute('cy', cyStr);
+      hitC.setAttribute('r', String(Math.max(18, Math.round(r + 10))));
+      hitC.setAttribute('fill', 'transparent');
+      g.appendChild(hitC);
       const c = document.createElementNS(NS, 'circle');
       c.setAttribute('class', 'net-node-circle');
       c.setAttribute('cx', cxStr);
@@ -4498,8 +4533,11 @@ renderArchive();
       lbl.textContent = n.shortName;
       g.appendChild(lbl);
 
-      g.addEventListener('mouseenter', () => showNetTip(n, n.x, n.y));
-      g.addEventListener('mouseleave', hideNetTip);
+      const canHoverNet = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      if (canHoverNet) {
+        g.addEventListener('mouseenter', () => showNetTip(n, n.x, n.y));
+        g.addEventListener('mouseleave', hideNetTip);
+      }
       g.addEventListener('click', () => selectNetNode(n.id));
       nodeLayer.appendChild(g);
     });
@@ -4511,7 +4549,25 @@ renderArchive();
     netSvg.appendChild(nodeLayer);
     netSvg.appendChild(tagLayer);
     renderEntityNetDrawer(null);
+    requestAnimationFrame(() => {
+      const wrap = netSvg.parentElement;
+      if (wrap && wrap.scrollWidth > wrap.clientWidth) {
+        wrap.scrollLeft = Math.round((wrap.scrollWidth - wrap.clientWidth) * 0.5);
+      }
+    });
   }
+  secEl.querySelectorAll('.landscape-tab[data-ltab="network"], .landscape-tab').forEach(tb => {
+    tb.addEventListener('click', () => {
+      requestAnimationFrame(() => {
+        if (netSvg && paneNet && paneNet.style.display !== 'none') {
+          const wrap = netSvg.parentElement;
+          if (wrap && wrap.scrollWidth > wrap.clientWidth && wrap.scrollLeft === 0) {
+            wrap.scrollLeft = Math.round((wrap.scrollWidth - wrap.clientWidth) * 0.5);
+          }
+        }
+      });
+    });
+  });
 
   if (latentToggleBtn) {
     latentToggleBtn.addEventListener('click', () => {

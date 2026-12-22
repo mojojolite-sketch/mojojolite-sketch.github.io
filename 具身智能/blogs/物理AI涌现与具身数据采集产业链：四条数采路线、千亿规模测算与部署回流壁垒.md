@@ -68,7 +68,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 交叉核查与口径边界
 
-- 本工作台核查（基准与力控原件）：对照 [Astranomy 实证](Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)，RoboLab-120 的 66.3% / 18.56 秒系无状态 Direct EEF（Agentic 达 74.8% / \$36.40 单集且等 API 时冻结物理时钟）；Contact Harness（arXiv:2611.29377）以冻结大模型读六维力配阻抗控制零样本插接。
+- 本工作台核查（基准与力控原件）：对照 Astranomy 实证（`Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md`），RoboLab-120 的 66.3% / 18.56 秒系无状态 Direct EEF（Agentic 达 74.8% / \$36.40 单集且等 API 时冻结物理时钟）；Contact Harness（arXiv:2611.29377）以冻结大模型读六维力配阻抗控制零样本插接。
 - 本工作台推断（外采率与标的纯度）：2026 年 \$50M+ 具身融资中纯数据商仅占 0.7%，头部主机厂自建回流削弱 30E「95% 外采」测算；福莱新材 9M26 营收 26.36 亿元中柔性传感仅约 467 万元，须防题材纯度误判。
 
 ---

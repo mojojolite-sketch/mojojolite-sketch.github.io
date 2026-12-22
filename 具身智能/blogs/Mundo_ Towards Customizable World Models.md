@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：Mundo 验证了以 JSON 场景程序加语义代理帧作为窄接口，将 VLM 空间推理、MuJoCo 显式物理与视频扩散渲染解耦的可行性（上游升级至 GPT-6 Astra 使 PSNR 由 14.70 升至 16.65 dB）；在突破刚体假设与分钟级延迟前，实为离线 Real-to-Sim 合成引擎。
+- 观点：==Mundo 验证了以 JSON 场景程序加语义代理帧作为窄接口，将 VLM 空间推理、MuJoCo 显式物理与视频扩散渲染解耦的可行性（==上游升级至 GPT-6 Astra 使 PSNR 由 14.70 升至 16.65 dB）；在突破刚体假设与分钟级延迟前，实为离线 Real-to-Sim 合成引擎。
 - 定义：MMLab@NTU（S-Lab）与大晓机器人（ACE Robotics）联合开源的可定制世界模型（arXiv:2611.37932，Apache-2.0）。
 - 背景与归属：Yihang Luo 等 15 位作者（含王晓刚），2026-11-30 于 GitHub（426 Stars）开源；大晓机器人正处商用融资窗口。
 

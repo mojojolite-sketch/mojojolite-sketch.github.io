@@ -337,11 +337,20 @@
           const countInBloom = bloomCounts.get(pair.bloom) || 1;
           const idxInBloom = bloomSeen.get(pair.bloom) || 0;
           bloomSeen.set(pair.bloom, idxInBloom + 1);
+          const isRailMode = (typeof window !== 'undefined' && window.innerWidth <= 760) || w <= 700;
           const spread = (idxInBloom - (countInBloom - 1) * 0.5) * 10;
-          const bx = (bRect.left + bRect.width * 0.5) - wrapRect.left + spread;
-          const by = bRect.bottom - wrapRect.top;
-          const nx = (nRect.left + nRect.width * 0.5) - wrapRect.left;
-          const ny = nRect.top - wrapRect.top;
+          const bx = isRailMode
+            ? Math.max(16, (bRect.left - wrapRect.left) - 3)
+            : (bRect.left + bRect.width * 0.5) - wrapRect.left + spread;
+          const by = isRailMode
+            ? (bRect.top + bRect.height * 0.5) - wrapRect.top + spread * 0.35
+            : bRect.bottom - wrapRect.top;
+          const nx = isRailMode
+            ? Math.max(16, (nRect.left - wrapRect.left) - 3)
+            : (nRect.left + nRect.width * 0.5) - wrapRect.left;
+          const ny = isRailMode
+            ? (nRect.top + nRect.height * 0.5) - wrapRect.top
+            : nRect.top - wrapRect.top;
           const dy = Math.max(18, ny - by);
           const bloomToneName = pair.bloom.getAttribute('data-tone');
           const nodeToneName = pair.node.getAttribute('data-tone');
@@ -389,7 +398,11 @@
           const dist = Math.hypot(nx - bx, ny - by);
           const sgn = idx % 2 === 0 ? 1 : -1;
           const sway = sgn * Math.min(34, Math.max(12, dist * 0.09));
-          const d = `M ${bx.toFixed(1)} ${by.toFixed(1)} C ${(bx + sway).toFixed(1)} ${(by + dy * 0.50).toFixed(1)}, ${(nx - sway * 0.65).toFixed(1)} ${(ny - dy * 0.46).toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`;
+          const railX = Math.max(3.5, 12.5 - (idx % 3) * 3.2);
+          const spanY = ny - by;
+          const d = isRailMode
+            ? `M ${bx.toFixed(1)} ${by.toFixed(1)} C ${railX.toFixed(1)} ${(by + spanY * 0.20).toFixed(1)}, ${railX.toFixed(1)} ${(ny - spanY * 0.20).toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`
+            : `M ${bx.toFixed(1)} ${by.toFixed(1)} C ${(bx + sway).toFixed(1)} ${(by + dy * 0.50).toFixed(1)}, ${(nx - sway * 0.65).toFixed(1)} ${(ny - dy * 0.46).toFixed(1)}, ${nx.toFixed(1)} ${ny.toFixed(1)}`;
 
           const vecG = document.createElementNS(NS, 'g');
           vecG.setAttribute('class', 'wb-st-vec-g');
@@ -424,7 +437,7 @@
 
           const fleck = document.createElementNS(NS, 'circle');
           fleck.setAttribute('class', 'wb-st-link-dot');
-          fleck.setAttribute('cx', (nx + sgn * 6.5).toFixed(1));
+          fleck.setAttribute('cx', (isRailMode ? Math.max(2.5, nx - 4.5) : (nx + sgn * 6.5)).toFixed(1));
           fleck.setAttribute('cy', (ny - 3.5).toFixed(1));
           fleck.setAttribute('r', '1.5');
           fleck.setAttribute('fill', nodeVivid);
@@ -590,18 +603,21 @@
       applyFocus();
     }
 
+    const canHoverSt = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
     bloomBtns.forEach(b => {
       const id = b.getAttribute('data-bloom-id');
-      b.addEventListener('mouseenter', () => {
-        if (lockedFocus) return;
-        hoverFocus = { kind: 'bloom', id };
-        applyFocus();
-      });
-      b.addEventListener('mouseleave', () => {
-        if (lockedFocus) return;
-        hoverFocus = null;
-        applyFocus();
-      });
+      if (canHoverSt) {
+        b.addEventListener('mouseenter', () => {
+          if (lockedFocus) return;
+          hoverFocus = { kind: 'bloom', id };
+          applyFocus();
+        });
+        b.addEventListener('mouseleave', () => {
+          if (lockedFocus) return;
+          hoverFocus = null;
+          applyFocus();
+        });
+      }
       b.addEventListener('click', ev => {
         ev.stopPropagation();
         toggleLock({ kind: 'bloom', id });
@@ -610,16 +626,18 @@
 
     nodeBtns.forEach(n => {
       const id = n.getAttribute('data-node-id');
-      n.addEventListener('mouseenter', () => {
-        if (lockedFocus) return;
-        hoverFocus = { kind: 'node', id };
-        applyFocus();
-      });
-      n.addEventListener('mouseleave', () => {
-        if (lockedFocus) return;
-        hoverFocus = null;
-        applyFocus();
-      });
+      if (canHoverSt) {
+        n.addEventListener('mouseenter', () => {
+          if (lockedFocus) return;
+          hoverFocus = { kind: 'node', id };
+          applyFocus();
+        });
+        n.addEventListener('mouseleave', () => {
+          if (lockedFocus) return;
+          hoverFocus = null;
+          applyFocus();
+        });
+      }
       n.addEventListener('click', ev => {
         if (ev.target.closest('a')) return;
         ev.stopPropagation();
@@ -1817,14 +1835,6 @@
       const defDate = calMeta.default_date || calMeta.end_date || null;
       state.calDate = defDate;
       cellsG.querySelectorAll('.wb-cal-cell').forEach(c => {
-        c.classList.toggle('is-selected', Boolean(defDate) && c.getAttribute('data-cal-date') === defDate);
-      });
-      setRestScene('simmer');
-    };
-    onCalForceUnlock = () => {
-      const defDate = calMeta.default_date || calMeta.end_date || null;
-      state.calDate = defDate;
-      cellsG.querySelectorAll('.wb-cal-cell').forEach(c => {
         c.classList.toggle('is-selected', Boolean(defDate && c.getAttribute('data-cal-date') === defDate));
       });
       setRestScene(getRestMode());
@@ -1899,6 +1909,21 @@
       }
     });
     calSvgEl.appendChild(mojoHit);
+    if (calGridWrapEl && !calGridWrapEl.dataset.scrollMaskBound) {
+      calGridWrapEl.dataset.scrollMaskBound = '1';
+      calGridWrapEl.addEventListener('scroll', () => {
+        const atEnd = (calGridWrapEl.scrollWidth - calGridWrapEl.scrollLeft - calGridWrapEl.clientWidth) <= 6;
+        calGridWrapEl.classList.toggle('at-right-end', atEnd);
+      }, { passive: true });
+    }
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(() => {
+        if (calGridWrapEl && calGridWrapEl.scrollWidth > calGridWrapEl.clientWidth) {
+          calGridWrapEl.scrollLeft = calGridWrapEl.scrollWidth;
+          calGridWrapEl.classList.add('at-right-end');
+        }
+      });
+    }
   }
 
   function initActivityCalendar() {

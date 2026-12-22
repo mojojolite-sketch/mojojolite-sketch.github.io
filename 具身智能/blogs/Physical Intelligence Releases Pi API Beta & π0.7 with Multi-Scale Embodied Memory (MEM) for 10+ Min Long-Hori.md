@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- 观点：Physical Intelligence 借 MEM（Multi-Scale Embodied Memory，多尺度具身记忆）把长程机器人控制拆成「高频视频编码 + 语义文本日志」，将连续任务跨度拉至 15 分钟；商业侧 Pi API Beta 主打云端微调与跨本体分发，但原博客 404 导致托管定价与延迟细节缺失。
+- 观点：==Physical Intelligence 借 MEM（Multi-Scale Embodied Memory，多尺度具身记忆）把长程机==器人控制拆成「高频视频编码 + 语义文本日志」，将连续任务跨度拉至 15 分钟；商业侧 Pi API Beta 主打云端微调与跨本体分发，但原博客 404 导致托管定价与延迟细节缺失。
 - 定义：MEM 是在 VLA（视觉-语言-动作模型）中分离短期连续帧视觉记忆与长期自然语言状态摘要的双尺度记忆系统；Pi API Beta 是其面向外部团队上传遥操作数据做云端微调 $\pi_{0.7}$ 的开发者平台。
 - 背景与归属：核心技术事实源自 MEM 官方论文 `arXiv:2603.03596`（2026-03-04，作者 Marcel Torne、Chelsea Finn、Sergey Levine、Danny Driess 等）及公开 `\pi_{0.7}` 披露；原链接 `pi.website/blog/pi-api-beta` 仅余 546 字巡检摘要。
 

@@ -32,7 +32,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ## 观点
 
-- 观点：MoonBit 借 GC、`raise` 效应错误与包级命名空间在 `minisql` 上把源码与输出 tokens 较 Rust 压低 12%，但语料先验不足引发的 11.7k Primer 重读税（+\$1.39）几乎抵消输出节约（-\$2.10）。
+- 观点：==MoonBit 借 GC、`raise` 与包级命名空间将 `minisql` 源码与输出压低 12%==，但语料先验不足引发的 11.7k Primer 重读税（+\$1.39）几乎抵消输出节约（-\$2.10）。
 - 定义：IDEA 研究院（沈向洋理事长）围绕 MoonBit（张宏波主导）、SeekMoon ADE、`moon prove`、`SWE-AGI` 与 `EgoTwin`/`BioKinema` 搭建的研发底座。
 - 背景与归属：综合 `minisql` 官方日志、MoonBit 博客与 `SWE-AGI` 核验；评估方同时为语言创建方。
 
@@ -42,13 +42,15 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 ![原论文 p.7 · Figure 3 | Declaration-first, spec-driven workflow in MoonBit. The declare keyword fi…](assets/auto_pdf_36ff1fc5_fig3.webp)
 <!-- primary-visual-gallery:end -->
 
-## 编程语言为何改写智能体 Token 账本：正向节约与三项对冲税
+## 旧范式痛点与工程基线对照
 
-区别于单函数评测 `HumanEval` 或旧仓修复 `SWE-bench`，`minisql` 基准在 Apple M2 Ultra 上以 Claude Opus 5.5（effort high）+ Claude Code 对 `moon 0.1.20260920`（native target）与 `cargo 1.89` 各做 3 次独立构建（`rust-t{1,2,3}` 与 `moonbit-t{1,2,3}`，禁用第三方库与外网），要求从零完成 9 个里程碑、489 项 SQLite 3.53 一致性测试（含 242 项隐藏测试），写出约 13k 行数据库引擎（MoonBit 13,842 ± 383 行 vs Rust 13,298 ± 1,217 行）。由于跨里程碑须重开无历史会话，智能体反复重读既有代码，语言本身的令牌密度直接左右后续输入成本。
+在长程智能体从零构建复杂系统时，既有评测与系统编程语言基线暴露出两项工程短板。其一，传统单函数评测 `HumanEval` 或旧仓修复基准 `SWE-bench` 难以反映万行级项目跨会话迭代的真实开销：当智能体按里程碑重开无历史会话并反复重读既有代码时，源码本身的令牌密度直接放大后续输入账单。其二，主流系统级语言 Rust 虽具备强类型与零成本抽象优势，但其所有权、生命周期注解以及层层 `Result`/`?` 拆包样板，在长程构建中会持续推高输出体积并诱发借用检查拉扯（Rust 组发生 4 次借用报错、耗 8 次调用）。
 
-正向压缩（输出 762,261 vs 867,780 tokens、最终源码 172k vs 194k tokens，均为 Rust 的 0.88×，约省 105k 输出 / -\$2.10）来自三项语言设计：其一，垃圾回收（GC）替代所有权与生命周期注解，规避借用检查器拉扯（Rust 组发生 4 次借用报错、耗 8 次调用）；其二，效应类型 `raise SqlError` 替代层层 `Result`/`?` 拆包，使 SQLite 文件读取器体积较 Rust 缩减 39%（1,808 vs 2,964 tokens）；其三，包级共享命名空间与显式顶层签名削减文件导入样板，配合局部/全局推测重采样以约 3% 推理开销换取更高编译通过率。
+为实证检验 AI 原生语言能否改写智能体 Token 账本，`minisql` 基准在 Apple M2 Ultra 上以 Claude Opus 5.5（effort high）+ Claude Code 对 `moon 0.1.20260920`（native target）与 `cargo 1.89` 各做 3 次独立构建（`rust-t{1,2,3}` 与 `moonbit-t{1,2,3}`，禁用第三方库与外网），要求从零完成 9 个里程碑、489 项 SQLite 3.53 一致性测试（含 242 项隐藏测试），写出约 13k 行数据库引擎（MoonBit 13,842 ± 383 行 vs Rust 13,298 ± 1,217 行）。
 
-但三项对冲税令总 API 账单与 Rust 基本打平（均值 \$41.09 ± 3.97 vs \$43.86 ± 13.25，比值 0.94×；中位挂钟时间同为 2.19 h，93% 耗在模型生成）：
+MoonBit 的切入点来自三项语言设计，把输出（762,261 vs 867,780 tokens）与最终源码（172k vs 194k tokens）均压低至 Rust 的 0.88×（约省 105k 输出 / -\$2.10）：一是垃圾回收（GC）替代所有权与生命周期注解，规避借用检查器拉扯；二是效应类型 `raise SqlError` 替代层层 `Result`/`?` 拆包，使 SQLite 文件读取器体积较 Rust 缩减 39%（1,808 vs 2,964 tokens）；三是包级共享命名空间与显式顶层签名削减文件导入样板，配合局部/全局推测重采样以约 3% 推理开销换取更高编译通过率。
+
+但代价转换同样清晰：三项对冲税令总 API 账单与 Rust 基本打平（均值 \$41.09 ± 3.97 vs \$43.86 ± 13.25，比值 0.94×；中位挂钟时间同为 2.19 h，93% 耗在模型生成）：
 
 | 评估维度 | Rust（3 次均值） | MoonBit（3 次均值） | MoonBit/Rust 及机制归因 |
 | --- | --- | --- | --- |
@@ -61,7 +63,12 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 | 手写缺库代码与同算法耗时 | 用 `BTreeMap` / 基准 1.00× | 460–525 行 / 慢 1.25×–1.55× | 缺库 +\$0.26；`CREATE INDEX` 慢 1.92×–3.4× |
 | 二进制体积 / 峰值 RSS | 1.64–1.92 MB / 601 MB | 1.27–1.51 MB / 170 MB | 产物更小，峰值内存降至 Rust 的 28%（低 3.5×） |
 
-细拆三项对冲税的构成：第一，Primer 重读税是最大单笔额外开销，因前沿模型对 MoonBit 语料记忆陈旧，须在 `CLAUDE.md` 注入 11.7k tokens 语法手册（Rust 仅 2.6k–2.9k），约 420 轮调用累计重读 4.91M tokens，占总输入 5.6%。第二，缺失标准库补写代价清晰集中在有序映射——因 `@sorted_map` 缺乏反向遍历、开区间寻址与自定义比较器，3 次 MoonBit 试验均手写 252–316 行 AVL 树或排序块（Rust 直接调用 `BTreeMap`），叠加双精度数位提取与 UTF-16 ASCII 判定合计多写 460–525 行（约 2.6k–3.2k tokens，+\$0.26/次）；同时十项同算法微基准几何均值慢于 Rust 1.25×（性能测试慢 1.55×，`CREATE INDEX` 达 1.92×–3.4×，内存管理占 35%）。第三，测试全绿后的自发模糊测试消耗 47%–82% 输入 tokens，成为单次实验成本波动的最大方差源。
+细拆三项对冲税的构成：第一，Primer 重读税是最大单笔额外开销，因前沿模型对 MoonBit 语料记忆陈旧，须在 `CLAUDE.md` 注入 11.7k tokens 语法手册（Rust 仅 2.6k–2.9k），约 420 轮调用累计重读 4.91M tokens，占总输入 5.6%。第二，缺失标准库补写代价清晰集中在有序映射——因 `@sorted_map` 缺乏反向遍历、开区间寻址与自定义比较器，3 次 MoonBit 试验均手写 252–316 行 AVL 树或排序块（Rust 直接调用 `BTreeMap`），叠加双精度数位提取与 UTF-16（16 位 Unicode 字符编码）ASCII 判定合计多写 460–525 行（约 2.6k–3.2k tokens，+\$0.26/次）；同时十项同算法微基准几何均值慢于 Rust 1.25×（性能测试慢 1.55×，`CREATE INDEX` 达 1.92×–3.4×，内存管理占 35%）。第三，测试全绿后的自发模糊测试消耗 47%–82% 输入 tokens，成为单次实验成本波动的最大方差源。
+
+关键机制因果转化如下：
+
+- Rust 借用注解与 `Result`/`?` 拆包推高长程构建源码密度 → MoonBit 改用 GC、`raise SqlError` 与包级命名空间 → ==输出与源码降至 Rust 的 0.88×（省 105k 输出 / -\$2.10），峰值内存低 3.5×==。
+- 模型预训练语料先验不足与 `@sorted_map` 标准库缺口 → 注入 11.7k Primer 累计重读 4.91M tokens（+\$1.39）并手写 460–525 行 → ==三项对冲税（+\$2.08）几乎抵消输出节约，总账单 0.94× 基本打平==。
 
 ## 编译错误分类谱系（Compile-Error Taxonomy）拆解
 
@@ -78,7 +85,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 | Rust 习惯写法 `let (mut a, b) = ...` | 语言特定 | 4 / 4 | 7 次 | — |
 | 管道过滤 `| tail -N` 遮蔽真实报错 | 语言/工具链 | 4 / 4 | 8 次 | — |
 | 效应签名漏 `raise` 或函数值类型不匹配 | 语言特定 | 2 / 3 | 5 次 | — |
-| 位置构造 `C(..)` / 虚构核心 API（`map_raise` 等） | 语言特定 | 2 / 3；2 / 2 | 各 3 次 | — |
+| 位置构造 `C(..)` / 虚构标准库 API（`map_raise` 等） | 语言特定 | 2 / 3；2 / 2 | 各 3 次 | — |
 
 其余零星错误包括 `moon.pkg` 漏导 `@io`（1/2，1 次调用）与双枚举同名构造子 `Binary` 歧义（1/2，2 次调用）。这组谱系表明，编译报错本身仅造成小额边际税，真正决定 AI 原生语言经济性的关键在于模型预训练语料覆盖度（消除 Primer 税）与标准库完备度。
 

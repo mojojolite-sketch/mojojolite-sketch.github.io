@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5) · 固定材料版本 `digest-material-10a84df15ea4e551254d3d12f91a120ada2565dfba5ce8149d4a18ebae4672c5@1` · [一手原站](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0) · [触发线索（量子位）](https://mp.weixin.qq.com/s/9IRi4DBDjbGExeH_OBVJZw)
 
 ## 观点
-- 观点：腾讯联合开源的 Hy-Embodied-Apexio-1.0 将快慢认知层移出 15 Hz 控制环外，以隐空间 1 步目标隔离后果预测充当异常中断总线，在茶水间长程真机评测中达 95% 成功率并将高层认知 token 成本削减 74%，但在触力觉预训练、原生 100 Hz 反射层与长距独立导航上仍留短板。
+- 观点：==腾讯联合开源的 Hy-Embodied-Apexio-1.0 将快慢认知层移出 15 Hz 控制环外，以隐空间 1 步目标隔离后果预测充==当异常中断总线，在茶水间长程真机评测中达 95% 成功率并将高层认知 token 成本削减 74%，但在触力觉预训练、原生 100 Hz 反射层与长距独立导航上仍留短板。
 - 定义：Hy-Embodied-Apexio-1.0（Always-on Perceptual Embodied X-agent for Interactive Operations）是分层具身智能体架构与开源模型族，通过按需唤醒解耦语义推理与低延迟运动控制。
 - 背景与归属：Tencent Robotics X、福田实验室与腾讯混元团队于 2026-12-03 联合开源，总监督张正友，负责人 Weijie Zhou 与 He Zhang；真机基于智元 AgiBot G2，暂无第三方复现。
 

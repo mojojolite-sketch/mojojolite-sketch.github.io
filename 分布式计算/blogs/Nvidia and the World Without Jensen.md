@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "neocloud_rp
 
 ## 观点
 
-- 观点：黄仁勋 2026-11-12 突发辞任使 NVIDIA 面临技术延续尚存但商业信用与供应链杠杆折价的拐点；\$530.5B 表外总承诺与 \$36B Neocloud 保底敞口真实存在，但 Q2 FY27 单季 962 亿美元营收构成强安全垫，真正风险在于新管理层收缩 \$108.5B 级担保刺破二三线 Neocloud 生态。
+- 观点：==黄仁勋 2026-11-12 突发辞任使 NVIDIA 面临技术延续尚存但商业信用与供应链杠杆折价的拐点==；\$530.5B 表外总承诺与 \$36B Neocloud 保底敞口真实存在，但 Q2 FY27 单季 962 亿美元营收构成强安全垫，真正风险在于新管理层收缩 \$108.5B 级担保刺破二三线 Neocloud 生态。
 - 定义：SemiAnalysis 对黄仁勋辞任后 NVIDIA 治理真空、地缘游说与 AI 中央银行表外敞口的推演复盘。
 - 背景与归属：Dylan Patel 团队（SemiAnalysis，2026-11-12）研报，交叉核对 NVIDIA Form 8-K 与 Q2 FY27 Form 10-Q。
 

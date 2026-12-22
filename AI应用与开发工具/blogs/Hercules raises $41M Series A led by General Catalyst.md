@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 [本地原件归档](../../../raw/e5a1e62a4003cdf47fe09386d50dd8c45eb3631d61062de8b9faaee831f07093) · 固定材料版本 `digest-material-e5a1e62a4003cdf47fe09386d50dd8c45eb3631d61062de8b9faaee831f07093@1` · [一手原站](https://hercules.app/blog/series-a) · [触发线索（Vibehood）](https://mp.weixin.qq.com/s/eJwXFip3UEhWq66r-JmXAA)
 
 ## 观点
-- 观点：Hercules（Zeus AI Labs）完成 General Catalyst 领投的 \$4,100 万 A 轮融资，以全栈自建 10 项底层原语与 24/7 自动化安全审计切入存量中小企业 ERP 与 CRM 替代，但长期留存取决于百万行级生成应用的运维可靠性与业务贴合度。
+- 观点：==Hercules（Zeus AI Labs）完成 General Catalyst 领投的 \$4,100 万 A 轮融资，以全栈自建==10 项底层原语与 24/7 自动化安全审计切入存量中小企业 ERP 与 CRM 替代，但长期留存取决于百万行级生成应用的运维可靠性与业务贴合度。
 - 定义：Hercules 是面向非工程人员的企业软件 AI 构建与托管平台，借自然语言生成并托管含认证、数据库、支付与自动安全审计的生产系统。
 - 背景与归属：据 CEO Brendan Falk 2026-12-09 官方公告及 BigGo Finance 报道；累计融资 \$4,600 万（含 2025 年 a16z \$500 万种子轮）；自报客户规模与 ROI 未经独立审计。
 

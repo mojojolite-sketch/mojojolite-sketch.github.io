@@ -361,6 +361,9 @@
     var starElByIdx = new Map();
     var hubElByIdx = new Map();
     var hubLblByIdx = new Map();
+    var canHover = typeof window !== 'undefined'
+      && typeof window.matchMedia === 'function'
+      && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
     function stopBoil() {
       if (boilTimer) { clearInterval(boilTimer); boilTimer = null; }
@@ -460,32 +463,44 @@
       g.style.setProperty('--vec-len', len + 'px');
     }
 
+    function getMobileLabelFont() {
+      if (typeof window === 'undefined' || window.innerWidth > 640) return 0;
+      var sr = svgEl.getBoundingClientRect();
+      var scale = (sr.width && sr.width > 80 ? sr.width : Math.max(300, window.innerWidth - 32)) / W;
+      return Math.min(32, Math.max(12, Math.round(10.8 / scale)));
+    }
+
     function resolveLabels(priorityHubIdxs) {
+      var mobFs = getMobileLabelFont();
+      var cjkW = mobFs ? mobFs * 1.04 : 10.6;
+      var ascW = mobFs ? mobFs * 0.62 : 6.0;
+      var lh = mobFs ? mobFs + 10 : 20;
+      var maxCount = mobFs ? 9 : 999;
       var placed = [];
       var seen = new Set();
       priorityHubIdxs.forEach(function (hi) {
+        if (placed.length >= maxCount) return;
         if (seen.has(hi)) return;
         seen.add(hi);
         var h = hubByIdx.get(hi);
         var lbl = hubLblByIdx.get(hi);
         if (!h || !lbl) return;
-        var lw = estLabelW(h.short, 10.6, 6.0, 12);
-        var lh = 20;
+        var lw = estLabelW(h.short, cjkW, ascW, mobFs ? 18 : 12);
         var x1 = h.x - lw * 0.5, x2 = h.x + lw * 0.5;
-        if (x1 < 6 || x2 > W - 6) return;
-        var candYs = [h.lblY];
-        var altBelow = h.y + h.r + 14.0;
-        var altAbove = h.y - h.r - 7.0;
-        if (Math.abs(altBelow - h.lblY) > 2 && altBelow < H - 12) candYs.push(altBelow);
-        if (Math.abs(altAbove - h.lblY) > 2 && altAbove > 18) candYs.push(altAbove);
+        if (x1 < 8 || x2 > W - 8) return;
+        var candYs = [mobFs ? (h.y + h.beadR + mobFs * 0.92) : h.lblY];
+        var altBelow = h.y + (h.beadR || h.r || 5) + (mobFs ? mobFs * 0.95 : 14.0);
+        var altAbove = h.y - (h.beadR || h.r || 5) - (mobFs ? mobFs * 0.48 : 7.0);
+        if (Math.abs(altBelow - candYs[0]) > 2 && altBelow < H - 12) candYs.push(altBelow);
+        if (Math.abs(altAbove - candYs[0]) > 2 && altAbove > lh) candYs.push(altAbove);
         for (var ci = 0; ci < candYs.length; ci++) {
           var cy = candYs[ci];
-          if (cy < 14 || cy > H - 10) continue;
-          var y1 = cy - lh * 0.5, y2 = cy + lh * 0.5;
+          if (cy < lh * 0.75 || cy > H - 10) continue;
+          var y1 = cy - lh * 0.65, y2 = cy + lh * 0.35;
           var hit = false;
           for (var pi = 0; pi < placed.length; pi++) {
             var b = placed[pi];
-            if (!(x2 + 2 < b[0] || x1 - 2 > b[2] || y2 + 2 < b[1] || y1 - 2 > b[3])) { hit = true; break; }
+            if (!(x2 + 4 < b[0] || x1 - 4 > b[2] || y2 + 4 < b[1] || y1 - 4 > b[3])) { hit = true; break; }
           }
           if (!hit) {
             placed.push([x1, y1, x2, y2]);
@@ -520,6 +535,15 @@
         });
       });
       mountCtaWash();
+      if (typeof window !== 'undefined' && window.innerWidth <= 980) {
+        var targetTitle = panelEl.querySelector('.pnp-title') || panelEl;
+        if (targetTitle && typeof targetTitle.scrollIntoView === 'function') {
+          var tr = targetTitle.getBoundingClientRect();
+          if (tr.top > window.innerHeight * 0.62 || tr.top < 52) {
+            targetTitle.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+          }
+        }
+      }
     }
 
     function syncDockActive() {
@@ -629,8 +653,10 @@
       var nbrChips = (hubNbrs.get(h.i) || []).slice().sort(function (a, b) { return b.w - a.w; }).slice(0, 12).map(function (nb) {
         var nh = hubByIdx.get(nb.to);
         if (!nh) return '';
+        var nhDot = ARM_HEX[nh.arm] || '#176b5e';
         return '<button type="button" class="pnp-edge-chip" data-jump-hub="' + nh.i + '">'
-          + escHtml(nh.short) + ' <span>(' + nb.w + ')</span></button>';
+          + '<i class="pnp-chip-dot" style="background:' + nhDot + '"></i>'
+          + escHtml(nh.short) + ' <span>' + nb.w + '</span></button>';
       }).filter(Boolean).join('');
       var artRows = (h.artIdxs || []).map(function (ai) {
         var a = artByIdx.get(ai);
@@ -668,8 +694,10 @@
       var secHubs = hubs.filter(function (h) { return h.secs.indexOf(selectedSector) >= 0; })
         .sort(function (a, b) { return b.cnt - a.cnt; }).slice(0, 12);
       var hChips = secHubs.map(function (h) {
+        var hDot = ARM_HEX[h.arm] || '#176b5e';
         return '<button type="button" class="pnp-edge-chip" data-jump-hub="' + h.i + '">'
-          + escHtml(h.short) + ' <span>(' + h.cnt + ')</span></button>';
+          + '<i class="pnp-chip-dot" style="background:' + hDot + '"></i>'
+          + escHtml(h.short) + ' <span>' + h.cnt + '</span></button>';
       }).join('');
       var sArts = arts.filter(function (a) { return a.sec === selectedSector; })
         .sort(function (a, b) { return (b.date || '').localeCompare(a.date || ''); }).slice(0, 12);
@@ -727,6 +755,7 @@
         else win.location.href = a.href;
       });
       c.addEventListener('mouseenter', function () {
+        if (!canHover) return;
         clearVectors();
         svgEl.classList.add('has-focus');
         washEls.forEach(function (we) { if (we.arm === a.arm) we.el.classList.add('is-lit'); });
@@ -764,6 +793,11 @@
         : Math.min(6.4, 3.0 + Math.sqrt(h.cnt) * 0.72);
       var g = el('g', { 'class': 'cs-hub-g ' + (h.cross ? 'is-cross' : 'is-single'), 'data-hub': h.i });
       g.appendChild(el('circle', {
+        'class': 'cs-hub-hit',
+        cx: h.x, cy: h.y, r: '18',
+        fill: 'transparent',
+      }));
+      g.appendChild(el('circle', {
         'class': 'cs-hub-bead',
         cx: h.x, cy: h.y, r: h.beadR.toFixed(2),
         fill: ARM_HEX[h.arm] || '#176b5e',
@@ -780,6 +814,7 @@
 
       g.addEventListener('click', function (ev) { ev.stopPropagation(); selectHub(h.i); });
       g.addEventListener('mouseenter', function () {
+        if (!canHover) return;
         if (selectedHubIdx === null && !selectedSector) highlightHub(h.i);
         lbl.classList.add('is-hover');
         if (tipEl) {
@@ -821,6 +856,7 @@
         if (typeof window !== 'undefined') window.location.href = url;
       });
       btn.addEventListener('mouseenter', function () {
+        if (!canHover) return;
         hoveredSector = sec;
         renderDockWashes();
         if (selectedHubIdx === null && !selectedSector) highlightSector(sec);
@@ -831,11 +867,66 @@
         if (selectedHubIdx === null && !selectedSector) clearVectors();
       });
     });
+    function syncMobileConstellationChrome() {
+      if (typeof window === 'undefined') return;
+      var hintEl = document.getElementById('cos-legend-hint');
+      var isTouchOrMobile = !canHover || window.innerWidth <= 760;
+      if (hintEl) {
+        hintEl.textContent = isTouchOrMobile
+          ? '点赛道看详情与直达 · 点枢纽锁邻居 · 点星开导读'
+          : '点赛道聚焦（再点取消）· 双击直达 · 点星点开导读';
+      }
+      var mobFs = getMobileLabelFont();
+      var placed = [];
+      var orderedHubs = hubs.slice().sort(function (a, b) {
+        return ((b.cross ? 1 : 0) - (a.cross ? 1 : 0)) || (b.cnt - a.cnt);
+      });
+      orderedHubs.forEach(function (h) {
+        var lbl = hubLblByIdx.get(h.i);
+        if (!lbl) return;
+        lbl.classList.remove('is-mob-rest');
+        if (mobFs) {
+          lbl.style.fontSize = mobFs + 'px';
+          lbl.style.strokeWidth = '4.4px';
+        } else {
+          lbl.style.fontSize = '';
+          lbl.style.strokeWidth = '';
+          lbl.setAttribute('y', String(h.lblY));
+        }
+      });
+      if (mobFs) {
+        orderedHubs.forEach(function (h) {
+          if (placed.length >= 10) return;
+          var lbl = hubLblByIdx.get(h.i);
+          if (!lbl) return;
+          var lw = estLabelW(h.short, mobFs * 1.04, mobFs * 0.62, 18);
+          var lh = mobFs + 10;
+          var x1 = h.x - lw * 0.5, x2 = h.x + lw * 0.5;
+          if (x1 < 10 || x2 > W - 10) return;
+          var cy = h.y + (h.beadR || 5) + mobFs * 0.92;
+          if (cy > H - 12) cy = h.y - (h.beadR || 5) - mobFs * 0.45;
+          if (cy < lh * 0.8 || cy > H - 10) return;
+          var y1 = cy - lh * 0.65, y2 = cy + lh * 0.35;
+          for (var pi = 0; pi < placed.length; pi++) {
+            var b = placed[pi];
+            if (!(x2 + 6 < b[0] || x1 - 6 > b[2] || y2 + 6 < b[1] || y1 - 6 > b[3])) return;
+          }
+          placed.push([x1, y1, x2, y2]);
+          lbl.setAttribute('y', cy.toFixed(1));
+          lbl.classList.add('is-mob-rest');
+        });
+        if (selectedHubIdx !== null) highlightHub(selectedHubIdx);
+        else if (selectedSector) highlightSector(selectedSector);
+      }
+    }
+
     if (typeof window !== 'undefined') {
       window.addEventListener('resize', function () {
+        syncMobileConstellationChrome();
         if (selectedSector || hoveredSector) renderDockWashes();
         if (panelEl && panelEl.querySelector('.pnp-sector-cta')) mountCtaWash();
       });
+      requestAnimationFrame(syncMobileConstellationChrome);
     }
 
     svgEl.appendChild(washLayer);
@@ -847,7 +938,28 @@
 
     svgEl.addEventListener('mouseleave', function () { hideTip(); restoreFocus(); });
     svgEl.addEventListener('click', function (ev) {
-      if (ev.target === svgEl && (selectedHubIdx !== null || selectedSector)) clearSelection();
+      if (ev.target !== svgEl) return;
+      var sr = svgEl.getBoundingClientRect();
+      if (sr.width > 0 && sr.height > 0 && typeof ev.clientX === 'number') {
+        var scaleX = sr.width / W, scaleY = sr.height / H;
+        var px = ev.clientX - sr.left, py = ev.clientY - sr.top;
+        var bestHub = null, bestHubD = 26;
+        hubs.forEach(function (h) {
+          var d = Math.hypot(h.x * scaleX - px, h.y * scaleY - py);
+          if (d < bestHubD) { bestHubD = d; bestHub = h; }
+        });
+        if (bestHub) { selectHub(bestHub.i); return; }
+        var bestArt = null, bestArtD = 18;
+        arts.forEach(function (a) {
+          var d = Math.hypot(a.x * scaleX - px, a.y * scaleY - py);
+          if (d < bestArtD) { bestArtD = d; bestArt = a; }
+        });
+        if (bestArt && typeof window !== 'undefined') {
+          window.location.href = bestArt.href;
+          return;
+        }
+      }
+      if (selectedHubIdx !== null || selectedSector) clearSelection();
     });
 
     return { clear: clearSelection };

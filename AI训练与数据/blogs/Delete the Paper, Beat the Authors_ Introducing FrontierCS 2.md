@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupatio
 [本地原件归档](../../../raw/a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860) · 固定材料版本 `digest-material-a90cf97e5230c7e367b511b45f6fbb0c9cb4ab20a137a96381a8a5232d7ca860@1` · [一手原站](https://bair.berkeley.edu/blog/2026/12/02/fcs2/)
 
 ## 观点
-- 观点：2026-12-02 博客 20 模型快照中 Claude Opus 5.5 以 28/48（58.3%）居首，12-03 官网 26 模型榜单 GPT-6.2 Astra（Codex CLI）升至 32/48（66.7%，FCI 61.9），早期 12 模型测试 16 项零通过；单次提交须击败全部指标与隐藏负载，且耦合 Harness 与预算。
+- 观点：==2026-12-02 博客 20 模型快照中 Claude Opus 5.5 以 28/48（58.3%）居首，12-03 官网 26==模型榜单 GPT-6.2 Astra（Codex CLI）升至 32/48（66.7%，FCI 61.9），早期 12 模型测试 16 项零通过；单次提交须击败全部指标与隐藏负载，且耦合 Harness 与预算。
 - 定义：FrontierCS 2（arXiv:2610.29932）是 BAIR 联合普林斯顿等高校发布的减法式科研编程基准，删去论文仓库核心代码，在 Pumpkin 双沙盒 5 小时预算下评估智能体能否重写并全面超越原作者。
 - 背景与归属：BAIR 及 61 位学者发布，Modal 赞助算力，FCI 复用 Epoch AI ECI，学术开源无模型商绑定。
 

@@ -28,12 +28,26 @@ origin_domain: "sec"
 [本地原件归档](../../../raw/454605a592ce565a88df5d18d0e3eaff6d8339278cec38ea725ef363c14c894f) · 固定材料版本 `digest-material-454605a592ce565a88df5d18d0e3eaff6d8339278cec38ea725ef363c14c894f@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1657573/000119312526065196/xmtr-20260220.htm)
 
 ## 观点
-- 观点：制造平台 Xometry, Inc.（CIK 0001657573）提交 SEC Form 8-K 宣布 2026-07-01 起总裁 Sanjeev Singh Sahni 升任 CEO 兼董事，创始人 Randolph Altschuler 转执行董事长，董事会 6 扩 7 席。
-- 定义：平滑接班，创始人抓合作、新 CEO 抓增长。
-- 背景与归属：SEC EDGAR Archives / Investor Relations。
+
+- 观点：==Xometry 总裁 Sanjeev Singh Sahni 升任 CEO，创始人转执行董事长平滑接班==
+- 定义：本篇为按需制造平台 Xometry, Inc.（CIK 0001657573）于 2026 年 2 月 24 日提交的 SEC Form 8-K 临时报告（Item 5.02 与 Item 9.01）首席执行官接班与董事会调整纪要。
+- 背景与归属：报告宣布自 2026 年 7 月 1 日起，现任总裁 Sanjeev Singh Sahni 晋升为首席执行官（CEO）兼董事，联合创始人 Randolph Altschuler 转任执行董事长，董事会由 6 席扩至 7 席。
+
+## 触发起因与主体业务锚定
+
+2026 年 2 月 24 日，Xometry, Inc. 通过 SEC Form 8-K 正式公布首席执行官接班计划。Xometry 运营人工智能驱动的按需制造撮合平台，继 2025 年 1 月延揽前 Wayfair B2B 高管 Sanjeev Singh Sahni 出任总裁并完成高管汇报架构收拢后，公司按既定培养节奏推进最高管理层交棒，将于 2026 年 7 月 1 日正式生效。
+
+总裁 Sanjeev Singh Sahni 履新满一年并理顺管理架构 → 2026-07-01 正式升任 CEO 兼董事且董事会由 6 席扩至 7 席 → ==完成创始人向职业经理人的平滑接班==
+
+## 治理分工与独立制衡架构
+
+此次权责重构采用“创始人聚焦战略生态、职业经理人主抓运营增长”的双轨模式：创始人 Randolph Altschuler 卸任 CEO 后转任执行董事长，将精力集中于战略合作与大生态拓展；新任 CEO Sanjeev Singh Sahni 全面统筹日常运营与平台增长。与此同时，原董事会主席 Fabio Rosati 转任首席独立董事，在创始人出任执行董事长的架构下继续保持董事会的独立监督制衡。
+
+创始人转任执行董事长主抓战略合作、新 CEO 主抓增长 → 配合 Fabio Rosati 出任首席独立董事维持治理制衡 → ==兼顾创业基因延续与规模化经营执行效率==
 
 ## 交叉核查与口径边界
-- 本工作台核查：Fabio Rosati 任首席独立董事；新 CEO 薪酬待查原件。
+
+本工作台核查：本篇接班生效日期（2026-07-01）、董事会席位由 6 扩 7 及 Fabio Rosati 改任首席独立董事等安排均核自美国证监会 EDGAR 备案的 Xometry Form 8-K（https://www.sec.gov/Archives/edgar/data/1657573/000119312526065196/xmtr-20260220.htm），披露日期为 2026 年 2 月 24 日，事项代码涵盖 Item 5.02 与 Item 9.01。原摘录未展开新任 CEO 的更新版薪酬协议与绩效股权条款，待后续调阅原件附件核实。本工作台推断：从 2025 年初空降总裁到 2026 年中正式接棒 CEO，Xometry 用 18 个月完成了充分磨合，提前四个月公告亦有助于稳定机构投资人预期。
 
 ---
 

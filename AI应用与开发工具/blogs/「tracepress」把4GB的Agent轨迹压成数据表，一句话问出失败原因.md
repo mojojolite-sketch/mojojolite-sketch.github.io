@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "multi_agent_topology", "pattern_id": "hierarchical_
 
 ## 观点
 
-- 观点：tracepress 将 DSPy 强类型签名、层级 LLM Map-Reduce 与磁盘增量缓存装入批流一体惰性 DataFrame，直击长周期 Agent 轨迹中人工通读不可行与编码代理窄 grep 漏检作弊（reward hacking）的归因盲区，但 4 GB 全量成本曲线与召回消融基准尚缺。
+- 观点：==tracepress 将 DSPy 强类型签名、层级 LLM Map-Reduce 与磁盘增量缓存装入批流一体惰性 DataFrame==直击长周期 Agent 轨迹中人工通读不可行与编码代理窄 grep 漏检作弊（reward hacking）的归因盲区，但 4 GB 全量成本曲线与召回消融基准尚缺。
 - 定义：由 Noah Ziems 开源的 Python 与实时服务端工具库（Apache-2.0，v0.2.4），面向 Harbor、OTLP 与编码代理轨迹执行全步骤语义归因与实时告警。
 - 背景与归属：独立研究者 Noah Ziems（Laude Institute Resident、前 MIT CSAIL）2026-11-25 提出 Trace Science 方法论并发布工具；全稿基于作者博客、GitHub 仓库与官方文档整理，未披露商业融资或托管营收。
 

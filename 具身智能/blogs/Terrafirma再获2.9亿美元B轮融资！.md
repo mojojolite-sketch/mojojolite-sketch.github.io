@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 [本地原件归档](../../../raw/3c5a2846df0df7176d33e578229422620a4780868cd3d08c3d5a095ace18d85c) · 固定材料版本 `digest-material-3c5a2846df0df7176d33e578229422620a4780868cd3d08c3d5a095ace18d85c@1` · [一手原站](https://www.felicis.com/blog/breaking-ground-terrafirma-series-b-investment) · [触发线索（机械智心）](https://mp.weixin.qq.com/s/kRyvheNcETZZY3i15Ux9Rg)
 
 ## 观点
-- 观点：奥斯汀施工机器人公司 TerraFirma 借「混合自主（远程一控三至四机 + 三班倒稼动率跃升）+ 垂直土方总包（自持设备直接卖工程结果）」，在 2 年内进入 >\$90M 年化创收周期并获 \$2.9B 估值，但 32 倍市销率仍面临重资产折旧与毛利率检验。
+- 观点：==奥斯汀施工机器人公司 TerraFirma 借「混合自主（远程一控三至四机 + 三班倒稼动率跃升）+ 垂直土方总包（自持设备直接卖工程结==果）」，在 2 年内进入 >\$90M 年化创收周期并获 \$2.9B 估值，但 32 倍市销率仍面临重资产折旧与毛利率检验。
 - 定义：在常规挖掘机、推土机与轮式装载机上加装 LiDAR、摄像头、GPS 与计算单元，由德州 Mission Control 实施人机在环混合自主调度，直接承接土方总包。
 - 背景与归属：综合 TerraFirma 官网、Felicis 合伙人 2026-12-01 备忘录、A3 总监 Aaron Prather 拆解及 SiliconANGLE 报道。前 SpaceX 工程师 2024 年创办，累计融资 \$405M；因多方持正面立场，引入 A3 独立校对。
 

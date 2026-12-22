@@ -26,7 +26,7 @@ origin_domain: "podcast"
 [本地原件归档](../../../raw/96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004) · 固定材料版本 `digest-material-96bcdeeb786f0f1412b939e69fdb9a7296ee2c11a4393090a58dd710ffb6d004@1` · [一手原站](https://www.founderspodcast.com/episodes/441-the-mind-of-warren-buffett) · [触发线索（Founders Podcast）](https://traffic.megaphone.fm/DSLLC7214983936.mp3)
 
 ## 观点
-- 观点：Founders Podcast 第 441 期梳理 Warren Buffett 近四十年 17 条原话节点，将资本配置准则收敛为护城河优先、机会成本门槛、选对商业船体、尾部风险红线、反官僚衰败与内在计分卡六大支柱。
+- 观点：==Founders Podcast 第 441 期梳理 Warren Buffett 近四十年 17 条原话节点，将资本配置准则收敛为护城==河优先、机会成本门槛、选对商业船体、尾部风险红线、反官僚衰败与内在计分卡六大支柱。
 - 定义：《#441 The Mind of Warren Buffett》是 2026-12-10 发布的 45 分 30 秒思想汇编特辑，以原话时间戳串联巴菲特致股东信原典。
 - 背景与归属：David Senra 主理并发布于 Founders Podcast 官网；赞助商为 Ramp、AppLovin 与 OpenAI（仅贴片），商业模式依托付费库 Founders Notes 与 Ask Sage，官网仅开放时间戳纲要。
 ## 一、提问前提与概念界定

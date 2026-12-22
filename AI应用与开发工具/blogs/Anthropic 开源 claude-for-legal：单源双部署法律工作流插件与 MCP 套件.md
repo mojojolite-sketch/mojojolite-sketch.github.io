@@ -27,22 +27,21 @@ research_lens: "tech_arch"
 
 ## 观点
 
-- 观点：==Anthropic 开源 Claude for Legal 法律工作流套件，用同一套提示词与技能同时覆盖 Cowork/Claude Code 插件与 Managed== Agents API。
+- 观点：==Anthropic 开源 Claude for Legal，单源覆盖桌面插件与托管代理 API==，内置保守特权默认值与律师复核闸门，不构成法律意见。
 - 定义：Apache-2.0 协议的法律代理、技能与 MCP 连接器参考仓库（10,297 Stars）；缺口为不构成法律意见且须执业律师复核。
 - 背景与归属：Anthropic（GitHub 开源，最近推送 2026-12-16，含律师责任免责声明）。
 
-## 旧范式痛点与工程基线对照
+## 领域运行图景与关键约束锚点
 
-企业法务与律所使用通用大模型处理实务时，面临两类旧基线摩擦：
+法律实务（涵盖企业内部商务、隐私、产品、公司法、劳动、诉讼、监管、AI 治理、知识产权与法学院诊所）运行在「强责任归属、高频文档流转、多系统割裂」的严苛约束下：任何对外提交的合同红线、合规评估或诉讼文书都涉及执业特权（Privilege）与未决法理判断，必须由执业律师亲自复核签字并承担职业责任；同时，真实工作流横跨通用协作系统（Slack、Google Drive、Box）与专业法务系统（Ironclad、DocuSign、iManage、Everlaw、CourtListener）。
 
-- 通用聊天窗口基线：缺乏业务手册（Playbook）沉淀、出处归因与保密特权（Privilege）保守默认值，每次审合同均需重复灌注背景。
-- 单点垂直 SaaS 基线：虽有专用界面，但难以在 Slack、Google Drive、Box 与 Ironclad、DocuSign、iManage、Everlaw、CourtListener 等多套法务系统之间按统一协议编排。
+在此坐标系下，法务团队此前引入 AI 面临两类基线摩擦：通用聊天窗口缺乏业务手册（Playbook）沉淀、引用出处归因与保守特权默认值，每次审合同均需重复灌注背景；单点垂直 SaaS 虽有专用界面，却难以跨多套协作与法务库按统一协议编排。
 
-`claude-for-legal` 的工程设计从「单一真源双模式部署」切入：既可装为 Claude Cowork（Anthropic 面向知识工作者的协作桌面入口）或 Claude Code 插件，也可经 Claude Managed Agents API 挂载到团队自有工作流引擎背后，复用同一套系统提示词与 `CLAUDE.md` 执业档案：
+`claude-for-legal` 从「单一真源双模式部署」切入：既可装为 Claude Cowork（Anthropic 面向知识工作者的协作桌面入口）或 Claude Code 插件，也可经 Claude Managed Agents API 挂载到团队自有工作流引擎背后，复用同一套系统提示词与 `CLAUDE.md` 执业档案：
 
-- 执业领域插件：覆盖公司内部商务、隐私、产品、公司法、劳动、诉讼、监管、AI 治理、知识产权及法学院诊所；每套插件先经冷启动访谈写入 `CLAUDE.md` 执业档案，供分诊（Triage）、受理（Intake）、起草（Drafter）与审阅（Reviewer）技能统一读取。
-- 定时盯盘配方：内置面向续约提醒（Renewal Watcher）、案件卷宗追踪（Docket Watcher）、监管动态监控（Regulatory Feed Monitor）与进度追踪（Tracker）的托管代理范例。
-- 命名工作流代理：以岗位方式封装端到端单命令代理（如供应商协议审阅器、DSAR 响应器、终止协议审阅器、权利要求比对表生成器等），并强调与 CoCounsel 等既有法律 AI 工具在职责边界上的清晰区分——全部输出仅为供律师审阅的草稿。
+- 执业领域插件：覆盖公司内部法务、律所与法学院诊所；每套插件先经冷启动访谈写入 `CLAUDE.md` 执业档案，供分诊（Triage）、受理（Intake，案件与需求初筛建档）、起草（Drafter，文书初稿生成）与审阅（Reviewer，条款与风险核对）技能统一读取。
+- 定时盯盘配方：内置面向续约提醒（Renewal Watcher，定时扫描合同台账的监控代理）、案件卷宗追踪（Docket Watcher）、监管动态监控（Regulatory Feed Monitor）与期限进度追踪（Tracker）的托管代理范例。
+- 命名工作流代理：以岗位方式封装端到端单命令代理（如供应商协议审阅器、DSAR 响应器、终止协议审阅器、权利要求比对表生成器及交接工具 Handoff 等），并明确与 CoCounsel（汤森路透旗下法律 AI 工具）等既有工具协同时的职责边界——全部输出仅为供律师审阅的草稿。
 
 ## 安全护栏与适用边界
 
@@ -53,8 +52,13 @@ research_lens: "tech_arch"
 | 责任护栏 | 强制引用出处、显式标明法域假设、提交前设人工闸门 | 明确免责，不代表 Anthropic 法律立场 |
 | 外部贡献 | 仓内协议与贡献者许可（CLA，Contributor License Agreement） | Apache-2.0 开源（10,297 Stars / 2,023 Forks） |
 
-- 执业合规约束 → 法律结论涉及未决法理与律师执业特权 → ==插件内置保守默认策略与引用溯源，并在外发/归档前强制律师复核==（失效边界：工具仅加速审阅，法律责任完全归属执业律师）。
+- 执业合规约束 → 法律结论涉及未决法理与律师执业特权 → ==插件内置保守默认策略与引用溯源，外发归档前强制律师复核==（失效边界：工具仅加速审阅，法律责任完全归属执业律师）。
 - 生态定位约束 → 涵盖法务全职能但无实测准确率榜单 → ==定位为可定制参考套件，区别于开箱即用的自动律师==（失效边界：跨法域规则与内部红线仍须团队在冷启动访谈中自行补齐）。
+
+## 交叉核查与口径边界
+
+- 本工作台核查：核自 `anthropics/claude-for-legal` 官方 GitHub README 与仓库目录树（Apache-2.0、10,297 Stars、2,023 Forks，最近推送 2026-12-16）；仓库未披露任何合同审阅准确率或法律基准跑分。
+- 本工作台推断：该套件实质是 Anthropic 将法律场景拆解为可复用 Skill 与 MCP 模板的生态样板，真正决定落地成败的在于企业内部 Playbook 沉淀质量与法务系统的权限审计接入。
 
 ---
 

@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 观点
 
-- 观点：arXiv:2611.30171v1 通过低维相对位姿适配器将「单次口令空间记忆」嵌入 Qwen2.5-Omni，在 S2 高层技能规划上跑赢带真值场景图的 LLM Planner（Unseen OSR 17.0% vs 11.5%）；但底层依赖仿真特权位姿且单个等功率干扰声即令 OSR 暴跌 61.8% 至 6.5%，现阶段仅属 S2 多模态感知扩展。
+- 观点：==arXiv:2611.30171v1 通过低维相对位姿适配器将「单次口令空间记忆」嵌入 Qwen2.5-Omni，在 S2 高层技能规划==上跑赢带真值场景图的 LLM Planner（Unseen OSR 17.0% vs 11.5%）；但底层依赖仿真特权位姿且单个等功率干扰声即令 OSR 暴跌 61.8% 至 6.5%，现阶段仅属 S2 多模态感知扩展。
 - 定义：将双耳声源定位导航与室内物体重排合并为单轮语音驱动任务（AVR），并在 Qwen2.5-Omni-7B 旁路引入 Motion-Aware Spatial（MAS）Audio Encoder。
 - 背景与归属：高校联合预印本（2026-11-25），中国农业大学 5 人（Ruohao Guo 等）联合 MBZUAI 与 UC Berkeley；原线索误标 Intel 属子串误匹配，代码与权重尚未释放。
 

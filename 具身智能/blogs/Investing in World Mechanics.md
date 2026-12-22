@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "closed_loop_verif
 [本地原件归档](../../../raw/0620c47da20f85f61f634c87731dd8c1b1029c507dac9682b9e1f4cb37b88ef9) · 固定材料版本 `digest-material-0620c47da20f85f61f634c87731dd8c1b1029c507dac9682b9e1f4cb37b88ef9@1` · [一手原站](https://www.a16z.news/p/investing-in-world-mechanics)
 
 ## 观点
-- 观点：a16z 领投 World Mechanics \$3,000 万 Pre-Seed 轮，押注物理 AI 规模化落地瓶颈正从黑盒行为评测转向神经网络内部机理可解释性，以白盒归因提前暴露虚假统计捷径，但目前尚处研究与设计伙伴验证阶段，缺乏端到端量化降错指标。
+- 观点：==a16z 领投 World Mechanics \$3,000 万 Pre-Seed 轮，押注物理 AI 规模化落地瓶颈正从黑盒行为评测==转向神经网络内部机理可解释性，以白盒归因提前暴露虚假统计捷径，但目前尚处研究与设计伙伴验证阶段，缺乏端到端量化降错指标。
 - 定义：World Mechanics 是专注物理 AI 与多模态视频世界模型机理可解释性的公益公司（PBC），研发白盒归因工具识别模型内部概念表征并反向追溯训练数据缺陷。
 - 背景与归属：领投方 a16z 合伙人 Justine Moore（同步加入董事会）、Christine Cheng 与 Martin Casado 于 2026-12-09 联合署名发布，属利益相关方官宣；本工作台同步核查公司公告及一作论文。
 

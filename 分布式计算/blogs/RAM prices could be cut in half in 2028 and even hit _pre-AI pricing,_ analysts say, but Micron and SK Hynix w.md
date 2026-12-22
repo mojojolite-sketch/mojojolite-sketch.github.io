@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "gpu_hbm_scaleu
 [本地原件归档](../../../raw/4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19) · 固定材料版本 `digest-material-4332d9dc544a1561f3894ceedc43b679388ac436ce3bb5f5423e9a9c9a464f19@1` · [一手原站](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) · [触发线索（Windows Latest (citing Jeff Pu @sssjeffpu / GF Securities)）](https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/)
 
 ## 观点
-- 观点：TrendForce 2026-11-27 预警传统 DRAM 合约价将于 2027 下半年持平、2028Q1 全品类转跌（悲观情景提前至 2027Q4），而 Micron 与 SK Hynix 在高毛利周期持续引导长协锁单；原厂 LTA 锁住的是照付不议的量与押金，定价仍在上下限价格带内随市浮动。
+- 观点：==TrendForce 2026-11-27 预警传统 DRAM 合约价将于 2027 下半年持平、2028Q1 全品类转跌（悲观情景提前==至 2027Q4），而 Micron 与 SK Hynix 在高毛利周期持续引导长协锁单；原厂 LTA 锁住的是照付不议的量与押金，定价仍在上下限价格带内随市浮动。
 - 定义：拆解 2027–2028 年全球存储供需与定价核心分歧：广发证券与 TrendForce 预计传统 DRAM 合约价 2028 年回落 25%–75%，双寡头则强调高阶 AI 需求与建厂周期将令紧缺延续至 2028–2030 年。
 - 背景与归属：综合 TrendForce 2026-11-27 新闻稿、广发证券（Jeff Pu）模型、Micron FY26Q4 财报与 FY26 10-K、SK Hynix 2026Q3 财报及 Windows Latest 2026-11-30 案例整理。
 

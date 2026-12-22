@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 观点
 
-- 观点：NASA JPL 学者 Slava G. Turyshev 闭合模型显示，34–59 kg/kW 整星质量下，轨道数据中心（Orbital Data Centers）「发射 + 制造」上限仅 \$250–\$1,000/kg，低于 Falcon 9 专享单价 3.4–13.5 倍，近期仅适合太空原生预处理。
+- 观点：==NASA JPL 学者 Slava G. Turyshev 闭合模型显示，34–59 kg/kW 整星质量下，轨道数据中心（Orbita==l Data Centers）「发射 + 制造」上限仅 \$250–\$1,000/kg，低于 Falcon 9 专享单价 3.4–13.5 倍，近期仅适合太空原生预处理。
 - 定义：将光伏、地影储能、辐射排热、空地带宽、利用率与 5 年替换惩罚纳入分母的轨道算力经济可行性（Economic Viability）与约束（Constraints）闭合框架（arXiv:2604.27197）。
 - 背景与归属：Slava G. Turyshev（JPL/Caltech，California Institute of Technology）2026-04-29 预印本，代表传统宇航保守核算立场。
 

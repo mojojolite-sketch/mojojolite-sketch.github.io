@@ -27,7 +27,7 @@ origin_domain: "sec"
 
 ## 观点
 
-- 观点：Tempus AI 以 Ares Capital \$500M 高级担保直贷（Term SOFR + 5.50%）配合 \$600M 现金与 \$900M 股票收购 Personalis，揭示自由现金流爬坡期 AI 医疗公司在现金并购中的高息抵押代价；合并后须靠 64.8% 毛利与 MRD 放量转正现金流，防范年 \$35M–\$42M 现金付息与 91 天跳期条款反噬。
+- 观点：==Tempus AI 以 Ares Capital \$500M 高级担保直贷（Term SOFR + 5.50%）配合 \$600M 现==金与 \$900M 股票收购 Personalis，揭示自由现金流爬坡期 AI 医疗公司在现金并购中的高息抵押代价；合并后须靠 64.8% 毛利与 MRD 放量转正现金流，防范年 \$35M–\$42M 现金付息与 91 天跳期条款反噬。
 - 定义：Tempus AI, Inc.（NASDAQ: TEM，CIK 0001717115）于 2026-11-25 向 SEC EDGAR 提交的 Form 8-K（Item 1.01、2.03、8.01），披露 Personalis 现金选择权与 \$500M 担保信贷协议。
 - 背景与归属：法定证券披露原件，由 CFO James Rogers 签署；交叉对账库内 Tempus AI 2026Q3 Form 10-Q 资产负债与现金流口径。
 

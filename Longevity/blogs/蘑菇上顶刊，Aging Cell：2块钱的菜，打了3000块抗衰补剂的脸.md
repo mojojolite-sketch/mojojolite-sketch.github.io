@@ -27,7 +27,7 @@ origin_domain: "journal"
 [本地原件归档](../../../raw/d84ac2a3b4c6826ac52a0c2ff40e1c85ce27cf9cd3bd4af2b2c550829cd153b9) · 固定材料版本 `digest-material-d84ac2a3b4c6826ac52a0c2ff40e1c85ce27cf9cd3bd4af2b2c550829cd153b9@1` · [一手原站](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798140/) · [触发线索（王药师健康说）](https://mp.weixin.qq.com/s/3mn-6f7-sY7Yh0Ek7ERXHA)
 
 ## 观点
-- 观点：华西医院团队用果蝇遗传上位性与无菌/粪菌移植对照证明，食用菌水提物中丰度最高的小分子 HER 通过下调胰岛素/PI3K/AKT 通路维持衰老肠道干细胞稳态，不依赖菌群介导，但尚缺哺乳动物 PK 与人体临床验证。
+- 观点：==华西医院团队用果蝇遗传上位性与无菌/粪菌移植对照证明，食用菌水提物中丰度最高的小分子 HER 通过下调胰岛素/PI3K/AKT 通路维持==衰老肠道干细胞稳态，不依赖菌群介导，但尚缺哺乳动物 PK 与人体临床验证。
 - 定义：Ab-Pe（PA1702）为双孢蘑菇与杏鲍菇标准化热水提取物，HER（L-组氨酸三甲基内盐，麦角硫因生物合成前体）为其中 LC-MS/MS 相对峰面积第一的活性单体。
 - 背景与归属：发表于 Aging Cell（2026-11-25 在线，DOI: 10.1111/acel.70861，PMC13798140），通讯作者为四川大学华西医院 Yi Chen 与 Haiyang Chen，获 NSFC 32470879 资助；提取物 PA1702 由四川如珍食用菌有限公司提供并获其致谢支持。
 

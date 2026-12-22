@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 [本地原件归档](../../../raw/59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7) · 固定材料版本 `digest-material-59bb63caffa8ed4eeb8db765decb964187a3cdb8de0c380bc7e40f785d2591e7@1` · [一手原站](https://arxiv.org/abs/2611.41502v1) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/8qyt2kgTsegUDaI6EjZbYw)
 
 ## 观点
-- 观点：UT Austin 与 NVIDIA 提出的 SimScale 借「互联网图像锚定的类别级参数空间生成器（AssetEngine）+ 单示范跨几何分镜迁移（DemoEngine）」，将合成仿真拉回真实物理流形；每任务仅 1 条仿真示范，扩至 160 资产 / 16,000 轨迹后，双臂三任务零样本真机得分全破 96%。
+- 观点：==UT Austin 与 NVIDIA 提出的 SimScale 借「互联网图像锚定的类别级参数空间生成器（AssetEngine）+ 单==示范跨几何分镜迁移（DemoEngine）」，将合成仿真拉回真实物理流形；每任务仅 1 条仿真示范，扩至 160 资产 / 16,000 轨迹后，双臂三任务零样本真机得分全破 96%。
 - 定义：智能体驱动的仿真数据缩放框架，用类别描述与单条示范自动生成物理合理资产与人类节奏轨迹，支撑纯 RGB 策略零样本迁移至未见实物。
 - 背景与归属：论文 arXiv:2611.41502v1（2026-11-30）由 Tianyuan Dai、Kevin Lin 共一，NVIDIA 与 UT Austin 指导；开源 MIT 基建仓库与 115 GB 数据集，绑定 NVIDIA 生态，尚无第三方复现。
 

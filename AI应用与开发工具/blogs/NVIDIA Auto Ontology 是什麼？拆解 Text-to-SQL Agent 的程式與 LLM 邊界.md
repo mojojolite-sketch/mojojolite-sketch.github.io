@@ -31,7 +31,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "deterministic_ontolo
 
 ## 观点
 
-- 观点：NVIDIA Auto Ontology 证明企业级 Agent 语义层的核心壁垒在于「只补不盖的人机边界、前置确定性校验与明确拒答出口」，通过将语义归纳、图路径与目录校验下沉进确定性 Harness，把 LLM 约束为受 Pydantic 限制的提案与修正器。
+- 观点：==NVIDIA Auto Ontology 证明企业级 Agent 语义层的核心壁垒在于「只补不盖的人机边界、前置确定性校验与明确拒答出口==」，通过将语义归纳、图路径与目录校验下沉进确定性 Harness，把 LLM 约束为受 Pydantic 限制的提案与修正器。
 - 定义：NVIDIA 开源的企业关系型数据库 Text-to-SQL 语义层框架（v1.3.0，Generate / Certify / Answer 三段生命周期，零微调代码）。
 - 背景与归属：穿透核查 NVIDIA/auto-ontology 与 auto-ontology-eval 仓库（Apache-2.0，默认指向 NVIDIA NIM）；具软件栈生态推广立场。
 

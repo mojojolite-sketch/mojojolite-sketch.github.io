@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_revi
 
 ## 观点
 
-- 观点：DHH 与 Omacom Foundation 借 Arch Linux/Hyprland 纯文本配置、CLI 与 23 款免锁定 Agent 编排将桌面 OS 重构为「可塑计算机」，Omarchy Quattro 18 天达 200,000+ ISO 下载；但约 \$24M 资助含多年期现金与 Token 承诺，且 ARM 驱动尚早，短期仍以极客工作站为主。
+- 观点：==DHH 与 Omacom Foundation 借 Arch Linux/Hyprland 纯文本配置、CLI 与 23 款免锁定 Ag==ent 编排将桌面 OS 重构为「可塑计算机」，Omarchy Quattro 18 天达 200,000+ ISO 下载；但约 \$24M 资助含多年期现金与 Token 承诺，且 ARM 驱动尚早，短期仍以极客工作站为主。
 - 定义：DHH 主导、Omacom Foundation 运营的 Agent-First 桌面发行版 Omarchy 及 37signals 的 API+CLI+Skill 路线。
 - 背景与归属：综合 a16z 访谈、Omarchy 公告/手册与 HEY World 核验；YouTube 字幕受拦截。
 

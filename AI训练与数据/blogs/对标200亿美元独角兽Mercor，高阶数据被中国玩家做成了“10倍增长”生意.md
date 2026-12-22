@@ -26,7 +26,7 @@ stack_claims: [{"layer_id": "synthetic_expert_data", "pattern_id": "domain_exper
 [本地原件归档](../../../raw/8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77) · 固定材料版本 `digest-material-8e3c64658c1ecbff590c33a3d9715bd7a2b8a6858a8bcc96f3d4139d01ba4f77@1` · [一手原站](https://muchenai.com/) · [触发线索（量子位）](https://mp.weixin.qq.com/s/l4sLnNRbubd6Amj3lto9_w)
 
 ## 观点
-- 观点：重庆沐晨科技（Muchen AI）代表国内高阶 AI 数据服务商从静态众包转向「Harbor/Docker 受控执行环境 + 过程 Verifier + 金字塔专家交付」的工程跃迁，已跑通 94 组公开数据集与千人团队；但媒体所称「11 月开票额较 1 月 10 倍增长」缺绝对金额与审计，内部平台亦未开放复现。
+- 观点：==重庆沐晨科技（Muchen AI）代表国内高阶 AI 数据服务商从静态众包转向「Harbor/Docker 受控执行环境 + 过程 Ve==rifier + 金字塔专家交付」的工程跃迁，已跑通 94 组公开数据集与千人团队；但媒体所称「11 月开票额较 1 月 10 倍增长」缺绝对金额与审计，内部平台亦未开放复现。
 - 定义：沐晨科技（Long-Horizon AI Data Operations）依托 Muchen Data、MES/Workbench 沙盒与 Journey/Work 认证体系，将科研计算、跨模块代码与企业长链路封装为可评分数据集与 RL 环境。
 - 背景与归属：综合沐晨官网（2024-02-27 成立，注册资本 300 万元，2026-08 员工超 1,000 人）、公开与采买门户及量子位 2026-12-03 报道。
 

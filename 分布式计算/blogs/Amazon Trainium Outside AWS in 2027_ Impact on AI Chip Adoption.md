@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 观点
 
-- 观点：亚马逊确认 2027 年末打破云内独占并对外出售 Trainium，==以 Trainium3SR 片上 SRAM 补齐 Decode 延迟短板、以开源 TorchNeuron 在 PyTorch 原生层拆除迁移门槛，但 39,000 项专属测试跳过与 22,000 项缺失算子表明软件栈离通用即插即用仍有距离==。
+- 观点：亚马逊确认 2027 年末打破云内独占并对外出售 Trainium，==以 Trainium3SR 片上 SRAM 补齐 Decode 延迟短板、以开源 TorchNeuron 在 PyTorch 原生层拆除迁移门槛，但 39,000== 项专属测试跳过与 22,000 项缺失算子表明软件栈离通用即插即用仍有距离。
 - 定义：AWS 自研 AI 芯片 Trainium2/3/3SR/4 硬件代际演进、Q3 2026 财报与 10-Q RPO 订单、以及 Apache-2.0 开源栈 TorchNeuron 的技术与商业全景。
 - 背景与归属：基于亚马逊 Q3 2026 财报、10-Q、2026-12-01 re:Invent 发布及 2026-10-20 TorchNeuron 开源仓披露；外售硬件形态与定价梯度尚未公开。
 
@@ -58,7 +58,7 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tp
 
 ## 软件栈重构：TorchNeuron 开源与 69k 测试跳过缺口
 
-为了打破硬件外售的软件壁垒，亚马逊于 2026-10-20 以 Apache-2.0 协议开源 TorchNeuron，直接对接 PyTorch 原生 `PrivateUse1` 后端与 `torch.accelerator` 接口，开发者只需调用 `.to('neuron')` 即可触发 `TorchDynamo` -> `AOTAutograd` -> `Torch-MLIR` 的前端捕获，再经 `StableHLO` 编译为 `NEFF` 可执行文件。该栈支持 BF16、FP32、FP16 及私有 FP8 精度，底层打通 1.6 Tbps 的 EFA Nitro v7 互联，并原生兼容 DDP、FSDP2、vLLM、Transformers v5 与 NKI 内核接口。亚马逊已向上游提交 26 个 PR，吸引超 30 家 Beta 客户（包括 Deepgram 实现单位美元音频处理时长 +60% 及 Cartesia 语音推理迁移）。
+为了打破硬件外售的软件壁垒，亚马逊于 2026-10-20 以 Apache-2.0 协议开源 TorchNeuron，直接对接 PyTorch 原生 `PrivateUse1` 后端与 `torch.accelerator` 接口，开发者只需调用 `.to('neuron')` 即可触发 `TorchDynamo` → `AOTAutograd` → `Torch-MLIR` 的前端捕获，再经 `StableHLO` 编译为 `NEFF` 可执行文件。该栈支持 BF16、FP32、FP16 及私有 FP8 精度，底层打通 1.6 Tbps 的 EFA Nitro v7 互联，并原生兼容 DDP、FSDP2、vLLM、Transformers v5 与 NKI 内核接口。亚马逊已向上游提交 26 个 PR，吸引超 30 家 Beta 客户（包括 Deepgram 实现单位美元音频处理时长 +60% 及 Cartesia 语音推理迁移）。
 
 但软件成熟度仍存在显著工程缺口。2026 年 8 月针对 PyTorch 154,000 项测试套件的基线评估显示，约 69,000 项被跳过（含 30,000 项上游公共跳过与 39,000 项 Neuron 专属跳过），后者涵盖约 22,000 项缺失算子，且当前尚未完备支持动态/符号形状（Dynamic/Symbolic Shapes）、稀疏张量、前向自动微分（JVP）及任意掩码。这意味着外部客户在非标准模型结构上仍需承担较高的适配与算子补齐成本。
 

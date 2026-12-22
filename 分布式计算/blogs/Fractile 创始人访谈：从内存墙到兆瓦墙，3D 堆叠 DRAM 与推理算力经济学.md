@@ -26,8 +26,8 @@ stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "wafer_sram_nea
 
 ## 观点
 
-- ==观点==：卡住前沿大模型推理与长程 agent 的第一瓶颈是内存带宽与兆瓦级电力约束；Fractile 赌 3D 堆叠 DRAM 能在单颗芯片内兼得带宽、容量与算力密度，避免异构混搭带来的机房容量搁浅。
-- ==定义==：英国推理芯片公司 Fractile 创始人兼 CEO Walter Goodwin 做客 20VC 的 76 分钟一手访谈，涵盖物理架构、后端供应链、能源瓶颈与算力价值链分配。
+- 观点：==卡住前沿大模型推理与长程 agent 的第一瓶颈是内存带宽与兆瓦级电力约束==；Fractile 赌 3D 堆叠 DRAM 能在单颗芯片内兼得带宽、容量与算力密度，避免异构混搭带来的机房容量搁浅。
+- 定义：英国推理芯片公司 Fractile 创始人兼 CEO Walter Goodwin 做客 20VC 的 76 分钟一手访谈，涵盖物理架构、后端供应链、能源瓶颈与算力价值链分配。
 - 背景与归属：20VC 官方访谈（Walter Goodwin，2026-12-20 归档），属未商用阶段芯片创业公司 CEO 的一手口述。
 
 ## 物理瓶颈与芯片路线对比

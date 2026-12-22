@@ -29,13 +29,13 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregres
 
 ## 观点
 
-- 观点：帝国理工官稿、Creandum 与 USV 确认，伦敦 King's Cross 的 Machenta 凭 11 人研发团队完成 \$40M（4,000 万美元）种子轮，刷新英国机器人种子轮纪录；但预训练缺真实接触数据、团队偏早期学术班底，且 IP 授权条款与估值均未披露。
+- 观点：==帝国理工官稿、Creandum 与 USV 确认，伦敦 King's Cross 的 Machenta 凭 11 人研发团队完成 \$4==0M（4,000 万美元）种子轮，刷新英国机器人种子轮纪录；但预训练缺真实接触数据、团队偏早期学术班底，且 IP 授权条款与估值均未披露。
 - 定义：由帝国理工 Robot Learning Lab 教授 Edward Johns（CEO）与博士研究员 Vitalis Vosylius（CTO）分拆创办，将六年单次示范研究转化为全仿真预训练 VDA 底座。
 - 背景与归属：主源为帝国理工新闻部 David Silverman 2026-10-27 通稿，引述副教务长 Mary Ryan、创始人及领投方 Creandum/USV，具高校成果转化背书立场。
 
 ## 一、业务切口与关键机制
 
-本条目聚焦 Imperial College London 官方发布的高校成果转化视角，与站内侧重算法拆解的 [《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》](Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md) 及侧重 VC 视角的融资条目形成互补：
+本条目聚焦 Imperial College London 官方发布的高校成果转化视角，与站内侧重算法拆解的 《Machenta发布即时机器人学习模型：只需一次示范，无需微调｜全仿真训练学习真实任务》（`Machenta%E5%8F%91%E5%B8%83%E5%8D%B3%E6%97%B6%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AD%A6%E4%B9%A0%E6%A8%A1%E5%9E%8B%EF%BC%9A%E5%8F%AA%E9%9C%80%E4%B8%80%E6%AC%A1%E7%A4%BA%E8%8C%83%EF%BC%8C%E6%97%A0%E9%9C%80%E5%BE%AE%E8%B0%83%EF%BD%9C%E5%85%A8%E4%BB%BF%E7%9C%9F%E8%AE%AD%E7%BB%83%E5%AD%A6%E4%B9%A0%E7%9C%9F%E5%AE%9E%E4%BB%BB%E5%8A%A1.md`） 及侧重 VC 视角的融资条目形成互补：
 
 - 学术转化链路：Machenta 由帝国理工学院（Imperial College London）计算系 Robot Learning Lab 教授 Edward Johns（CEO）与其高年级博士研究员 Vitalis Vosylius（CTO，曾获帝国理工机器人杰出博士奖）共同创立，将实验室自 2020 年起积累的六年单次示范学习研究整建制商业化。团队驻扎伦敦 King's Cross，目前保持 11 人精干研究团队规模。
 - 技术机制差异：常规机器人模型依赖在真实世界采集海量人类示范并按任务反复微调数天；Machenta 的 Vision-Demo-Action（VDA）模型在预训练阶段完全采用计算机生成的仿真数据，学习「如何从单次示范推断任务策略」，从而让终端用户（非算法工程师）通过一次现场示范即可驱动多类机器人（含机械臂与人形机器人）执行装箱、整理等新任务，同时规避大规模采集人类真实家庭/工厂视频引发的隐私与部署摩擦。

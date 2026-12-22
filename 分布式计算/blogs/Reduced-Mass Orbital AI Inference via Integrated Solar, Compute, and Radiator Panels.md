@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 观点
 
-- 观点：Stephen Gaalema 等人提出的 ISCR（光伏/计算/均温板三合一）面板借去桁架承力在纸面上将 16 MW 算力星整星比功率抬至 >100 kW/吨（150 公吨，9.375 kg/kW）并将芯片结温压至 40°C 避开 HBM4 热墙，但 40°C 黑体辐射上限（单面 <491 W/m²）叠加向阳太阳热流面临极紧排热缺口，尚难推翻发射经济约束。
+- 观点：==Stephen Gaalema 等人提出的 ISCR（光伏/计算/均温板三合一）面板借去桁架承力在纸面上将 16 MW 算力星整星比功率==抬至 >100 kW/吨（150 公吨，9.375 kg/kW）并将芯片结温压至 40°C 避开 HBM4 热墙，但 40°C 黑体辐射上限（单面 <491 W/m²）叠加向阳太阳热流面临极紧排热缺口，尚难推翻发射经济约束。
 - 定义：面向晨昏太阳同步轨道（SSO）的集成面板架构（Integrated Solar, Compute, and Radiator，arXiv:2604.07760）。
 - 背景与归属：Stephen Gaalema、Samuel Indyk 与 Clinton Staley（UATX）2026-04-09 预印本，纠正上游误标为 UPenn Igor Bargatin（arXiv:2512.09044）。
 

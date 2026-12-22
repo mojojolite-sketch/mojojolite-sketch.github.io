@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "dexterity_tactile", "pattern_id": "humanoid_whole_b
 
 ## 观点
 
-- 观点：Tesla 趁欧洲汽车周期下行申报收购百年机床厂 EMAG 部分资产（B5-132/26），延续其通过并购收编德国精密制造母机与工程团队的垂直整合路线，直指 Optimus 百万台量产下的谐波柔轮与精密齿轮母机瓶颈，但资产清单与转岗规模尚未获官方披露。
+- 观点：==Tesla 趁欧洲汽车周期下行申报收购百年机床厂 EMAG 部分资产（B5-132/26），延续其通过并购收编德国精密制造母机与工程团队==的垂直整合路线，直指 Optimus 百万台量产下的谐波柔轮与精密齿轮母机瓶颈，但资产清单与转岗规模尚未获官方披露。
 - 定义：Tesla 通过新设德国管理公司向德国联邦卡特尔局申报的 EMAG-Gruppe 资产收购案（Vermögenserwerb，案号 B5-132/26），覆盖金属工件精密制造系统、电化学加工（ECM）与激光加工工艺。
 - 背景与归属：综合 Bundeskartellamt 立案公示（2026-11-23 申报、11-27 公示）、Business Insider Deutschland、Electrek（HRB 315756）、Stuttgarter Zeitung 与 EMAG 档案整理；双方截至归档未发声明。
 

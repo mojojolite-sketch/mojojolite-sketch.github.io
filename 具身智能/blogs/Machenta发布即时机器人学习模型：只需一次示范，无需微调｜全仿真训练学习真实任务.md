@@ -36,19 +36,6 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 - 定义：衍生自帝国理工 Robot Learning Lab，以单次现场示范替代语言指令并闭环输出动作，跳过 VLA 后训练。
 - 背景与归属：核自 Machenta 博客（2026-10-27）与 Creandum 笔记；CEO Edward Johns、CTO Vitalis Vosylius 获 Creandum 与 USV 领投 \$40M 种子轮。
 
-<!-- primary-visual-gallery:begin -->
-![原论文 p.2 · 欢迎来到即时机器人学习时代](assets/auto_pdf_92862c9a_p2.webp)
-![原论文 p.9 · 视频 3 | 交换灰色容器与黑色扫描器的位置后，机器人继续执行任务](assets/auto_pdf_92862c9a_p9.webp)
-![原论文 p.10 · 视频 4 | 一个人示教三台不同配置的机器人，组成协作装配线](assets/auto_pdf_92862c9a_p10.webp)
-![原论文 p.11 · 视频 6 | 机器人学习将笔放入笔架](assets/auto_pdf_92862c9a_p11.webp)
-![原论文 p.12 · 视频 9 | 机器人学习将罐子堆放到架子上](assets/auto_pdf_92862c9a_p12.webp)
-![原论文 p.13 · 视频 11 | 机器人学习整理工作间](assets/auto_pdf_92862c9a_p13.webp)
-![原论文 p.14 · 视频 14 | 机器人学习收纳厨房用具](assets/auto_pdf_92862c9a_p14.webp)
-![原论文 p.15 · 可引导性。 面对完全相同的一组物体，你只需向机器人示范，就能引导它的行为。这里展](assets/auto_pdf_92862c9a_p15.webp)
-![原论文 p.20 · 视频 25 | 仿人手跟随不同手指示范完成操作，第三组实验](assets/auto_pdf_92862c9a_p20.webp)
-![原论文 p.21 · 视频 27 | 螺丝刀来回交接的持续运行测试](assets/auto_pdf_92862c9a_p21.webp)
-<!-- primary-visual-gallery:end -->
-
 ## 旧范式瓶颈与纯仿真六维元学习机制
 
 主流 VLA 面对现实长尾物体与构型组合受困于预训练稀疏，每次部署新任务仍须重采遥操数据并微调数周；常规单任务仿真训练则容易记忆模拟器隐参数而在真机失效。Machenta 延续 CoRL 2023（Implicit Graph Alignment）、ICLR 2025 最佳论文（Best Paper Award，Instant Policy，arXiv:2411.12633v2）与 Science Robotics 封面论文（MT3，24 小时单次示范学 1,000 项任务）的技术脉络，提出「三重 Bitter Lesson（Triple BitterLesson）」——用算力学习智能、学习如何学习、生成仿真经验——形成与 Rhoda AI、Generalist（GEN-1.5）及 Skild AI（S1）真实数据路线的正面分野：

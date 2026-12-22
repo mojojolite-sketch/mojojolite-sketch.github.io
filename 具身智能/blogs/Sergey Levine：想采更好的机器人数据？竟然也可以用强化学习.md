@@ -30,7 +30,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 
 ## 观点
 
-- 观点：UC Berkeley（Sergey Levine 等）提出数据接种（Data Inoculation, DI），在真机遥操流中叠加有界残差 RL 策略主动诱发临界偏差并促成人手实时纠偏，在 Franka 三项精密任务上将离线 RL 成功率最高拉升 32 个百分点，同时把采集期成功率稳在 94.0%–99.2%，但仍限于单臂小样本且需操作员全程共驾。
+- 观点：==UC Berkeley（Sergey Levine 等）提出数据接种（Data Inoculation, DI），在真机遥操流中叠加有界==残差 RL 策略主动诱发临界偏差并促成人手实时纠偏，在 Franka 三项精密任务上将离线 RL 成功率最高拉升 32 个百分点，同时把采集期成功率稳在 94.0%–99.2%，但仍限于单臂小样本且需操作员全程共驾。
 - 定义：DI 让人类指令 a_t 与接种残差 Δ_t 共享控制执行 ã_t = a_t + αΔ_t（‖Δ_a‖_∞ <= 0.1，对应 3 mm 或 0.01 rad，夹爪与 10% 步骤不扰动），在单回合正常遥操中同步写入「近失败临界态 + 人类恢复动作」。
 - 背景与归属：基于 2026-10-28 UC Berkeley 论文 arXiv:2610.39054 与项目主页整理（ONR 资助）。
 

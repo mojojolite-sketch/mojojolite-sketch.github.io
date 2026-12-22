@@ -27,23 +27,34 @@ research_lens: "tech_arch"
 
 ## 观点
 
-- 观点：==`claude-code-action` 主仓（10,406 Stars，MIT）支持智能模式自动探测与四大云端认证通道，统一承接 GitHub PR/Issue 协作与自动化任务==。
-- 定义：运行 Claude Code 的通用 GitHub App / Action 官方主仓；缺口为仓库快照未完整列出与旧版逐项变更的差异日志。
+- 观点：==`claude-code-action` 主仓支持智能模式探测与四云认证，统一承接 GitHub PR/Issue 协作==（10,406 Stars，MIT）。
+- 定义：运行 Claude Code 的通用 GitHub App（GitHub 官方应用集成载体）/ Action 官方主仓；缺口为仓库快照未完整列出与旧版逐项变更的差异日志。
 - 背景与归属：Anthropic（GitHub 官方主仓，最近推送 2026-12-21，TypeScript）。
 
-## 上代基线与关键增量速览
+## 旧范式痛点与工程基线对照
 
-相较只读镜像组件（`claude-code-base-action`）及早期单模式手动配置方案，主仓 `anthropics/claude-code-action` 将触发识别、交互问答、代码审查与权限控制收口为统一入口：
+在主仓 `anthropics/claude-code-action` 收口之前，团队把编程代理接入 GitHub CI/CD 流水线主要依赖只读薄封装组件（`claude-code-base-action`）或早期 v0.x 单模式配置，在企业工程落地中存在两条明显的基线短板：
+
+1. 触发模式割裂与配置繁琐：早期方案需要维护者为评论问答、PR 审查、Issue Triage（Issue 自动分诊）与 Code Changes（代码改动实现）分别编写独立的触发工作流与提示词，跨场景切换维护成本高。
+2. 认证通道单一且安全隔离不足：传统集成以单一静态 Anthropic API（Anthropic 官方直连模型接口）密钥为主，缺乏免密短期凭证与云厂商原生配额复用能力，企业安全审计与权限回收阻力大。
+
+针对上述痛点，本主仓以「智能模式探测（Intelligent Mode Detection）+ 四云免密认证」作为切入点，在用户自有 GitHub Runner 上完成执行与上下文采集，把交互问答、代码审查、自动分诊与分支提交统一收口至官方 GitHub App；代价转换在于云端免密接入需要仓库管理员预先配置 `APP_ID`（GitHub App 应用唯一标识）、OIDC（OpenID Connect 联合身份认证，用短期令牌替代静态密钥的安全协议）信任关系及对应云平台 IAM 角色权限。
+
+## 能力矩阵与认证边界
 
 | 维度 | 旧版/薄封装基线 | 本主仓当前能力（2026-12-21） |
 | --- | --- | --- |
 | 模式选择 | 需人工显式区分触发工作流 | 智能模式探测（Intelligent Mode Detection），自动切换执行模式 |
-| 认证通道 | 单一静态 API Key 为主 | 直连 API / 工作负载身份联合（OIDC）、AWS Bedrock、Google Vertex AI、Microsoft Foundry |
-| 协作覆盖 | 自定义提示词跑单一任务 | 响应 `@claude` 提及、Issue 指派、PR 代码审查（Review）与代码实现 |
+| 认证通道 | 单一静态 API Key 为主 | 直连 Anthropic API / OIDC、AWS Bedrock、Google Vertex AI（GCP 谷歌云平台）、Microsoft Foundry |
+| 协作覆盖 | 自定义提示词跑单一任务 | 响应 `@claude` 提及、Issue 指派与 Triage、PR 代码审查（Review）与 Code Changes 实现 |
 | 托管定位 | 调用方自行处理安全隔离 | 官方 GitHub App（10,406 Stars / 2,375 Forks），接收全部 PR/Issue |
 
-- 认证与部署弹性 → 同时支持静态 API Key 与免密 OIDC（OpenID Connect 联合身份认证） → ==企业可直接对接自有 AWS Bedrock、Google Vertex AI 或 Microsoft Foundry（Azure AI 托管平台）配额==（失效边界：具体权限与 IAM 配置Configuration 仍需按云厂商文档逐项对齐）。
-- 仓库演进与协作边界 → 承担全部交互式 PR/Issue 工作流，并提供 GitHub API 及文件操作工具 → ==适合作为外部贡献与日常代码审查的统一入口==（失效边界：本快照仅取自首页 README，未涵盖完整历史版本差异表）。
+- 认证与部署弹性 → 同时支持静态 API Key 与免密 OIDC 联合身份认证 → ==企业可直接对接 AWS Bedrock、Vertex AI 或 Microsoft Foundry 配额==（Microsoft Foundry 为 Azure AI 托管平台；失效边界：具体权限与 IAM 配置仍需按云厂商文档逐项对齐）。
+- 仓库演进与协作边界 → 承担全部交互式 PR/Issue 工作流，并提供 GitHub API、进度复选框与结构化 JSON 输出 → ==适合作为外部贡献与日常代码审查的统一入口==（失效边界：默认出于安全约束禁止自动 Approve PR 或跨分支强推）。
+
+## 交叉核查与口径边界
+
+本工作台核查确认，仓库元数据（10,406 Stars、2,375 Forks、MIT 协议、2026-12-21 推送）、四云 OIDC 配置样例及能力限制（禁止自动 Approve PR、仅更新单条初始评论、默认限于当前触发分支）均直接取自仓库 README 与 docs 文档，未纳入外部基准性能跑分。本工作台推断，该主仓通过免密 OIDC 对齐三朵公有云并下沉至用户自有 Runner，意在消除大型企业引入 PR 级编程代理的合规采购障碍。
 
 ---
 

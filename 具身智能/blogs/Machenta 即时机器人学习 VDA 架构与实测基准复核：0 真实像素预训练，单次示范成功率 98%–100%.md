@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：ImChong/Robotics_Notebooks 审计确认，Machenta VDA 证明“纯仿真元学习 + 单次真机示范”在刚体短程压测可达 98%–100%，大幅降低换线门槛；但在开源评估管线与公布控制频率、力反馈前，零微调通用化仅限实验室刚体抓取区。
+- 观点：==ImChong/Robotics_Notebooks 审计确认，Machenta VDA 证明“纯仿真元学习 + 单次真机示范”在刚体短==程压测可达 98%–100%，大幅降低换线门槛；但在开源评估管线与公布控制频率、力反馈前，零微调通用化仅限实验室刚体抓取区。
 - 定义：VDA 在纯仿真期学习示范推断策略，部署时以 1 次真实示范配连续图像流零微调跨 6 种本体与 4 类示教接口迁移。
 - 背景与归属：依托无利益绑定的第三方开源笔记 ImChong/Robotics_Notebooks（2026-11-17），与 Machenta 博客及前作 Instant Policy（arXiv:2411.12633）三方对账。
 

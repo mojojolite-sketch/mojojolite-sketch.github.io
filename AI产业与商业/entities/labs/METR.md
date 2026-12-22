@@ -24,7 +24,7 @@ METR（Model Evaluation and Threat Research，官网 metr.org）是位于美国�
 
 - 哇 leopold的信来了
 
-> 导读要点：观点：SALP 历经 2026 年 7 月 67% 强平回撤后，转向零融资杠杆、全额预付看涨期权与极短回本期（存储/现货算力）策略，但信中 Anthropic 高盈利与 12x 提速叙事超前于 S-1/A-3 与 METR 实测。
+> 导读要点：观点：SALP 三季度净回撤 65.0% 并砍仓 92.2%，仍以看涨期权押注 2027 年万亿 AI 营收。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

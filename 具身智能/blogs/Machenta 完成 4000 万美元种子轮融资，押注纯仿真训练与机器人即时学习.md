@@ -30,14 +30,9 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "sim_synthetic_rl"
 
 ## 观点
 
-- 观点：帝国理工衍生的 Machenta 获 Creandum 与 USV 领投 \$40M 种子轮，其 VDA 绕开真机遥操军备竞赛，靠纯仿真六维随机化训练单次示范元学习函数并跑通零微调跨本体执行，但高摩擦与柔性形变泛化待验。
+- 观点：==帝国理工衍生的 Machenta 获 Creandum 与 USV 领投 \$40M 种子轮，其 VDA 绕开真机遥操军备竞赛，靠纯仿真==六维随机化训练单次示范元学习函数并跑通零微调跨本体执行，但高摩擦与柔性形变泛化待验。
 - 定义：Vision-Demo-Action（VDA）以人类单次真机示范替代语言提示并结合连续图像流闭环控臂，跳过传统 VLA 数周后训练。
 - 背景与归属：综合 Creandum、USV 笔记与 Machenta 官网（2026-10-27）；CEO Edward Johns 与 CTO Vitalis Vosylius 创立于伦敦 King's Cross。
-
-<!-- primary-visual-gallery:begin -->
-![原论文 p.1 · Machenta 完成 4000 万美元种子轮融资，押注纯仿真训练与机器](assets/auto_pdf_cae76cc4_p1.webp)
-![原论文 p.3 · 本轮融资将为 Machenta 提供进一步推进模型研发的资金支持，包括扩充团队、增加算力和扩大仿真训练](assets/auto_pdf_cae76cc4_p3.webp)
-<!-- primary-visual-gallery:end -->
 
 ## 纯仿真元学习路线与真机遥操阵营的正面分叉
 

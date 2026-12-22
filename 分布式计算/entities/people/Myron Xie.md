@@ -28,7 +28,7 @@
 
 - 收录这个
 
-> 导读要点：观点：SemiAnalysis 下修 2027–2030E 全球 AI 加速卡名义支出（-19% 至 -41%，2030E 降至 \$923B）与新增功耗（2030E -34% 至 80.7 GW），Nvidia 2030E 计算营收砍 66%，Broadcom ASIC 仅降 11%，Amazon Trainium 零下修。
+> 导读要点：观点：SemiAnalysis下修2027–2030E全球AI加速卡名义支出19%至41%（2030E降至\$923B）与新增功耗（2030E降34%至80.7 GW），Nvidia 2030E计算营收砍66%，Broadcom ASIC仅降11%，Amazon Trainium零下修。
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）

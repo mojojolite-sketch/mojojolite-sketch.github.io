@@ -27,7 +27,7 @@ origin_domain: "press"
 [本地原件归档](../../../raw/bd0a09c1130e8bc159470931a8c31be9672408addf4fe19a71a23f835f643ed8) · 固定材料版本 `digest-material-bd0a09c1130e8bc159470931a8c31be9672408addf4fe19a71a23f835f643ed8@1` · [一手原站](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) · [触发线索（有新Newin）](https://mp.weixin.qq.com/s/YCSFGyI5zLl0Skg7gbwjJQ)
 
 ## 观点
-- 观点：NuvaCore 在尚无硅片与流片计划的极早期阶段锁定超 \$2.2B 目标估值，定价锚点在于 AI Agent 触发的顺序计算短缺叙事与原 Nuvia 创始班底的执行溢价。
+- 观点：==NuvaCore 在尚无硅片与流片计划的极早期阶段锁定超 \$2.2B 目标估值，定价锚点在于 AI Agent 触发的顺序计算短缺叙事==与原 Nuvia 创始班底的执行溢价。
 - 定义：由前 Apple 首席 CPU 架构师 Gerard Williams III 等人于 2026 年初创立的数据中心通用 CPU 公司，采用 Core First 路径与 WarpCore 微架构，面向 AI Agent 与推理负载提供高能效处理器。
 - 背景与归属：依据 NuvaCore 2026-11-30 A 轮公告、种子轮领投方 Sequoia Capital 专栏及 TechCrunch 报道整理，属融资与招聘语境下的第一人称披露，Arm 既拟战略参投又存在生态竞合。
 

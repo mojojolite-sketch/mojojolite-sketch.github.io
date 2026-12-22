@@ -27,7 +27,7 @@ origin_domain: "exchange"
 [本地原件归档](../../../raw/5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889) · 固定材料版本 `digest-material-5192e0227917a3722d68f8adb46aa11fda5b82e5307f869c57eb081d5f4f5889@1` · [一手原站](https://www.bernsteinresearch.com/report/bitcoin-post-quantum-cryptography-2026-12-03)
 
 ## 观点
-- 观点：Bernstein 研报界定 2026 年末加密量子恐慌的工程边界：11 月 30 日结构化格理论突破未构成对 RSA 或椭圆曲线的即时破译，比特币短期承压主因在于四年周期回调、CLARITY 法案延宕与 11 月 \$6.2Bn ETF 创纪录净流出，中长期难点在约 600 万枚露钥存量币的治理升级。
+- 观点：==Bernstein 研报界定 2026 年末加密量子恐慌的工程边界：11 月 30 日结构化格理论突破未构成对 RSA 或椭圆曲线的即时==破译，比特币短期承压主因在于四年周期回调、CLARITY 法案延宕与 11 月 \$6.2Bn ETF 创纪录净流出，中长期难点在约 600 万枚露钥存量币的治理升级。
 - 定义：区块链挖矿与地址指纹依赖 SHA-256 哈希，所有权依赖椭圆曲线签名（ECDSA / Schnorr）；容错量子机借 Shor 算法威胁已暴露公钥，倒逼协议向抗量子签名迁移。
 - 背景与归属：Bernstein Global Digital Assets 团队 2026-12-03 发布 20 页研报；团队长期看多数字资产并予 Strategy（MSTR）Outperform 与 \$350 目标价，同时覆盖多家联署科技巨头。
 

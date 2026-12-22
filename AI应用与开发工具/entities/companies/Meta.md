@@ -56,7 +56,7 @@
 
 关联文章：[《Meta 收购 Conductor 与多 Agent 沙盒基建：本地 Worktree 边界及云端 MicroVM 版图》](../../blogs/Meta%E6%94%B6%E8%B4%ADConductor%EF%BC%9AAI%E7%BC%96%E7%A8%8B%E7%9A%84%E4%B8%8B%E4%B8%80%E5%9C%BA%E7%AB%9E%E4%BA%89%EF%BC%8C%E6%98%AF%E8%AE%A9%E5%A4%9A%E4%B8%AAAgent%E4%B8%80%E8%B5%B7%E5%B9%B2%E6%B4%BB.md)
 
-> 追查结论摘要：观点：Meta 收购本地多 Agent 编排工具 Conductor（Melty Labs）并将团队并入 MSL，同时 16 天内永久关停 Conductor Cloud；这揭示 AI 编程正裂变为“本地目录调度”与“云端 MicroVM 沙盒”两层市场，传统虚机（VMware）因冷启动慢错失周期，红利流向高核数机密 CPU（AMD/ARM）及边缘沙盒云。
+> 追查结论摘要：观点：Meta收购Conductor并入MSL、16天关停云端，揭示AI编程裂变为本地调度与云端MicroVM两层；传统虚机因冷启动慢错失周期，红利流向机密CPU与边缘沙盒云。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

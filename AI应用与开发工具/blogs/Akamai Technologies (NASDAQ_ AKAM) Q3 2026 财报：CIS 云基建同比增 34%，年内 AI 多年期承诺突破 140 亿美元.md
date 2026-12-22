@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "sandbox_isolation", "pattern_id": "cloud_microvm_sa
 
 ## 观点
 
-- 观点：Akamai Q3 2026 凭 Anthropic 7 年 \\$11.6B 纯 CPU 合约与 \\$19.9B RPO（年内新签 CIS 承诺超 \\$14B）证实，AI Agent 并发工作流已将隔离 CPU 沙盒推升为百亿美元级独立算力资产类别。
+- 观点：==Akamai Q3 2026 凭 Anthropic 7 年 \\$11.6B 纯 CPU 合约与 \\$19.9B RPO（年内新签==CIS 承诺超 \\$14B）证实，AI Agent 并发工作流已将隔离 CPU 沙盒推升为百亿美元级独立算力资产类别。
 - 定义：Akamai（NASDAQ: AKAM）Q3 2026 财报、CIS 云基建（+34% YoY）与 Spin Wasm 沙盒隔离拆解。
 - 背景与归属：核验 SEC 8-K Ex 99.1（42,116 字符）与 2026Q3 Form 10-Q。
 

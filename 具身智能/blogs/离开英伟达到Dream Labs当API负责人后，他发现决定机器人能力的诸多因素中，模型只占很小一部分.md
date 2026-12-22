@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：前 NVIDIA GR00T 早期成员、Dream Labs 研发兼 API 负责人 Kaushil Kundalia 复盘指出，在成熟具身 ML 系统中模型代码至多占 5%，而列式存储、检查点溯源、通道对齐、动作分块与服务化评估等 95% 的周边基建会直接改写消融分数并决定商业可用性上限。
+- 观点：==前 NVIDIA GR00T 早期成员、Dream Labs 研发兼 API 负责人 Kaushil Kundalia 复盘指出，在成熟==具身 ML 系统中模型代码至多占 5%，而列式存储、检查点溯源、通道对齐、动作分块与服务化评估等 95% 的周边基建会直接改写消融分数并决定商业可用性上限。
 - 定义：具身系统工程边界论指缺乏数据模式校验、硬件时序对齐与固定标准评估台时，同一份 VLA 权重在相同机械臂上也会因控制环混杂变量跑出截然不同的真机成绩。
 - 背景与归属：综合 Kaushil Kundalia 工程手记、NeurIPS 2015 技术债论文及 Dream Labs（\$90M 种子轮）Dream-1 API 公开资料整理。
 

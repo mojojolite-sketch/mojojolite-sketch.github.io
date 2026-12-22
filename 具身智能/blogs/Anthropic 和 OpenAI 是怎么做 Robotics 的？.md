@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handhe
 [本地原件归档](../../../raw/68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c) · 固定材料版本 `digest-material-68f59e6084c3a6b5442a09a80dd60a9a7a716b6939a0af0cc19f4f394a7e932c@1` · [一手原站](https://www.anthropic.com/research/claude-plays-robotics) · [触发线索（海外独角兽）](https://mp.weixin.qq.com/s/K7bBLTtdsvVmSkBCYAHfjw)
 
 ## 观点
-- 观点：OpenAI 与 Anthropic 虽均押注通用大模型驱动物理世界，但战略已彻底分道扬镳：OpenAI 走类 Tesla Optimus 的全栈软硬一体重资产路线（自研灵巧手与执行器、百人三班倒数采并并入主研究线）；Anthropic 走轻资产通用底座路线（具身人才编入 Claude 预训练、借 MHS 标准接管存量设备，以仿真闭环驱动演进）。
+- 观点：==OpenAI 与 Anthropic 虽均押注通用大模型驱动物理世界，但战略已彻底分道扬镳：OpenAI 走类 Tesla Optimu==s 的全栈软硬一体重资产路线（自研灵巧手与执行器、百人三班倒数采并并入主研究线）；Anthropic 走轻资产通用底座路线（具身人才编入 Claude 预训练、借 MHS 标准接管存量设备，以仿真闭环驱动演进）。
 - 定义：基于人事履历、岗位结构、数采工厂与 Embody 仿真评测，拆解两大实验室的组织形态、控制接口与创业生态位。
 - 背景与归属：综合海外独角兽截至 2026-11-27 招聘与 LinkedIn 盘点、Anthropic 博客与 Embody 基准、Humanoids Daily、Fortune 与 Business Insider 调查。
 

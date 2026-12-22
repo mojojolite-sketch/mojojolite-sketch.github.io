@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/6a9f0c986eb4634c9275f45627b93ea2a6366872335b78b564f7823f8b7af658) · 固定材料版本 `digest-material-6a9f0c986eb4634c9275f45627b93ea2a6366872335b78b564f7823f8b7af658@1` · [一手原站](https://arxiv.org/abs/2611.36564) · [触发线索（SourceMind）](https://mp.weixin.qq.com/s/5MNBdycw_d3VkBheGfKmPw)
 
 ## 观点
-- 观点：LEAP 将机器人控制从大模型直猜单条轨迹改写为「Lean 4 编写带物理量纲的可行动作集 + 确定性区间算术认证」，在不微调策略权重下将 LIBERO-PRO 成功率由 48.0% 推至 95.0%，但数十秒级求解耗时与未开源源码构成当前工程边界。
+- 观点：==LEAP 将机器人控制从大模型直猜单条轨迹改写为「Lean 4 编写带物理量纲的可行动作集 + 确定性区间算术认证」，在不微调策略权重下==将 LIBERO-PRO 成功率由 48.0% 推至 95.0%，但数十秒级求解耗时与未开源源码构成当前工程边界。
 - 定义：LEAP（arXiv:2611.36564）是南洋理工大学 S-Lab（MMLab@NTU）2026-11 提出的执行前可验证操作策略框架，用同一份编译约束贯通求解、验证与执行。
 - 背景与归属：由 Weichen Fan、Ziwei Liu 等发表于 arXiv（CC BY 4.0），无外部商业资助披露；对比基线引自 2026-11 公开榜单，核心源码尚未开放。
 

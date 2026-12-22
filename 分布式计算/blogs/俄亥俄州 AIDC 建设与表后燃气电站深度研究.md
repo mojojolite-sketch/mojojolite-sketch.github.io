@@ -31,13 +31,9 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 > 用户关注点（TG）：尽量收录完整哈
 
 ## 观点
-- 观点：2026-11-19 OPSB 核准 Ashville（800 MW）与 Fairfield（1,350 MW），将俄州已批数据中心 BTM 燃气净出力推至 3.49 GW，确立美国第二极；但受限于技工、中部 6%–9% 剩余 PM2.5 空间与 2027 年 OPSB 重组，基准兑现 7–9 GW（占 25–29 GW 规划 25%–35%）。
+- 观点：==2026-11-19 OPSB 核准 Ashville（800 MW）与 Fairfield（1,350 MW），将俄州已批数据中心 B==TM 燃气净出力推至 3.49 GW，确立美国第二极；但受限于技工、中部 6%–9% 剩余 PM2.5 空间与 2027 年 OPSB 重组，基准兑现 7–9 GW（占 25–29 GW 规划 25%–35%）。
 - 定义：表后燃气供电（BTM）指场内自建燃机、往复机或 SOFC，绕开 PJM 4 年以上并网排队与 AEP 担保的路径。
 - 背景与归属：WNT Energy Research 2026-11 编制、Tony Hwong 12-04 发布（截止 11-27），锚定 AEP、EIA、PJM、FERC、OPSB、Ohio EPA 与 BLS。利益披露：WNT 签有东方 G50 推广协议。
-
-<!-- primary-visual-gallery:begin -->
-![原论文 p.1 · WATER READINESS](assets/auto_pdf_80a5c795_p1.webp)
-<!-- primary-visual-gallery:end -->
 
 ## 旧范式痛点与俄亥俄供电基线对照
 - 常规并网排队与容量危机：跨州电网运营商 PJM 常规并网排队超 4 年，地方公用事业 AEP Ohio 截至 2026-02-12 签约数据中心用电服务协议（ESA）达 17,861 MW，逼近其历史峰荷（8,000–10,500 MW）两倍。PJM 2028/2029 基础残余拍卖（BRA，备用容量拍卖）短缺 6,831.3 MW 无强迫停运等效容量（UCAP），按 \$325.00/MW-日上限出清，总费用 \$164 亿（天然气占 46%）。联邦能源监管委员会（FERC）批复的加急并网通道（EIT）仅批电源不批负荷且 3 年商业投运日（COD）周期难解近渴，倒逼开发商转向场内表后供电（BTM）。

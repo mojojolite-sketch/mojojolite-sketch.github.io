@@ -35,6 +35,7 @@
 
   const tocList = document.getElementById('ts-toc-list');
   const contentEl = document.querySelector('.md-render');
+  const sidebarEl = document.querySelector('.reader-sidebar');
   if (tocList && contentEl) {
     const headings = Array.from(contentEl.querySelectorAll('h2'));
     tocList.innerHTML = headings.map((h, idx) => {
@@ -43,13 +44,42 @@
       const label = (h.textContent || '').replace(/\s+/g, ' ').trim();
       return `<li><a href="#${h.id}" class="reader-toc-link ${isH3 ? 'toc-h3' : 'toc-h2'}" data-ts-toc="${h.id}">${label.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}</a></li>`;
     }).join('');
+
+    const syncTocMask = () => {
+      const hasMore = (tocList.scrollHeight - tocList.scrollTop - tocList.clientHeight) > 4;
+      tocList.classList.toggle('has-more-below', hasMore);
+    };
+    tocList.addEventListener('scroll', syncTocMask, { passive: true });
+    window.addEventListener('resize', syncTocMask, { passive: true });
+
+    if (sidebarEl && !sidebarEl.querySelector('.reader-toc-toggle')) {
+      const toggleBtn = document.createElement('button');
+      toggleBtn.type = 'button';
+      toggleBtn.className = 'reader-toc-toggle';
+      toggleBtn.setAttribute('aria-expanded', 'false');
+      toggleBtn.innerHTML = `<span>章节目录（${headings.length} 节）</span><span class="reader-toc-caret" aria-hidden="true">▾</span>`;
+      toggleBtn.addEventListener('click', () => {
+        const nextOpen = !sidebarEl.classList.contains('is-mobile-open');
+        sidebarEl.classList.toggle('is-mobile-open', nextOpen);
+        toggleBtn.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+        if (nextOpen) requestAnimationFrame(syncTocMask);
+      });
+      sidebarEl.insertBefore(toggleBtn, sidebarEl.firstChild);
+    }
+
     tocList.addEventListener('click', ev => {
       const a = ev.target.closest('[data-ts-toc]');
       if (!a) return;
       ev.preventDefault();
+      if (sidebarEl && window.innerWidth <= 760) {
+        sidebarEl.classList.remove('is-mobile-open');
+        const tb = sidebarEl.querySelector('.reader-toc-toggle');
+        if (tb) tb.setAttribute('aria-expanded', 'false');
+      }
       const target = document.getElementById(a.getAttribute('data-ts-toc'));
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
+    requestAnimationFrame(syncTocMask);
   }
 
   if (contentEl && typeof document.createTreeWalker === 'function') {

@@ -28,40 +28,64 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 [本地原件归档](../../../raw/1ccff8163f832299d353a768390f0c1f717f6ccaf6c5689e492836db787b5f18) · 固定材料版本 `digest-material-1ccff8163f832299d353a768390f0c1f717f6ccaf6c5689e492836db787b5f18@1` · [一手原站](https://www.flowengineering.com/product/agents) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/7z5xDM2t6YsF1fvU8FP7Gw)
 
 ## 观点
-- 观点：工业级 Agentic 系统工程落地的关键在于==确定性图谱底座、受限作用域 Markdown Skills 与确定性 Python 脚本合并门禁的协同约束==，但有效性高度依赖图谱关联边完整性，且生产环境误报率与 ROI 仍缺实测。
-- 定义：Flow Engineering（Flow v3）以 Systems Graph（系统图谱）为单一事实源，经事件驱动 Automations 调度专业化 Agents，并将全部变更隔离在分支与人工审批护栏内。
-- 背景与归属：核自 Flow Engineering 官方文档、Flow v3 产品页及 CEO Pari Singh 公告；利益披露：系商业平台供应商官方文档，英文手册 PDF 仍处表单门禁（unavailable）。
-## 一、旧范式痛点与工程基线对照：Systems Graph 与分层 Markdown Skills
-- 旧范式痛点与工程基线对照：在传统硬件研发的 ALM（应用生命周期管理）与 MBSE（基于模型的系统工程）基线流程中，需求文档、CAD（计算机辅助设计）几何模型、嵌入式代码、合规规范与测试用例散落在彼此孤立的工具中；一旦上游参数调整，跨子系统波及分析高度依赖工程师人工排查与邮件对齐，极易遗漏下游耦合约束。若直接将通用大模型接入零散文档，又会因缺少强类型依赖关系而产生幻觉或越权改写主干基线。Flow v3 的机制在于以确定性图谱承接事实关系，以受限作用域规则约束模型行为。
-- 跨子系统依赖显式化：Systems Graph 将需求、接口、CAD 几何、代码、测试与风险抽象为带 Owner（责任人）的条目与有向关系，经 Table、Tree、Reader、Diagram 四种视图投影同一实体。==图谱若缺失连线，Agent 与工程师同样无法推导变更影响边界==。
+
+- 观点：==工业级 Agentic 系统工程落地依赖确定性图谱、分层 Skills 与 Python 合并门禁协同==，但有效性受制于图谱关联边完整性，且生产误报率与 ROI 仍缺实测。
+- 定义：Flow Engineering（Flow v3）以 Systems Graph（系统图谱）为单一事实源，经事件驱动 Automations 调度专业化 Agents，并将全部变更隔离在 Branches（隔离变更分支）与人工审批护栏内。
+- 背景与归属：核自 Flow Engineering 官方文档、Flow v3 产品页及 CEO Pari Singh 公告（红杉资本 Roelof Botha 等参投 \$50M B 轮）；利益披露：系商业平台供应商官方文档，英文手册 PDF 仍处表单门禁（unavailable）。
+
+## 旧范式痛点与工程基线对照
+
+在传统硬件研发的 ALM（应用生命周期管理）与 MBSE（基于模型的系统工程）基线流程中，复杂机电与自动驾驶项目存在两条突出的工程短板：
+
+1. 跨工具链割裂与人工排查漏检：需求文档、CAD（计算机辅助设计）几何模型、嵌入式代码、合规规范与测试用例散落在彼此孤立的工具中；一旦上游参数调整，跨子系统波及分析高度依赖系统工程师（Systems Engineer）人工抽检与邮件对齐，极易遗漏下游耦合约束。
+2. 通用大模型直连文档易致幻觉与越权：若直接把通用大模型接入零散文件，模型缺少强类型依赖关系，既容易漏算跨子系统影响，又可能越权改写主干基线。
+
+Flow v3 的切入点在于以确定性 Systems Graph 承接事实关系，以受限作用域纯文本 Markdown Skills 约束模型行为，并把一切写入隔离在 Branches 中等待人类审批；其代价转换在于团队必须持续维护上游条目与有向连线，否则图谱缺口会直接限制代理推理上限。具体拆解为两层机制：
+
+- 跨子系统依赖显式化：Systems Graph 将需求、接口、CAD 几何、代码、测试与风险抽象为带 Owner（责任人）的条目与有向关系，经 Table、Tree、Reader、Diagram 四种视图投影同一实体。图谱若缺失连线，Agent 与工程师同样无法推导变更影响边界。
 - 分层作用域与防漂移：平台以纯文本 Markdown Skills（以 Markdown 编写的可版本化规则指令）编码命名规范与合规标准（汽车功能安全标准 ISO 26262、航空软件标准 DO-178C、欧洲航天标准 ECSS、军用标准 MIL-STD）；对话面板显式展示 `Loaded skill` 确认加载版本，且 Skill 仅附加指令，不额外授予数据修改权。
-  - 组织级（`Organizational Skills` / `FLOW.md`）：仅管理员可改，对全项目对话与后台 `Automations` 生效，新建衍生项目自动继承。
-  - 个人级（`Personal Skills` / `My FLOW.md`）：仅限本人对话与子代理，严格排除在后台 `Automations` 之外，记入 Personal Log 且不覆盖组织规则。
-## 二、专业化 Agents 与沙盒基础设施
+  - 组织级（`Organizational Skills` / `FLOW.md`，组织级全局规则文件）：仅管理员可改，对全项目对话与后台 `Automations` 生效，新建衍生项目自动继承。
+  - 个人级（`Personal Skills` / `My FLOW.md`，个人级私有规则指令）：仅限本人对话与子代理，严格排除在后台 `Automations` 之外，记入 Personal Log 且不覆盖组织规则。
+
+- 跨工具链割裂与大模型无类型幻觉 → Systems Graph 显式建模依赖并叠加分层 `FLOW.md` 约束 → ==变更影响可沿有向边追溯，但图谱缺边仍会锁死推理边界==。
+
+## 专业化 Agents 与沙盒基础设施
+
 Flow v3 产品化三类主力代理及跨工具对齐能力（门禁手册提及的测试用例初稿 70% 可用率与 12 步错误累积待原版 PDF 核验）：
+
 - Impact Analysis Agent（影响分析代理，Beta，默认关闭）：沿 Systems Graph 追踪变更波及树（如电机峰值扭矩由 380 Nm 升至 420 Nm 自动标出冷却水道与定子孔径变更），分级输出 `Severe impact` 与 `Moderate impact`。
 - Budget 与 Compliance Agents：Mass/Cost/Power Budget Agent 自动核算克数、瓦特与美元余量（如捕获 180 g 增重跌破阈值）；Safety + Regulatory Compliance Agent 加载合规 Skills，按最高 ASIL（汽车安全完整性等级）排序证据缺口。
 - 跨工具双向对齐：BMS（电池管理系统）固件工程师在 GitHub 提 PR 改电池充电温度上限后，Flow 代理直接在 PR 比对 `Battery Thermal Limits` 标出冲突，并自动指派固件与电池工程师协审。
 - 沙盒与防膨胀设施：内置 Pyodide（浏览器端运行的 Python WebAssembly 沙盒）执行确定性 Python 质量汇总与公差叠加；Finder 只读子代理划界检索不污染主上下文；支持按会话切换 Claude、GPT 与 Grok（Auto、Fast、Fastest 档位）；写入默认关闭须 Opt-in（显式开启）；确认挂起超 2 分钟自动跳过阻塞分支。
-## 三、事件驱动 Automations 与 Harness 护栏
+
+## 事件驱动 Automations 与 Harness 护栏
+
 - 7 类触发器（单自动化最多 20 个）：涵盖外部事件（Slack、GitHub、GitLab、Bitbucket PR、Onshape CAD）、`Branch is reviewed`（默认 `Plan before executing`）、项目变更 5 分钟轮询（自身写入不触发死循环）、定时、右键手动、文档导入完成及 Webhook/API。
-- 权力边界铁律：每条规则可切 `Agent` 或确定性 `Script`（Python）模式，==唯有只读确定性 Script 允许勾选 `Required to merge` 硬阻断合并==，防止模型波动锁死流水线；AI Agent 限用 `Suggest only` 或写专用分支（如 `auto/spec-v5`、`auto/cooling-loop`）。
-- 三级授权与可观测运维：对话端分 `Ask first`（默认）、`Auto-accept` 与 `Super user`（单轮授权，分支保护仍弹窗确认）；`Activity Log` 追踪运行与外部事件状态，`Findings` 按 `Open`、`Dismissed`、`Resolved` 去重；官方警示 `Branches do not reverse` 外部工具已发动作。
-- 客户实证与门禁边界：已披露 Rivian 7 个月扩至 1,500 名工程师且每周数百万次 API 调用（另有 Anduril、Joby Aviation、RV Tech、Stoke Space）；手册 Harness（代理运行护栏框架）四层（上下文、指令、连接、护栏）与 7 项自检细则待取回 PDF 核验。
+- 权力边界铁律：每条规则可切 `Agent` 或确定性 `Script`（Python）模式，唯有只读确定性 Script 允许勾选 `Required to merge` 硬阻断合并，防止模型波动锁死流水线；AI Agent 限用 `Suggest only` 或写专用分支（如 `auto/spec-v5`、`auto/cooling-loop`）。
+- 三级授权与可观测运维：对话端分 `Ask first`（默认）、`Auto-accept`（免计划审批自动执行模式）与 `Super user`（单轮授权，分支保护仍弹窗确认）；`Activity Log` 追踪运行与外部事件状态，`Findings` 按 `Open`、`Dismissed`、`Resolved` 去重；官方警示 `Branches do not reverse` 外部工具已发动作。
+- 客户实证与门禁边界：已披露美国电动车厂商 Rivian 在 7 个月内扩至 1,500 名工程师且每周数百万次 API 调用（另有 Anduril、Joby Aviation、RV Tech、Stoke Space）；手册 Harness（代理运行护栏框架）四层（上下文、指令、连接、护栏）与 7 项自检细则待取回 PDF 核验。
+
+- 模型概率波动锁死流水线风险 → 硬阻断合并仅限只读确定性 Python `Script`，AI 限专用分支与人工审批 → ==Rivian 7 个月扩至 1,500 名工程师、周调用数百万次==。
+
 ## 横向对比
+
 | 维度 | Flow Engineering (Flow v3) | Uber Agent Skills (aifx) | Siemens STAR-CCM+ 2612 / NVIDIA CANTO |
 | --- | --- | --- | --- |
 | 场景定位 | 跨部门硬件 ALM/MBSE 上位协调栈 | 软件研发 5,300+ `SKILL.md` 规模治理 | 单物理域 CFD 求解器 MCP / NURBS 加速 |
 | 上下文底座 | 强类型 Systems Graph（多视图单一事实源） | 扁平代码库 + 三段按需加载 + Code Mode | 单算例物理配置或参数化曲面 |
 | 质量与安全门禁 | 组织/个人规则隔离 + 分支隔离 + 确定性 Python 合并阻断 | 5%/80%/15% 盲判轨迹评测（70%–90% 通过率） | 物理求解器确定性收敛校核 |
 | 实证与未披露项 | Rivian 1,500 工程师；未披露误报率、MTTD 与周期缩减 | 数仓盲判胜率 87%，月均超百万次调用 | 聚焦单工具提速，不承担跨系统需求追溯 |
+
 ## 工程边界与可复现条件
+
 - 图谱完整性前置依赖：Systems Graph 的影响传播与合规排序完全取决于上游条目与有向关系的维护覆盖率；若跨团队接口、CAD 参数与固件约束未持续挂接至同一图谱，任何代理都无法补全缺失的工程依赖。
 - 外部工具副作用不可逆：分支机制仅隔离平台内部数据变更，无法撤回已发往 Slack、GitHub 或外部 Webhook 的写操作；工程团队复现自动化流时，需先在 `Suggest only` 与只读脚本模式完成规则校准，再逐步放开写分支权限。
 - 确定性门禁拆分与运维基线：可复现的千人级产线治理需将硬性合规校验下沉为只读 Python `Script`，把 AI Agent 严格限定在差异发现与草拟层，并配套 `Activity Log`、`Findings` 去重及管理员对 `Organizational Skills` 的变更评审。
+
 ## 交叉核查与口径边界
-- 门禁手册边界（本工作台核查）：《Agentic Systems Engineering Handbook》英文完整版 PDF 置于邮箱表单门禁后（`unavailable`），测试用例 70% 可用率、30 页规范与 12 步错误累积暂未逐字核对。
-- 产线实效缺口（本工作台核查）：官方文档未披露真实产线 Agent 误报率、平均检测时间（MTTD）及对照实验周期缩减数据（`not_disclosed`），替换传统 ALM/PLM 的 ROI 仍待更多实证。
+
+- 门禁手册与实效缺口：本工作台核查确认，《Agentic Systems Engineering Handbook》英文完整版 PDF 置于邮箱表单门禁后（`unavailable`），测试用例 70% 可用率、30 页规范与 12 步错误累积暂未逐字核对；官方文档亦未披露真实产线 Agent 误报率、平均检测时间（MTTD）及对照实验周期缩减数据（`not_disclosed`）。
+- 商业替换边界：本工作台推断，Flow v3 在高复杂度硬件组织中更适合作为上位协调与追溯层切入，全面替换传统 ALM/PLM 的 ROI 仍待第三方产线实证。
 
 ---
 

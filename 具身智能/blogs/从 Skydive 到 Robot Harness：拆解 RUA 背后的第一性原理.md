@@ -26,8 +26,8 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 
 ## 观点
 
-- ==观点==：模型越来越强能缩减手写模板与工具包装，却无法仅靠内部计算观测物理后果或跨越时间延迟；只要外部环境受信息不全、时间流逝、参考系与不可逆性约束，Robot Harness 就必须承接状态、许可、执行与独立验收四重责任。
-- ==定义==：RobotsHub（RBH）从 Skydive 操作仿真机器人出发，对 RUA（Robot-Use Agent，沿用 Phillip Isola 视角）与 Robot Harness 进行的第一性原理架构推导。
+- 观点：==模型越来越强能缩减手写模板与工具包装，却无法仅靠内部计算观测物理后果或跨越时间延迟==；只要外部环境受信息不全、时间流逝、参考系与不可逆性约束，Robot Harness 就必须承接状态、许可、执行与独立验收四重责任。
+- 定义：RobotsHub（RBH）从 Skydive 操作仿真机器人出发，对 RUA（Robot-Use Agent，沿用 Phillip Isola 视角）与 Robot Harness 进行的第一性原理架构推导。
 - 背景与归属：微信公众号原创约 1.4 万字技术文章（2026-12-18，资料核对至 2026-12-17），未自行复跑引用实验。
 
 <!-- primary-visual-gallery:begin -->

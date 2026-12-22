@@ -30,7 +30,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci
 
 ## 观点
 
-- 观点：Montaj v5.44.0 将 AI 视频代理的底层渲染从可用原型推向工程可控，通过后拼接时序滤镜、亚像素关键帧插值与静默降级拦截补齐出片质量短板，同时以约 2.4x 移动元素编码耗时换取画质平滑。
+- 观点：==Montaj v5.44.0 将 AI 视频代理的底层渲染从可用原型推向工程可控，通过后拼接时序滤镜、亚像素关键帧插值与静默降级拦截补齐==出片质量短板，同时以约 2.4x 移动元素编码耗时换取画质平滑。
 - 定义：Montaj 是面向 AI Agent 的开源 CLI 视频编辑器（CLIP），以 project.json 协同 React、Puppeteer 与 ffmpeg 渲染。
 - 背景与归属：作者 Sam Padilla 维护（利益披露：其创立的 By Crux 基于该开源引擎运营商业版）。
 

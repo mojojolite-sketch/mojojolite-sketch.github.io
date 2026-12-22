@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/1a952196f48588f1d82c4f6b5a763a96d51eab758e87afc410e9e41c24a715bb) · 固定材料版本 `digest-material-1a952196f48588f1d82c4f6b5a763a96d51eab758e87afc410e9e41c24a715bb@1` · [一手原站](https://www.youtube.com/watch?v=rz5eV70xtvM) · [触发线索（罗博脉动 RoboVibe）](https://mp.weixin.qq.com/s/CRSbVewI4-pj5y-Cg-634A)
 
 ## 观点
-- 观点：Jeannette Bohg 团队经 SimToolReal、Play2Perfect 与 EigenDEXplore 跑通 22+7 自由度灵巧手 60 Hz 零样本手内重定向与 0.5 mm 装配；但纯视觉 6-DoF 跟踪占失败 44% 且迫使微零件放大打印，端侧高频触觉闭环才是超越夹爪的决胜点。
+- 观点：==Jeannette Bohg 团队经 SimToolReal、Play2Perfect 与 EigenDEXplore 跑通 22+7==自由度灵巧手 60 Hz 零样本手内重定向与 0.5 mm 装配；但纯视觉 6-DoF 跟踪占失败 44% 且迫使微零件放大打印，端侧高频触觉闭环才是超越夹爪的决胜点。
 - 定义：三项研究是斯坦福 IPRL 面向 22+7 DoF 灵巧手的 Sim2Real RL 控制体系，破解遥操作难与固定抓取吞吐瓶颈。
 - 背景与归属：Jeannette Bohg（Stanford CS 副教授、Meta FAIR 世界建模 Tech Lead）2026-12-03 Montreal Robotics 演讲，对应 arXiv 2602.16863/2606.26428/2610.07681；高校研究，未涉产线 MTBF 或成本。
 

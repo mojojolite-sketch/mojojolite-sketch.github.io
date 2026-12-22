@@ -25,7 +25,7 @@ origin_domain: "sec"
 
 ## 观点
 
-- 观点：Ouster 2026Q3 营收 \\$59.33M（+50.1% YoY）、Adjusted EBITDA -\\$3.39M 及 \\$421M 零负债现金确立西方非车规物理 AI 传感器稳健底盘，Q4 指引 \\$61M–\\$64M；但剥离 \\$3.29M Royalties 后纯产品 Non-GAAP 毛利率仅 43.51%，2027 年重估取决于 Rev8 放量与软件栈提价转化。
+- 观点：==Ouster 2026Q3 营收 \\$59.33M（+50.1% YoY）、Adjusted EBITDA -\\$3.39M 及 \==\$421M 零负债现金确立西方非车规物理 AI 传感器稳健底盘，Q4 指引 \\$61M–\\$64M；但剥离 \\$3.29M Royalties 后纯产品 Non-GAAP 毛利率仅 43.51%，2027 年重估取决于 Rev8 放量与软件栈提价转化。
 - 定义：Ouster 2026Q3 Form 8-K Exhibit 99.1 业绩公告与 Non-GAAP 盈利质量拆解（合并 Stereolabs ZED 视觉产品线）。
 - 背景与归属：SEC CIK 0001816581 法定业绩公告；聚焦仓储 AMR、交通与国防非车规市场，对比中系车规 ASIC 路径。
 

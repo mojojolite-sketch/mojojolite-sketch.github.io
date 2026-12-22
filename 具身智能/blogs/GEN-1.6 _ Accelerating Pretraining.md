@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "pb_video_dat
 [本地原件归档](../../../raw/472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3) · 固定材料版本 `digest-material-472c43516c3f9e1df5d37107883e8811f371749637bf094d4c1cd998a21ac5b3@1` · [一手原站](https://generalistai.com/blog/gen-1.6)
 
 ## 观点
-- 观点：Generalist AI 发布的具身基础模型 GEN-1.6 通过算法与架构改进将预训练算力效率提升 71 倍，仅耗前代 GEN-1.5 1.4% 算力、训练 1 天即在留出验证集反超耗时 8 个月的 GEN-1.5，并将长上下文记忆召回从 20% 推至 99%；但官方仅披露内部离线指标，真机闭环收益仍待验证。
+- 观点：==Generalist AI 发布的具身基础模型 GEN-1.6 通过算法与架构改进将预训练算力效率提升 71 倍，仅耗前代 GEN-1.==5 1.4% 算力、训练 1 天即在留出验证集反超耗时 8 个月的 GEN-1.5，并将长上下文记忆召回从 20% 推至 99%；但官方仅披露内部离线指标，真机闭环收益仍待验证。
 - 定义：GEN-1.6 是 Generalist AI 于 2026-12-08 推出的具身预训练模型，面向大规模物理交互数据引擎加速迭代。
 - 背景与归属：Generalist AI Blog 官方 1 分钟简报（Accelerating Pretraining），含 Early Access Partners 与 API 等候名单及招聘导流。
 

@@ -89,7 +89,7 @@
 
 关联文章：[《Guardant Health 2026Q3 拆解：Shield 放量、专利败诉与 WGS MRD 转型》](../../blogs/Guardant_%E7%99%8C%E7%97%87%E6%97%A9%E7%AD%9B%E5%A5%BD%E5%95%8A%EF%BC%8C%E5%BE%97%E5%81%9A%E5%95%8A.md)
 
-> 追查结论摘要：观点：Guardant Health 2026Q3 营收增 36.1% 至 \$3.61 亿且 Shield 筛查单季放量 180.1%，但 TwinStrand 专利终审判赔超 \$2.45 亿加 6% 提成、血液早筛对晚期腺瘤仅 13.2% 的解剖屏障及 Natera MRD 压制构成三重制约。
+> 追查结论摘要：观点：Guardant Health 2026Q3营收增36.1%至\$3.61亿，专利判赔与早筛屏障制约盈利；Shield单季放量180.1%且MRD转向全基因组。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

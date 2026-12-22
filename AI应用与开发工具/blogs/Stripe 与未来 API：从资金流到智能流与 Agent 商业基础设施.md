@@ -32,7 +32,7 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "api_native
 - 定义：a16z 对 Stripe 的战略剖析，梳理多模型路由、实时计量与机器支付原语，缺口在于并购对价均为据报口径。
 - 背景与归属：The a16z Show（Alex Immerman & Michael McGuiness，2026-12-17）。
 
-## 主旨命题、定义与操作框架
+## 命题界定、主旨定义与操作框架
 
 文章反驳了把 Stripe 仅视为支付公司的判断，引述联合创始人 Patrick 与 John Collison（Stripe 兄弟创始人，分别任 CEO 与总裁）的定性：「资本与智能正成为支撑每家企业的两条数字流」。Stripe 处理支付量已超全球互联网（Internet，即支撑跨国数字交易的开放网络）GDP 的 1.7%，拥有超十款年化净收入破 \$100M 的产品，服务 Amazon、80% 的 Nasdaq 100、近半数 Fortune 500 与 88% 的 Forbes AI 50。
 
@@ -61,6 +61,10 @@ stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "api_native
 
 - 应用层收紧 vs 基础设施层开放 → Google 宣布自 2027 年 2 月起要求 Agent 经受管 MCP 或 CLI 访问 Workspace（直连传统 REST，即表述性状态转移接口将遭限流，且 Gmail/Drive 衍生记忆须 30 天删除） → ==Stripe 无脆弱 UI 需捍卫，反过来向 Agent 敞开底层原语==（失效边界：企业级权限与合规审计仍需配套治理）。
 - 初创队列爆发与慢变量复利 → Collison 兄弟称 2026-01-01 为「奇点第一天」：周增新企业同比翻倍（十五年首次），2026 队列中位收入较 2025 高 50%（2025 较 2024 高 70%） → ==Token 支出预计从占运营费用 1% 升至 5%–20%，转化为可计量 API 交易==（失效边界：长期复利仍需慢速基础层沉淀）。
+
+## 交叉核查与口径边界
+
+本工作台核查：文章源自 The a16z Show（2026-12-17），文中 OpenRouter（据报 \$7.5B）、Metronome（据报 \$1B）与 Bridge（据报 \$1.1B）并购对价均为媒体据报口径；1.7% 全球互联网 GDP、超十款年化净收入破 \$100M 产品、Link Cyber Monday 115 倍与 2026 队列增速源自 Stripe 披露或访谈引述，未附第三方审计报告。本工作台推断：Stripe 无应用层界面包袱，向 Agent 开放底层路由与计费原语顺风清晰，但多模型路由与计费整合后的企业级权限治理及毛利留存仍待 2027 年实证检验。
 
 ---
 

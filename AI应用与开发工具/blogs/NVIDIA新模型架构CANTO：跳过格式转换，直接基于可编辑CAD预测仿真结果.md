@@ -27,7 +27,7 @@ origin_domain: "arxiv"
 [本地原件归档](../../../raw/fa89134c15065c4220d6285fe02c35dd2a6b4df3c9c849392eae87e166a2a87b) · 固定材料版本 `digest-material-fa89134c15065c4220d6285fe02c35dd2a6b4df3c9c849392eae87e166a2a87b@1` · [一手原站](https://research.nvidia.com/labs/aie/canto/) · [触发线索（AIE 加速工业进化）](https://mp.weixin.qq.com/s/0ln15BvQiEc-zn_8vY0Rig)
 
 ## 观点
-- 观点：CANTO 打通「NURBS 参数化几何 → 连续物理场 → CAD 参数梯度反传」全可微链路，在 HiLiftAeroML 上将表面压力误差压低 19.8%；但复杂 STEP 装配体单核去裁剪耗时达 2,800 秒（端到端加速比由 900x 压回 50x），短期最先落地于高参数化早期气动寻优。
+- 观点：==CANTO 打通「NURBS 参数化几何 → 连续物理场 → CAD 参数梯度反传」全可微链路，在 HiLiftAeroML 上将表面压==力误差压低 19.8%；但复杂 STEP 装配体单核去裁剪耗时达 2,800 秒（端到端加速比由 900x 压回 50x），短期最先落地于高参数化早期气动寻优。
 - 定义：NVIDIA Research 提出的 CAD 原生 Transformer 神经算子（arXiv:2609.36806），直接编码 NURBS 控制点、权重与节点向量跳过网格采样预测物理场并支持可微逆向设计。
 - 背景与归属：NVIDIA LPR Lab（Neil Ashton、Jan Kautz、Jean Kossaifi 等）2026-09-29 提交；测试在公开基准完成且未开源权重，天然强化 H100/GB200 替代 CPU 前处理。
 

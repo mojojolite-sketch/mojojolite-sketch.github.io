@@ -29,14 +29,12 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "edge_onboard
 
 ## 观点
 
-- 观点：Ouster 全资子公司 Stereolabs 发布 ZED Box 2 与 ZED Box 2 Max 加固型边缘平台，以定制 NVIDIA Jetson 载板（Orin NX / AGX Thor）、8 路 GMSL2 硬件同步与预装 ZED SDK 拉开 US\$1,799 至 US\$7,999 价格梯队，借端侧 VLA 算力入口捆绑自家相机与数字激光雷达出货。
+- 观点：==Ouster 全资子公司 Stereolabs 发布 ZED Box 2 与 ZED Box 2 Max 加固型边缘平台，以定制 NVI==DIA Jetson 载板（Orin NX / AGX Thor）、8 路 GMSL2 硬件同步与预装 ZED SDK 拉开 US\$1,799 至 US\$7,999 价格梯队，借端侧 VLA 算力入口捆绑自家相机与数字激光雷达出货。
 - 定义：ZED Box 2 系列是面向 AMR、机械臂与人形机器人的嵌入式边缘 AI 主机，单机整合多目 3D 视觉、激光雷达融合与端侧模型推理。
 - 背景与归属：2026-10-27 由巴黎 Stereolabs（Ouster, Nasdaq: OUST 于 2026-02-04 收购）发布，CTO Edwin Azzam 发言，整机原产地法国（COO: FRANCE）；源自 Ouster IR 与官方商城。
 
 <!-- primary-visual-gallery:begin -->
-![原论文 p.2 · 原生支持8路GMSL2摄像头，硬件同步实现全向感知](assets/auto_pdf_15b4f21c_p2.webp)
 ![原论文 p.3 · ZED Box 2 系列采用紧凑型创新散热黑色铝合金外壳，可在 - 20℃至 + 50℃的严苛环境中稳定](assets/auto_pdf_15b4f21c_p3.webp)
-![原论文 p.4 · 修改于2026年10月28日](assets/auto_pdf_15b4f21c_p4.webp)
 <!-- primary-visual-gallery:end -->
 
 ## 双线四档 SKU 算力阶梯与精度口径隔离

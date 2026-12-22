@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 
 ## 观点
 
-- 观点：KAIST 提出无未来想象世界动作模型 DreamFree（FRD），以冻结视频扩散教师中间层特征蒸馏替代测试期视频生成，使 14B 骨干在单卡 H200 跑出 11 Hz（91 ms/chunk，较 DreamZero 提速 17.8x），RoboCasa 达 74.4%、DROID 真机 64%；但真机限于分布内且跨本体仅仿真验证。
+- 观点：==KAIST 提出无未来想象世界动作模型 DreamFree（FRD），以冻结视频扩散教师中间层特征蒸馏替代测试期视频生成，使 14B 骨==干在单卡 H200 跑出 11 Hz（91 ms/chunk，较 DreamZero 提速 17.8x），RoboCasa 达 74.4%、DROID 真机 64%；但真机限于分布内且跨本体仅仿真验证。
 - 定义：基于未来表示蒸馏（Future Representation Distillation，arXiv:2611.04527v2）的 Imagination-free World Action Models（WAMs）架构。
 - 背景与归属：KAIST（Jaehyeong Jo、Sangwon Jang、Sihyun Yu、Seonghyeon Ye 等）学术论文；对前作 DreamZero 完成关键范式修正。
 
@@ -54,9 +54,9 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_m
 - 无动作视频跨技能与跨本体迁移（Q5，每任务 20 局）：在 RoboCasa 原子技能策略中混入无动作复合任务视频，成功率由 0% 升至 21.7%（不加 L_distill 仍为 0%）；在 RoboTwin 中用双臂 Franka Panda 复合任务视频预训练编码器后只拿 ALOHA-AgileX 原子动作微调动作头，跨本体复合任务均值由 6.7% 跳升至 30%；训练后用 10 条纯视频单卡 H200 冻结动作头微调编码器约 10 分钟即可迁移部分组合任务，但若基础策略不会底层原子动作（如开柜门），纯视频微调编码器无法补全缺失运动原语。
 
 ## 实验室谱系与架构收敛坐标（本工作台核查）
-- 结合库内 [GR00T 2 / DreamZero 技术演进](GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md) 与。
+- 结合库内 GR00T 2 / DreamZero 技术演进（`GR00T%202%20Official%20Technical%20Release_%20Scaling%20World-Action%20Models%20on%20402%2C000%20Hours%20of%20Human%20Video%20with%20X-Adapt%20%26.md`） 与。
 
-[UniFlowWAM](%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md) 可见，WAM 领域在 2026 年下半年正沿两条互补分支解决「测试期生成未来视频太慢且易漂移」问题：NVIDIA 内部通过 GR00T 2 Turbo 将骨干压至 2B + 1/4 压缩 VAE 塞进 Jetson Thor（124 ms），而 KAIST 与 Seonghyeon Ye 本人团队则在 DreamFree 中保留 14B 强视频知识底座，借助 FRD 在测试期完全省去视频生成并将延迟压缩至与 π0.5 同量级的 91 ms/chunk（11 Hz），对应 T1 赛道判断向端侧低延迟 WAM 收敛。
+UniFlowWAM（`%E4%B8%8A%E6%B5%B7%E4%BA%A4%E5%A4%A7%E3%80%81%E5%88%9B%E6%99%BA%E5%AD%A6%E9%99%A2%E3%80%81%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%E8%81%94%E5%90%88%E5%8F%91%E5%B8%83%20UniFlowWAM%EF%BC%9A%20%E5%BD%93%E3%80%8C%E6%B5%81%E3%80%8D%E6%88%90%E4%B8%BA%E6%A8%A1%E6%80%81.md`） 可见，WAM 领域在 2026 年下半年正沿两条互补分支解决「测试期生成未来视频太慢且易漂移」问题：NVIDIA 内部通过 GR00T 2 Turbo 将骨干压至 2B + 1/4 压缩 VAE 塞进 Jetson Thor（124 ms），而 KAIST 与 Seonghyeon Ye 本人团队则在 DreamFree 中保留 14B 强视频知识底座，借助 FRD 在测试期完全省去视频生成并将延迟压缩至与 π0.5 同量级的 91 ms/chunk（11 Hz），对应 T1 赛道判断向端侧低延迟 WAM 收敛。
 
 ## 横向对比
 

@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 [本地原件归档](../../../raw/13490b1ae369ddfd32bfe273b5d89b3346a70739a6dd256a1380747576060843) · 固定材料版本 `digest-material-13490b1ae369ddfd32bfe273b5d89b3346a70739a6dd256a1380747576060843@1` · [一手原站](https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm) · [触发线索（火箭lab）](https://mp.weixin.qq.com/s/62O76WgIx90HA0XHx8FgoQ)
 
 ## 观点
-- 观点：Ford 投 Revolution Space 印证商业航天工业化批产趋势，但两主体实证阶段分化——Rocket Lab 凭 Q3 Space Systems \$214.76M 营收（占 80.2%）与 \$3.57B 积压完成规模验证，焦点转为毛利率、42% 客户集中度及 Neutron 2027 首飞；Ford 合作无金额与订单披露，短期不构成替代。
+- 观点：==Ford 投 Revolution Space 印证商业航天工业化批产趋势，但两主体实证阶段分化——Rocket Lab 凭 Q3 Sp==ace Systems \$214.76M 营收（占 80.2%）与 \$3.57B 积压完成规模验证，焦点转为毛利率、42% 客户集中度及 Neutron 2027 首飞；Ford 合作无金额与订单披露，短期不构成替代。
 - 定义：航天器工业化批产借标准化接口与自动产线降本，分外部制造赋能与内部垂直整合两路。
 - 背景与归属：据 RKLB 2026-11-09 Q3 10-Q/8-K 及 11-23 Ford 合作公告。10-Q 为监管口径，合作公告关键条款未披露。
 

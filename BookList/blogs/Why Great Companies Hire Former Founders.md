@@ -26,7 +26,7 @@ origin_domain: "youtube"
 [本地原件归档](../../../raw/79b1530999a6ae3e8f36582aa1b4146eed784dea489f1b450e037d255ce9c4b7) · 固定材料版本 `digest-material-79b1530999a6ae3e8f36582aa1b4146eed784dea489f1b450e037d255ce9c4b7@1` · [一手原站](https://www.youtube.com/shorts/bgxdzSGe4_I)
 
 ## 观点
-- 观点：Erebor 联合创始人 Jacob Hirshman 披露团队约 40% 为定向招募的前创始人并由 Palmer Luckey 亲自终面，借所有权心态驱动从零自研银行系统，但持牌国民银行的严监管与高频合规审计将与高密度准创始人的二次创业流失倾向形成长期张力。
+- 观点：==Erebor 联合创始人 Jacob Hirshman 披露团队约 40% 为定向招募的前创始人并由 Palmer Luckey 亲自终==面，借所有权心态驱动从零自研银行系统，但持牌国民银行的严监管与高频合规审计将与高密度准创始人的二次创业流失倾向形成长期张力。
 - 定义：“高密度招募前创始人”策略指用具备端到端盈亏（P&L）意识的创业者替代职能分工员工，并结合 Max Levchin 的“最后一份受雇工作”悖论在留存窗口期内释放能动性。
 - 背景与归属：源自 Founders Podcast 2026-12-08 切片及 2026-11-25 完整逐字稿，David Senra 对话 Erebor Bank 联创兼 CSO Jacob Hirshman（2025 年 5 月与 Palmer Luckey 发起）；具招才宣传意图。
 

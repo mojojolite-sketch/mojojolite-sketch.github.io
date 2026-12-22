@@ -27,7 +27,7 @@ origin_domain: "podcast"
 
 ## 观点
 
-- 观点：「食物即药物（Food as Medicine）」不能作笼统赛道估值，必须按高危成品即食 MTM 与门诊生鲜处方切割：MassHealth 实证显示成品 MTM 降住院 31% 并抵消 98% 餐费，而 Geisinger RCT 证实门诊生鲜处方降糖未跑赢常规照护，独立商业化已证伪。
+- 观点：==「食物即药物（Food as Medicine）」不能作笼统赛道估值，必须按高危成品即食 MTM 与门诊生鲜处方切割：MassHealt==h 实证显示成品 MTM 降住院 31% 并抵消 98% 餐费，而 Geisinger RCT 证实门诊生鲜处方降糖未跑赢常规照护，独立商业化已证伪。
 - 定义：对 The a16z Show 重播的 2020 年播客《On Food as Medicine》及其关联标的 Season Health、临床试验与医保支付实证的跨期核验。
 - 背景与归属：原节目于 2020-11-26 首播、2026-11-26 重播（第 1271 期，19 分 41 秒），a16z GP Julie Yoo 主持；2022 年 a16z 领投嘉宾所创 Season Health，存在显著利益关联。
 

@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_spa
 
 ## 观点
 
-- 观点：Jiawei Jing 在轨质量模型戳破「靠 T^4 高温大幅减重」盲区：85 °C 附近硅漏电每升 22 K 翻倍，150 °C 耐温理论 23.5% 减重九成被漏电与光伏扩容吞噬（净减重仅 2.6%）；将 Chip-to-Coolant Delta-T 由 40 K 压至 25 K 反获 8.0% 净减重。
+- 观点：==Jiawei Jing 在轨质量模型戳破「靠 T^4 高温大幅减重」盲区：85 °C 附近硅漏电每升 22 K 翻倍，150 °C 耐温==理论 23.5% 减重九成被漏电与光伏扩容吞噬（净减重仅 2.6%）；将 Chip-to-Coolant Delta-T 由 40 K 压至 25 K 反获 8.0% 净减重。
 - 定义：串联结温、Leakage Penalty、High-Bandwidth Memory（HBM-to-coolant）、辐射翼与光伏翼的轨道算力质量模型（Framing）。
 - 背景与归属：Jiawei Jing（Chiba, Japan）2026-10 发表于 Research Square，属物理纠偏立场。
 

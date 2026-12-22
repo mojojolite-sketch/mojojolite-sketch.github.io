@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "verification_gate", "pattern_id": "cost_weighted_gy
 [本地原件归档](../../../raw/e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9) · 固定材料版本 `digest-material-e7c76588a295d11a2c52a35020db7e918e1b4b7aae3d41e7c1d7dd56221926f9@1` · [一手原站](https://github.com/scaleapi/mcp-atlas)
 
 ## 观点
-- 观点：MCP Atlas 以 36 个真实 MCP 服务器与 220 个工具检验跨服务编排，20 模型实证显示失败主因集中在认知综合（63.3%）与拒用工具策略失配。
+- 观点：==MCP Atlas 以 36 个真实 MCP 服务器与 220 个工具检验跨服务编排，20 模型实证显示失败主因集中在认知综合（63.3==%）与拒用工具策略失配。
 - 定义：Scale AI Labs 开源的容器化 MCP 工具调用基准与 Harness，覆盖 1,000 项多步任务与声明拆解裁判，聚焦工具发现、参数合规与错误恢复。
 - 背景与归属：Scale AI Labs 团队出品（GitHub MIT 协议、Hugging Face CC-BY-4.0）；利益披露：商业评测机构，开源半数任务并保留 500 私有集。
 

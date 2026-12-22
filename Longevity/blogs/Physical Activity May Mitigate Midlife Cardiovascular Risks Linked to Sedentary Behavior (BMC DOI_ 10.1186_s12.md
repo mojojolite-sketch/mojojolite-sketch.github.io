@@ -26,7 +26,7 @@ origin_domain: "other"
 [本地原件归档](../../../raw/349b8811899853208662780d2ef5ce6b62958691cf4a23d153c7ad09529e90b2) · 固定材料版本 `digest-material-349b8811899853208662780d2ef5ce6b62958691cf4a23d153c7ad09529e90b2@1` · [一手原站](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) · [触发线索（Bioengineer.org / BMC）](https://bioengineer.org/physical-activity-may-mitigate-midlife-cardiovascular-risks-linked-to-sedentary-behavior/)
 
 ## 观点
-- 观点：瑞典 Scania 中年队列（N = 9,418）呈现风险解耦信号，每周 >=150 分钟体力活动可明显压低每日 >=10 小时高久坐伴随的血压、WHR 与空腹血糖异常关联，高 BMI 残留风险仍存在。
+- 观点：==瑞典 Scania 中年队列（N = 9,418）呈现风险解耦信号，每周 >=150 分钟体力活动可明显压低每日 >=10 小时高久坐伴==随的血压、WHR 与空腹血糖异常关联，高 BMI 残留风险仍存在。
 - 定义：基于 Scania Targeted Health Dialogues（THD，NCT04912739）的横断面研究，发表于 BMC Primary Care（2026，DOI: 10.1186/s12875-026-03652-4）。
 - 背景与归属：Lund University 及 Region Skåne 初级保健研究中心完成；全文 HTML 未直连取回，基金与利益冲突待核。
 

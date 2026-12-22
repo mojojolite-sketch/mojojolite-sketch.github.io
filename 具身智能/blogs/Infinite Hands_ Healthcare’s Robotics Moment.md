@@ -27,7 +27,7 @@ stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industr
 [本地原件归档](../../../raw/39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628) · 固定材料版本 `digest-material-39ce7394000f8638afbfa52f937af13f74ccc2c449c84bb240a84e8e98cfd628@1` · [一手原站](https://www.a16z.news/p/infinite-hands-healthcares-robotics)
 
 ## 观点
-- 观点：a16z 提出「Infinite Hands」医疗机器人投资框架，指出医疗领域仅吸纳 2025 年物理 AI 约 280 亿美元融资中的 7%，却凭借高薪稀缺医师替代经济学、FDA 准入壁垒与跨月临床结果闭环，有望借「1 名专家监管多台设备」率先跑通监督自治与垂直服务收费。
+- 观点：==a16z 提出「Infinite Hands」医疗机器人投资框架，指出医疗领域仅吸纳 2025 年物理 AI 约 280 亿美元融资中的== 7%，却凭借高薪稀缺医师替代经济学、FDA 准入壁垒与跨月临床结果闭环，有望借「1 名专家监管多台设备」率先跑通监督自治与垂直服务收费。
 - 定义：「Infinite Hands」指结合预训练机器人基础模型、解剖仿真降本与「术前规划—术中标注轨迹—术后随访」三层闭环数据，推动临床机器人向监督自治演进的产业路径。
 - 背景与归属：a16z 的 Eva Steinman、Daisy Wolf 与 Oliver Hsu 于 2026-12-03 发表于 a16z News，致谢 Grant Murphy-Herndon；利益披露：a16z 领投 Aleph。
 

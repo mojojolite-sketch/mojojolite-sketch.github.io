@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 [本地原件归档](../../../raw/629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978) · 固定材料版本 `digest-material-629211021951a9e5e64e2e8273a58a7d381f3e32baa6dea3058f913caf51c978@1` · [一手原站](https://arxiv.org/abs/2612.01503v1)
 
 ## 观点
-- 观点：现有 LLM 智能体记忆方案在因果决策验证下短板显著，12 种主流基线配对决策准确率最高仅 27.9%；针对决策依赖开展反事实推理的 DC-Ledger 将该指标提升至 37.5%。
+- 观点：==现有 LLM 智能体记忆方案在因果决策验证下短板显著，12 种主流基线配对决策准确率最高仅 27.9%==；针对决策依赖开展反事实推理的 DC-Ledger 将该指标提升至 37.5%。
 - 定义：Decision-Critical Memory Benchmark（DC-Bench）是以因果敏感轨迹对分层评估智能体记忆可恢复性（L1）与决策可用性（L2）的评测基准。
 - 背景与归属：UC Berkeley / BAIR、Cal Poly SLO 与 MIT-IBM Watson AI Lab 团队（Leon Oks 等 7 位作者）2026-12-01 发布于 arXiv（2612.01503v1），学术预印本，无商业赞助披露。
 

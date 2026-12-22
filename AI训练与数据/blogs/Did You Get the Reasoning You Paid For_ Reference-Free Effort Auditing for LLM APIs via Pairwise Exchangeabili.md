@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "contamina
 
 ## 观点
 
-- 观点：SWAP 用成对可交换检验与赌博鞅 e-process 替代官方比对，低样本审计推理 API 降级与暗升级。
+- 观点：==SWAP 用成对可交换检验与赌博鞅 e-process 替代官方比对，低样本审计推理 API 降级与暗升级==。
 - 定义：推理力度（reasoning effort）审计核验中转站是否如实执行档位，防范降档省成本或暗升档放大计费。
 - 背景与归属：arXiv:2611.35912v1（2026-11-26），作者 Tong Zhang、Ru Zhang（通讯作者）与 Jianyi Liu 均属北京邮电大学网络空间安全学院（BUPT），与 UIUC Tong Zhang、清华 IIIS 张彤同名不同人，测 7 家中转站 A–G。
 

@@ -29,9 +29,9 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 ## 观点
 
-- 观点：Flow Engineering 指出软件定义硬件的瓶颈已转向跨子系统变更审查覆盖率（Coverage），未来系统工程师的最高杠杆在于运维版本化、可监控的 Harness 元系统；其 5 级不可跳级链条具备说服力，但完整手册设门禁且客户误报率与 MTTD 实证尚未公开。
+- 观点：==软件定义硬件的瓶颈已转向跨子系统变更审查覆盖率，系统工程师最高杠杆在运维 Harness 元系统==；其 5 级不可跳级链条具备说服力，但完整手册设门禁且客户误报率与 MTTD 实证尚未公开。
 - 定义：工业软件商 Flow Engineering 在《Agentic 系统工程手册》与 Flow v3 中提出的 0–5 级物理系统研发阶梯，以 Systems Graph 取代人工抽检，属 PLM 之上的 ALM 延伸。
-- 背景与归属：核自 CEO Pari Singh 2026-04-15 手册官宣、06-04 Flow v3、09-30 B 轮及 2022-12-06 Seed 公告；发于产品融资节点，具商业论证激励。
+- 背景与归属：核自创始人兼 CEO Pari Singh 2026-04-15 手册官宣、06-04 Flow v3、09-30 B 轮及 2022-12-06 Seed 公告；发于产品融资节点，具商业论证激励。
 
 <!-- primary-visual-gallery:begin -->
 ![原站原图](assets/auto_web_31fe3786_fig1.webp)
@@ -41,9 +41,9 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 复杂硬件研发长期依赖 PLM（Product Lifecycle Management，管静态图纸与物料清单的产品生命周期管理系统）和人工评审。当系统扩展至 10,000 条需求与 40 个子系统时，跨部门人工抽检覆盖率仅约 10%，极易堆积「同步债」——Airbus A380 便曾因布线模型版本失步延期超 2 年。在孤立文档上外挂聊天助手脱离实时工程数据，反而制造「假进步」。
 
-Flow Engineering 卡位 PLM 之上的 ALM（Application Lifecycle Management，需求与应用全生命周期管理）延伸层，用 Systems Graph（系统图谱，把需求、CAD 模型与验证条目实时关联的结构化数据底座）替代静态文件。商业侧，公司累计披露 \$8.5M Seed、\$23M A 轮（Sequoia 领投）与 \$50M B 轮（\$750M 估值，Valor 与 Atreides 领投），96% 自然入站；Rivian 7 个月从 40 人扩至 1,500 名工程师（周数百万 API 调用），在役客户含 Anduril、Joby Aviation、RV Tech、Stoke Space 与 GM PPU。
+Flow Engineering 卡位 PLM 之上的 ALM（Application Lifecycle Management，需求与应用全生命周期管理）延伸层，用 Systems Graph（系统图谱，把需求、CAD 模型与验证条目实时关联的结构化数据底座）替代静态文件。商业侧，公司累计披露 \$8.5M Seed、\$23M A 轮（Sequoia 领投）与 \$50M B 轮（\$750M 估值，Valor 与 Atreides 领投，红杉资本投资人 Roelof Botha 出任独立董事），96% 自然入站；美国电动车厂商 Rivian 在 7 个月内从 40 人扩至 1,500 名工程师（周数百万 API 调用），在役客户含 Anduril、Joby Aviation、RV Tech、可复用火箭初创公司 Stoke Space 与 GM PPU。
 
-## 5 级成熟度阶梯与不可跳级耦合机制
+## 五级成熟度阶梯与不可跳级耦合机制
 
 Flow 将物理系统研发拆为 0 至 5 级阶梯，逐层沉淀数据与校准轨迹且严禁跳级：
 
@@ -53,7 +53,10 @@ Flow 将物理系统研发拆为 0 至 5 级阶梯，逐层沉淀数据与校准
 - 4 级（事件驱动自治）：由 Git PR、CAD 与需求变更事件实时触发后台校验，将审查覆盖率从人工抽检约 10% 推至 100%。
 - 5 级（Harness 工程）：重心转向运维「制造产品的元系统（Harness，指包围智能体的测试护栏、版本控制与质量监控基础设施）」。专职 Harness 工程师锚定误报率（FPR，把合规设计误判为违规的比例）、平均检测时间（MTTD，缺陷引入到检出的平均耗时）、上下文覆盖率与幻觉频率四项指标。
 
-各层级存在硬依赖：跳过 2 级审批轨迹与 3 级 Skills 规范强上 4 级自治，只会以自动化速度放大底层数据分歧。
+各层级存在硬依赖，关键工程机制转化路径如下：
+
+- 万级需求与 40 个子系统人工抽检仅覆盖约 10%（Airbus A380 因布线失步延期超 2 年） → Systems Graph 实时关联需求、CAD 与验证条目并由事件驱动后台校验 → ==变更审查覆盖率由约 10% 推至 100%，但跳级强上自治会放大底层数据分歧==。
+- Rivian 7 个月内从 40 人自发扩至 1,500 名工程师（周数百万 API 调用） → 依赖 2 级审批轨迹沉淀与 3 级 Skills 规范编码 → ==商用扩展速度极快，但公开案例仍缺误报率与 MTTD 实证对照==。
 
 ## 横向对比
 
@@ -72,8 +75,9 @@ Flow 将物理系统研发拆为 0 至 5 级阶梯，逐层沉淀数据与校准
 
 ## 交叉核查与口径边界
 
-- 本工作台核查（成立地与年份纠偏）：触发节选称「2023 年旧金山成立」，但官网 Seed 轮公告与法律声明证实公司早期以英国法人 TRC Space Ltd. 运作，2022-12-06 即在伦敦宣布 EQT Ventures 领投 \$8.5M 种子轮，后将商业重心迁至旧金山。
-- 本工作台核查（手册门禁与实测缺口）：《The Agentic Systems Engineering Handbook》完整 PDF 需邮箱表单下载，Level 0–5 具体举例与指标待取回原件二次校核；所有公开客户案例均未披露误报率、MTTD 或迭代压缩对照实验。
+- 本工作台核查（成立地与年份纠偏）：触发节选称「2023 年旧金山成立」，但官网 Seed 轮公告与法律声明证实公司早期以英国法人 TRC Space Ltd. 运作，2022-12-06 即在伦敦宣布欧洲风投机构 EQT Ventures 领投 \$8.5M 种子轮，后将商业重心迁至旧金山。
+- 本工作台核查（手册门禁与实测缺口）：《The Agentic Systems Engineering Handbook》完整 PDF 需邮箱表单下载，Level 0–5 细节待取回原件复核；公开案例均未披露误报率、MTTD 或对照实验。
+- 本工作台推断：Systems Graph 在跨子系统变更追踪上具备真实壁垒，但从「人机审批加速器」跨向「4–5 级自治签核」仍受制于受监管行业的误报容忍度与长期审计数据积累。
 
 ---
 

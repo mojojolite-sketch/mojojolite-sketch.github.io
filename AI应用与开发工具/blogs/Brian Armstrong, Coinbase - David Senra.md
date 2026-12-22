@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "state_lineage", "pattern_id": "code_as_rules_lineag
 
 ## 观点
 
-- 观点：Brian Armstrong 的一线实践印证通用 Agent Harness 与浅层 B2B SaaS 正被开源自托管与内部大模型重写压缩，企业真正愿重金构建的是私有夜间蒸馏状态层（Coinbase Brain）、微调开放权重垂直模型及合规牌照/冷钱包/清算网络；但研发提效尚未转化为财报营收弹性。
+- 观点：==Brian Armstrong 的一线实践印证通用 Agent Harness 与浅层 B2B SaaS 正被开源自托管与内部大模型重写==压缩，企业真正愿重金构建的是私有夜间蒸馏状态层（Coinbase Brain）、微调开放权重垂直模型及合规牌照/冷钱包/清算网络；但研发提效尚未转化为财报营收弹性。
 - 定义：Coinbase CEO Brian Armstrong 在 Founders 两期长访谈中披露的组织级 AI 软件工厂与金融护城河实践。
 - 背景与归属：对照 David Senra 2026-03-01 与 2026-11-18 两期实录；后者为 ASR 生成且含播客商业赞助。
 

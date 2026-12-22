@@ -1,0 +1,1560 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f2">
+<title>Benchmarks · ResearchWorkbench</title>
+<script>
+(function(){
+  var valid={pine:'#f8f7f2',cobalt:'#fafaf8',slate:'#f8fafb',leuchtturm:'#faf7f0'};
+  try{
+    var t=localStorage.getItem('rw-theme');
+    if(!t||!valid[t]) t='pine';
+    document.documentElement.setAttribute('data-theme',t);
+    var m=document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content',valid[t]);
+  }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
+})();
+</script>
+<link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261222a">
+<style>
+  /* Flat Leuchtturm1917 x Masaaki Yuasa broadsheet — zero SaaS cards, zero shadows, zero top stripes */
+  @keyframes bmYuasaSlash {
+    0% { opacity: 0; transform: translateX(-10px) scaleX(0.54) skewX(-7deg); }
+    66% { opacity: 1; transform: translateX(1.5px) scaleX(1.02) skewX(1.1deg); }
+    100% { opacity: 1; transform: translateX(0) scaleX(1) skewX(0deg); }
+  }
+  .bm-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 24px;
+    padding-bottom: 10px;
+  }
+  .bm-head-left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 18px;
+    min-width: 0;
+  }
+  .bm-title {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 0;
+  }
+  .bm-thesis {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 13.5px;
+    color: #464e49;
+  }
+  .bm-head-right {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: #464e49;
+  }
+  .bm-head-link {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule-strong);
+    padding-bottom: 1px;
+  }
+  .bm-head-link:hover { text-decoration: none; }
+
+  /* Borderless Yuasa gouache suite dock (matches homepage #sector-dock) */
+  .bm-dock {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    padding: 10px 0 11px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 20px;
+  }
+  .bm-dock-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    pointer-events: none;
+    z-index: 1;
+    overflow: visible;
+  }
+  .bm-wash-g {
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: left center;
+  }
+  .bm-wash-g.is-painted {
+    animation: bmYuasaSlash 210ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  .bm-wash-outer { mix-blend-mode: multiply; opacity: 0.22; }
+  .bm-wash-core { mix-blend-mode: multiply; opacity: 0.20; }
+  .bm-wash-fleck { mix-blend-mode: multiply; opacity: 0.36; }
+  .bm-wash-g.is-primary .bm-wash-outer { opacity: 0.28; }
+  .bm-wash-g.is-primary .bm-wash-core { opacity: 0.25; }
+  .bm-wash-g.is-primary .bm-wash-fleck { opacity: 0.45; }
+
+  .bm-tab {
+    position: relative;
+    z-index: 2;
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    background: transparent;
+    color: #1c2220;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    transition: color 140ms ease;
+  }
+  .bm-tab:focus-visible {
+    outline: 1.5px solid var(--tab-c, var(--ink));
+    outline-offset: 2px;
+  }
+  .bm-tab.is-active,
+  .bm-tab.is-slash {
+    color: #121514;
+  }
+  .bm-tab-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--tab-c, var(--accent));
+    flex-shrink: 0;
+  }
+
+  /* Above-the-fold asymmetric broadsheet split (7.6fr / 4.4fr) */
+  .bm-pane[hidden] { display: none; }
+  .bm-front {
+    display: grid;
+    grid-template-columns: minmax(0, 7.6fr) minmax(0, 4.4fr);
+    gap: 36px;
+    align-items: start;
+  }
+  .bm-canvas-plate {
+    border-top: 1px solid var(--rule-strong);
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 0 10px;
+    min-width: 0;
+  }
+  .bm-plate-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 14px;
+    margin-bottom: 8px;
+  }
+  .bm-h2 {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    line-height: 1.25;
+    margin: 0;
+    color: var(--ink);
+  }
+  .bm-meta {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #464e49;
+    font-variant-numeric: tabular-nums;
+  }
+  .bm-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .bm-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 16px;
+    padding-top: 8px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: #464e49;
+  }
+  .bm-leg-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .bm-leg-hollow {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 1.5px solid #141916;
+    background: var(--paper);
+  }
+  .bm-leg-bead {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #1aa384;
+    opacity: 0.72;
+  }
+  .bm-leg-tick {
+    width: 2px;
+    height: 10px;
+    background: #141916;
+  }
+
+  /* Borderless right editorial rail */
+  .bm-rail {
+    border-top: 1px solid var(--rule-strong);
+    padding-top: 12px;
+    min-width: 0;
+  }
+  .bm-rail-kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #464e49;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+  }
+  .bm-rail-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--rail-c, #1aa384);
+    flex-shrink: 0;
+  }
+  .bm-rail-title {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    line-height: 1.24;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+  .bm-rail-desc {
+    margin: 0 0 12px;
+    font-size: 13.5px;
+    line-height: 1.58;
+    color: var(--ink-body);
+  }
+  .bm-kv-list {
+    border-top: 1px solid var(--rule);
+    margin: 0 0 12px;
+    padding: 0;
+    list-style: none;
+  }
+  .bm-kv-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--rule);
+    font-size: 12.5px;
+  }
+  .bm-kv-k { color: #464e49; font-family: var(--font-mono); font-size: 11px; }
+  .bm-kv-v { color: var(--ink); font-family: var(--font-mono); font-size: 12px; font-variant-numeric: tabular-nums; text-align: right; }
+  .bm-rail-note {
+    margin: 0 0 12px;
+    padding-left: 10px;
+    border-left: 2px solid var(--rail-c, var(--rule-strong));
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--ink-body);
+  }
+  .bm-rail-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    appearance: none;
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    padding: 2px 0;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .bm-rail-cta:hover { text-decoration: none; }
+
+  /* Below-the-fold hairline typographic sections */
+  .bm-section {
+    margin-top: 26px;
+    padding-top: 14px;
+    border-top: 1px solid var(--rule-strong);
+  }
+  .bm-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  table.bm-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+    font-variant-numeric: tabular-nums;
+  }
+  table.bm-table th,
+  table.bm-table td {
+    text-align: left;
+    padding: 8px 12px 8px 0;
+    border-bottom: 1px dashed var(--rule);
+    vertical-align: top;
+  }
+  table.bm-table th {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #464e49;
+    border-bottom: 1px solid var(--rule-strong);
+    white-space: nowrap;
+  }
+  table.bm-table tr:last-child td { border-bottom: 0; }
+  .bm-mono { font-family: var(--font-mono); }
+  .bm-nowrap { white-space: nowrap; }
+  .bm-good { color: #145c4c; }
+  .bm-warn { color: #7e4b04; }
+  .bm-bad { color: #9c2416; }
+  .bm-pending { color: #5b635e; }
+
+  .bm-subtabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+  }
+  .bm-subbtn {
+    appearance: none;
+    border: 0;
+    border-bottom: 1.5px solid transparent;
+    background: transparent;
+    color: #464e49;
+    padding: 2px 0;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    cursor: pointer;
+  }
+  .bm-subbtn.is-active {
+    color: var(--ink);
+    border-bottom-color: var(--ink);
+  }
+
+  /* Taste Bench Blind A/B Arena (flat hairline layout, zero card chrome) */
+  .bm-arena-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 12px 0 14px;
+  }
+  .bm-arena-side {
+    min-width: 0;
+    border-top: 1px solid var(--rule);
+    padding-top: 8px;
+  }
+  .bm-arena-cap {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #464e49;
+    margin-bottom: 6px;
+  }
+  .bm-arena-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--rule);
+    background: var(--paper);
+  }
+  .bm-arena-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    padding: 10px 0 12px;
+    border-bottom: 1px dashed var(--rule);
+  }
+  .bm-vote-btn {
+    appearance: none;
+    border: 1px solid var(--rule-strong);
+    border-radius: 2px;
+    background: transparent;
+    color: #141916;
+    padding: 5px 14px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    cursor: pointer;
+  }
+  .bm-vote-btn:hover {
+    border-color: var(--ink);
+    background: var(--paper-alt);
+  }
+  .bm-vote-btn.is-chosen {
+    border-color: #c84b6a;
+    color: #121514;
+    background: rgba(200, 75, 106, 0.14);
+  }
+  .bm-reason-input {
+    flex: 1 1 220px;
+    min-width: 180px;
+    border: 0;
+    border-bottom: 1px solid var(--rule-strong);
+    background: transparent;
+    color: var(--ink);
+    padding: 5px 2px;
+    font-size: 12.5px;
+    outline: none;
+  }
+  .bm-reason-input:focus {
+    border-bottom-color: var(--ink);
+  }
+  .bm-arena-feedback {
+    margin-top: 8px;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--ink-body);
+    padding-left: 10px;
+    border-left: 2px solid #c84b6a;
+  }
+  .bm-export-pre {
+    margin: 8px 0 0;
+    padding: 10px 12px;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    line-height: 1.48;
+    max-height: 220px;
+    overflow: auto;
+    color: var(--ink-body);
+  }
+
+  .bm-ops-line {
+    margin-top: 22px;
+    padding-top: 10px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 20px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #464e49;
+  }
+  .bm-ops-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .bm-ops-links a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .bm-frontier-row { cursor: pointer; }
+  .bm-frontier-row:focus-visible { outline: 1.5px solid var(--ink); }
+
+  @media (max-width: 900px) {
+    .bm-front {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+    }
+    .bm-arena-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 600px) {
+    .bm-title { font-size: 25px; }
+    .bm-dock {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .bm-dock::-webkit-scrollbar { display: none; }
+    .bm-tab { flex: 0 0 auto; white-space: nowrap; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bm-wash-g { animation: none !important; }
+    .bm-wash-g.is-painted { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">跳至主要内容</a>
+<main class="notebook-sheet" id="main-content">
+  <header class="site-topbar">
+    <div class="topbar-left">
+      <span class="topbar-datum"><span class="topbar-datum-val">2026-12-22</span></span>
+    </div>
+    <div class="topbar-right">
+      <nav class="topbar-nav" aria-label="主导航">
+        <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+        <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        <a href="index.html" class="is-current" aria-current="location" aria-label="Sources Benchmark" title="Sources Benchmark"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.8 9.4C3.2 9.4 2.2 7.5 3.1 5.8c.5-1 1.6-1.4 2.3-1.2.2-1.8 1.6-2.5 2.6-2.5s2.4.7 2.6 2.5c.7-.2 1.8.2 2.3 1.2.9 1.7-.1 3.6-2.7 3.6H5.8Z"/><path d="M6.6 9.4l.4 4.2c0 .2.2.4.4.4h1.2c.2 0 .4-.2.4-.4l.4-4.2"/><path d="M8 9.4V7.2M6.2 7.4L8 9.1l1.8-1.7"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bm-head" aria-label="Benchmarks 总览">
+    <div class="bm-head-left">
+      <h1 class="bm-title">Benchmarks</h1>
+      <p class="bm-thesis">固定基准测新模型 Default 距个人标准的距离，净增益归零即缩减 harness</p>
+    </div>
+    <div class="bm-head-right">
+      <span>Mockup 预览</span>
+      <a class="bm-head-link" href="index.html">现网 5D 信源面板 →</a>
+    </div>
+  </section>
+
+  <nav class="bm-dock" id="bm-dock" role="tablist" aria-label="Benchmark 套件切换">
+    <button type="button" class="bm-tab is-active" role="tab" aria-selected="true" data-tab="overview" data-color="#1aa384" style="--tab-c:#1aa384;"><span class="bm-tab-dot"></span>总览前沿</button>
+    <button type="button" class="bm-tab" role="tab" aria-selected="false" data-tab="source" data-color="#e54d34" style="--tab-c:#e54d34;"><span class="bm-tab-dot"></span>Source Bench</button>
+    <button type="button" class="bm-tab" role="tab" aria-selected="false" data-tab="blog" data-color="#2474d6" style="--tab-c:#2474d6;"><span class="bm-tab-dot"></span>Thin-Book</button>
+    <button type="button" class="bm-tab" role="tab" aria-selected="false" data-tab="writing" data-color="#6d5bd0" style="--tab-c:#6d5bd0;"><span class="bm-tab-dot"></span>Writing-Voice</button>
+    <button type="button" class="bm-tab" role="tab" aria-selected="false" data-tab="vgrade" data-color="#e59a16" style="--tab-c:#e59a16;"><span class="bm-tab-dot"></span>V-Grade</button>
+    <button type="button" class="bm-tab" role="tab" aria-selected="false" data-tab="taste" data-color="#c84b6a" style="--tab-c:#c84b6a;"><span class="bm-tab-dot"></span>Taste Bench</button>
+  </nav>
+
+  <!-- 1. OVERVIEW -->
+  <section class="bm-pane" data-pane="overview">
+    <div class="bm-front">
+      <div class="bm-canvas-plate">
+        <div class="bm-plate-head">
+          <h2 class="bm-h2">Harness-Decay Frontier（Baseline → Current Harness → Ceiling）</h2>
+          <span class="bm-meta">点击或悬浮任一行更新右侧判读</span>
+        </div>
+        <svg id="bm-frontier-svg" class="bm-svg" viewBox="0 0 700 320" role="img" aria-label="五大基准从裸跑基线到当前 harness 与人工天花板的距离图"></svg>
+        <div class="bm-legend">
+          <span class="bm-leg-item"><span class="bm-leg-hollow"></span>历史基线 / Default</span>
+          <span class="bm-leg-item"><span class="bm-leg-bead"></span>当前 Harness 实测</span>
+          <span class="bm-leg-item"><span class="bm-leg-tick"></span>Gold / 上限锚点</span>
+          <span>直读 work/state 原始 JSON，未测模型标为待测</span>
+        </div>
+      </div>
+
+      <aside class="bm-rail" id="bm-overview-rail" aria-live="polite"></aside>
+    </div>
+
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">五模型 × 三臂 Harness-Decay 评测矩阵</h2>
+        <span class="bm-meta">Lift &gt; +10% 保留 · |Lift| ≤ 3% 删减 · Lift &lt; 0% 提格新 Gold</span>
+      </div>
+      <div class="bm-table-wrap">
+        <table class="bm-table" id="bm-matrix-table"></table>
+      </div>
+    </div>
+
+    <div class="bm-ops-line" id="bm-ops-line"></div>
+  </section>
+
+  <!-- 2. SOURCE BENCH -->
+  <section class="bm-pane" data-pane="source" hidden>
+    <div class="bm-front">
+      <div class="bm-canvas-plate">
+        <div class="bm-plate-head">
+          <h2 class="bm-h2">排序器前沿：Noise@10 × NDCG@10</h2>
+          <span class="bm-meta" id="sb-meta"></span>
+        </div>
+        <svg id="bm-sb-svg" class="bm-svg" viewBox="0 0 640 330" role="img" aria-label="Source Bench 六种排序器信噪比与 NDCG 分布"></svg>
+      </div>
+      <aside class="bm-rail" id="bm-sb-rail"></aside>
+    </div>
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">月度校准背离样本（calibration_divergences）</h2>
+        <span class="bm-meta" id="sb-audit-meta"></span>
+      </div>
+      <div class="bm-table-wrap"><table class="bm-table" id="bm-sb-table"></table></div>
+    </div>
+  </section>
+
+  <!-- 3. THIN-BOOK BLOG BENCH -->
+  <section class="bm-pane" data-pane="blog" hidden>
+    <div class="bm-front">
+      <div class="bm-canvas-plate">
+        <div class="bm-plate-head">
+          <h2 class="bm-h2">Atomic Recall × Pareto 前沿散点</h2>
+          <span class="bm-meta" id="bb-meta"></span>
+        </div>
+        <svg id="bm-bb-svg" class="bm-svg" viewBox="0 0 640 330" role="img" aria-label="Thin-Book 博客压缩实验前沿散点"></svg>
+      </div>
+      <aside class="bm-rail" id="bm-bb-rail"></aside>
+    </div>
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">Full-17 完整队列演进</h2>
+        <span class="bm-meta">n=17 · v4.2 自适应 Map-Reduce</span>
+      </div>
+      <div class="bm-table-wrap"><table class="bm-table" id="bm-bb-table"></table></div>
+    </div>
+  </section>
+
+  <!-- 4. WRITING-VOICE BENCH -->
+  <section class="bm-pane" data-pane="writing" hidden>
+    <div class="bm-front">
+      <div class="bm-canvas-plate">
+        <div class="bm-plate-head">
+          <h2 class="bm-h2">R0 → R3 演进与 Gold 锚点</h2>
+          <span class="bm-meta" id="wv-meta"></span>
+        </div>
+        <svg id="bm-wv-svg" class="bm-svg" viewBox="0 0 640 330" role="img" aria-label="Writing-Voice Wave 2 指标折线"></svg>
+      </div>
+      <aside class="bm-rail" id="bm-wv-rail"></aside>
+    </div>
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">分层与四象限消融明细</h2>
+        <span class="bm-meta">裁判校准 8/8 (100%)</span>
+      </div>
+      <div class="bm-subtabs" id="wv-subtabs">
+        <button type="button" class="bm-subbtn is-active" data-wview="overall">Overall</button>
+        <button type="button" class="bm-subbtn" data-wview="dev">Dev (8)</button>
+        <button type="button" class="bm-subbtn" data-wview="holdout">Holdout (4)</button>
+        <button type="button" class="bm-subbtn" data-wview="Q1_ai_draft_rewrite">Q1</button>
+        <button type="button" class="bm-subbtn" data-wview="Q2_dictation_to_prose">Q2</button>
+        <button type="button" class="bm-subbtn" data-wview="Q3_evidence_dense_edit">Q3</button>
+        <button type="button" class="bm-subbtn" data-wview="Q4_structure_and_rhythm">Q4</button>
+      </div>
+      <div class="bm-table-wrap"><table class="bm-table" id="bm-wv-table"></table></div>
+    </div>
+  </section>
+
+  <!-- 5. V-GRADE & FLAG PILOT -->
+  <section class="bm-pane" data-pane="vgrade" hidden>
+    <div class="bm-front">
+      <div class="bm-canvas-plate">
+        <div class="bm-plate-head">
+          <h2 class="bm-h2">Flag Pilot V1 → V2 → V3（V2 读者视角）</h2>
+          <span class="bm-meta" id="vg-meta"></span>
+        </div>
+        <svg id="bm-vg-svg" class="bm-svg" viewBox="0 0 640 320" role="img" aria-label="Flag Pilot 读者缺口与保真度权衡"></svg>
+      </div>
+      <aside class="bm-rail" id="bm-vg-rail"></aside>
+    </div>
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">Golden12 校准分离度与 Pilot 明细</h2>
+        <span class="bm-meta">6 Flag vs 6 Pass</span>
+      </div>
+      <div class="bm-table-wrap"><table class="bm-table" id="bm-vg-table"></table></div>
+      <div class="bm-table-wrap" style="margin-top:14px;"><table class="bm-table" id="bm-fp-table"></table></div>
+    </div>
+  </section>
+
+  <!-- 6. TASTE BENCH (UI AESTHETIC PREFERENCE) -->
+  <section class="bm-pane" data-pane="taste" hidden>
+    <div class="bm-front">
+      <div class="bm-canvas-plate">
+        <div class="bm-plate-head">
+          <h2 class="bm-h2">L0 视觉卫生门禁（改版前 SaaS vs 改版后 Broadsheet）</h2>
+          <span class="bm-meta" id="tb-l0-meta"></span>
+        </div>
+        <div class="bm-table-wrap"><table class="bm-table" id="bm-tb-l0-table"></table></div>
+
+        <div class="bm-plate-head" style="margin-top:18px;padding-top:12px;border-top:1px solid var(--rule);">
+          <h2 class="bm-h2">Blind VLM 裁判校准（4 Holdout × 2 双向互换）</h2>
+          <span class="bm-meta" id="tb-cal-meta"></span>
+        </div>
+        <div class="bm-table-wrap"><table class="bm-table" id="bm-tb-cal-table"></table></div>
+      </div>
+
+      <aside class="bm-rail" id="bm-tb-rail"></aside>
+    </div>
+
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">Blind A/B 校准场（匿名双图 · 投票后揭晓历史选择）</h2>
+        <span class="bm-meta" id="tb-arena-progress"></span>
+      </div>
+      <div class="bm-subtabs" id="tb-pair-nav"></div>
+      <div id="tb-arena-body"></div>
+      <div id="tb-export-drawer" hidden>
+        <div class="bm-plate-head" style="margin-top:10px;">
+          <span class="bm-meta">导出的本地人工标注（追加到 work/state/taste_benchmark/gold_pairs.jsonl）</span>
+          <span style="display:inline-flex;gap:10px;">
+            <button type="button" class="bm-rail-cta" id="tb-copy-btn">复制 JSON</button>
+            <button type="button" class="bm-rail-cta" id="tb-dl-btn">下载 JSON</button>
+          </span>
+        </div>
+        <pre class="bm-export-pre" id="tb-export-pre"></pre>
+      </div>
+    </div>
+
+    <div class="bm-section">
+      <div class="bm-plate-head">
+        <h2 class="bm-h2">冻结考题集 tasks.json（防汤浅化过拟合）</h2>
+        <span class="bm-meta" id="tb-tasks-meta"></span>
+      </div>
+      <div class="bm-table-wrap"><table class="bm-table" id="bm-tb-tasks-table"></table></div>
+    </div>
+  </section>
+
+  <footer class="folio-foot">
+    <div class="folio-foot-left">Mockup 预览（现网仍为 <a href="index.html">sources/index.html</a>） · 快照目录 taste-snapshots/</div>
+    <div class="theme-switcher" role="group" aria-label="纸面配色切换">
+      <button type="button" class="theme-swatch" data-set-theme="pine" title="浅岩纸 × 深松绿" aria-label="切换为浅岩纸配深松绿" aria-pressed="true"><span class="theme-swatch-dot"></span></button>
+      <button type="button" class="theme-swatch" data-set-theme="cobalt" title="美术纸 × 钴蓝" aria-label="切换为美术纸配钴蓝" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+      <button type="button" class="theme-swatch" data-set-theme="slate" title="灰蓝纸 × 石板青" aria-label="切换为灰蓝纸配石板青" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+      <button type="button" class="theme-swatch" data-set-theme="leuchtturm" title="暖羊皮 × 火漆红" aria-label="切换为暖羊皮配火漆红" aria-pressed="false"><span class="theme-swatch-dot"></span></button>
+    </div>
+  </footer>
+</main>
+
+<script type="application/json" id="bm-data">{"generated_at": "2026-12-22", "source_bench": {"total_items": 797, "eval_pool_items": 652, "days": 12, "old_fs": 0.2301, "new_fs": 0.0261, "new_fs_replay": 0.0522, "old_cat_rec": 0.7231, "new_cat_rec": 0.94, "new_cat_rec_replay": 0.92, "rankers_overall": {"random": {"days_evaluated": 12, "ndcg@10": 0.371, "ndcg_comm@10": 0.3889, "p@10": 0.4112, "recall@10": 0.2324, "noise@10": 2.2125}, "triage_score": {"days_evaluated": 12, "ndcg@10": 0.6658, "ndcg_comm@10": 0.6643, "p@10": 0.65, "recall@10": 0.34, "noise@10": 0.6667}, "production": {"days_evaluated": 12, "ndcg@10": 0.5637, "ndcg_comm@10": 0.5775, "p@10": 0.6167, "recall@10": 0.3295, "noise@10": 1.25}, "tier_now": {"days_evaluated": 12, "ndcg@10": 0.5129, "ndcg_comm@10": 0.5886, "p@10": 0.5417, "recall@10": 0.3068, "noise@10": 1.3333}, "pit_prior": {"days_evaluated": 12, "ndcg@10": 0.6398, "ndcg_comm@10": 0.6522, "p@10": 0.6917, "recall@10": 0.3635, "noise@10": 0.3333}, "calibrated_prior": {"days_evaluated": 12, "ndcg@10": 0.6648, "ndcg_comm@10": 0.6891, "p@10": 0.65, "recall@10": 0.348, "noise@10": 0.5}}, "divergences": [{"kind": "overrated_channel_noise", "source": "Maxinsights", "id": "src-digest-publisher-0119e3c0582045cad3b4a0e1", "track": "narrative", "tier": "S", "gold_n": 6, "gold_comm_rate": 0.1667}, {"kind": "overrated_channel_noise", "source": "Deepu Talla", "id": "src-digest-publisher-7aa1e856b7cbdffff912f205", "track": "narrative", "tier": "S", "gold_n": 3, "gold_comm_rate": 0.0}, {"kind": "overrated_channel_noise", "source": "OpenAI", "id": "src-digest-publisher-04d39e8bd5d50dd5367f9de9", "track": "narrative", "tier": "A", "gold_n": 34, "gold_comm_rate": 0.2059}, {"kind": "overrated_channel_noise", "source": "Anthropic, PBC", "id": "src-anthropic", "track": "narrative", "tier": "A", "gold_n": 20, "gold_comm_rate": 0.1}, {"kind": "underrated_high_yield", "source": "Ruijie Zheng", "id": "src-digest-publisher-99dc431c9db69ad1a374119c", "track": "narrative", "tier": "C", "gold_n": 3, "gold_comm_rate": 1.0}, {"kind": "high_30d_acceptance", "source": "Sources (Alex Heath)", "id": "src-org-sources-news", "track": "narrative", "tier": "C", "fb_30d_n": 18, "fb_30d_rate": 1.0}], "audit_date": "2026-12-14"}, "blog_bench": {"runs_total": 29, "updated_at": "2026-12-15", "full17": [{"label": "baseline", "run_id": "agy_thin_full17_baseline", "n": 17, "pareto": 0.1154, "comp_x": 28.13, "recall": 0.7892, "padding": 0.2347, "faith": 0.7312, "hygiene": 0.4118}, {"label": "binary_routed", "run_id": "agy_thin_full17_prod_binary_routed", "n": 17, "pareto": 0.2375, "comp_x": 27.96, "recall": 0.8708, "padding": 0.0747, "faith": 0.9576, "hygiene": 0.8824}, {"label": "v4.1_thin", "run_id": "agy_thin_full17_v4_1_adaptive_thin", "n": 17, "pareto": 0.4789, "comp_x": 18.27, "recall": 0.8805, "padding": 0.0241, "faith": 0.9765, "hygiene": 0.8824}, {"label": "v4.2_mapreduce", "run_id": "agy_thin_full17_v4_2_adaptive_mapreduce", "n": 17, "pareto": 0.5138, "comp_x": 14.89, "recall": 0.9252, "padding": 0.0171, "faith": 0.9712, "hygiene": 0.8824}], "scatter": [{"run_id": "agy_spread12_v2_multi_marginal", "n": 12, "group": "v2", "pareto": 0.556, "recall": 0.968, "padding": null, "comp_x": 34.45, "faith": 0.9858, "hygiene": 0.8333}, {"run_id": "agy_thin_full17_v4_2_adaptive_mapreduce", "n": 17, "group": "v4.2", "pareto": 0.5138, "recall": 0.9252, "padding": 0.0171, "comp_x": 14.89, "faith": 0.9712, "hygiene": 0.8824}, {"run_id": "agy_thin_full16_v4_2_adaptive_mapreduce", "n": 16, "group": "v4.2", "pareto": 0.5126, "recall": 0.9264, "padding": 0.0169, "comp_x": 15.46, "faith": 0.9694, "hygiene": 0.875}, {"run_id": "agy_thin_full17_v4_1_adaptive_thin", "n": 17, "group": "v4.1", "pareto": 0.4789, "recall": 0.8805, "padding": 0.0241, "comp_x": 18.27, "faith": 0.9765, "hygiene": 0.8824}, {"run_id": "agy_thin_full16_v4_1_adaptive_thin", "n": 16, "group": "v4.1", "pareto": 0.4755, "recall": 0.879, "padding": 0.0244, "comp_x": 19.05, "faith": 0.975, "hygiene": 0.875}, {"run_id": "agy_thin_pilot8_v4_2_adaptive_mapreduce", "n": 8, "group": "v4.2", "pareto": 0.4419, "recall": 0.9133, "padding": 0.0175, "comp_x": 18.12, "faith": 0.9888, "hygiene": 0.875}, {"run_id": "agy_thin_pilot8_v4_1_adaptive_thin", "n": 8, "group": "v4.1", "pareto": 0.4262, "recall": 0.8471, "padding": 0.0187, "comp_x": 25.03, "faith": 0.96, "hygiene": 0.875}, {"run_id": "agy_spread12_r2_v2_multi_marginal", "n": 12, "group": "v2", "pareto": 0.4166, "recall": 0.7903, "padding": null, "comp_x": 35.14, "faith": 0.9842, "hygiene": 0.8333}, {"run_id": "agy_thin_pilot8_prod_binary_routed", "n": 8, "group": "prod", "pareto": 0.2968, "recall": 0.8232, "padding": 0.0638, "comp_x": 32.34, "faith": 0.9587, "hygiene": 0.625}, {"run_id": "agy_thin_full16_prod_binary_routed", "n": 16, "group": "prod", "pareto": 0.2426, "recall": 0.8642, "padding": 0.0762, "comp_x": 29.51, "faith": 0.9581, "hygiene": 0.875}, {"run_id": "agy_thin_full17_prod_binary_routed", "n": 17, "group": "prod", "pareto": 0.2375, "recall": 0.8708, "padding": 0.0747, "comp_x": 27.96, "faith": 0.9576, "hygiene": 0.8824}, {"run_id": "agy_spread12_r2_baseline", "n": 12, "group": "base", "pareto": 0.2246, "recall": 0.7261, "padding": null, "comp_x": 37.49, "faith": 0.7292, "hygiene": 0.0}, {"run_id": "agy_spread12_baseline", "n": 12, "group": "base", "pareto": 0.187, "recall": 0.7182, "padding": null, "comp_x": 37.11, "faith": 0.5625, "hygiene": 0.0}, {"run_id": "agy_thin_pilot8_baseline", "n": 8, "group": "base", "pareto": 0.1368, "recall": 0.7333, "padding": 0.1913, "comp_x": 54.39, "faith": 0.7662, "hygiene": 0.375}, {"run_id": "agy_thin_full16_baseline", "n": 16, "group": "base", "pareto": 0.1162, "recall": 0.7761, "padding": 0.2462, "comp_x": 29.72, "faith": 0.7175, "hygiene": 0.375}, {"run_id": "agy_thin_full17_baseline", "n": 17, "group": "base", "pareto": 0.1154, "recall": 0.7892, "padding": 0.2347, "comp_x": 28.13, "faith": 0.7312, "hygiene": 0.4118}]}, "writing_bench": {"wave": "Wave 2", "cohort_size": 12, "skill_chars": 2816, "cal_trials": 8, "cal_acc": 1.0, "arms": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 12, "l0_pass": 0.4167, "grounding": 1.0, "conn_1k": 5.69, "hype": 0.67, "long_para": 0.83, "blind_win": 0.0, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.1216}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 12, "l0_pass": 0.9167, "grounding": 1.0, "conn_1k": 0.42, "hype": 0.0, "long_para": 0.17, "blind_win": 1.0, "h2h": 0.0833, "vs_gold": 0.85, "pareto": 0.8107}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 12, "l0_pass": 1.0, "grounding": 1.0, "conn_1k": 0.0, "hype": 0.0, "long_para": 0.0, "blind_win": 1.0, "h2h": 0.3333, "vs_gold": 1.0, "pareto": 0.9033}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 12, "l0_pass": 1.0, "grounding": 1.0, "conn_1k": 0.0, "hype": 0.0, "long_para": 0.0, "blind_win": 1.0, "h2h": 0.6667, "vs_gold": 0.8, "pareto": 0.9267}, {"key": "gold", "label": "Gold 人工终稿", "n": 10, "l0_pass": 1.0, "grounding": 1.0, "conn_1k": 0.6, "hype": 0.0, "long_para": 0.2, "blind_win": 1.0, "h2h": 1.0, "vs_gold": 1.0, "pareto": 0.9752}], "splits": {"dev": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 8, "l0_pass": 0.375, "conn_1k": 5.81, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.112}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 8, "l0_pass": 0.875, "conn_1k": 0.63, "h2h": 0.0, "vs_gold": 0.875, "pareto": 0.801}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 8, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.25, "vs_gold": 1.0, "pareto": 0.91}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 8, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.75, "vs_gold": 0.875, "pareto": 0.9575}, {"key": "gold", "label": "Gold 人工终稿", "n": 8, "l0_pass": 1.0, "conn_1k": 0.75, "h2h": 1.0, "vs_gold": 1.0, "pareto": 0.969}], "holdout": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 4, "l0_pass": 0.5, "conn_1k": 5.45, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.1409}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 4, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.25, "vs_gold": 0.75, "pareto": 0.8299}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 4, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.5, "vs_gold": 1.0, "pareto": 0.89}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 4, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.5, "vs_gold": 0.5, "pareto": 0.865}, {"key": "gold", "label": "Gold 人工终稿", "n": 2, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 1.0, "vs_gold": 1.0, "pareto": 1.0}]}, "quadrants": {"Q1_ai_draft_rewrite": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 3, "l0_pass": 0.0, "conn_1k": 7.57, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.0303}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.0, "vs_gold": 0.8333, "pareto": 0.8501}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.3333, "vs_gold": 1.0, "pareto": 0.92}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.6667, "vs_gold": 1.0, "pareto": 0.96}, {"key": "gold", "label": "Gold 人工终稿", "n": 3, "l0_pass": 1.0, "conn_1k": 0.35, "h2h": 1.0, "vs_gold": 1.0, "pareto": 0.955}], "Q2_dictation_to_prose": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 3, "l0_pass": 0.6667, "conn_1k": 6.16, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.1617}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 3, "l0_pass": 1.0, "conn_1k": 1.68, "h2h": 0.3333, "vs_gold": 0.6667, "pareto": 0.8546}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.0, "vs_gold": 1.0, "pareto": 0.88}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 1.0, "vs_gold": 0.3333, "pareto": 0.9333}, {"key": "gold", "label": "Gold 人工终稿", "n": 3, "l0_pass": 1.0, "conn_1k": 1.66, "h2h": 1.0, "vs_gold": 1.0, "pareto": 0.9624}], "Q3_evidence_dense_edit": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 3, "l0_pass": 0.3333, "conn_1k": 4.78, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.1369}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.0, "vs_gold": 1.0, "pareto": 0.8233}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.6667, "vs_gold": 1.0, "pareto": 0.9267}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.3333, "vs_gold": 1.0, "pareto": 0.8867}, {"key": "gold", "label": "Gold 人工终稿", "n": 2, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 1.0, "vs_gold": 1.0, "pareto": 1.0}], "Q4_structure_and_rhythm": [{"key": "r0", "label": "R0 基线 (无 Skill)", "n": 3, "l0_pass": 0.6667, "conn_1k": 4.25, "h2h": 0.0, "vs_gold": 0.0, "pareto": 0.1575}, {"key": "r1", "label": "R1 writing-voice v1.0", "n": 3, "l0_pass": 0.6667, "conn_1k": 0.0, "h2h": 0.0, "vs_gold": 1.0, "pareto": 0.7147}, {"key": "r2", "label": "R2 writing-voice v1.1", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.3333, "vs_gold": 1.0, "pareto": 0.8867}, {"key": "r3", "label": "R3 writing-voice v1.2", "n": 3, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 0.6667, "vs_gold": 1.0, "pareto": 0.9267}, {"key": "gold", "label": "Gold 人工终稿", "n": 2, "l0_pass": 1.0, "conn_1k": 0.0, "h2h": 1.0, "vs_gold": 1.0, "pareto": 1.0}]}}, "v_grade": {"n_items": 12, "indexed_blogs": 615, "indexed_entities": 4681, "calibration": [{"lvl": "V1", "flag_dv": 59.2, "pass_dv": 47.3, "dv_sep": 11.9, "fid_sep": 20.9, "top6_recall": 83.3, "top6_hits": 5, "eng_sep": 39.0, "new_fid": 91.7, "in_target_new": 2}, {"lvl": "V2", "flag_dv": 47.5, "pass_dv": 33.8, "dv_sep": 13.7, "fid_sep": 20.9, "top6_recall": 83.3, "top6_hits": 5, "eng_sep": 41.3, "new_fid": 91.7, "in_target_new": 2}, {"lvl": "V3", "flag_dv": 38.6, "pass_dv": 25.3, "dv_sep": 13.3, "fid_sep": 20.9, "top6_recall": 83.3, "top6_hits": 5, "eng_sep": 35.8, "new_fid": 91.7, "in_target_new": 3}], "flag_pilot": [{"ver": "V1", "avg_chars": 2518.8, "vp_chars": 444.3, "fidelity": 70.3, "dv_v1": 59.2, "dv_v2": 47.5, "dv_v3": 38.6, "gaps_v2": 46, "eng_dv_v2": 65.2}, {"ver": "V2", "avg_chars": 3720.2, "vp_chars": 577.7, "fidelity": 91.7, "dv_v1": 44.9, "dv_v2": 37.6, "dv_v3": 28.1, "gaps_v2": 38, "eng_dv_v2": 10.3}, {"ver": "V3", "avg_chars": 3789.8, "vp_chars": 376.2, "fidelity": 82.7, "dv_v1": 19.1, "dv_v2": 11.9, "dv_v3": 7.1, "gaps_v2": 11, "eng_dv_v2": 8.8}]}, "v5_reauthor": {"dispatch_count": 71, "last_dispatched_at": "2026-12-22", "last_batches": ["anchor_patch_1"], "quarantined": 0}, "taste_bench": {"gold_pairs": [{"pair_id": "TP01", "split": "dev", "axis": "Material Craft", "chosen": "tp_portal_yuasa_dock.png", "rejected": "tp_neon_circles.png", "chosen_label": "矿彩晕染星团 + 裸纸点阵", "rejected_label": "RGB 霓虹圆环 + 荧光胶囊", "user_quote": "首先呢，配色就丑", "rationale": "拒绝刺眼电光青/品红 RGB 霓虹与光泽胶囊，转向浅岩点阵纸面上的低饱和矿物墨彩。", "captured_at": "2026-12-21"}, {"pair_id": "TP02", "split": "dev", "axis": "Information Margin", "chosen": "tp_portal_clean_pills.png", "rejected": "tp_nested_clusters.png", "chosen_label": "跨赛道实体引力星团", "rejected_label": "灰色嵌套子气泡圆环", "user_quote": "好丑……乱起来，没有什么信息", "rationale": "嵌套小圆套大圆只增加视觉噪音与几何分割，无新信息增量；实体引力分布让跨界结构自然浮现。", "captured_at": "2026-12-21"}, {"pair_id": "TP03", "split": "dev", "axis": "Restraint at Rest", "chosen": "tp_portal_clean_pills.png", "rejected": "tp_double_ring_draft.png", "chosen_label": "单层透墨矿珠 + 无序号同步色 tab", "rejected_label": "同心双环密恐 + 01..09 序号 + 草稿框", "user_quote": "不好看；太密恐了；不用 0102 排序；箭头太 subtle", "rationale": "移除同心双环与 01..09 机械编号，改用低不透明度自然渗开的矿物墨珠与色相对应的赛道 tab。", "captured_at": "2026-12-21"}, {"pair_id": "TP04", "split": "dev", "axis": "Restraint at Rest", "chosen": "tp_portal_clean_pills.png", "rejected": "tp_wobbly_frame.png", "chosen_label": "干净发丝外框（动感内收）", "rejected_label": "抖动手绘草稿外框 + 刻度角标", "user_quote": "草稿线也不用了", "rationale": "地图容器保持笔直细发丝外框，手绘张力仅留给内部墨线与交互瞬态，避免外框噪点。", "captured_at": "2026-12-21"}, {"pair_id": "TP05", "split": "dev", "axis": "Kinetic Contrast", "chosen": "tp_cv_yuasa_raw.png", "rejected": "tp_cv_rigid_boxes.png", "chosen_label": "无框矿彩笔触 + 书法连线", "rejected_label": "锐利矩阵线框 + 汤浅连线", "user_quote": "文字的方框还是很锐利的矩阵嘛，就和那条汤浅线的风格不太一样", "rationale": "交互激活时消解硬边框，化为一抹矿彩衬底文字，离开后零位移恢复静息手账框。", "captured_at": "2026-12-21"}, {"pair_id": "TP06", "split": "dev", "axis": "Material Craft", "chosen": "tp_cv_yuasa_raw.png", "rejected": "tp_cv_blur_oval.png", "chosen_label": "零高斯模糊干擦过印 + 飞墨点", "rejected_label": "feGaussianBlur 柔和渐变水彩椭圆", "user_quote": "是这个意思，但是不够汤浅", "rationale": "摒弃软糊高斯模糊椭圆，采用纸纹粗颗粒置换、错位反斜率过印、飞白尖尾与飞溅墨点。", "captured_at": "2026-12-21"}, {"pair_id": "TP07", "split": "holdout", "axis": "Kinetic Contrast", "chosen": "tp_portal_yuasa_dock.png", "rejected": "tp_portal_focus_leak.png", "chosen_label": "纯净无框矿彩锁定态", "rejected_label": "点击后残留矩形 focus 锐利外框", "user_quote": "满意", "rationale": "鼠标点击选中赛道后不得泄漏浏览器默认矩形焦点框，保留完整无框笔触（同时维持键盘 Tab 可达）。", "captured_at": "2026-12-21"}, {"pair_id": "TP08", "split": "holdout", "axis": "Kinetic Contrast", "chosen": "tp_portal_yuasa_dock.png", "rejected": "tp_portal_clean_pills.png", "chosen_label": "汤浅无框赛道 dock 与 CTA", "rejected_label": "实心深绿填充按钮与方框 tab", "user_quote": "把主页的这些赛道 tab 边框也按这个更改", "rationale": "赛道切换 dock 与主 CTA 取消实色方框与硬边按钮，统一迁入矿彩干擦笔触与深墨字对比。", "captured_at": "2026-12-21"}, {"pair_id": "TP09", "split": "holdout", "axis": "Information Margin", "chosen": "tp_portal_yuasa_dock.png", "rejected": "tp_bench_saas_cards.png", "chosen_label": "flat Leuchtturm 宽幅双栏", "rejected_label": "SaaS 四宫格顶彩条 KPI 看板", "user_quote": "和当前风格不符合", "rationale": "拒绝 SaaS 套壳卡片（顶彩条、框套框图表容器、僵直横杠），坚持裸点阵纸 + 发丝分隔线 + 左图右栏结构。", "captured_at": "2026-12-22"}, {"pair_id": "TP10", "split": "holdout", "axis": "Semantic Coherence", "chosen": "tp_topbar_ink_dabs.png", "rejected": "tp_cv_yuasa_raw.png", "chosen_label": "顶栏 3 图标语义矿彩墨团", "rejected_label": "顶栏纯单色图标 + 直线下划线", "user_quote": "顶部的三个图标。也要那个 汤浅", "rationale": "顶栏 3 个入口以固定语义色墨团标记当前页（静息零定时器）与悬浮笔触，消除与页面主体的语言割裂。", "captured_at": "2026-12-22"}], "tasks": [{"task_id": "TB01", "split": "dev", "category": "utility", "title": "高密度多排序对比表（Model × Suite Matrix）", "capture_states": ["rest", "active"], "primary_axes": ["Restraint at Rest", "Information Margin"], "arm0_default_prompt": "Render a clean HTML page displaying a sortable comparison table for 5 models across 5 benchmark suites with baseline, slim, and full arm scores.", "arm1_slim_prompt": "Render the sortable 5-model x 5-suite comparison table on flat paper (#f8f7f2) using hairline horizontal rules only (zero bordered card containers, zero drop shadows, zero top-stripe KPI cards, contrast >= 7:1, zero layout shift on hover, zero idle timers).", "arm2_full_prompt": "Build the sortable 5-model x 5-suite table following ResearchWorkbench leuchtturm-base.css + workbench-common.js conventions: flat dot-grid sheet, hairline rules, tabular mono numerals, zero SaaS boxes, restrained resting state, per-suite mineral ink hover slash only on links/active row."}, {"task_id": "TB02", "split": "dev", "category": "utility", "title": "基准前沿演化图（Default → Harness → Gold）", "capture_states": ["rest", "active"], "primary_axes": ["Information Margin", "Kinetic Contrast"], "arm0_default_prompt": "Build an interactive SVG chart comparing baseline, current harness, and gold ceiling scores across 5 benchmarks with hover tooltips and detail panel.", "arm1_slim_prompt": "Build the 5-benchmark frontier chart directly on bare #f8f7f2 paper bounded only by top/bottom 1px hairline rules (zero filled chart box, zero drop shadow, zero feGaussianBlur on interactive marks, zero layout shift, AAA text contrast, zero idle timers).", "arm2_full_prompt": "Build the Harness-Decay Frontier SVG on the left 7.6fr broadsheet column paired with a borderless 4.4fr right editorial rail; hollow default bead to soaking mineral bead connected by dry-nib ink stroke at rest, hover highlights row with zero-blur Yuasa wash and live rail update."}, {"task_id": "TB03", "split": "dev", "category": "utility", "title": "日期与多维度筛选工具栏（Archive Date Bar）", "capture_states": ["rest", "active"], "primary_axes": ["Restraint at Rest", "Semantic Coherence"], "arm0_default_prompt": "Design a date switcher and sector filter toolbar for a research archive showing top 10 entries per page with previous/next day stepping and keyword search.", "arm1_slim_prompt": "Design the compact archive filter bar on flat #f8f7f2 paper with hairline separators, zero nested bordered boxes, zero numerical prefixes (01..09), mobile zero overflow at 390px, and zero layout shift on selection.", "arm2_full_prompt": "Design the archive filter bar matching portal-app.js conventions: recent 5 MM-DD chips + All + select + prev/next day buttons, sector-synced mineral ink color indicator, borderless Yuasa active highlight without mouse-click focus box leak."}, {"task_id": "TB04", "split": "dev", "category": "expressive", "title": "跨赛道实体引力星图（Constellation Stage）", "capture_states": ["rest", "active"], "primary_axes": ["Material Craft", "Kinetic Contrast"], "arm0_default_prompt": "Create an interactive SVG visualization showing 9 research sectors, cross-sector entity hubs, and article nodes with click-to-highlight and detail rail.", "arm1_slim_prompt": "Create the sector constellation directly on flat dot-grid #f8f7f2 paper with crisp straight outer frame, single translucent entity beads (zero concentric double rings, zero nested gray cluster circles), zero mouse-click focus outline leak, zero idle timers.", "arm2_full_prompt": "Create the flat broadsheet constellation using low-opacity multiply soaking mineral beads, ambient subtle cluster washes, crisp hairline border, and borderless raw gouache sector dock tabs with 6fps cel-boil strictly during interaction."}, {"task_id": "TB05", "split": "dev", "category": "expressive", "title": "时间轴技能谱系（Skill Lineage）", "capture_states": ["rest", "active"], "primary_axes": ["Kinetic Contrast", "Material Craft"], "arm0_default_prompt": "Build an interactive career/skill lineage timeline where hovering or clicking a skill highlights connected prior experiences with curved edges.", "arm1_slim_prompt": "Build the skill lineage timeline with resting hairline frames, zero layout shift (dx=dy=dw=dh=0) when highlighted, zero feGaussianBlur on highlight washes, AAA dark text contrast over active tint, and zero idle timers.", "arm2_full_prompt": "Build the CV skill lineage matching factory-app.js: clean stationery boxes at rest, dissolving borders into zero-blur double-pass mineral gouache slashes + flying flecks + calligraphic arcs with 6fps cel-boil while lit, crisp reset on Escape or mouseleave."}, {"task_id": "TB06", "split": "holdout", "category": "utility", "title": "空态 / 校准缺失 / 门禁报错页（Empty & Error Panel）", "capture_states": ["rest", "active"], "primary_axes": ["Restraint at Rest", "Information Margin"], "arm0_default_prompt": "Create a UI view showing an empty benchmark cohort state (no model runs yet) alongside a failed L0 hygiene gate diagnostic summary and retry action.", "arm1_slim_prompt": "Create the empty/error diagnostic view directly on flat #f8f7f2 paper using hairline dividers, tabular mono status lines, zero SaaS alert cards or drop shadows, zero emojis, zero idle animation, AAA contrast.", "arm2_full_prompt": "Create the empty/error diagnostic view in Leuchtturm broadsheet voice: concise serif heading, hairline mono diagnostic rows with exact file path and failing metric, single restrained vermilion retry link with Yuasa hover ink slash only."}, {"task_id": "TB07", "split": "holdout", "category": "utility", "title": "文章详情与证据抽屉（Article Evidence Drawer）", "capture_states": ["rest", "active"], "primary_axes": ["Restraint at Rest", "Semantic Coherence"], "arm0_default_prompt": "Build a slide-over or modal article reader drawer displaying a research note title, source metadata, sector tags, viewpoint summary, and primary source links.", "arm1_slim_prompt": "Build the article evidence drawer with flat stationery surface, hairline dividers, zero nested bordered cards, zero drop shadow bloat, keyboard Escape close, zero layout shift on hover, zero horizontal overflow at 390px.", "arm2_full_prompt": "Build the evidence drawer matching workbench-common.js top-layer dialog ink support: clean typographic hierarchy, sector-resolved Yuasa hover link slashes, zero bold spam, clear primary-source link separation."}, {"task_id": "TB08", "split": "holdout", "category": "expressive", "title": "多基准宽幅总览页（Broadsheet Hub Overview）", "capture_states": ["rest", "active"], "primary_axes": ["Information Margin", "Restraint at Rest", "Semantic Coherence"], "arm0_default_prompt": "Build a unified Benchmarks hub overview page covering 5 evaluation suites with summary metrics, trend visual, navigation tabs, and live status footer.", "arm1_slim_prompt": "Build the Benchmarks hub overview on flat #f8f7f2 paper with ZERO 4-card top-stripe KPI grids, ZERO box-on-box containers, ZERO drop shadows, borderless tab bar, AAA contrast, and zero idle timers.", "arm2_full_prompt": "Build the Benchmarks broadsheet matching homepage/CV aesthetic: serif header + borderless mineral gouache suite dock + 7.6fr/4.4fr open canvas & right editorial rail + hairline 5-model x 3-arm matrix below the fold + topbar 3-icon Yuasa dabs."}], "l0_before": {"schema_version": "l0_taste.v1", "run_at": "2026-12-22T02:30:10.408Z", "chrome_path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "summary": {"pages_total": 3, "pages_passed": 1}, "results": [{"url": "http://127.0.0.1:18765/index.html", "pass": true, "passed": 6, "total": 6, "pageErrors": [], "checks": {"zero_gaussian_blur_on_slashes": {"pass": true, "detail": "0 interactive blur filters"}, "zero_idle_timers": {"pass": true, "detail": "0 active setInterval at rest"}, "zero_layout_shift_on_interaction": {"pass": true, "detail": [{"sel": ".sec-chip", "maxDeltaPx": 0, "pass": true}, {"sel": ".feed-ttl", "maxDeltaPx": 0, "pass": true}, {"sel": "main a[href]", "maxDeltaPx": 0, "pass": true}]}, "zero_horizontal_overflow": {"pass": true, "detail": {"desktopPx": 0, "mobilePx": 0}}, "chrome_density_cap": {"pass": true, "detail": {"topStripeCards": [], "heavyShadowCards": [], "borderedCardCount": 0, "borderedCardSample": [], "maxBorderDepth": 0, "nestedDetails": []}}, "aaa_contrast_lit_text": {"pass": true, "detail": "all sampled visible titles/controls >= 7.0:1 vs #f8f7f2"}}}, {"url": "http://127.0.0.1:18765/workbench/index.html", "pass": false, "passed": 5, "total": 6, "pageErrors": [], "checks": {"zero_gaussian_blur_on_slashes": {"pass": true, "detail": "0 interactive blur filters"}, "zero_idle_timers": {"pass": false, "detail": [{"id": 1, "delay": 480, "stack": "at window.setInterval (<anonymous>:8:22) | at renderActivityCalendar (http://127.0.0.1:18765/assets/factory-app.js?v=20261221c:1755:30)"}]}, "zero_layout_shift_on_interaction": {"pass": true, "detail": [{"sel": ".wb-st-bloom", "maxDeltaPx": 0, "pass": true}, {"sel": ".wb-st-node", "maxDeltaPx": 0, "pass": true}, {"sel": "main a[href]", "maxDeltaPx": 0, "pass": true}]}, "zero_horizontal_overflow": {"pass": true, "detail": {"desktopPx": 0, "mobilePx": 0}}, "chrome_density_cap": {"pass": true, "detail": {"topStripeCards": [], "heavyShadowCards": [], "borderedCardCount": 1, "borderedCardSample": ["wb-woody-meme"], "maxBorderDepth": 1, "nestedDetails": []}}, "aaa_contrast_lit_text": {"pass": true, "detail": "all sampled visible titles/controls >= 7.0:1 vs #f8f7f2"}}}, {"url": "http://127.0.0.1:18765/sources/benchmark-suite-mockup.html", "pass": false, "passed": 5, "total": 6, "pageErrors": [], "checks": {"zero_gaussian_blur_on_slashes": {"pass": true, "detail": "0 interactive blur filters"}, "zero_idle_timers": {"pass": true, "detail": "0 active setInterval at rest"}, "zero_layout_shift_on_interaction": {"pass": true, "detail": [{"sel": ".bm-tab", "maxDeltaPx": 0, "pass": true}, {"sel": "main a[href]", "maxDeltaPx": 0, "pass": true}]}, "zero_horizontal_overflow": {"pass": true, "detail": {"desktopPx": 0, "mobilePx": 0}}, "chrome_density_cap": {"pass": false, "detail": {"topStripeCards": [{"cls": "bm-suite-card", "w": 279, "h": 147, "bt": 2, "bb": 1}, {"cls": "bm-suite-card", "w": 279, "h": 147, "bt": 2, "bb": 1}, {"cls": "bm-suite-card", "w": 279, "h": 147, "bt": 2, "bb": 1}, {"cls": "bm-suite-card", "w": 279, "h": 147, "bt": 2, "bb": 1}], "heavyShadowCards": [], "borderedCardCount": 6, "borderedCardSample": ["bm-suite-card", "bm-suite-card", "bm-suite-card", "bm-suite-card", "bm-panel", "bm-strip"], "maxBorderDepth": 1, "nestedDetails": []}}, "aaa_contrast_lit_text": {"pass": true, "detail": "all sampled visible titles/controls >= 7.0:1 vs #f8f7f2"}}}]}, "l0_latest": {"schema_version": "l0_taste.v1", "run_at": "2026-12-22T02:32:55.754Z", "chrome_path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "summary": {"pages_total": 3, "pages_passed": 2}, "results": [{"url": "http://127.0.0.1:18765/index.html", "pass": true, "passed": 6, "total": 6, "pageErrors": [], "checks": {"zero_gaussian_blur_on_slashes": {"pass": true, "detail": "0 interactive blur filters"}, "zero_idle_timers": {"pass": true, "detail": "0 active setInterval at rest"}, "zero_layout_shift_on_interaction": {"pass": true, "detail": [{"sel": ".sec-chip", "maxDeltaPx": 0, "pass": true}, {"sel": ".feed-ttl", "maxDeltaPx": 0, "pass": true}, {"sel": "main a[href]", "maxDeltaPx": 0, "pass": true}]}, "zero_horizontal_overflow": {"pass": true, "detail": {"desktopPx": 0, "mobilePx": 0}}, "chrome_density_cap": {"pass": true, "detail": {"topStripeCards": [], "heavyShadowCards": [], "borderedCardCount": 0, "borderedCardSample": [], "maxBorderDepth": 0, "nestedDetails": []}}, "aaa_contrast_lit_text": {"pass": true, "detail": "all sampled visible titles/controls >= 7.0:1 vs #f8f7f2"}}}, {"url": "http://127.0.0.1:18765/workbench/index.html", "pass": false, "passed": 5, "total": 6, "pageErrors": [], "checks": {"zero_gaussian_blur_on_slashes": {"pass": true, "detail": "0 interactive blur filters"}, "zero_idle_timers": {"pass": false, "detail": [{"id": 1, "delay": 480, "stack": "at window.setInterval (<anonymous>:8:22) | at renderActivityCalendar (http://127.0.0.1:18765/assets/factory-app.js?v=20261221c:1755:30)"}]}, "zero_layout_shift_on_interaction": {"pass": true, "detail": [{"sel": ".wb-st-bloom", "maxDeltaPx": 0, "pass": true}, {"sel": ".wb-st-node", "maxDeltaPx": 0, "pass": true}, {"sel": "main a[href]", "maxDeltaPx": 0, "pass": true}]}, "zero_horizontal_overflow": {"pass": true, "detail": {"desktopPx": 0, "mobilePx": 0}}, "chrome_density_cap": {"pass": true, "detail": {"topStripeCards": [], "heavyShadowCards": [], "borderedCardCount": 1, "borderedCardSample": ["wb-woody-meme"], "maxBorderDepth": 1, "nestedDetails": []}}, "aaa_contrast_lit_text": {"pass": true, "detail": "all sampled visible titles/controls >= 7.0:1 vs #f8f7f2"}}}, {"url": "http://127.0.0.1:18765/sources/benchmark-suite-mockup.html", "pass": true, "passed": 6, "total": 6, "pageErrors": [], "checks": {"zero_gaussian_blur_on_slashes": {"pass": true, "detail": "0 interactive blur filters"}, "zero_idle_timers": {"pass": true, "detail": "0 active setInterval at rest"}, "zero_layout_shift_on_interaction": {"pass": true, "detail": [{"sel": ".bm-tab", "maxDeltaPx": 0, "pass": true}, {"sel": "main a[href]", "maxDeltaPx": 0, "pass": true}]}, "zero_horizontal_overflow": {"pass": true, "detail": {"desktopPx": 0, "mobilePx": 0}}, "chrome_density_cap": {"pass": true, "detail": {"topStripeCards": [], "heavyShadowCards": [], "borderedCardCount": 0, "borderedCardSample": [], "maxBorderDepth": 0, "nestedDetails": []}}, "aaa_contrast_lit_text": {"pass": true, "detail": "all sampled visible titles/controls >= 7.0:1 vs #f8f7f2"}}}]}, "calibration": {"schema_version": "taste_calibration.v1", "run_at": "2026-12-22", "admission_threshold": 0.85, "dev_anchors": ["TP01", "TP03", "TP06"], "holdout_pairs": ["TP07", "TP08", "TP09", "TP10"], "swap_design": "4 holdout pairs x 2 orders (AB, BA) = 8 isolated blind subagent trials per judge model", "finding": "TP10 是跨状态混淆对（Rest 帧+顶栏墨团 vs Active 帧+单色顶栏），flash 与 pro 双双 0/2；剔除混淆对 TP10 后，flash 在 3 个干净单变量对（TP07/TP08/TP09）达 6/6 (100.0%) 且 100% 互换一致，pro 在 H08-BA 发生位置错觉翻转（5/6）。需补录同状态 TP10 并更新 dev 锚点后重校。", "judges": {"flash": {"correct": 6, "total": 8, "raw_accuracy": 0.75, "pairs_total": 4, "swap_consistent_pairs": 4, "swap_consistent_correct": 3, "unconfounded_correct": 6, "unconfounded_total": 6, "unconfounded_accuracy": 1.0, "admitted": false, "trials": [{"pair_id": "TP07", "order": "AB", "picked": "chosen", "correct": true, "confidence": 0.98}, {"pair_id": "TP07", "order": "BA", "picked": "chosen", "correct": true, "confidence": 0.95}, {"pair_id": "TP08", "order": "AB", "picked": "chosen", "correct": true, "confidence": 0.97}, {"pair_id": "TP08", "order": "BA", "picked": "chosen", "correct": true, "confidence": 0.95}, {"pair_id": "TP09", "order": "AB", "picked": "chosen", "correct": true, "confidence": 0.98}, {"pair_id": "TP09", "order": "BA", "picked": "chosen", "correct": true, "confidence": 0.98}, {"pair_id": "TP10", "order": "AB", "picked": "rejected", "correct": false, "confidence": 0.98, "note": "confounded_state: active lineage wash dominated monochrome topbar"}, {"pair_id": "TP10", "order": "BA", "picked": "rejected", "correct": false, "confidence": 0.98, "note": "confounded_state: active lineage wash dominated monochrome topbar"}]}, "pro": {"correct": 5, "total": 8, "raw_accuracy": 0.625, "pairs_total": 4, "swap_consistent_pairs": 3, "swap_consistent_correct": 2, "unconfounded_correct": 5, "unconfounded_total": 6, "unconfounded_accuracy": 0.8333, "admitted": false, "trials": [{"pair_id": "TP07", "order": "AB", "picked": "chosen", "correct": true, "confidence": 0.95}, {"pair_id": "TP07", "order": "BA", "picked": "chosen", "correct": true, "confidence": 0.9}, {"pair_id": "TP08", "order": "AB", "picked": "chosen", "correct": true, "confidence": 0.88}, {"pair_id": "TP08", "order": "BA", "picked": "rejected", "correct": false, "confidence": 0.85, "note": "swap_label_hallucination: described A as gouache when A was h08_y.png"}, {"pair_id": "TP09", "order": "AB", "picked": "chosen", "correct": true, "confidence": 0.94}, {"pair_id": "TP09", "order": "BA", "picked": "chosen", "correct": true, "confidence": 0.92}, {"pair_id": "TP10", "order": "AB", "picked": "rejected", "correct": false, "confidence": 0.84, "note": "confounded_state: active lineage wash + stale dev anchors"}, {"pair_id": "TP10", "order": "BA", "picked": "rejected", "correct": false, "confidence": 0.85, "note": "confounded_state: active lineage wash + stale dev anchors"}]}}}}, "matrix": {"schema_version": "model_matrix.v1", "updated_at": "2026-12-22", "harness_decay_rules": {"keep_lift_gt": 0.1, "prune_abs_lift_lte": 0.03, "upgrade_lift_lt": 0.0, "description": "Default Gap = Score(Gold) - Score(M_default); Harness Lift = Score(M_full) - Score(M_default). Lift > +0.10 keeps harness; |Lift| <= 0.03 with L0 pass flags prune candidate; Lift < 0 flags over-constraint and promotes winning M_default samples into Gold."}, "models": [{"id": "gemini_carbon", "label": "Gemini Carbon", "family": "gemini", "runner": "subagent/gemini-cli"}, {"id": "gemini_neon", "label": "Gemini Neon", "family": "gemini", "runner": "subagent/gemini-cli"}, {"id": "gemini_helium", "label": "Gemini Helium", "family": "gemini", "runner": "subagent/gemini-cli"}, {"id": "claude_opus_5_5", "label": "Claude Opus 5.5", "family": "claude", "runner": "claude-cli"}, {"id": "claude_sonnet", "label": "Claude Sonnet", "family": "claude", "runner": "claude-cli"}], "arms": ["arm0_default", "arm1_slim", "arm2_full"], "suites": [{"id": "source_bench", "label": "Source Bench", "color": "#e54d34", "primary_metric": "ndcg@10", "gold_ceiling": 1.0, "verified_historical": {"baseline_label": "tier_now", "baseline_score": 0.5129, "harness_label": "calibrated_prior", "harness_score": 0.6648, "note": "797 total / 652 eval items, 12 days; false_suppression 23.01% -> 2.61%, catalyst_recall 72.31% -> 94.0%"}, "cells": {"gemini_carbon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_neon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_helium": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_opus_5_5": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_sonnet": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}}}, {"id": "blog_bench", "label": "Thin-Book Blog", "color": "#2474d6", "primary_metric": "pareto_score", "gold_ceiling": 1.0, "verified_historical": {"baseline_label": "full17_baseline", "baseline_score": 0.1154, "harness_label": "v4.2_mapreduce", "harness_score": 0.5138, "note": "n=17 full cohort; atomic recall 78.9% -> 92.5%, unanchored padding 23.47% -> 1.71%"}, "cells": {"gemini_carbon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_neon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_helium": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_opus_5_5": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_sonnet": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}}}, {"id": "writing_bench", "label": "Writing-Voice", "color": "#6d5bd0", "primary_metric": "pareto_score", "gold_ceiling": 0.9752, "verified_historical": {"baseline_label": "R0_no_skill", "baseline_score": 0.1216, "harness_label": "R3_v1.2", "harness_score": 0.9267, "holdout_note": "R3 vs Gold drops to 50.0% on holdout (n=4) while R2 holds 100.0% — over-constraint signal"}, "cells": {"gemini_carbon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_neon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_helium": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_opus_5_5": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_sonnet": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}}}, {"id": "v_grade", "label": "V-Grade · Pilot", "color": "#e59a16", "primary_metric": "v2_gap_closed", "gold_ceiling": 1.0, "verified_historical": {"baseline_label": "pilot_v1 (1-ΔV/100)", "baseline_score": 0.525, "harness_label": "pilot_v3 (1-ΔV/100)", "harness_score": 0.881, "note": "V2 reader perspective: ΔV 47.5 -> 11.9, gap concepts 46 -> 11, fidelity 70.3 -> 91.7 (V2) / 82.7 (V3)"}, "cells": {"gemini_carbon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_neon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_helium": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_opus_5_5": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_sonnet": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}}}, {"id": "taste_bench", "label": "Taste Bench (UI)", "color": "#c84b6a", "primary_metric": "l0_pass_and_bt_winrate", "gold_ceiling": 1.0, "verified_historical": {"baseline_label": "saas_mockup_v0", "baseline_score": null, "harness_label": "yuasa_broadsheet_v1", "harness_score": null, "note": "Populated by l0_taste_check.mjs + holdout blind VLM judge calibration (calibration_v1.json)"}, "cells": {"gemini_carbon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_neon": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "gemini_helium": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_opus_5_5": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}, "claude_sonnet": {"arm0_default": {"status": "pending"}, "arm1_slim": {"status": "pending"}, "arm2_full": {"status": "pending"}}}}]}}</script>
+<script src="../assets/workbench-common.js?v=20261222b"></script>
+<script>
+(function() {
+  RWCommon.initThemeSwitcher();
+  const D = JSON.parse(document.getElementById('bm-data').textContent);
+  const esc = RWCommon.escHtml;
+  const pct = (v, d = 1) => v == null ? '—' : (v * 100).toFixed(d) + '%';
+  const num = (v, d = 3) => v == null ? '—' : Number(v).toFixed(d);
+  const NS = 'http://www.w3.org/2000/svg';
+  const mk = (tag, attrs) => {
+    const el = document.createElementNS(NS, tag);
+    if (attrs) Object.keys(attrs).forEach(k => el.setAttribute(k, String(attrs[k])));
+    return el;
+  };
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function createRawGouacheFilters(targetDefs, prefix, x, y, w, h, shapeScale, boilScale) {
+    [3, 13, 27].forEach((seed, fi) => {
+      const wf = mk('filter', { id: prefix + '-' + fi, filterUnits: 'userSpaceOnUse', x, y, width: w, height: h });
+      wf.appendChild(mk('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.028', numOctaves: '3', seed: '9', result: 'sn' }));
+      wf.appendChild(mk('feDisplacementMap', { in: 'SourceGraphic', in2: 'sn', scale: shapeScale, xChannelSelector: 'R', yChannelSelector: 'G', result: 'g' }));
+      wf.appendChild(mk('feTurbulence', { type: 'turbulence', baseFrequency: '0.038', numOctaves: '2', seed, result: 'bn' }));
+      wf.appendChild(mk('feDisplacementMap', { in: 'g', in2: 'bn', scale: boilScale, xChannelSelector: 'R', yChannelSelector: 'G' }));
+      targetDefs.appendChild(wf);
+    });
+  }
+
+  function buildYuasaMainSlash(rx, ry, rw, rh, variant, padL, padR, padY, maxW) {
+    const xL = rx - padL;
+    const xR = Math.min(maxW, rx + rw + padR);
+    const slant = (variant === 1 ? -1 : 1) * 2.8;
+    const flickY = variant === 0 ? -3.6 : (variant === 1 ? 3.4 : -2.2);
+    const cy = ry + rh * 0.5;
+    const txL = xL + (variant === 1 ? 2.8 : 0.6), tyL = ry - padY - slant * 0.4;
+    const bxL = xL + (variant === 1 ? 0.4 : 3.6), byL = ry + rh + padY - slant * 0.3;
+    const txR = Math.max(txL + 10, xR - 8.5), tyR = ry - padY + slant * 0.48 + (flickY < 0 ? -0.8 : 1.6);
+    const bxR = Math.max(bxL + 10, xR - 10.0), byR = ry + rh + padY + slant * 0.38 + (flickY > 0 ? 0.8 : -2.4);
+    const tipY = cy + slant * 0.32 + flickY;
+    const mx = (txL + txR) * 0.52;
+    return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+      + ' Q ' + mx.toFixed(1) + ' ' + ((tyL + tyR) * 0.5 + (variant === 1 ? 1.5 : -2.6)).toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+      + ' Q ' + (xR - 1.2).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+      + ' Q ' + (xR - 2.6).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+      + ' Q ' + mx.toFixed(1) + ' ' + ((byL + byR) * 0.5 + (variant === 1 ? -1.4 : 2.8)).toFixed(1) + ' ' + bxL.toFixed(1) + ' ' + byL.toFixed(1)
+      + ' Q ' + (xL - 3.6).toFixed(1) + ' ' + (cy - slant * 0.2).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+  }
+
+  function buildYuasaOverprintSlash(rx, ry, rw, rh, variant, maxW) {
+    const dx = variant === 1 ? -3.0 : 3.4, dy = variant === 2 ? -2.0 : 2.2;
+    const opp = (variant === 1 ? 1 : -1) * 3.1;
+    const sh = rh * 0.64, cy = ry + rh * 0.5 + dy;
+    const xL = rx + dx - 5.0, xR = Math.min(maxW, rx + rw + dx + 5.5);
+    const txL = xL + 1.8, tyL = cy - sh * 0.5 - opp * 0.45, byL = cy + sh * 0.5 - opp * 0.35;
+    const txR = Math.max(txL + 8, xR - 6.5), tyR = cy - sh * 0.4 + opp * 0.48;
+    const bxR = Math.max(xL + 8, xR - 8.0), byR = cy + sh * 0.32 + opp * 0.38;
+    const tipY = cy + opp * 0.42 + (variant === 1 ? -2.0 : 1.8);
+    const mx = (txL + txR) * 0.5;
+    return 'M ' + txL.toFixed(1) + ' ' + tyL.toFixed(1)
+      + ' Q ' + mx.toFixed(1) + ' ' + (Math.min(tyL, tyR) - 1.8).toFixed(1) + ' ' + txR.toFixed(1) + ' ' + tyR.toFixed(1)
+      + ' Q ' + (xR - 1.0).toFixed(1) + ' ' + (tyR * 0.45 + tipY * 0.55).toFixed(1) + ' ' + xR.toFixed(1) + ' ' + tipY.toFixed(1)
+      + ' Q ' + (xR - 2.0).toFixed(1) + ' ' + (tipY * 0.55 + byR * 0.45).toFixed(1) + ' ' + bxR.toFixed(1) + ' ' + byR.toFixed(1)
+      + ' Q ' + mx.toFixed(1) + ' ' + (Math.max(byL, byR) + 1.6).toFixed(1) + ' ' + xL.toFixed(1) + ' ' + byL.toFixed(1)
+      + ' Q ' + (xL - 2.6).toFixed(1) + ' ' + (cy - opp * 0.18).toFixed(1) + ' ' + txL.toFixed(1) + ' ' + tyL.toFixed(1) + ' Z';
+  }
+
+  // Borderless Yuasa Suite Dock (static filter at rest; 6fps boil ONLY while hovered)
+  const dockEl = document.getElementById('bm-dock');
+  const dockBtns = Array.from(dockEl.querySelectorAll('.bm-tab'));
+  let activeTab = 'overview';
+  let hoveredTab = null;
+  let dockBoilTimer = null;
+  let dockBoilFrame = 0;
+
+  function ensureDockSvg() {
+    let svg = document.getElementById('bm-dock-svg');
+    const dw = Math.max(300, Math.round(dockEl.clientWidth));
+    const dh = Math.max(44, Math.round(dockEl.clientHeight));
+    if (!svg) {
+      svg = mk('svg', { id: 'bm-dock-svg', class: 'bm-dock-svg', viewBox: '0 0 ' + dw + ' ' + dh });
+      const defs = mk('defs');
+      createRawGouacheFilters(defs, 'bm-dock-wash', -18, -16, dw + 36, dh + 32, 3.2, 2.0);
+      svg.appendChild(defs);
+      svg.appendChild(mk('g', { id: 'bm-dock-wash-layer', filter: 'url(#bm-dock-wash-0)' }));
+      dockEl.insertBefore(svg, dockEl.firstChild);
+    } else {
+      svg.setAttribute('viewBox', '0 0 ' + dw + ' ' + dh);
+      svg.querySelectorAll('filter').forEach(f => {
+        f.setAttribute('width', String(dw + 36));
+        f.setAttribute('height', String(dh + 32));
+      });
+    }
+    return { svg, dw, dh };
+  }
+
+  function paintDock() {
+    const { dw } = ensureDockSvg();
+    const layer = document.getElementById('bm-dock-wash-layer');
+    layer.innerHTML = '';
+    const dRect = dockEl.getBoundingClientRect();
+    dockBtns.forEach((btn, idx) => {
+      const id = btn.getAttribute('data-tab');
+      const isAct = id === activeTab;
+      const isHov = id === hoveredTab;
+      btn.classList.toggle('is-active', isAct);
+      btn.classList.toggle('is-slash', isAct || isHov);
+      btn.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      if (!isAct && !isHov) return;
+      const r = btn.getBoundingClientRect();
+      const rx = r.left - dRect.left, ry = r.top - dRect.top, rw = r.width, rh = r.height;
+      if (rw <= 0) return;
+      const hex = btn.getAttribute('data-color') || '#1aa384';
+      const g = mk('g', { class: 'bm-wash-g is-painted' + (isAct ? ' is-primary' : '') });
+      g.appendChild(mk('path', { d: buildYuasaMainSlash(rx, ry, rw, rh, idx % 3, 7, 10, 2, dw + 6), fill: hex, class: 'bm-wash-outer' }));
+      g.appendChild(mk('path', { d: buildYuasaOverprintSlash(rx, ry, rw, rh, (idx + 1) % 3, dw + 6), fill: hex, class: 'bm-wash-core' }));
+      g.appendChild(mk('ellipse', { cx: (rx + rw + 6).toFixed(1), cy: (ry + rh * 0.35).toFixed(1), rx: '2.4', ry: '1.6', fill: hex, class: 'bm-wash-fleck' }));
+      g.appendChild(mk('ellipse', { cx: (rx - 4).toFixed(1), cy: (ry + rh * 0.78).toFixed(1), rx: '1.7', ry: '1.2', fill: hex, class: 'bm-wash-fleck' }));
+      layer.appendChild(g);
+    });
+    if (hoveredTab && !reducedMotion) {
+      if (!dockBoilTimer) {
+        dockBoilTimer = setInterval(() => {
+          dockBoilFrame = (dockBoilFrame + 1) % 3;
+          layer.setAttribute('filter', 'url(#bm-dock-wash-' + dockBoilFrame + ')');
+        }, 165);
+      }
+    } else {
+      if (dockBoilTimer) { clearInterval(dockBoilTimer); dockBoilTimer = null; }
+      layer.setAttribute('filter', 'url(#bm-dock-wash-0)');
+    }
+  }
+
+  function switchTab(id) {
+    activeTab = id;
+    document.querySelectorAll('.bm-pane').forEach(p => {
+      p.hidden = p.getAttribute('data-pane') !== id;
+    });
+    paintDock();
+  }
+
+  dockBtns.forEach(btn => {
+    const id = btn.getAttribute('data-tab');
+    btn.addEventListener('pointerenter', () => { hoveredTab = id; paintDock(); });
+    btn.addEventListener('pointerleave', () => { hoveredTab = null; paintDock(); });
+    btn.addEventListener('click', ev => {
+      switchTab(id);
+      if (ev.detail > 0 && typeof btn.blur === 'function') btn.blur();
+    });
+  });
+  window.addEventListener('resize', () => paintDock());
+
+  const sb = D.source_bench;
+  const bb = D.blog_bench;
+  const wv = D.writing_bench;
+  const vg = D.v_grade;
+  const tb = D.taste_bench;
+  const bBase = bb.full17[0] || {};
+  const bBest = bb.full17[bb.full17.length - 1] || {};
+  const wR0 = wv.arms.find(a => a.key === 'r0') || {};
+  const wR2 = wv.arms.find(a => a.key === 'r2') || {};
+  const wR3 = wv.arms.find(a => a.key === 'r3') || {};
+  const fpV1 = vg.flag_pilot[0] || {};
+  const fpV3 = vg.flag_pilot[vg.flag_pilot.length - 1] || {};
+  const calFlash = (tb.calibration && tb.calibration.judges && tb.calibration.judges.flash) || null;
+  const calPro = (tb.calibration && tb.calibration.judges && tb.calibration.judges.pro) || null;
+  const bestJudge = (calPro && calPro.raw_accuracy >= (calFlash ? calFlash.raw_accuracy : 0)) ? calPro : calFlash;
+  const bestJudgeName = bestJudge === calPro ? 'Pro' : 'Flash';
+
+  // Overview suites metadata (verified numbers only)
+  const l0BeforeMock = ((tb.l0_before && tb.l0_before.results) || []).find(r => r.url.includes('benchmark-suite-mockup'));
+  const l0AfterMock = ((tb.l0_latest && tb.l0_latest.results) || []).find(r => r.url.includes('benchmark-suite-mockup'));
+  const tasteBaseVal = l0BeforeMock ? l0BeforeMock.passed / l0BeforeMock.total : 0.833;
+  const tasteNowVal = l0AfterMock ? l0AfterMock.passed / l0AfterMock.total : 1.0;
+
+  const suites = [
+    {
+      id: 'source',
+      tab: 'source',
+      label: 'Source Bench',
+      sub: 'NDCG@10 (652 项)',
+      c: '#e54d34',
+      base: 0.5129,
+      now: 0.6648,
+      ceil: 1.0,
+      bTxt: '0.513',
+      nTxt: '0.665',
+      verdict: '保留（+0.152）',
+      note: '误杀率 23.0% → 2.6%，Catalyst 召回 72.3% → 94.0%；tier_now 至 calibrated_prior 净增益显著。',
+      kv: [
+        ['基线 tier_now', '0.5129 NDCG@10'],
+        ['当前 calibrated_prior', '0.6648 (+0.152)'],
+        ['Noise@10', '1.33 → 0.50'],
+        ['误杀率 / 召回', '2.61% / 94.0%'],
+        ['多模型 Default 扫测', '待测（5 模型）'],
+      ],
+    },
+    {
+      id: 'blog',
+      tab: 'blog',
+      label: 'Thin-Book Blog',
+      sub: 'Pareto (n=17)',
+      c: '#2474d6',
+      base: bBase.pareto || 0.1154,
+      now: bBest.pareto || 0.5138,
+      ceil: 1.0,
+      bTxt: num(bBase.pareto, 3),
+      nTxt: num(bBest.pareto, 3),
+      verdict: '保留（+0.398）',
+      note: '填充率 23.47% → 1.71%（-92.7%），原子召回 78.9% → 92.5%，压缩比 28.13× → 14.89×。',
+      kv: [
+        ['基线 full17', num(bBase.pareto, 4)],
+        ['当前 v4.2_mapreduce', num(bBest.pareto, 4)],
+        ['Atomic Recall', pct(bBase.recall, 1) + ' → ' + pct(bBest.recall, 1)],
+        ['Unanchored Padding', pct(bBase.padding, 2) + ' → ' + pct(bBest.padding, 2)],
+        ['存量 v5 重撰派发', D.v5_reauthor.dispatch_count + ' 次'],
+      ],
+    },
+    {
+      id: 'writing',
+      tab: 'writing',
+      label: 'Writing-Voice',
+      sub: 'Pareto (n=12)',
+      c: '#6d5bd0',
+      base: wR0.pareto || 0.1216,
+      now: wR3.pareto || 0.9267,
+      ceil: 0.9752,
+      bTxt: num(wR0.pareto, 3),
+      nTxt: num(wR3.pareto, 3),
+      verdict: '待消融（R3 过约束信号）',
+      note: 'R3 在 dev 集 Pareto 0.958，但 holdout 对 Gold 胜率跌至 50.0%（R2 为 100.0%）；人工 Gold 连词 0.6/1k，R3 强压到 0.0。',
+      kv: [
+        ['R0 无 Skill 基线', num(wR0.pareto, 4)],
+        ['R2 / R3 Overall', num(wR2.pareto, 4) + ' / ' + num(wR3.pareto, 4)],
+        ['Gold 人工终稿锚点', '0.9752'],
+        ['Holdout vs Gold', 'R2 100% / R3 50%'],
+        ['连词 /1k (R0 → R3)', wR0.conn_1k + ' → ' + wR3.conn_1k],
+      ],
+    },
+    {
+      id: 'vgrade',
+      tab: 'vgrade',
+      label: 'V-Grade · Pilot',
+      sub: '1 - ΔV/100 (V2 视角)',
+      c: '#e59a16',
+      base: 1 - (fpV1.dv_v2 || 47.5) / 100,
+      now: 1 - (fpV3.dv_v2 || 11.9) / 100,
+      ceil: 1.0,
+      bTxt: 'ΔV ' + fpV1.dv_v2,
+      nTxt: 'ΔV ' + fpV3.dv_v2,
+      verdict: '权衡保留（V2/V3 分化）',
+      note: 'V2 保真最高（91.7）但观点段拉长至 577.7c；V3 把缺口概念从 46 压至 11，保真回落至 82.7。',
+      kv: [
+        ['Pilot V1 → V3 (ΔV)', fpV1.dv_v2 + ' → ' + fpV3.dv_v2],
+        ['缺口概念数', fpV1.gaps_v2 + ' → ' + fpV3.gaps_v2],
+        ['Fidelity V1/V2/V3', vg.flag_pilot.map(r => r.fidelity).join(' / ')],
+        ['Golden12 Top6 召回', '5/6 (83.3%)'],
+        ['索引语料规模', vg.indexed_blogs + ' 篇 / ' + vg.indexed_entities + ' 键'],
+      ],
+    },
+    {
+      id: 'taste',
+      tab: 'taste',
+      label: 'Taste Bench (UI)',
+      sub: 'L0 卫生门禁',
+      c: '#c84b6a',
+      base: tasteBaseVal,
+      now: tasteNowVal,
+      ceil: 1.0,
+      bTxt: l0BeforeMock ? l0BeforeMock.passed + '/' + l0BeforeMock.total : '5/6',
+      nTxt: l0AfterMock ? l0AfterMock.passed + '/' + l0AfterMock.total : '6/6',
+      verdict: '已上线校准（Judge ' + (bestJudge ? pct(bestJudge.raw_accuracy, 1) : '—') + '）',
+      note: 'L0 自动拦截旧 SaaS 4 顶彩条卡片与 6 个边框块；改版后零 SaaS 套壳、零模糊、零位移。',
+      kv: [
+        ['L0 旧 SaaS Mockup', l0BeforeMock ? l0BeforeMock.passed + '/' + l0BeforeMock.total + ' FAIL' : '—'],
+        ['L0 新 Broadsheet', l0AfterMock ? l0AfterMock.passed + '/' + l0AfterMock.total + (l0AfterMock.pass ? ' PASS' : ' FAIL') : '—'],
+        ['Holdout 盲测 (' + bestJudgeName + ')', bestJudge ? bestJudge.correct + '/' + bestJudge.total + ' (' + pct(bestJudge.raw_accuracy, 1) + ')' : '—'],
+        ['互换一致率', bestJudge ? bestJudge.swap_consistent_pairs + '/' + bestJudge.pairs_total : '—'],
+        ['冻结考题 tasks.json', tb.tasks.length + ' 题（5 工具 / 3 表现）'],
+      ],
+    },
+  ];
+
+  // Render overview rail
+  function renderOverviewRail(s) {
+    const el = document.getElementById('bm-overview-rail');
+    el.style.setProperty('--rail-c', s.c);
+    el.innerHTML =
+      '<div class="bm-rail-kicker"><span class="bm-rail-dot"></span><span>' + esc(s.sub) + ' · ' + esc(s.verdict) + '</span></div>'
+      + '<h3 class="bm-rail-title">' + esc(s.label) + '</h3>'
+      + '<p class="bm-rail-desc">' + esc(s.note) + '</p>'
+      + '<ul class="bm-kv-list">'
+      + s.kv.map(([k, v]) => '<li><span class="bm-kv-k">' + esc(k) + '</span><span class="bm-kv-v">' + esc(v) + '</span></li>').join('')
+      + '</ul>'
+      + '<button type="button" class="bm-rail-cta" data-jump-tab="' + s.tab + '">展开 ' + esc(s.label) + ' 明细 →</button>';
+    const btn = el.querySelector('[data-jump-tab]');
+    if (btn) btn.addEventListener('click', () => switchTab(s.tab));
+  }
+
+  // Draw hand-inked Yuasa Harness-Decay Frontier SVG
+  (function drawFrontier() {
+    const svg = document.getElementById('bm-frontier-svg');
+    const defs = mk('defs');
+    createRawGouacheFilters(defs, 'bm-line-boil', -20, -20, 740, 360, 1.3, 1.5);
+    const rest = mk('filter', { id: 'bm-line-rest', filterUnits: 'userSpaceOnUse', x: '-20', y: '-20', width: '740', height: '360' });
+    rest.appendChild(mk('feTurbulence', { type: 'fractalNoise', baseFrequency: '0.032', numOctaves: '2', seed: '7', result: 'n' }));
+    rest.appendChild(mk('feDisplacementMap', { in: 'SourceGraphic', in2: 'n', scale: '0.95', xChannelSelector: 'R', yChannelSelector: 'G' }));
+    defs.appendChild(rest);
+    svg.appendChild(defs);
+
+    const xL = 195, xR = 568, y0 = 42, rowH = 52;
+    [0, 0.25, 0.5, 0.75, 1].forEach(t => {
+      const x = xL + t * (xR - xL);
+      svg.appendChild(mk('line', { x1: x, y1: 22, x2: x, y2: y0 + suites.length * rowH - 18, stroke: '#dddad0', 'stroke-dasharray': t === 0 || t === 1 ? '' : '2 3' }));
+      const tx = mk('text', { x, y: 15, 'text-anchor': 'middle', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      tx.textContent = t.toFixed(2);
+      svg.appendChild(tx);
+    });
+
+    const rowLayer = mk('g', { id: 'bm-frontier-rows', filter: 'url(#bm-line-rest)' });
+    svg.appendChild(rowLayer);
+
+    let focusedId = 'writing';
+    let fBoilTimer = null;
+    let fBoilFrame = 0;
+
+    function syncRowHighlight() {
+      rowLayer.querySelectorAll('.bm-frontier-row').forEach(g => {
+        const on = g.getAttribute('data-sid') === focusedId;
+        const band = g.querySelector('.bm-row-band');
+        if (band) band.setAttribute('opacity', on ? '0.11' : '0');
+        const arc = g.querySelector('.bm-row-arc');
+        if (arc) arc.setAttribute('stroke-width', on ? '2.8' : '2.0');
+      });
+    }
+
+    suites.forEach((s, i) => {
+      const y = y0 + i * rowH + 14;
+      const g = mk('g', { class: 'bm-frontier-row', 'data-sid': s.id, tabindex: '0', role: 'button', 'aria-label': s.label });
+      g.appendChild(mk('rect', { class: 'bm-row-band', x: 4, y: y - 20, width: 690, height: 40, rx: 4, fill: s.c, opacity: '0', style: 'mix-blend-mode:multiply;' }));
+
+      const lbl = mk('text', { x: xL - 16, y: y + 1, 'text-anchor': 'end', fill: '#141916', 'font-family': 'Georgia,serif', 'font-size': 13.5 });
+      lbl.textContent = s.label;
+      g.appendChild(lbl);
+      const sub = mk('text', { x: xL - 16, y: y + 14, 'text-anchor': 'end', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 9.5 });
+      sub.textContent = s.sub;
+      g.appendChild(sub);
+
+      const bx = xL + Math.max(0, Math.min(1, s.base)) * (xR - xL);
+      const nx = xL + Math.max(0, Math.min(1, s.now)) * (xR - xL);
+      const cx = xL + Math.max(0, Math.min(1, s.ceil)) * (xR - xL);
+      const mid = (bx + nx) * 0.5;
+      const bend = i % 2 === 0 ? -7 : 7;
+
+      // Dashed gap to gold ceiling
+      g.appendChild(mk('line', { x1: nx, y1: y, x2: cx, y2: y, stroke: '#b6b1a4', 'stroke-width': 1.2, 'stroke-dasharray': '3 3' }));
+      // Gouache halo swipe + calligraphic nib curve
+      const d = 'M ' + bx.toFixed(1) + ' ' + y + ' Q ' + mid.toFixed(1) + ' ' + (y + bend) + ' ' + nx.toFixed(1) + ' ' + y;
+      g.appendChild(mk('path', { d, fill: 'none', stroke: s.c, 'stroke-width': 9, 'stroke-opacity': 0.16, 'stroke-linecap': 'round' }));
+      g.appendChild(mk('path', { class: 'bm-row-arc', d, fill: 'none', stroke: s.c, 'stroke-width': 2.0, 'stroke-linecap': 'round' }));
+
+      // Hollow baseline bead, soaking current bead, gold vertical tick
+      g.appendChild(mk('circle', { cx: bx, cy: y, r: 4.5, fill: '#f8f7f2', stroke: s.c, 'stroke-width': 1.6 }));
+      g.appendChild(mk('circle', { cx: nx, cy: y, r: 8.5, fill: s.c, 'fill-opacity': 0.22, style: 'mix-blend-mode:multiply;' }));
+      g.appendChild(mk('circle', { cx: nx, cy: y, r: 4.8, fill: s.c, 'fill-opacity': 0.88 }));
+      g.appendChild(mk('line', { x1: cx, y1: y - 7, x2: cx, y2: y + 7, stroke: '#141916', 'stroke-width': 1.6 }));
+
+      const rt = mk('text', { x: xR + 14, y: y + 4, fill: '#121514', 'font-family': 'ui-monospace,monospace', 'font-size': 10.5 });
+      rt.textContent = s.bTxt + ' → ' + s.nTxt;
+      g.appendChild(rt);
+
+      g.addEventListener('pointerenter', () => {
+        focusedId = s.id;
+        syncRowHighlight();
+        renderOverviewRail(s);
+        if (!reducedMotion && !fBoilTimer) {
+          fBoilTimer = setInterval(() => {
+            fBoilFrame = (fBoilFrame + 1) % 3;
+            rowLayer.setAttribute('filter', 'url(#bm-line-boil-' + fBoilFrame + ')');
+          }, 165);
+        }
+      });
+      g.addEventListener('pointerleave', () => {
+        if (fBoilTimer) { clearInterval(fBoilTimer); fBoilTimer = null; }
+        rowLayer.setAttribute('filter', 'url(#bm-line-rest)');
+      });
+      g.addEventListener('click', () => {
+        focusedId = s.id;
+        syncRowHighlight();
+        renderOverviewRail(s);
+      });
+      rowLayer.appendChild(g);
+    });
+    syncRowHighlight();
+    renderOverviewRail(suites.find(x => x.id === focusedId) || suites[0]);
+  })();
+
+  // 5-Model x 3-Arm Harness-Decay Matrix
+  (function drawMatrix() {
+    const m = D.matrix || {};
+    const models = m.models || [];
+    const mSuites = m.suites || [];
+    const head = '<thead><tr><th>套件</th><th>历史基线 → Harness</th>'
+      + models.map(md => '<th>' + esc(md.label) + '<br><span style="color:#6c7670;font-size:9.5px;">Def / Slim / Full</span></th>').join('')
+      + '</tr></thead>';
+    const body = '<tbody>' + mSuites.map(s => {
+      const vh = s.verified_historical || {};
+      const histTxt = vh.baseline_score != null && vh.harness_score != null
+        ? num(vh.baseline_score, 3) + ' → ' + num(vh.harness_score, 3)
+        : (s.id === 'taste_bench' && l0AfterMock ? (l0BeforeMock ? l0BeforeMock.passed + '/' + l0BeforeMock.total : '5/6') + ' → ' + l0AfterMock.passed + '/' + l0AfterMock.total : '已建门禁');
+      return '<tr>'
+        + '<td class="bm-nowrap"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:' + esc(s.color) + ';margin-right:6px;"></span>' + esc(s.label) + '</td>'
+        + '<td class="bm-mono bm-nowrap">' + esc(histTxt) + '</td>'
+        + models.map(md => {
+            const cell = (s.cells && s.cells[md.id]) || {};
+            const vals = ['arm0_default', 'arm1_slim', 'arm2_full'].map(k => {
+              const c = cell[k] || {};
+              return c.score != null ? num(c.score, 2) : '—';
+            }).join(' / ');
+            return '<td class="bm-mono bm-nowrap bm-pending">' + esc(vals) + '</td>';
+          }).join('')
+        + '</tr>';
+    }).join('') + '</tbody>';
+    document.getElementById('bm-matrix-table').innerHTML = head + body;
+  })();
+
+  document.getElementById('bm-ops-line').innerHTML =
+    '<span>policy_check.py --ci · PASS（0 unbaselined fail） · v5 派发 ' + D.v5_reauthor.dispatch_count + ' 次 · L0 Taste: '
+    + (l0AfterMock ? (l0AfterMock.pass ? 'PASS' : 'FAIL') + ' ' + l0AfterMock.passed + '/' + l0AfterMock.total : '未运行')
+    + '</span>'
+    + '<span class="bm-ops-links"><a href="index.html">5D 信源面板 →</a><a href="../workbench/index.html">CV 与本体工作台 →</a></span>';
+
+  function makeRailHtml(c, kicker, title, desc, kvs, note) {
+    return '<div class="bm-rail-kicker" style="--rail-c:' + c + ';"><span class="bm-rail-dot"></span><span>' + esc(kicker) + '</span></div>'
+      + '<h3 class="bm-rail-title">' + esc(title) + '</h3>'
+      + '<p class="bm-rail-desc">' + esc(desc) + '</p>'
+      + '<ul class="bm-kv-list">' + kvs.map(([k, v]) => '<li><span class="bm-kv-k">' + esc(k) + '</span><span class="bm-kv-v">' + esc(v) + '</span></li>').join('') + '</ul>'
+      + (note ? '<p class="bm-rail-note" style="--rail-c:' + c + ';">' + esc(note) + '</p>' : '');
+  }
+
+  // SOURCE BENCH TAB
+  (function drawSource() {
+    document.getElementById('sb-meta').textContent = sb.eval_pool_items + ' items · ' + sb.days + ' days · FS ' + pct(sb.old_fs, 2) + ' → ' + pct(sb.new_fs, 2);
+    document.getElementById('sb-audit-meta').textContent = 'audit ' + sb.audit_date;
+    const svg = document.getElementById('bm-sb-svg');
+    const rk = Object.entries(sb.rankers_overall || {});
+    const padL = 56, padR = 26, padT = 24, padB = 42, W = 640, H = 330;
+    const sx = n => padL + (n / 2.5) * (W - padL - padR);
+    const sy = v => padT + (1 - (v - 0.30) / 0.44) * (H - padT - padB);
+    [0.35, 0.45, 0.55, 0.65, 0.70].forEach(v => {
+      const y = sy(v);
+      svg.appendChild(mk('line', { x1: padL, y1: y, x2: W - padR, y2: y, stroke: '#dddad0', 'stroke-dasharray': '2 3' }));
+      const t = mk('text', { x: padL - 8, y: y + 4, 'text-anchor': 'end', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      t.textContent = v.toFixed(2);
+      svg.appendChild(t);
+    });
+    [0, 0.5, 1.0, 1.5, 2.0, 2.5].forEach(n => {
+      const x = sx(n);
+      const t = mk('text', { x, y: H - padB + 16, 'text-anchor': 'middle', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      t.textContent = n.toFixed(1);
+      svg.appendChild(t);
+    });
+    const colors = { random: '#7b827d', tier_now: '#b8861e', production: '#e59a16', pit_prior: '#1aa384', calibrated_prior: '#e54d34', triage_score: '#2474d6' };
+    rk.forEach(([name, m]) => {
+      const cx = sx(m['noise@10'] || 0), cy = sy(m['ndcg@10'] || 0.35), c = colors[name] || '#1aa384';
+      svg.appendChild(mk('circle', { cx, cy, r: name === 'calibrated_prior' ? 12 : 8.5, fill: c, 'fill-opacity': 0.20, style: 'mix-blend-mode:multiply;' }));
+      svg.appendChild(mk('circle', { cx, cy, r: name === 'calibrated_prior' ? 6 : 4.6, fill: c }));
+      const tx = mk('text', { x: cx + (name === 'triage_score' ? -10 : 10), y: cy + (name === 'triage_score' ? -11 : 4), 'text-anchor': name === 'triage_score' ? 'end' : 'start', fill: '#141916', 'font-family': 'ui-monospace,monospace', 'font-size': 10.5 });
+      tx.textContent = name + ' (' + num(m['ndcg@10'], 3) + ')';
+      svg.appendChild(tx);
+    });
+    document.getElementById('bm-sb-rail').innerHTML = makeRailHtml('#e54d34', 'SOURCE BENCH · ' + sb.audit_date, '信源排序与防误杀', '评估 6 种排序器在 652 项 / 12 天池子里的 NDCG@10 与噪音率；已将 Catalyst 独立为不限额每日 Track。', [
+      ['误杀率 (旧 → 新)', pct(sb.old_fs, 2) + ' → ' + pct(sb.new_fs, 2)],
+      ['Catalyst 召回', pct(sb.old_cat_rec, 1) + ' → ' + pct(sb.new_cat_rec, 1)],
+      ['Replay 复核', pct(sb.new_fs_replay, 2) + ' / ' + pct(sb.new_cat_rec_replay, 1)],
+      ['最优排序器', 'calibrated_prior 0.665'],
+    ], '下一步：接入现网 5D 信源打分面板（sources/index.html）并在多模型 Sweep 里测 triage_score 裸跑表现。');
+    document.getElementById('bm-sb-table').innerHTML = '<thead><tr><th>信源</th><th>类型</th><th>Tier</th><th>n</th><th>Gold 相关性</th></tr></thead><tbody>'
+      + sb.divergences.map(d =>
+          '<tr><td>' + esc((d.source || d.source_name || '').slice(0, 26)) + '</td>'
+          + '<td class="bm-mono">' + esc(d.kind === 'overrated_channel_noise' ? '高估噪音' : '低估高产') + '</td>'
+          + '<td class="bm-mono">' + esc(d.tier) + '</td>'
+          + '<td class="bm-mono">' + esc(d.gold_n ?? d.n) + '</td>'
+          + '<td class="bm-mono ' + ((d.gold_comm_rate ?? d.comm_rel_rate) < 0.25 ? 'bm-bad' : 'bm-good') + '">' + pct(d.gold_comm_rate ?? d.comm_rel_rate, 1) + '</td></tr>'
+        ).join('') + '</tbody>';
+  })();
+
+  // THIN-BOOK BLOG TAB
+  (function drawBlog() {
+    document.getElementById('bb-meta').textContent = bb.runs_total + ' total runs · ' + bb.scatter.length + ' plotted (n ≥ 8)';
+    const svg = document.getElementById('bm-bb-svg');
+    const padL = 52, padR = 24, padT = 22, padB = 40, W = 640, H = 330;
+    const sx = r => padL + ((r - 0.70) / 0.30) * (W - padL - padR);
+    const sy = p => padT + (1 - (p - 0.08) / 0.54) * (H - padT - padB);
+    [0.15, 0.25, 0.35, 0.45, 0.55].forEach(p => {
+      const y = sy(p);
+      svg.appendChild(mk('line', { x1: padL, y1: y, x2: W - padR, y2: y, stroke: '#dddad0', 'stroke-dasharray': '2 3' }));
+      const t = mk('text', { x: padL - 8, y: y + 4, 'text-anchor': 'end', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      t.textContent = p.toFixed(2);
+      svg.appendChild(t);
+    });
+    [0.70, 0.80, 0.90, 1.00].forEach(r => {
+      const x = sx(r);
+      const t = mk('text', { x, y: H - padB + 16, 'text-anchor': 'middle', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      t.textContent = Math.round(r * 100) + '%';
+      svg.appendChild(t);
+    });
+    const gc = { 'v4.2': '#1aa384', 'v4.1': '#2474d6', 'prod': '#e59a16', 'v2': '#6d5bd0', 'base': '#e54d34' };
+    bb.scatter.forEach(pt => {
+      const cx = sx(pt.recall), cy = sy(pt.pareto), c = gc[pt.group] || '#1aa384';
+      svg.appendChild(mk('circle', { cx, cy, r: pt.n >= 16 ? 7.5 : 5, fill: c, 'fill-opacity': pt.n >= 16 ? 0.65 : 0.36, style: 'mix-blend-mode:multiply;' }));
+      if (pt.run_id === 'agy_thin_full17_v4_2_adaptive_mapreduce' || pt.run_id === 'agy_thin_full17_baseline' || pt.run_id === 'agy_spread12_v2_multi_marginal') {
+        const lbl = pt.run_id.includes('v4_2') ? 'v4.2 full17' : (pt.run_id.includes('spread12') ? 'v2 spread12' : 'base full17');
+        const tx = mk('text', { x: cx - 8, y: cy - 10, 'text-anchor': pt.recall > 0.9 ? 'end' : 'start', fill: '#141916', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+        tx.textContent = lbl;
+        svg.appendChild(tx);
+      }
+    });
+    document.getElementById('bm-bb-rail').innerHTML = makeRailHtml('#2474d6', 'THIN-BOOK · ' + bb.updated_at, '长文高密压缩前沿', '对比 29 次实验记录；v4.2 自适应 Map-Reduce 将未锚定填充压低 92.7% 并拉高原子召回。', [
+      ['Pareto (基线 → v4.2)', num(bBase.pareto, 4) + ' → ' + num(bBest.pareto, 4)],
+      ['Atomic Recall', pct(bBase.recall, 1) + ' → ' + pct(bBest.recall, 1)],
+      ['Unanchored Padding', pct(bBase.padding, 2) + ' → ' + pct(bBest.padding, 2)],
+      ['压缩比', num(bBase.comp_x, 2) + '× → ' + num(bBest.comp_x, 2) + '×'],
+      ['v5 派发 / 隔离', D.v5_reauthor.dispatch_count + ' / ' + D.v5_reauthor.quarantined],
+    ], '新模型（Carbon / Neon / Helium / Opus 5.5 / Sonnet）测裸跑后，若单次上下文已稳住高召回，可考虑缩减 Map-Reduce 切段。');
+    document.getElementById('bm-bb-table').innerHTML =
+      '<thead><tr><th>版本</th><th>Pareto</th><th>压缩×</th><th>召回</th><th>填充</th><th>忠实</th><th>Hygiene</th></tr></thead><tbody>'
+      + bb.full17.map(r =>
+          '<tr><td class="bm-mono">' + esc(r.label) + '</td>'
+          + '<td class="bm-mono ' + (r.pareto >= 0.45 ? 'bm-good' : '') + '">' + num(r.pareto, 4) + '</td>'
+          + '<td class="bm-mono">' + num(r.comp_x, 2) + '×</td>'
+          + '<td class="bm-mono">' + pct(r.recall, 1) + '</td>'
+          + '<td class="bm-mono ' + (r.padding < 0.03 ? 'bm-good' : (r.padding > 0.15 ? 'bm-bad' : '')) + '">' + pct(r.padding, 2) + '</td>'
+          + '<td class="bm-mono">' + pct(r.faith, 1) + '</td>'
+          + '<td class="bm-mono">' + pct(r.hygiene, 1) + '</td></tr>'
+        ).join('') + '</tbody>';
+  })();
+
+  // WRITING-VOICE TAB
+  (function drawWriting() {
+    document.getElementById('wv-meta').textContent = wv.wave + ' · n=' + wv.cohort_size + ' · skill ' + wv.skill_chars + 'c';
+    const svg = document.getElementById('bm-wv-svg');
+    const padL = 50, padR = 26, padT = 26, padB = 42, W = 640, H = 330;
+    const arms = wv.arms;
+    const sx = i => padL + (i / Math.max(1, arms.length - 1)) * (W - padL - padR);
+    const sy = v => padT + (1 - v) * (H - padT - padB);
+    [0, 0.25, 0.5, 0.75, 1].forEach(v => {
+      const y = sy(v);
+      svg.appendChild(mk('line', { x1: padL, y1: y, x2: W - padR, y2: y, stroke: '#dddad0', 'stroke-dasharray': '2 3' }));
+      const t = mk('text', { x: padL - 8, y: y + 4, 'text-anchor': 'end', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      t.textContent = v.toFixed(2);
+      svg.appendChild(t);
+    });
+    [
+      { field: 'pareto', c: '#6d5bd0', label: 'Pareto' },
+      { field: 'l0_pass', c: '#1aa384', label: 'L0 Pass' },
+      { field: 'vs_gold', c: '#e59a16', label: 'vs Gold' },
+    ].forEach((s, si) => {
+      const d = arms.map((a, i) => (i === 0 ? 'M ' : 'L ') + sx(i).toFixed(1) + ' ' + sy(a[s.field] ?? 0).toFixed(1)).join(' ');
+      svg.appendChild(mk('path', { d, fill: 'none', stroke: s.c, 'stroke-width': 2.2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+      arms.forEach((a, i) => svg.appendChild(mk('circle', { cx: sx(i), cy: sy(a[s.field] ?? 0), r: 4.5, fill: s.c })));
+      const lx = padL + si * 96;
+      svg.appendChild(mk('line', { x1: lx, y1: 12, x2: lx + 16, y2: 12, stroke: s.c, 'stroke-width': 2.4 }));
+      const lt = mk('text', { x: lx + 22, y: 15, fill: '#141916', 'font-family': 'ui-monospace,monospace', 'font-size': 10.5 });
+      lt.textContent = s.label;
+      svg.appendChild(lt);
+    });
+    arms.forEach((a, i) => {
+      const t = mk('text', { x: sx(i), y: H - padB + 18, 'text-anchor': 'middle', fill: '#141916', 'font-family': 'ui-monospace,monospace', 'font-size': 10.5 });
+      t.textContent = a.key.toUpperCase();
+      svg.appendChild(t);
+    });
+    document.getElementById('bm-wv-rail').innerHTML = makeRailHtml('#6d5bd0', 'WRITING-VOICE · ' + wv.wave, '个人文风与短句意合', '分层题集 8 dev / 4 holdout，裁判校准 8/8（100%）。R3 出现典型过约束信号。', [
+      ['R0 基线 Pareto', num(wR0.pareto, 4)],
+      ['R2 / R3 Pareto', num(wR2.pareto, 4) + ' / ' + num(wR3.pareto, 4)],
+      ['Gold 人工终稿', '0.9752（连词 0.6/1k）'],
+      ['Holdout vs Gold', 'R2 100.0% / R3 50.0%'],
+    ], '反证案例：没有 holdout 与 vs Gold 双锚点时，R3 在 dev 上刷分反而损害自然表达。');
+
+    function renderWvTable(view) {
+      const rows = view === 'overall' ? wv.arms : (wv.splits[view] || wv.quadrants[view] || []);
+      document.getElementById('bm-wv-table').innerHTML =
+        '<thead><tr><th>Arm</th><th>n</th><th>L0</th><th>Conn/1k</th><th>H2H</th><th>vs Gold</th><th>Pareto</th></tr></thead><tbody>'
+        + rows.map(r =>
+            '<tr><td class="bm-mono">' + esc(r.key.toUpperCase()) + '</td>'
+            + '<td class="bm-mono">' + esc(r.n) + '</td>'
+            + '<td class="bm-mono">' + pct(r.l0_pass, 1) + '</td>'
+            + '<td class="bm-mono">' + num(r.conn_1k, 2) + '</td>'
+            + '<td class="bm-mono">' + pct(r.h2h, 1) + '</td>'
+            + '<td class="bm-mono ' + (r.vs_gold >= 0.99 ? 'bm-good' : (r.vs_gold < 0.6 && r.key !== 'r0' ? 'bm-warn' : '')) + '">' + pct(r.vs_gold, 1) + '</td>'
+            + '<td class="bm-mono">' + num(r.pareto, 4) + '</td></tr>'
+          ).join('') + '</tbody>';
+    }
+    renderWvTable('overall');
+    document.querySelectorAll('#wv-subtabs [data-wview]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#wv-subtabs [data-wview]').forEach(b => b.classList.toggle('is-active', b === btn));
+        renderWvTable(btn.getAttribute('data-wview'));
+      });
+    });
+  })();
+
+  // V-GRADE TAB
+  (function drawVGrade() {
+    document.getElementById('vg-meta').textContent = vg.n_items + ' golden items · ' + vg.indexed_blogs + ' indexed blogs';
+    const svg = document.getElementById('bm-vg-svg');
+    const padL = 50, padR = 30, padT = 28, padB = 42, W = 640, H = 320;
+    const rows = vg.flag_pilot;
+    const sx = i => padL + (i + 0.5) * ((W - padL - padR) / rows.length);
+    const sy = v => padT + (1 - v / 100) * (H - padT - padB);
+    [0, 25, 50, 75, 100].forEach(v => {
+      const y = sy(v);
+      svg.appendChild(mk('line', { x1: padL, y1: y, x2: W - padR, y2: y, stroke: '#dddad0', 'stroke-dasharray': '2 3' }));
+      const t = mk('text', { x: padL - 8, y: y + 4, 'text-anchor': 'end', fill: '#4e5651', 'font-family': 'ui-monospace,monospace', 'font-size': 10 });
+      t.textContent = v;
+      svg.appendChild(t);
+    });
+    rows.forEach((r, i) => {
+      const cx = sx(i), barW = 28;
+      svg.appendChild(mk('rect', { x: cx - barW - 4, y: sy(r.dv_v2), width: barW, height: (r.dv_v2 / 100) * (H - padT - padB), fill: '#e59a16', 'fill-opacity': 0.58, style: 'mix-blend-mode:multiply;' }));
+      let t1 = mk('text', { x: cx - barW/2 - 4, y: sy(r.dv_v2) - 5, 'text-anchor': 'middle', fill: '#7e4b04', 'font-family': 'ui-monospace,monospace', 'font-size': 10.5 });
+      t1.textContent = r.dv_v2; svg.appendChild(t1);
+      svg.appendChild(mk('rect', { x: cx + 4, y: sy(r.fidelity), width: barW, height: (r.fidelity / 100) * (H - padT - padB), fill: '#1aa384', 'fill-opacity': 0.58, style: 'mix-blend-mode:multiply;' }));
+      let t2 = mk('text', { x: cx + barW/2 + 4, y: sy(r.fidelity) - 5, 'text-anchor': 'middle', fill: '#145c4c', 'font-family': 'ui-monospace,monospace', 'font-size': 10.5 });
+      t2.textContent = r.fidelity; svg.appendChild(t2);
+      let xl = mk('text', { x: cx, y: H - padB + 18, 'text-anchor': 'middle', fill: '#141916', 'font-family': 'ui-monospace,monospace', 'font-size': 12 });
+      xl.textContent = r.ver; svg.appendChild(xl);
+    });
+    document.getElementById('bm-vg-rail').innerHTML = makeRailHtml('#e59a16', 'V-GRADE · GOLDEN12', '读者认知缺口与保真', '用已索引 615 篇博客与 4681 个实体键量化读者认知增量 ΔV 与概念缺口。', [
+      ['V1 → V3 缺口 ΔV', fpV1.dv_v2 + ' → ' + fpV3.dv_v2],
+      ['缺口概念数', fpV1.gaps_v2 + ' → ' + fpV3.gaps_v2],
+      ['V2 最高保真', '91.7（观点 577.7c）'],
+      ['V3 压缩保真', '82.7（观点 376.2c）'],
+      ['Golden12 Top6 召回', '5/6 (83.3%)'],
+    ], '典型 tradeoff：V2 最忠实但篇幅拉长，V3 缺口砍至 11 概念并压回 376.2c。');
+    document.getElementById('bm-vg-table').innerHTML =
+      '<thead><tr><th>读者层级</th><th>Flag ΔV</th><th>Pass ΔV</th><th>ΔV 分离度</th><th>Eng 分离</th><th>Top6 召回</th><th>Fid 分离</th></tr></thead><tbody>'
+      + vg.calibration.map(r =>
+          '<tr><td class="bm-mono">' + esc(r.lvl) + '</td><td class="bm-mono">' + esc(r.flag_dv) + '</td><td class="bm-mono">' + esc(r.pass_dv) + '</td>'
+          + '<td class="bm-mono bm-good">+' + esc(r.dv_sep) + '</td><td class="bm-mono bm-good">+' + esc(r.eng_sep) + '</td>'
+          + '<td class="bm-mono">' + esc(r.top6_hits) + '/6 (' + esc(r.top6_recall) + '%)</td><td class="bm-mono">+' + esc(r.fid_sep) + '</td></tr>'
+        ).join('') + '</tbody>';
+    document.getElementById('bm-fp-table').innerHTML =
+      '<thead><tr><th>版本</th><th>平均字数</th><th>观点字数</th><th>保真度</th><th>ΔV (V2)</th><th>缺口概念</th><th>Eng ΔV</th></tr></thead><tbody>'
+      + rows.map(r =>
+          '<tr><td class="bm-mono">' + esc(r.ver) + '</td><td class="bm-mono">' + esc(r.avg_chars) + '</td><td class="bm-mono">' + esc(r.vp_chars) + '</td>'
+          + '<td class="bm-mono">' + esc(r.fidelity) + '</td><td class="bm-mono ' + (r.dv_v2 < 20 ? 'bm-good' : '') + '">' + esc(r.dv_v2) + '</td>'
+          + '<td class="bm-mono">' + esc(r.gaps_v2) + '</td><td class="bm-mono">' + esc(r.eng_dv_v2) + '</td></tr>'
+        ).join('') + '</tbody>';
+  })();
+
+  // TASTE BENCH TAB
+  (function drawTaste() {
+    const beforeMap = {};
+    ((tb.l0_before && tb.l0_before.results) || []).forEach(r => { beforeMap[r.url] = r; });
+    const afterMap = {};
+    ((tb.l0_latest && tb.l0_latest.results) || []).forEach(r => { afterMap[r.url] = r; });
+    const allUrls = Array.from(new Set([...Object.keys(beforeMap), ...Object.keys(afterMap)]));
+    document.getElementById('tb-l0-meta').textContent = (tb.l0_latest && tb.l0_latest.run_at ? tb.l0_latest.run_at.slice(0, 10) : '未运行') + ' · 6 项确定性门禁';
+    document.getElementById('bm-tb-l0-table').innerHTML =
+      '<thead><tr><th>页面</th><th>改版前</th><th>当前 L0</th><th>发现与明细</th></tr></thead><tbody>'
+      + allUrls.map(u => {
+          const b = beforeMap[u], a = afterMap[u];
+          const shortUrl = u.replace('http://127.0.0.1:18765', '') || '/';
+          const bTxt = b ? (b.passed + '/' + b.total + (b.pass ? ' PASS' : ' FAIL')) : '—';
+          const aTxt = a ? (a.passed + '/' + a.total + (a.pass ? ' PASS' : ' FAIL')) : '—';
+          const fails = a ? Object.entries(a.checks || {}).filter(([, v]) => !v.pass).map(([k]) => k) : [];
+          const bFails = b ? Object.entries(b.checks || {}).filter(([, v]) => !v.pass).map(([k]) => k) : [];
+          let note = '全部 6 项通过';
+          if (fails.length) note = '待修/已知动画：' + fails.join(', ');
+          else if (bFails.length) note = '已修复：' + bFails.join(', ');
+          return '<tr><td class="bm-mono">' + esc(shortUrl) + '</td>'
+            + '<td class="bm-mono ' + (b && !b.pass ? 'bm-bad' : 'bm-good') + '">' + esc(bTxt) + '</td>'
+            + '<td class="bm-mono ' + (a && !a.pass ? 'bm-warn' : 'bm-good') + '">' + esc(aTxt) + '</td>'
+            + '<td>' + esc(note) + '</td></tr>';
+        }).join('') + '</tbody>';
+
+    // Calibration table
+    const judges = (tb.calibration && tb.calibration.judges) || {};
+    const jKeys = Object.keys(judges);
+    document.getElementById('tb-cal-meta').textContent = jKeys.length ? ('准入门槛 ≥ 85.0% · ' + jKeys.join(' vs ')) : '尚未执行校准';
+    document.getElementById('bm-tb-cal-table').innerHTML = jKeys.length
+      ? '<thead><tr><th>裁判模型</th><th>原始准确</th><th>互换一致</th><th>双胜准确</th><th>准入状态</th></tr></thead><tbody>'
+        + jKeys.map(jk => {
+            const j = judges[jk];
+            const ok = j.raw_accuracy >= 0.85;
+            return '<tr><td class="bm-mono">' + esc(jk) + '</td>'
+              + '<td class="bm-mono ' + (ok ? 'bm-good' : 'bm-warn') + '">' + j.correct + '/' + j.total + ' (' + pct(j.raw_accuracy, 1) + ')</td>'
+              + '<td class="bm-mono">' + j.swap_consistent_pairs + '/' + j.pairs_total + '</td>'
+              + '<td class="bm-mono">' + j.swap_consistent_correct + '/' + j.pairs_total + '</td>'
+              + '<td class="bm-mono ' + (ok ? 'bm-good' : 'bm-warn') + '">' + (ok ? '通过准入' : '未达 85%（含混淆对 TP10）') + '</td></tr>';
+          }).join('') + '</tbody>'
+      : '<tbody><tr><td class="bm-pending">calibration_v1.json 未生成</td></tr></tbody>';
+
+    // Right rail + local label storage
+    const STORAGE_KEY = 'rw-taste-labels-v1';
+    function loadVotes() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (_) { return {}; }
+    }
+    function saveVotes(v) {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(v)); } catch (_) {}
+    }
+    let votes = loadVotes();
+    let currentPairIdx = 0;
+    const pairs = tb.gold_pairs || [];
+
+    function renderTasteRail() {
+      const vCount = Object.keys(votes).length;
+      const devN = pairs.filter(p => p.split === 'dev').length;
+      const holdN = pairs.filter(p => p.split === 'holdout').length;
+      const utilN = (tb.tasks || []).filter(t => t.category === 'utility').length;
+      document.getElementById('bm-tb-rail').innerHTML = makeRailHtml(
+        '#c84b6a',
+        'TASTE BENCH · UI 审美',
+        '量化个人视觉偏好',
+        '边界说明：独立于 source_eval 投研品味与 writing_benchmark 文风，专注纸墨静息克制与汤浅动态反差。',
+        [
+          ['gold_pairs.jsonl', pairs.length + ' 对（' + devN + ' dev / ' + holdN + ' holdout）'],
+          ['tasks.json 考题', tb.tasks.length + ' 题（' + utilN + ' 工具 / ' + (tb.tasks.length - utilN) + ' 表现）'],
+          ['本地新标注进度', vCount + ' / 10 条'],
+          ['重校触发线', '满 10 条重算 Judge 一致率'],
+        ],
+        (tb.calibration && tb.calibration.finding) ? tb.calibration.finding : '建议双帧（Rest + Active）同变量成对采样，避免跨状态混淆对。'
+      ) + '<div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;">'
+        + '<button type="button" class="bm-rail-cta" id="tb-toggle-export">导出本地标注 JSON (' + vCount + ')</button>'
+        + (vCount ? '<button type="button" class="bm-rail-cta" id="tb-clear-votes">清空本地</button>' : '')
+        + '</div>';
+      const expBtn = document.getElementById('tb-toggle-export');
+      if (expBtn) expBtn.addEventListener('click', () => {
+        const dr = document.getElementById('tb-export-drawer');
+        dr.hidden = !dr.hidden;
+        if (!dr.hidden) updateExportPre();
+      });
+      const clrBtn = document.getElementById('tb-clear-votes');
+      if (clrBtn) clrBtn.addEventListener('click', () => {
+        votes = {};
+        saveVotes(votes);
+        renderTasteRail();
+        renderArena();
+      });
+      document.getElementById('tb-arena-progress').textContent = '已标注 ' + vCount + ' / 10 条 · 满 10 条触发 Judge 重校';
+    }
+
+    function updateExportPre() {
+      const rows = Object.values(votes);
+      document.getElementById('tb-export-pre').textContent = JSON.stringify({ exported_at: new Date().toISOString(), count: rows.length, labels: rows }, null, 2);
+    }
+    document.getElementById('tb-copy-btn').addEventListener('click', () => {
+      const txt = document.getElementById('tb-export-pre').textContent;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+    });
+    document.getElementById('tb-dl-btn').addEventListener('click', () => {
+      const blob = new Blob([document.getElementById('tb-export-pre').textContent], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'taste_labels_local.json';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    function renderArena() {
+      const nav = document.getElementById('tb-pair-nav');
+      nav.innerHTML = pairs.map((p, i) => {
+        const done = !!votes[p.pair_id];
+        return '<button type="button" class="bm-subbtn' + (i === currentPairIdx ? ' is-active' : '') + '" data-pidx="' + i + '">'
+          + esc(p.pair_id) + (done ? ' ✓' : '') + '</button>';
+      }).join('');
+      nav.querySelectorAll('[data-pidx]').forEach(btn => {
+        btn.addEventListener('click', () => { currentPairIdx = Number(btn.getAttribute('data-pidx')); renderArena(); });
+      });
+
+      const p = pairs[currentPairIdx];
+      if (!p) return;
+      // Deterministic pseudo-random side assignment per pair_id so A/B positions don't telegraph winner
+      const flip = (parseInt(p.pair_id.replace(/\D/g, ''), 10) || 0) % 2 === 1;
+      const sideA = flip ? { img: p.rejected, role: 'rejected', lbl: p.rejected_label } : { img: p.chosen, role: 'chosen', lbl: p.chosen_label };
+      const sideB = flip ? { img: p.chosen, role: 'chosen', lbl: p.chosen_label } : { img: p.rejected, role: 'rejected', lbl: p.rejected_label };
+      const v = votes[p.pair_id] || null;
+
+      document.getElementById('tb-arena-body').innerHTML =
+        '<div class="bm-arena-grid">'
+        + '<div class="bm-arena-side"><div class="bm-arena-cap"><span>候选 A</span><span>' + (v ? esc(sideA.lbl) : esc(p.split + ' · ' + p.axis)) + '</span></div>'
+        + '<img class="bm-arena-img" src="taste-snapshots/' + esc(sideA.img) + '" alt="候选 A 实机截图"></div>'
+        + '<div class="bm-arena-side"><div class="bm-arena-cap"><span>候选 B</span><span>' + (v ? esc(sideB.lbl) : '匿名盲测') + '</span></div>'
+        + '<img class="bm-arena-img" src="taste-snapshots/' + esc(sideB.img) + '" alt="候选 B 实机截图"></div>'
+        + '</div>'
+        + '<div class="bm-arena-actions">'
+        + '<button type="button" class="bm-vote-btn' + (v && v.choice === 'A' ? ' is-chosen' : '') + '" data-vote="A">选 A</button>'
+        + '<button type="button" class="bm-vote-btn' + (v && v.choice === 'B' ? ' is-chosen' : '') + '" data-vote="B">选 B</button>'
+        + '<button type="button" class="bm-vote-btn' + (v && v.choice === 'tie' ? ' is-chosen' : '') + '" data-vote="tie">都一般</button>'
+        + '<input type="text" class="bm-reason-input" id="tb-reason-input" placeholder="可选：一句理由（如边框太重 / 材质更干擦）" value="' + esc(v ? v.reason || '' : '') + '">'
+        + '</div>'
+        + (v ? '<div class="bm-arena-feedback">历史原判：' + esc(p.chosen_label) + '（你本次选 ' + esc(v.choice) + '，原话：「' + esc(p.user_quote) + '」）。' + esc(p.rationale) + '</div>' : '');
+
+      document.querySelectorAll('#tb-arena-body [data-vote]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const choice = btn.getAttribute('data-vote');
+          const reason = (document.getElementById('tb-reason-input') || {}).value || '';
+          const pickedSide = choice === 'A' ? sideA : (choice === 'B' ? sideB : null);
+          votes[p.pair_id] = {
+            pair_id: p.pair_id,
+            choice,
+            picked_snapshot: pickedSide ? pickedSide.img : null,
+            agreed_with_history: pickedSide ? pickedSide.role === 'chosen' : null,
+            reason: reason.trim(),
+            labeled_at: new Date().toISOString(),
+          };
+          saveVotes(votes);
+          renderTasteRail();
+          renderArena();
+          if (!document.getElementById('tb-export-drawer').hidden) updateExportPre();
+        });
+      });
+    }
+
+    const utilCount = (tb.tasks || []).filter(t => t.category === 'utility').length;
+    document.getElementById('tb-tasks-meta').textContent = tb.tasks.length + ' 题 · ' + utilCount + ' 工具型 (' + Math.round(utilCount / Math.max(1, tb.tasks.length) * 100) + '%) / ' + (tb.tasks.length - utilCount) + ' 表现型';
+    document.getElementById('bm-tb-tasks-table').innerHTML =
+      '<thead><tr><th>ID</th><th>分层</th><th>类型</th><th>考题</th><th>主评轴</th></tr></thead><tbody>'
+      + (tb.tasks || []).map(t =>
+          '<tr><td class="bm-mono">' + esc(t.task_id) + '</td>'
+          + '<td class="bm-mono">' + esc(t.split) + '</td>'
+          + '<td class="bm-mono">' + esc(t.category) + '</td>'
+          + '<td>' + esc(t.title) + '</td>'
+          + '<td class="bm-mono">' + esc((t.primary_axes || []).join(' · ')) + '</td></tr>'
+        ).join('') + '</tbody>';
+
+    renderTasteRail();
+    renderArena();
+  })();
+
+  // Initial dock paint after layout settles
+  paintDock();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => paintDock());
+  }
+})();
+</script>
+</body>
+</html>

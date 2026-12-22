@@ -29,7 +29,7 @@ stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turb
 
 ## 观点
 
-- 观点：俄亥俄州 OPSB 2026-11-19 批复两座合计 2,150 MW 燃气 + 1,040 MW 储能的表后离网电站，标志数据中心以园区微网绕开 PJM 并网排队；但州内 18 项地方公投全数反对通过与 Ohio EPA 排放争议表明，社区政治与二次环评正成交付新瓶颈。
+- 观点：==俄亥俄州 OPSB 2026-11-19 批复两座合计 2,150 MW 燃气 + 1,040 MW 储能的表后离网电站，标志数据中心以==园区微网绕开 PJM 并网排队；但州内 18 项地方公投全数反对通过与 Ohio EPA 排放争议表明，社区政治与二次环评正成交付新瓶颈。
 - 定义：脱离公共电网直连数据中心的 PowerConneX 800 MW Ashville（26-196-EL-BGN）与 Advanced Power 1,350 MW+1,040 MW Fairfield（26-160-EL-BGN）。
 - 背景与归属：综合 Signal Cleveland（11-20）、OPSB 裁决（11-19）、俄亥俄州发展署与 Ohio EPA 听证核查；EdgeConneX 与 Vantage 未置评。
 

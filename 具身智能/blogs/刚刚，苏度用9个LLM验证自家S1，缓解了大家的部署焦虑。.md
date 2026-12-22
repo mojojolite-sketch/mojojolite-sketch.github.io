@@ -28,7 +28,7 @@ stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_f
 [本地原件归档](../../../raw/04dc861a590afb6ffa80902924c70cbcc7493517f61eaddbbe87f68cb4ad747f) · 固定材料版本 `digest-material-04dc861a590afb6ffa80902924c70cbcc7493517f61eaddbbe87f68cb4ad747f@1` · [一手原站](https://www.sudo.ai/blog/sudo-skill-foundation-model) · [触发线索（天南具身公园）](https://mp.weixin.qq.com/s/6n83RMteb1zC-k6VQIMNdw)
 
 ## 观点
-- 观点：多模态大模型尚无法将视觉-力觉闭环压入 100 ms 且降本两个量级前，「可插拔 LLM 规划（S2）+ 跨本体高频力控基础技能（S1）」是具身智能最先跑通交付的解耦分工；苏度科技以九款 LLM 验证 S2 可替换性，并借虚实融合绕开纯真机与纯仿真鸿沟。
+- 观点：==多模态大模型尚无法将视觉-力觉闭环压入 100 ms 且降本两个量级前，「可插拔 LLM 规划（S2）+ 跨本体高频力控基础技能（S1）==」是具身智能最先跑通交付的解耦分工；苏度科技以九款 LLM 验证 S2 可替换性，并借虚实融合绕开纯真机与纯仿真鸿沟。
 - 定义：基础技能（Foundation Skills）是苏度科技的高频闭环短程操作原语层（S1），涵盖抓取、放置、插接、拧紧与折布，向上暴露统一边界框/目标点接口。
 - 背景与归属：据 sudo robotics 官网 2026-12《基础技能》及 2026-04《#sudo R1》报告；由 CEO 韩铮与 CTO 苏昊（SAPIEN/ManiSkill 主导者）创立。利益披露：官方博客代表底座厂商叙事，意在守住底层执行控制权。
 

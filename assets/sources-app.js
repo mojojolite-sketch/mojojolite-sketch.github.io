@@ -529,8 +529,10 @@
       if (!svg) return;
       svg.innerHTML = '';
 
-      var W = 640, H = 326;
-      var pad = { l: 48, r: 20, t: 28, b: 38 };
+      var isCompact = typeof window !== 'undefined' && window.innerWidth <= 600;
+      var W = 640, H = isCompact ? 360 : 326;
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      var pad = isCompact ? { l: 54, r: 18, t: 34, b: 48 } : { l: 48, r: 20, t: 28, b: 38 };
       var pw = W - pad.l - pad.r;
       var ph = H - pad.t - pad.b;
 
@@ -568,22 +570,25 @@
         stroke: TIER_HEX.A, 'stroke-width': '0.9', 'stroke-dasharray': '3,4', 'stroke-opacity': '0.45'
       }));
 
+      var qFs = isCompact ? '17.5' : '10.5';
+      var qFsSub = isCompact ? '16.5' : '10';
+      var tickFs = isCompact ? '15.5' : '10';
       svg.appendChild(svgEl('text', {
-        x: W - pad.r - 4, y: 16, 'text-anchor': 'end',
-        'font-family': 'var(--font-mono)', 'font-size': '10.5', fill: TIER_HEX.S
-      }, 'S · 直连核心 (高密度 × 高胜率)'));
+        x: W - pad.r - 4, y: isCompact ? 21 : 16, 'text-anchor': 'end',
+        'font-family': 'var(--font-mono)', 'font-size': qFs, fill: TIER_HEX.S
+      }, isCompact ? 'S · 直连核心' : 'S · 直连核心 (高密度 × 高胜率)'));
       svg.appendChild(svgEl('text', {
-        x: pad.l + 4, y: 16, 'text-anchor': 'start',
-        'font-family': 'var(--font-mono)', 'font-size': '10.5', fill: TIER_HEX['S-Filter']
-      }, 'S-Filter · 高赔率滤网'));
+        x: pad.l + 4, y: isCompact ? 21 : 16, 'text-anchor': 'start',
+        'font-family': 'var(--font-mono)', 'font-size': qFs, fill: TIER_HEX['S-Filter']
+      }, isCompact ? 'S-Filter · 滤网' : 'S-Filter · 高赔率滤网'));
       svg.appendChild(svgEl('text', {
-        x: W - pad.r - 6, y: H - pad.b - 7, 'text-anchor': 'end',
-        'font-family': 'var(--font-mono)', 'font-size': '10', fill: TIER_HEX.A
-      }, 'A / B · 按 Tier Rank 择优与待读'));
+        x: W - pad.r - 6, y: H - pad.b - 8, 'text-anchor': 'end',
+        'font-family': 'var(--font-mono)', 'font-size': qFsSub, fill: TIER_HEX.A
+      }, isCompact ? 'A/B · 择优' : 'A / B · 按 Tier Rank 择优与待读'));
       svg.appendChild(svgEl('text', {
-        x: pad.l + 6, y: H - pad.b - 7, 'text-anchor': 'start',
-        'font-family': 'var(--font-mono)', 'font-size': '10', fill: TIER_HEX.C
-      }, 'C / D · 默认拦截'));
+        x: pad.l + 6, y: H - pad.b - 8, 'text-anchor': 'start',
+        'font-family': 'var(--font-mono)', 'font-size': qFsSub, fill: TIER_HEX.C
+      }, isCompact ? 'C/D · 拦截' : 'C / D · 默认拦截'));
 
       svg.appendChild(svgEl('line', { x1: pad.l, y1: H - pad.b, x2: W - pad.r, y2: H - pad.b, stroke: 'var(--rule-strong)' }));
       svg.appendChild(svgEl('line', { x1: pad.l, y1: pad.t, x2: pad.l, y2: H - pad.b, stroke: 'var(--rule-strong)' }));
@@ -592,20 +597,20 @@
         var tx = xOf(xt);
         svg.appendChild(svgEl('line', { x1: tx, y1: H - pad.b, x2: tx, y2: H - pad.b + 4, stroke: 'var(--muted)' }));
         svg.appendChild(svgEl('text', {
-          x: tx, y: H - pad.b + 16, 'text-anchor': 'middle',
-          'font-family': 'var(--font-mono)', 'font-size': '10', fill: 'var(--muted)'
+          x: tx, y: H - pad.b + (isCompact ? 20 : 16), 'text-anchor': 'middle',
+          'font-family': 'var(--font-mono)', 'font-size': tickFs, fill: 'var(--muted)'
         }, xt.toFixed(2)));
       });
       svg.appendChild(svgEl('text', {
-        x: pad.l + pw / 2, y: H - 5, 'text-anchor': 'middle',
-        'font-family': 'var(--font-mono)', 'font-size': '10.5', fill: 'var(--muted)'
-      }, '信噪比 SNR (胜率 · 虚线分界 ' + state.params.snrSplit.toFixed(2) + ')'));
+        x: pad.l + pw / 2, y: H - (isCompact ? 6 : 5), 'text-anchor': 'middle',
+        'font-family': 'var(--font-mono)', 'font-size': qFs, fill: 'var(--muted)'
+      }, '信噪比 SNR (分界 ' + state.params.snrSplit.toFixed(2) + ')'));
 
       [0.2, 0.4, 0.6, 0.8, 1.0].forEach(function (yt) {
         var ty = yOf(yt);
         svg.appendChild(svgEl('text', {
-          x: pad.l - 6, y: ty + 3, 'text-anchor': 'end',
-          'font-family': 'var(--font-mono)', 'font-size': '10', fill: 'var(--muted)'
+          x: pad.l - 6, y: ty + (isCompact ? 5 : 3), 'text-anchor': 'end',
+          'font-family': 'var(--font-mono)', 'font-size': tickFs, fill: 'var(--muted)'
         }, yt.toFixed(1)));
       });
 
@@ -614,6 +619,9 @@
         var sb = sourceKey(b) === state.selectedId ? 1 : 0;
         return sa - sb;
       });
+      var canHoverScatter = typeof window !== 'undefined'
+        && typeof window.matchMedia === 'function'
+        && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
       var dotsToDraw = ordered.length > 450
         ? ordered.slice(0, 449).concat(ordered.filter(function (s) { return sourceKey(s) === state.selectedId; }))
         : ordered;
@@ -631,35 +639,42 @@
             fill: 'none', stroke: 'var(--ink)', 'stroke-width': '1.6'
           }));
         }
-        var dot = svgEl('circle', {
+        var dotG = svgEl('g', { style: 'cursor:pointer' });
+        dotG.appendChild(svgEl('circle', {
+          cx: cx.toFixed(1), cy: cy.toFixed(1), r: '14',
+          fill: 'transparent'
+        }));
+        dotG.appendChild(svgEl('circle', {
           cx: cx.toFixed(1), cy: cy.toFixed(1), r: String(r),
           fill: color,
           'fill-opacity': isSel ? '1' : (s.calibrated ? '0.95' : '0.82'),
           stroke: s.C >= 0.9 ? 'var(--ink)' : 'var(--paper)',
-          'stroke-width': s.C >= 0.9 ? '1.3' : '0.8',
-          style: 'cursor:pointer'
-        });
-        dot.addEventListener('mouseenter', function (evt) {
-          if (!tip) return;
-          tip.innerHTML = '<div>' + RW.escHtml(s.name) + '</div>' +
-            '<div class="sc-src-sub">Tier ' + s.tier + ' · 主原型 ' + (AXIS_LABELS[s.dominant_axis] || s.dominant_axis) + ' · C=' + s.C.toFixed(2) + '</div>' +
-            '<div class="sc-src-sub">I_peak=' + s.I_peak.toFixed(2) + ' · SNR=' + s.SNR.toFixed(2) + ' · n=' + s.n_items + '</div>';
-          var rect = svg.getBoundingClientRect();
-          var xPos = clamp(evt.clientX - rect.left + 12, 8, Math.max(20, rect.width - 230));
-          var yPos = clamp(evt.clientY - rect.top - 58, 6, Math.max(20, rect.height - 74));
-          tip.style.left = xPos + 'px';
-          tip.style.top = yPos + 'px';
-          tip.classList.add('is-visible');
-        });
-        dot.addEventListener('mouseleave', function () {
-          if (tip) tip.classList.remove('is-visible');
-        });
-        dot.addEventListener('click', function () {
+          'stroke-width': s.C >= 0.9 ? '1.3' : '0.8'
+        }));
+        if (canHoverScatter) {
+          dotG.addEventListener('mouseenter', function (evt) {
+            if (!tip) return;
+            tip.innerHTML = '<div>' + RW.escHtml(s.name) + '</div>' +
+              '<div class="sc-src-sub">Tier ' + s.tier + ' · 主原型 ' + (AXIS_LABELS[s.dominant_axis] || s.dominant_axis) + ' · C=' + s.C.toFixed(2) + '</div>' +
+              '<div class="sc-src-sub">I_peak=' + s.I_peak.toFixed(2) + ' · SNR=' + s.SNR.toFixed(2) + ' · n=' + s.n_items + '</div>';
+            var rect = svg.getBoundingClientRect();
+            var xPos = clamp(evt.clientX - rect.left + 12, 8, Math.max(20, rect.width - 230));
+            var yPos = clamp(evt.clientY - rect.top - 58, 6, Math.max(20, rect.height - 74));
+            tip.style.left = xPos + 'px';
+            tip.style.top = yPos + 'px';
+            tip.classList.add('is-visible');
+          });
+          dotG.addEventListener('mouseleave', function () {
+            if (tip) tip.classList.remove('is-visible');
+          });
+        }
+        dotG.addEventListener('click', function (ev) {
+          ev.stopPropagation();
           state.selectedId = key;
           state.activeTab = 'inspect';
           renderAll();
         });
-        svg.appendChild(dot);
+        svg.appendChild(dotG);
 
         if (isSel) {
           var anchor = cx > W - 180 ? 'end' : 'start';
@@ -821,7 +836,7 @@
         var anchor = Math.abs(lblPt[0] - cx) < 10 ? 'middle' : (lblPt[0] > cx ? 'start' : 'end');
         svg.appendChild(svgEl('text', {
           x: lblPt[0].toFixed(1), y: (lblPt[1] + 4).toFixed(1),
-          'text-anchor': anchor, 'font-family': 'var(--font-mono)', 'font-size': '10.5',
+          'text-anchor': anchor, 'font-family': 'var(--font-mono)', 'font-size': '11.5',
           fill: 'var(--ink)'
         }, d.label + ' ' + d.val.toFixed(2)));
       });
@@ -1152,7 +1167,7 @@
           var ageTxt = s.latest_age_days != null ? (s.latest_age_days + 'd前') : '—';
           return '<tr class="sc-row' + (isSel ? ' is-selected' : '') + '" data-src-key="' + RW.escHtml(key) + '">' +
             '<td><span class="sc-tier-badge sc-tier-Catalyst">#' + (idx + 1) + '</span> <span class="sc-policy-pill ' + adm.cls + '">' + RW.escHtml(adm.text) + '</span></td>' +
-            '<td><div class="sc-src-name">' + RW.escHtml(s.name) + (s.calibrated ? ' <span class="sc-pill">已校准</span>' : '') + '</div>' +
+            '<td><div class="sc-src-name"><span class="sc-tier-badge sc-tier-Catalyst sc-mob-tier">#' + (idx + 1) + '</span>' + RW.escHtml(s.name) + (s.calibrated ? ' <span class="sc-pill">已校准</span>' : '') + '</div>' +
             '<div class="sc-src-sub">' + RW.escHtml(catLbl) + ' · C=' + s.C.toFixed(2) + ' · ' + RW.escHtml(s.status) + (topicTxt ? ' · ' + RW.escHtml(topicTxt) : '') + '</div></td>' +
             '<td>' + chList + '</td>' +
             '<td><div class="sc-vec-strip">' + microBar('催化', s.catalyst, '#b35c1e') + microBar('实测', s.ground, '#4b5678') + '<span class="sc-src-sub">I=' + s.I_peak.toFixed(2) + ' · n=' + s.n_items + '</span></div>' +
@@ -1166,7 +1181,7 @@
         var domLbl = AXIS_LABELS[s.dominant_axis] || s.dominant_axis;
         return '<tr class="sc-row' + (isSel ? ' is-selected' : '') + '" data-src-key="' + RW.escHtml(key) + '">' +
           '<td><span class="sc-tier-badge sc-tier-' + s.tier + '">' + s.tier + '</span> <span class="sc-policy-pill ' + adm.cls + '">' + RW.escHtml(adm.text) + '</span> <span class="sc-src-sub">#' + (idx + 1) + '</span></td>' +
-          '<td><div class="sc-src-name">' + RW.escHtml(s.name) + (s.calibrated ? ' <span class="sc-pill">已校准</span>' : '') + '</div>' +
+          '<td><div class="sc-src-name"><span class="sc-tier-badge sc-tier-' + s.tier + ' sc-mob-tier">' + s.tier + '</span>' + RW.escHtml(s.name) + (s.calibrated ? ' <span class="sc-pill">已校准</span>' : '') + '</div>' +
           '<div class="sc-src-sub">原型 ' + RW.escHtml(domLbl) + ' · C=' + s.C.toFixed(2) + ' · ' + RW.escHtml(s.status + ' · ' + s.role) + (topicTxt ? ' · ' + RW.escHtml(topicTxt) : '') + '</div></td>' +
           '<td><div class="sc-vec-strip">' +
           microBar('立场', s.stance, '#2c587c') +
@@ -1411,8 +1426,38 @@
       });
     }
 
+    var filterDrawerBtn = document.getElementById('sc-filter-drawer-btn');
+    var filterDrawer = document.getElementById('sc-filter-drawer');
+    function syncFilterDrawerBadge() {
+      if (!filterDrawerBtn) return;
+      var cnt = (state.role !== 'all' ? 1 : 0) + (state.topic !== 'all' ? 1 : 0) + (state.query ? 1 : 0);
+      filterDrawerBtn.classList.toggle('has-active', cnt > 0);
+      var open = filterDrawer && filterDrawer.classList.contains('is-open');
+      filterDrawerBtn.textContent = '筛选' + (cnt > 0 ? ' (' + cnt + ')' : '') + (open ? ' ▴' : ' ▾');
+    }
+    if (filterDrawerBtn && filterDrawer) {
+      filterDrawerBtn.addEventListener('click', function () {
+        var next = !filterDrawer.classList.contains('is-open');
+        filterDrawer.classList.toggle('is-open', next);
+        filterDrawerBtn.setAttribute('aria-expanded', next ? 'true' : 'false');
+        syncFilterDrawerBadge();
+      });
+    }
+    var lastCompact = typeof window !== 'undefined' && window.innerWidth <= 600;
+    window.addEventListener('resize', function () {
+      var nowCompact = window.innerWidth <= 600;
+      if (nowCompact !== lastCompact) {
+        lastCompact = nowCompact;
+        if (state.track === 'narrative') renderScatter(getFilteredSorted());
+      }
+    }, { passive: true });
+    ['click', 'change', 'input'].forEach(function (evName) {
+      if (filterDrawer) filterDrawer.addEventListener(evName, syncFilterDrawerBadge, { passive: true });
+    });
+
     recomputeAll();
     renderAll();
+    syncFilterDrawerBadge();
   }
 
   if (document.readyState === 'loading') {
