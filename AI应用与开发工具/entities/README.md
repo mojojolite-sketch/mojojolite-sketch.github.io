@@ -28,7 +28,7 @@
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [查看档案](people/Alec%20Flowers.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | Anthropic | [Official Site](https://claude.com/) | [查看档案](companies/Anthropic.md) |
-| Anthropic | [GitHub](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | Arjun Shukla | [GitHub](https://github.com/arjun988) | [查看档案](people/Arjun%20Shukla.md) |
 | BeyondMath | [LinkedIn](https://www.linkedin.com/company/beyondmath/) | [查看档案](companies/BeyondMath.md) |
 | BeyondMath | [X (Twitter)](https://x.com/BeyondMathLtd) | [查看档案](companies/BeyondMath.md) |
@@ -224,7 +224,7 @@
 | Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [Amazon and Instinct partner to make agentic s…](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) | 1 | 1 | 0 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/AMD.md) |
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
-| Anthropic | [GitHub](https://github.com/anthropics)、[web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +20 | 17 | 21 | 20 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics)、[web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +30 | 27 | 31 | 30 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | AspenTech | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AspenTech.md) |
 | AVEVA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AVEVA.md) |
@@ -291,7 +291,7 @@
 | NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +8 | 7 | 9 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Ollama | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ollama.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) +29 | 30 | 30 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
+| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [v0.0.55](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.55) +19 | 20 | 20 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +6 | 7 | 7 | 3 | — | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
 | OSIsoft | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OSIsoft.md) |

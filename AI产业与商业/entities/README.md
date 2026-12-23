@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 54 | 45 | 41 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 78 | 113 | 89 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 79 | 117 | 93 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 21 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -24,7 +24,7 @@
 | Airship AI | [Official Site](https://airship.ai/) | [查看档案](companies/Airship%20AI.md) |
 | Airship AI | [Official IR](https://ir.airship.ai/) | [查看档案](companies/Airship%20AI.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
-| Anthropic | [GitHub](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [查看档案](companies/Atea.md) |
@@ -46,6 +46,7 @@
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
+| mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [查看档案](companies/mp.weixin.qq.com.md) |
 | Nature | [Academic Journal](https://www.nature.com/) | [查看档案](companies/Nature.md) |
 | Noah Shinn | [GitHub](https://github.com/noahshinn) | [查看档案](people/Noah%20Shinn.md) |
 | Noah Shinn | [Official Website](https://noahshinn.com/) | [查看档案](people/Noah%20Shinn.md) |
@@ -147,7 +148,7 @@
 | Airship AI | [Official IR](https://ir.airship.ai/)、[Official Site](https://airship.ai/) | [Airship AI Holdings, Inc. Form 10-Q for the Q…](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm) +2 | 1 | 3 | 2 | NASDAQ: AISP官方IR新闻稿发布源 公司主体官网 | [查看档案](companies/Airship%20AI.md) |
 | Airtable | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Airtable.md) |
 | Android | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Android.md) |
-| Anthropic | [web](https://www.anthropic.com/)、[GitHub](https://github.com/anthropics) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +5 | 7 | 6 | 13 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [web](https://www.anthropic.com/)、[github](https://github.com/anthropics) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +5 | 7 | 6 | 13 | — | [查看档案](companies/Anthropic.md) |
 | Apple | [Web](https://www.apple.com/) | [Apple celebrates 10 years of Apple Pay](https://www.apple.com/newsroom/2024/10/apple-celebrates-10-years-of-apple-pay/) | 1 | 1 | 1 | — | [查看档案](companies/Apple.md) |
 | Applied Compute | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Applied%20Compute.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | 多层级 IT 渠道市场管理、CPQ 与订阅/用量计费 SaaS 平台 | [查看档案](companies/AppXite.md) |
@@ -182,6 +183,7 @@
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
+| mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [斯坦福 Agent 工程课 CS329Z：把 Agent 从可运行演示推进到可验证系统](https://mp.weixin.qq.com/s/9763F8s3Pt0Ze3oWzLgIWQ) +3 | 4 | 4 | 6 | — | [查看档案](companies/mp.weixin.qq.com.md) |
 | Nature | [Academic Journal](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Nature 主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 2 | — | [查看档案](companies/Navan.md) |
 | NeXT | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/NeXT.md) |

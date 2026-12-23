@@ -2097,7 +2097,7 @@
         out.push(
           '<line x1="' + xs[0] + '" y1="' + hy + '" x2="' + xs[2] + '" y2="' + hy + '" stroke="#141916" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 3"/>' +
           '<circle cx="' + xs[0] + '" cy="' + hy + '" r="3.2" fill="#f8f7f2" stroke="#4b544f" stroke-width="1.2"/>' +
-          '<text x="' + (xs[0] + 10) + '" y="' + (hy + 3.5) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.histAnchor.label) + '</text>'
+          '<text x="' + (xs[0] + 10) + '" y="' + (hy - 7) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.histAnchor.label) + '</text>'
         );
       }
 

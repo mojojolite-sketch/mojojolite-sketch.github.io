@@ -77,7 +77,11 @@ a:hover {
   display: grid;
   grid-template-columns: minmax(0, 7.8fr) minmax(0, 4.2fr);
   gap: 36px;
-  align-items: start;
+  align-items: stretch;
+}
+#sectors {
+  display: flex;
+  flex-direction: column;
 }
 .stage-head {
   display: flex;
@@ -251,11 +255,16 @@ a:hover {
   padding: 0;
   border-left: 0;
   background: transparent;
-  max-height: 600px;
+  max-height: 550px;
   overflow-y: auto;
 }
 .portal-node-panel[hidden],
 #portal-rail-feed[hidden] { display: none; }
+#portal-rail-feed:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
 .pnp-head {
   display: flex;
   align-items: baseline;
@@ -367,15 +376,18 @@ a:hover {
 /* Right Column: Full Daily Updates Feed */
 .rail {
   padding-left: 30px;
-  border-left: 1px solid var(--rule);
+  border-left: 1px solid rgba(28, 33, 30, 0.09);
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
 }
 .rail-head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--rule-strong);
-  margin-bottom: 4px;
+  padding-bottom: 6px;
+  border-bottom: 0;
+  margin-bottom: 2px;
 }
 .rail-kicker {
   display: inline-flex;
@@ -406,7 +418,7 @@ a:hover {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 0;
-  padding: 11px 0;
+  padding: 9px 0;
   border-bottom: 1px dashed var(--rule);
   align-items: baseline;
 }
@@ -439,8 +451,8 @@ a:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-top: 1px solid var(--rule-strong);
-  margin-top: 4px;
+  border-top: 1px solid rgba(28, 33, 30, 0.10);
+  margin-top: auto;
   padding: 12px 0 0;
   font-size: 13px;
   gap: 10px;
@@ -625,6 +637,8 @@ table.res-table tr:last-child td { border-bottom: 0; }
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
   }
+  #sectors { display: block; }
+  .cos-frame { display: block; }
   .plate-stage-layout.is-inspecting {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
@@ -639,8 +653,10 @@ table.res-table tr:last-child td { border-bottom: 0; }
     padding-left: 0;
     border-left: 0;
     padding-top: 22px;
-    border-top: 1px solid var(--rule-strong);
+    border-top: 1px solid rgba(28, 33, 30, 0.10);
+    margin-top: 0;
   }
+  .rail-actions { margin-top: 4px; }
   .plate-viewport { height: 360px; }
   .plate-viewport.is-bubbles { height: auto; min-height: 220px; }
   .plate-stage-layout.is-bubbles-layout.is-inspecting {
@@ -680,9 +696,13 @@ table.res-table tr:last-child td { border-bottom: 0; }
 .cos-frame {
   position: relative;
   background-color: transparent;
-  border: 1px solid var(--rule-strong);
-  border-radius: 3px;
+  border: 0;
+  border-radius: 0;
   overflow: hidden;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 .cos-grid-bg {
   position: relative;
@@ -840,8 +860,8 @@ svg.has-focus .cs-hub-lbl.is-active,
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
-  padding: 11px 0 10px;
-  border-bottom: 1px solid var(--rule);
+  padding: 11px 0 6px;
+  border-bottom: 0;
 }
 .dock-yuasa-svg {
   position: absolute;
@@ -874,9 +894,9 @@ svg.has-focus .cs-hub-lbl.is-active,
   align-items: center;
   gap: 6px;
   padding: 4px 10px;
-  border: 1px solid var(--sec-bdr, var(--rule-strong));
+  border: 1px solid transparent;
   border-radius: 3px;
-  background: var(--sec-tint, transparent);
+  background: transparent;
   color: #1f2421;
   font-family: var(--font-mono);
   font-size: 10.5px;
@@ -1020,7 +1040,7 @@ svg.has-focus .cs-hub-lbl.is-active,
 .cl-bead-single { width: 7px; height: 7px; border-radius: 50%; background: #176b5e; display: inline-block; opacity: 0.36; }
 .cl-dot { width: 5px; height: 5px; border-radius: 50%; display: inline-block; opacity: 0.42; }
 
-.portal-node-panel { max-height: 640px; overflow-y: auto; padding-right: 14px; padding-bottom: 24px; scrollbar-gutter: stable; }
+.portal-node-panel { max-height: 550px; overflow-y: auto; padding-right: 14px; padding-bottom: 24px; scrollbar-gutter: stable; }
 .portal-node-panel .pnp-head { flex-wrap: nowrap; align-items: center; gap: 8px; }
 .portal-node-panel .pnp-meta { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .portal-node-panel .pnp-head-actions { flex-shrink: 0; white-space: nowrap; gap: 10px; padding-right: 2px; }

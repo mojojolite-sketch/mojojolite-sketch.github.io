@@ -36,10 +36,10 @@ a:hover {
 }
 /* Personal CV & Interactive Skill Tree */
 .wb-cv-section {
-  padding: 12px 0 14px;
-  border-bottom: 1px solid var(--rule-strong);
+  padding: 12px 0 28px;
+  border-bottom: 0;
 }
-.wb-cv-hero { min-width: 0; }
+.wb-cv-hero { min-width: 0; margin-bottom: 12px; }
 .wb-cv-name-row {
   display: flex;
   flex-wrap: wrap;
@@ -94,20 +94,6 @@ a:hover {
   line-height: 1.5;
   color: var(--ink-body);
   max-width: 84ch;
-}
-.wb-st-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 6px 14px;
-  margin-bottom: 8px;
-}
-.wb-st-title {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.07em;
-  color: var(--ink);
 }
 .wb-st-wrap {
   position: relative;
@@ -360,7 +346,6 @@ a:hover {
   padding: 7px 9px;
   border: 0;
   border-left: 2px solid var(--era-tone);
-  border-bottom: 1px solid var(--rule);
   border-radius: 0;
   background: transparent;
   cursor: pointer;
@@ -412,7 +397,6 @@ a:hover {
   padding: 5px 9px;
   border: 0;
   border-left: 2px solid var(--node-tone);
-  border-bottom: 1px solid var(--rule);
   border-radius: 0;
   background: transparent;
   cursor: pointer;
@@ -484,8 +468,8 @@ a:hover {
 }
 /* GitHub-Style Green Contribution Heatmap & Daily Conceptual Retrospective */
 .wb-cal-section {
-  padding: 14px 0 16px;
-  border-bottom: 1px solid var(--rule-strong);
+  padding: 24px 0 28px;
+  border-bottom: 0;
 }
 .wb-cal-head {
   display: flex;
@@ -536,7 +520,6 @@ a:hover {
   box-sizing: border-box;
   object-fit: cover;
   border-radius: 3px;
-  border: 1px solid var(--rule-strong);
 }
 .wb-cal-grid-wrap {
   flex: 0 1 auto;
@@ -1158,10 +1141,8 @@ a:hover {
 
 /* === Compact desktop top rhythm so svg#wb-st-svg stays <= 165px === */
 @media (min-width: 761px) {
-  .site-topbar { padding-top: 8px; padding-bottom: 8px; }
-  .wb-cv-section { padding: 6px 0 12px; }
-  .wb-cv-hero { margin-bottom: 4px; }
-  .wb-st-head { margin-top: 4px; margin-bottom: 4px; }
+  .wb-cv-section { padding: 6px 0 28px; }
+  .wb-cv-hero { margin-bottom: 14px; }
 }
 
 /* === Personal Benchmarks · Aligned to CV Spine, Scale (15.5 / 13 / 10.5px) & 212px Height === */
@@ -1176,7 +1157,7 @@ a:hover {
   --pb-en-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --pb-zh-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
   --pb-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  padding: 14px 0 16px;
+  padding: 24px 0 18px;
   font-weight: 400;
   color: var(--ink);
 }

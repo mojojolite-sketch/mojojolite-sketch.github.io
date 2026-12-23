@@ -495,7 +495,7 @@
       return indexPromise;
     }
 
-    function mountOmnibox(hostEl, suffix) {
+    function mountOmnibox(hostEl, suffix, appendMode) {
       const boxId = 'rw-omnibox' + suffix;
       if (!hostEl || document.getElementById(boxId)) return null;
 
@@ -524,7 +524,11 @@
           '</div>' +
           '<div class="rw-search-list" id="rw-omnibox-list' + suffix + '" role="listbox"></div>' +
         '</div>';
-      hostEl.insertBefore(wrap, hostEl.firstChild);
+      if (appendMode) {
+        hostEl.appendChild(wrap);
+      } else {
+        hostEl.insertBefore(wrap, hostEl.firstChild);
+      }
 
       const inst = {
         id: boxId,
@@ -837,10 +841,15 @@
     }
 
     function injectAllOmniboxes() {
-      const topbarRight = document.querySelector('.site-topbar .topbar-right');
-      if (topbarRight) mountOmnibox(topbarRight, '');
+      const topbarLeftNav = document.querySelector('.site-topbar .topbar-left .topbar-nav');
+      if (topbarLeftNav && topbarLeftNav.parentElement) {
+        mountOmnibox(topbarLeftNav.parentElement, '', true);
+      } else {
+        const topbarRight = document.querySelector('.site-topbar .topbar-right');
+        if (topbarRight) mountOmnibox(topbarRight, '', false);
+      }
       const readerTopbarRight = document.querySelector('.reader-topbar .reader-topbar-right');
-      if (readerTopbarRight) mountOmnibox(readerTopbarRight, '-reader');
+      if (readerTopbarRight) mountOmnibox(readerTopbarRight, '-reader', false);
     }
 
     function activeOmnibox() {

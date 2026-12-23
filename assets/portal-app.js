@@ -410,7 +410,7 @@ RWCommon.initLivingCharts({
   let data = {};
   try { data = JSON.parse(rawEl.textContent || '{}'); } catch (_e) { return; }
   const entries = data.entries || [];
-  const pageSize = Number(data.pageSize) || 8;
+  const pageSize = Number(data.pageSize) || 7;
   const totalPages = Math.max(1, Math.ceil(entries.length / pageSize));
   if (totalPages <= 1) return;
   let page = 0;

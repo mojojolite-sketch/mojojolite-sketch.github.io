@@ -56,21 +56,6 @@
 
 - v2.1.355（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) · [本地原件](../../../../raw/1b446409f697d7e516363ed586210b0db498bd2da9bc958b507be0a6adb8f9a4) · 版本 `digest-material-1b446409f697d7e516363ed586210b0db498bd2da9bc958b507be0a6adb8f9a4@1`
 
-### v2.1.354
-
-2026-12-21 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [本地原件](../../../../raw/a6b373b5d4e6c95245378e30f0618c5d98ef4743e63c2fa2f81bff10368b894b) · 固定版本 `digest-material-a6b373b5d4e6c95245378e30f0618c5d98ef4743e63c2fa2f81bff10368b894b@1`
-
-> v2.1.354 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.354 发布日期：2026-12-21 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus
-
-> Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, \$4/\$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers —
-
-关联一手材料：
-
-- v2.1.354（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) · [本地原件](../../../../raw/a6b373b5d4e6c95245378e30f0618c5d98ef4743e63c2fa2f81bff10368b894b) · 版本 `digest-material-a6b373b5d4e6c95245378e30f0618c5d98ef4743e63c2fa2f81bff10368b894b@1`
-  > v2.1.354 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.354 发布日期：2026-12-21 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus — 原文提取
-
 ### Turn ideas into physical objects with Claude 3D Builds
 
 2026-12-21 · 来源：OnePWR Solutions · 状态：已整理
@@ -80,21 +65,6 @@
 关联一手材料：
 
 - Turn ideas into physical objects with Claude 3D Builds（OnePWR Solutions）· [原站](https://claude.com/resources/articles/claude-3d-builds) · [本地原件](../../../../raw/7fe5de19ae78ff7bc9fb1ca511da4b89f0cfdf3ad8add6de3a63f32592f30d49) · 版本 `digest-material-7fe5de19ae78ff7bc9fb1ca511da4b89f0cfdf3ad8add6de3a63f32592f30d49@1`
-
-### v2.1.353
-
-2026-12-18 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) · [本地原件](../../../../raw/fbe342c724764e78bd8ce9c90a53ab15fd8660a33d5f17f53b4143e24578a7ac) · 固定版本 `digest-material-fbe342c724764e78bd8ce9c90a53ab15fd8660a33d5f17f53b4143e24578a7ac@1`
-
-> v2.1.353 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.353 发布日期：2026-12-18 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's changed Skills from MCP servers are now generally available Added
-
-> Skills from MCP servers are now generally available Added earlier\_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command
-
-关联一手材料：
-
-- v2.1.353（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) · [本地原件](../../../../raw/fbe342c724764e78bd8ce9c90a53ab15fd8660a33d5f17f53b4143e24578a7ac) · 版本 `digest-material-fbe342c724764e78bd8ce9c90a53ab15fd8660a33d5f17f53b4143e24578a7ac@1`
-  > v2.1.353 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.353 发布日期：2026-12-18 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's changed Skills from MCP servers are now generally available Added — 原文提取
 
 ### v2.1.352
 
@@ -142,21 +112,6 @@
 - v2.1.349（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [本地原件](../../../../raw/accbcbe75148fa3c1558fdda845f319df111c483abd98bc4e792a0863fba86ee) · 版本 `digest-material-accbcbe75148fa3c1558fdda845f319df111c483abd98bc4e792a0863fba86ee@1`
   > 【信源巡检核心摘要】 What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). — 原文提取
 
-### v2.1.348
-
-2026-12-15 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) · [本地原件](../../../../raw/09c354256b42fd32ceb9e2f1ecc0afff27e8352c2e185f6be0ed5486a0997bcc) · 固定版本 `digest-material-09c354256b42fd32ceb9e2f1ecc0afff27e8352c2e185f6be0ed5486a0997bcc@1`
-
-> v2.1.348 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.348 发布日期：2026-12-15 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's changed Added attachments to the input of UserPromptSubmit hooks: the images
-
-> attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a
-
-关联一手材料：
-
-- v2.1.348（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) · [本地原件](../../../../raw/09c354256b42fd32ceb9e2f1ecc0afff27e8352c2e185f6be0ed5486a0997bcc) · 版本 `digest-material-09c354256b42fd32ceb9e2f1ecc0afff27e8352c2e185f6be0ed5486a0997bcc@1`
-  > v2.1.348 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.348 发布日期：2026-12-15 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's changed Added attachments to the input of UserPromptSubmit hooks: the images — 原文提取
-
 ### v2.1.347
 
 2026-12-14 · 来源：OnePWR Solutions · 状态：已整理
@@ -170,21 +125,6 @@
 - v2.1.347（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) · [本地原件](../../../../raw/22bb69f3afe06b623887e0ffeb62d673dae1d69c19289b470e04821dbc142feb) · 版本 `digest-material-22bb69f3afe06b623887e0ffeb62d673dae1d69c19289b470e04821dbc142feb@1`
   > 【信源巡检核心摘要】 What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. — 原文提取
 
-### v1.0.298
-
-2026-12-12 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298) · [本地原件](../../../../raw/338708aabf0fada947e39951683bc1139d0719bdbab2fdc78141ae97106217ca) · 固定版本 `digest-material-338708aabf0fada947e39951683bc1139d0719bdbab2fdc78141ae97106217ca@1`
-
-> v1.0.298 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298 发布日期：2026-12-12 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's Changed Other changes Add an approvals policy by @mhegazy in 2155
-
-> Changed Other changes Add an approvals policy by @mhegazy in 2155 Stop only if config can't be restored safely from the base branch by @mhegazy in 2139 Check flag values in gh.sh by @mhegazy in 2156 Build prompt text from
-
-关联一手材料：
-
-- v1.0.298（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298) · [本地原件](../../../../raw/338708aabf0fada947e39951683bc1139d0719bdbab2fdc78141ae97106217ca) · 版本 `digest-material-338708aabf0fada947e39951683bc1139d0719bdbab2fdc78141ae97106217ca@1`
-  > v1.0.298 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298 发布日期：2026-12-12 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's Changed Other changes Add an approvals policy by @mhegazy in 2155 — 原文提取
-
 ### v1.0.297
 
 2026-12-11 · 来源：OnePWR Solutions · 状态：已整理
@@ -194,21 +134,6 @@
 关联一手材料：
 
 - v1.0.297（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.297) · [本地原件](../../../../raw/db4213b6d8bf63740709013c21ebbc29fae19cbc5ad42b61cde26579fff174af) · 版本 `digest-material-db4213b6d8bf63740709013c21ebbc29fae19cbc5ad42b61cde26579fff174af@1`
-
-### v1.0.296
-
-2026-12-05 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296) · [本地原件](../../../../raw/4b136238d843a84e3afc570bb9cadfea4e3ef0195294165bc72657a18d0db49f) · 固定版本 `digest-material-4b136238d843a84e3afc570bb9cadfea4e3ef0195294165bc72657a18d0db49f@1`
-
-> v1.0.296 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296 发布日期：2026-12-05 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's Changed Other changes Update dependencies with published advisories
-
-> Changed Other changes Update dependencies with published advisories by @mhegazy in 2131 Restore config with the base branch's .gitattributes by @mhegazy in 2132 Keep Claude's file tools out of Mix's home directory by @mhegazy in
-
-关联一手材料：
-
-- v1.0.296（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296) · [本地原件](../../../../raw/4b136238d843a84e3afc570bb9cadfea4e3ef0195294165bc72657a18d0db49f) · 版本 `digest-material-4b136238d843a84e3afc570bb9cadfea4e3ef0195294165bc72657a18d0db49f@1`
-  > v1.0.296 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296 发布日期：2026-12-05 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's Changed Other changes Update dependencies with published advisories — 原文提取
 
 ### v1.0.295
 
@@ -260,21 +185,6 @@
 
 - v1.0.291（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291) · [本地原件](../../../../raw/26ccf6ec0d28995206f817536af1371341380f92bdf00bb0db6f4a01e40ff2a3) · 版本 `digest-material-26ccf6ec0d28995206f817536af1371341380f92bdf00bb0db6f4a01e40ff2a3@1`
 
-### v1.0.290
-
-2026-11-25 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290) · [本地原件](../../../../raw/35cb89fa8e48f0db9e517f0097bf8bb292bf68e9cbd0b988b30b2a692068a00f) · 固定版本 `digest-material-35cb89fa8e48f0db9e517f0097bf8bb292bf68e9cbd0b988b30b2a692068a00f@1`
-
-> v1.0.290 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290 发布日期：2026-11-25 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's Changed Other changes Restore GITHUB\_OUTPUT when the session ends by
-
-> Changed Other changes Restore GITHUB\_OUTPUT when the session ends by @mhegazy in 2121 Full Changelog : v1.0.289...v1.0.290 【分诊与中枢定位】 【AI应用与开发工具】一手信源：涉及 GitHub；关联未决问题「Robotics startup
-
-关联一手材料：
-
-- v1.0.290（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290) · [本地原件](../../../../raw/35cb89fa8e48f0db9e517f0097bf8bb292bf68e9cbd0b988b30b2a692068a00f) · 版本 `digest-material-35cb89fa8e48f0db9e517f0097bf8bb292bf68e9cbd0b988b30b2a692068a00f@1`
-  > v1.0.290 一手发布主体：OnePWR Solutions 原始链接：https://github.com/anthropics/claude-code-action/releases/tag/v1.0.290 发布日期：2026-11-25 归属赛道：AI应用与开发工具 【信源巡检核心摘要】 What's Changed Other changes Restore GITHUB\_OUTPUT when the session ends by — 原文提取
-
 ### v0.0.63
 
 2025-08-22 · 来源：OnePWR Solutions · 状态：已整理
@@ -295,16 +205,6 @@
 
 - v0.0.62（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.62) · [本地原件](../../../../raw/917ba2c279528206cd86b233ce9e4020d6122713b338981b103554b7e28d801a) · 版本 `digest-material-917ba2c279528206cd86b233ce9e4020d6122713b338981b103554b7e28d801a@1`
 
-### v0.0.61
-
-2025-08-20 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.61) · [本地原件](../../../../raw/d793c85cf7b5abe8c75a9b2899434de080917f7953255e2647f572dc4561ead1) · 固定版本 `digest-material-d793c85cf7b5abe8c75a9b2899434de080917f7953255e2647f572dc4561ead1@1`
-
-关联一手材料：
-
-- v0.0.61（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.61) · [本地原件](../../../../raw/d793c85cf7b5abe8c75a9b2899434de080917f7953255e2647f572dc4561ead1) · 版本 `digest-material-d793c85cf7b5abe8c75a9b2899434de080917f7953255e2647f572dc4561ead1@1`
-
 ### v0.0.60
 
 2025-08-19 · 来源：OnePWR Solutions · 状态：已整理
@@ -314,36 +214,6 @@
 关联一手材料：
 
 - v0.0.60（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.60) · [本地原件](../../../../raw/8ee3bdb39a8723a996001c4f3fca3734c27b9cd64670f5112a386b80ceeafb29) · 版本 `digest-material-8ee3bdb39a8723a996001c4f3fca3734c27b9cd64670f5112a386b80ceeafb29@1`
-
-### v0.0.59
-
-2025-08-18 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.59) · [本地原件](../../../../raw/8258fb791c05d591b3aa58579fb91c3dfa80dc42c55bbf41076718f91db06b2b) · 固定版本 `digest-material-8258fb791c05d591b3aa58579fb91c3dfa80dc42c55bbf41076718f91db06b2b@1`
-
-关联一手材料：
-
-- v0.0.59（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.59) · [本地原件](../../../../raw/8258fb791c05d591b3aa58579fb91c3dfa80dc42c55bbf41076718f91db06b2b) · 版本 `digest-material-8258fb791c05d591b3aa58579fb91c3dfa80dc42c55bbf41076718f91db06b2b@1`
-
-### v0.0.58
-
-2025-08-15 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.58) · [本地原件](../../../../raw/95b54da652e074b6fd10438721d0d01fce37e129531ce167f5aeccd6c9fa9e22) · 固定版本 `digest-material-95b54da652e074b6fd10438721d0d01fce37e129531ce167f5aeccd6c9fa9e22@1`
-
-关联一手材料：
-
-- v0.0.58（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.58) · [本地原件](../../../../raw/95b54da652e074b6fd10438721d0d01fce37e129531ce167f5aeccd6c9fa9e22) · 版本 `digest-material-95b54da652e074b6fd10438721d0d01fce37e129531ce167f5aeccd6c9fa9e22@1`
-
-### v0.0.57
-
-2025-08-14 · 来源：OnePWR Solutions · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.57) · [本地原件](../../../../raw/957207f725a8aa082a485d1e8a51f1332df13417bbc4e8388979fd3154531686) · 固定版本 `digest-material-957207f725a8aa082a485d1e8a51f1332df13417bbc4e8388979fd3154531686@1`
-
-关联一手材料：
-
-- v0.0.57（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code-base-action/releases/tag/v0.0.57) · [本地原件](../../../../raw/957207f725a8aa082a485d1e8a51f1332df13417bbc4e8388979fd3154531686) · 版本 `digest-material-957207f725a8aa082a485d1e8a51f1332df13417bbc4e8388979fd3154531686@1`
 
 ### v0.0.56
 
@@ -373,29 +243,19 @@
 - 《anthropics/sandbox-runtime — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.》：GitHub 仓库更新：A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. (Stars: 7641, Language: TypeScript)
 - 《v2.1.356》：What's changed Bug fixes and reliability improvements
 - 《v2.1.355》：What's changed Bug fixes and reliability improvements
-- 《v2.1.354》：What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, \$4/\$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context,…
-- 《v2.1.353》：What's changed Skills from MCP servers are now generally available Added earlier\_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to th…
 - 《v2.1.352》：What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on o…
 - 《v2.1.351》：What's changed Bug fixes and reliability improvements
 - 《v2.1.350》：What's changed Bug fixes and reliability improvements
 - 《v2.1.349》：What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that sear…
-- 《v2.1.348》：What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to…
 - 《v2.1.347》：What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in th…
-- 《v1.0.298》：What's Changed Other changes Add an approvals policy by @mhegazy in 2155 Stop only if config can't be restored safely from the base branch by @mhegazy in 2139 Check flag values in gh.sh by @mhegazy in 2156 Build prompt text from GitHub's rendered HTML by @mheg…
 - 《v1.0.297》：What's Changed Other changes chore: bump Claude Code to 2.1.345 by @qing-ant in 2159 Full Changelog : v1.0.296...v1.0.297
-- 《v1.0.296》：What's Changed Other changes Update dependencies with published advisories by @mhegazy in 2131 Restore config with the base branch's .gitattributes by @mhegazy in 2132 Keep Claude's file tools out of Mix's home directory by @mhegazy in 2135 Full Changelog : v1…
 - 《v1.0.295》：Full Changelog : v1.0.294...v1.0.295
 - 《v1.0.294》：Full Changelog : v1.0.293...v1.0.294
 - 《v1.0.293》：Full Changelog : v1.0.292...v1.0.293
 - 《v1.0.292》：Full Changelog : v1.0.291...v1.0.292
 - 《v1.0.291》：Full Changelog : v1.0.290...v1.0.291
-- 《v1.0.290》：What's Changed Other changes Restore GITHUB\_OUTPUT when the session ends by @mhegazy in 2121 Full Changelog : v1.0.289...v1.0.290
 - 《v0.0.63》：Release v0.0.63 - synced from anthropics/claude-code-action
 - 《v0.0.62》：Release v0.0.62 - synced from anthropics/claude-code-action
-- 《v0.0.61》：Release v0.0.61 - synced from anthropics/claude-code-action
 - 《v0.0.60》：Release v0.0.60 - synced from anthropics/claude-code-action
-- 《v0.0.59》：Release v0.0.59 - synced from anthropics/claude-code-action
-- 《v0.0.58》：Release v0.0.58 - synced from anthropics/claude-code-action
-- 《v0.0.57》：Release v0.0.57 - synced from anthropics/claude-code-action
 - 《v0.0.56》：Release v0.0.56 - synced from anthropics/claude-code-action
 - 《v0.0.55》：Release v0.0.55 - synced from anthropics/claude-code-action

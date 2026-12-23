@@ -184,7 +184,7 @@ summary:focus-visible {
   background: var(--paper);
   border-bottom: 1px solid var(--rule-strong);
   margin: 0 -44px 22px;
-  padding: 13px 44px 12px;
+  padding: 10px 44px 9px;
   border-radius: 0 7px 0 0;
   display: flex;
   align-items: center;
@@ -2317,7 +2317,7 @@ dialog.visual-lightbox #vlb-img {
   gap: 4px 8px;
 }
 .ent-role-btn {
-  border: 1px solid var(--rule);
+  border: 1px solid transparent;
   background: transparent;
   color: var(--muted);
   font-size: 12px;
@@ -2325,7 +2325,7 @@ dialog.visual-lightbox #vlb-img {
   border-radius: 2px;
   cursor: pointer;
 }
-.ent-role-btn:hover { color: var(--ink); border-color: var(--rule-strong); }
+.ent-role-btn:hover { color: var(--ink); border-color: transparent; }
 .ent-role-btn.is-active {
   background: var(--paper-alt);
   color: var(--ink);
@@ -2624,6 +2624,13 @@ dialog.visual-lightbox #vlb-img {
 .ent-kind-cell.is-zero,
 .ent-legend {
   display: none !important;
+}
+.topbar-left:has(.rw-omnibox) {
+  gap: 10px 18px;
+}
+.topbar-left .rw-omnibox-drop {
+  left: 0;
+  right: auto;
 }
 .rw-omnibox-drop {
   position: absolute;
@@ -3477,6 +3484,7 @@ dialog.reader-dialog {
   .topbar-left:has(.topbar-nav) {
     overflow: visible;
     flex-shrink: 0;
+    gap: 8px;
   }
   .topbar-right {
     flex-wrap: nowrap;
