@@ -5,8 +5,8 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：Claude 官方入口
 - 关联账号与官方入口：
+  - GitHub（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1`
   - Official Site（Anthropic）：[机构／作者主页](https://claude.com/) · 登记对象 `digest-publisher-8b508401560d90364161320c` — Claude 官方入口
-  - github（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1`
   - web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
 
 <!-- curated-profile:begin -->
@@ -48,7 +48,7 @@
 - ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
 - ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
-- ← [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
+- ← [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
 - ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
@@ -58,7 +58,7 @@
 - ← [AMD](../companies/AMD.md) · 投资 / 领投 · \$2.5B Class N private placement（rule_verified/verified）
 - ← [Dario Amodei](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Dario%20Amodei.md) · 创立 · Chief Executive Officer & Co-Founder（rule_verified/verified）
 - ← [Micron](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Micron.md) · 投资 / 领投 · 10 亿美元 Class N 战略私募（rule_verified/verified）
-- → [OnePWR Solutions](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
+- → [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · 并购 / 接盘 · 1.7 GW Caterpillar turbine production slots（rule_verified/verified）
 - ← [SpaceX](../companies/SpaceX.md) · 供应 / 服务 · up to \$120.5B · ~\$3.1B/month · SpaceX.AI 算力采购协议 [2026-11-17..至今]（rule_verified/verified）
 - ← Sam McCandlish · 创立 · Chief Architect & Co-Founder（rule_verified/verified）
 - ← Avital Balwit · 任职 / 隶属（rule_verified/verified）
@@ -192,6 +192,19 @@
 
 - How T-Mobile uses Claude to reimagine the customer experience（Anthropic）· [原站](https://claude.com/resources/articles/how-t-mobile-uses-claude) · [本地原件](../../../../raw/ce7d3b691ebf74b2ca16c24e9b24e15311d2529b0a8cf5792f397010bcc045f0) · 版本 `digest-material-ce7d3b691ebf74b2ca16c24e9b24e15311d2529b0a8cf5792f397010bcc045f0@1`
 
+### v2.1.349
+
+2026-12-16 · 来源：OnePWR Solutions · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [本地原件](../../../../raw/accbcbe75148fa3c1558fdda845f319df111c483abd98bc4e792a0863fba86ee) · 固定版本 `digest-material-accbcbe75148fa3c1558fdda845f319df111c483abd98bc4e792a0863fba86ee@1`
+
+> 【信源巡检核心摘要】 What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra).
+
+关联一手材料：
+
+- v2.1.349（OnePWR Solutions）· [原站](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) · [本地原件](../../../../raw/accbcbe75148fa3c1558fdda845f319df111c483abd98bc4e792a0863fba86ee) · 版本 `digest-material-accbcbe75148fa3c1558fdda845f319df111c483abd98bc4e792a0863fba86ee@1`
+  > 【信源巡检核心摘要】 What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). — 原文提取
+
 ### [Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md)
 
 2026-12-16 · 来源：Anthropic（GitHub） · 状态：有来源缺口
@@ -319,6 +332,7 @@
 - [《Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明》](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md)：已离线读取本地 GitHub README 快照（9,813 bytes），核对 160,032 Stars、NPM 弃用通知、四类推荐安装方式及不用于模型训练的数据政策。
 - [《Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕》](../../blogs/Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md)：已离线读取本地 GitHub README 快照（5,961 bytes / 5,959 字），核对停维归档声明（2026-12-21）、40,912 Stars 与 9 章课程结构。
 - [《Rattle：Anthropic 开源端到端形式化验证系统编程语言（含 AnTT 与 x86 模型）》](../../blogs/Rattle%EF%BC%9AAnthropic%20%E5%BC%80%E6%BA%90%E7%AB%AF%E5%88%B0%E7%AB%AF%E5%BD%A2%E5%BC%8F%E5%8C%96%E9%AA%8C%E8%AF%81%E7%B3%BB%E7%BB%9F%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%EF%BC%88%E5%90%AB%20AnTT%20%E4%B8%8E%20x86%20%E6%A8%A1%E5%9E%8B%EF%BC%89.md)：已完整抓取 anthropics/rattle 官方仓库 README.md 一手全文。项目包含 rattle/（类 Rust 依赖类型语言、编译器与自托管后端）、antt/（笛卡尔立方类型论证明助手）与 x86-model/（Lean 与 AnTT 下的 x86/Linux 形式化模型），采用 Apache-2.0 协议作为研究预览开源。仓库明确披露多项信任边界与已知漏洞，禁止用于生产部署或不可信代码验证；文中提及的广义黎曼猜想 Lean 证明（1.4 GB AnTT 证明项）尚未经过学术同行评审。
+- 《v2.1.349》：What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that sear…
 - [《Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件》](../../blogs/Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md)：已离线读取本地 GitHub README 快照（28,916 bytes / 28,827 字），核对双部署模式、MCP 连接器清单、命名代理及律师复核免责声明；未包含定量准确率评测。
 - [《Anthropic 平台工程实战：Messages API 迁 Rust、Managed Agents 重构与 AI 原生研发组织（The Pragmatic Engineer 访谈）》](../../blogs/%E5%92%8C%20Anthropic%20%E7%9A%84%E5%B9%B3%E5%8F%B0%E5%B7%A5%E7%A8%8B%E8%B4%9F%E8%B4%A3%E4%BA%BA%E6%8E%A2%E8%AE%A8%EF%BC%8C2026%20%E5%B9%B4%E6%98%AF%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E8%BD%AF%E4%BB%B6%E7%9A%84%EF%BC%9F%E4%B8%A8The%20Pragmatic%20Engineer.md)：基于 The Pragmatic Engineer 官方播客与通讯原站（2026-11-25，Gergely Orosz 专访 Anthropic Claude Platform 工程负责人 Katelyn Lesse，取回 Substack 官方 109 分钟完整英文逐字稿 2,114 段与节目笔记），并交叉检索核对 Anthropic 工程博客《Migrating our Messages API to Rust》（2026-11-25）、《Scaling Managed Agents with stable interfaces》（2026-04-08）、《Redesigning source control at Anthropic》（2026-10-13）及 Katelyn Lesse 个人技术博客（2026-09/10）一手原文。
 - [《Akamai Technologies (NASDAQ: AKAM) Q3 2026 财报：CIS 云基建同比增 34%，年内 AI 多年期承诺突破 140 亿美元》](../../blogs/Akamai%20Technologies%20%28NASDAQ_%20AKAM%29%20Q3%202026%20%E8%B4%A2%E6%8A%A5%EF%BC%9ACIS%20%E4%BA%91%E5%9F%BA%E5%BB%BA%E5%90%8C%E6%AF%94%E5%A2%9E%2034%25%EF%BC%8C%E5%B9%B4%E5%86%85%20AI%20%E5%A4%9A%E5%B9%B4%E6%9C%9F%E6%89%BF%E8%AF%BA%E7%AA%81%E7%A0%B4%20140%20%E4%BA%BF%E7%BE%8E%E5%85%83.md)：已从 SEC EDGAR（CIK 0001086222）完整抓回 Akamai 2026-11-05 Q3 2026 业绩新闻稿原件（Form 8-K Exhibit 99.1，42,116 字符）并同步核验 2026-11-06 Form 10-Q（0001086222-26-000100）、2026-10-27 Akamai Inference & Agent Sandbox 发布公告与 2026-11-09 循环信贷修订及 \$2.2B（含绿鞋 \$2.5B）可转债 8-K；同时按 SEC Q3 2026 一手财报横向对账 Cloudflare (NET)、Fastly (FSLY) 与 Arista Networks (ANET)。立足 AI 应用与开发工具赛道，以纯 CPU Agent 运行时与 Spin Wasm 沙盒机制前置，再行复核分部财报、\$19.9B RPO、Anthropic \$11.6B 合约与重资产融资压力。

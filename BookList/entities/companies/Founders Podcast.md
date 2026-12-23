@@ -17,6 +17,16 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### How MrBeast Broke Adobe Premiere With 1,000 Cameras
+
+2026-12-22 · 来源：Founders Podcast · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/shorts/J-p8ETy4RjA) · [本地原件](../../../../raw/33fbac3e5104f4a9970c6f70c8bb2f7e69727d4c5b7afd2a7b99800737854c1d) · 固定版本 `digest-material-33fbac3e5104f4a9970c6f70c8bb2f7e69727d4c5b7afd2a7b99800737854c1d@1`
+
+关联一手材料：
+
+- How MrBeast Broke Adobe Premiere With 1,000 Cameras（Founders Podcast）· [原站](https://www.youtube.com/shorts/J-p8ETy4RjA) · [本地原件](../../../../raw/33fbac3e5104f4a9970c6f70c8bb2f7e69727d4c5b7afd2a7b99800737854c1d) · 版本 `digest-material-33fbac3e5104f4a9970c6f70c8bb2f7e69727d4c5b7afd2a7b99800737854c1d@1`
+
 ### What Drives MrBeast
 
 2026-12-20 · 来源：Founders Podcast · 状态：已整理

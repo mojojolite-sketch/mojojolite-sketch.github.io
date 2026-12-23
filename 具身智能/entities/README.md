@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 296 | 182 | 135 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 304 | 184 | 137 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 205 | 352 | 179 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 111 | 152 | 105 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -42,6 +42,7 @@
 | Core Matter | [Report Microsite](https://stateofphysical.ai/) | [查看档案](companies/Core%20Matter.md) |
 | Cylingo (心言集团) | [Hugging Face](https://huggingface.co/Cylingo) | [查看档案](companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) |
 | DaLi Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+DaLi) | [查看档案](people/DaLi%20Zhou.md) |
+| Darin Djapri | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Djapri%2C+Darin) | [查看档案](people/Darin%20Djapri.md) |
 | Dealroom | [web](https://dealroom.co/) | [查看档案](companies/Dealroom.md) |
 | Deutsche Telekom | [web](https://www.telekom.com/) | [查看档案](companies/Deutsche%20Telekom.md) |
 | Dream Labs | [GitHub](https://github.com/dreamlabs-co) | [查看档案](companies/Dream%20Labs.md) |
@@ -50,6 +51,7 @@
 | Eidon AI | [X](https://x.com/eidon_ai) | [查看档案](companies/Eidon%20AI.md) |
 | Embo | [X](https://x.com/EmboAI) | [查看档案](companies/Embo.md) |
 | Embo | [YouTube](https://youtube.com/@Embo_AI) | [查看档案](companies/Embo.md) |
+| Etienne Casanova | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Casanova%2C+Etienne) | [查看档案](people/Etienne%20Casanova.md) |
 | Eva Steinman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Steinman%2C+Eva) | [查看档案](people/Eva%20Steinman.md) |
 | Evans Han | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Han%2C+Evans) | [查看档案](people/Evans%20Han.md) |
 | Fangzhou Hong | [arXiv](https://arxiv.org/search/?query=Fangzhou+Hong&searchtype=author) | [查看档案](people/Fangzhou%20Hong.md) |
@@ -83,8 +85,10 @@
 | Jiajun Wu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Jiajun) | [查看档案](people/Jiajun%20Wu.md) |
 | Jian Gao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Jian) | [查看档案](people/Jian%20Gao.md) |
 | Jianwen Xie | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xie%2C+Jianwen) | [查看档案](people/Jianwen%20Xie.md) |
+| Jiaqi Leng | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Leng%2C+Jiaqi) | [查看档案](people/Jiaqi%20Leng.md) |
 | Jinglei Zhang | [arxiv](https://arxiv.org/search/?query=Zhang%2C+Jinglei&searchtype=author) | [查看档案](people/Jinglei%20Zhang.md) |
 | Jizhong Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Jizhong) | [查看档案](people/Jizhong%20Li.md) |
+| Junke Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Junke) | [查看档案](people/Junke%20Wang.md) |
 | Junsheng Zhou（周俊昇） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Junsheng) | [查看档案](people/Junsheng%20Zhou%EF%BC%88%E5%91%A8%E4%BF%8A%E6%98%87%EF%BC%89.md) |
 | Karthik Dharmarajan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dharmarajan%2C+Karthik) | [查看档案](people/Karthik%20Dharmarajan.md) |
 | Kathleen Brandes | [web](https://www.linkedin.com/in/kathleen-brandes/) | [查看档案](people/Kathleen%20Brandes.md) |
@@ -99,9 +103,10 @@
 | Liu Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Liu) | [查看档案](people/Liu%20Liu.md) |
 | Machenta | [X](https://x.com/Machenta_) | [查看档案](companies/Machenta.md) |
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
+| Marcel Torne | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Torne%2C+Marcel) | [查看档案](people/Marcel%20Torne.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
-| microagi | [web](https://www.microagi.ai/) | [查看档案](companies/microagi.md) |
+| MicroAGI | [web](https://www.microagi.ai/) | [查看档案](companies/MicroAGI.md) |
 | Mohan Kumar Srirama | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Srirama%2C+Mohan) | [查看档案](people/Mohan%20Kumar%20Srirama.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
@@ -134,6 +139,7 @@
 | Semi IP Hub | [Official Website](https://semiiphub.com/) | [查看档案](companies/Semi%20IP%20Hub.md) |
 | ShengShu AI | [GitHub](https://github.com/shengshu-ai) | [查看档案](companies/ShengShu%20AI.md) |
 | ShengShu Technology (GensPI) | [Official Site](https://www.motubrain.com/) | [查看档案](companies/ShengShu%20Technology%20%28GensPI%29.md) |
+| Shresth Grover | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Grover%2C+Shresth) | [查看档案](people/Shresth%20Grover.md) |
 | Shunlin Lu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lu%2C+Shunlin) | [查看档案](people/Shunlin%20Lu.md) |
 | Shuran Song | [arXiv](https://arxiv.org/search/?searchtype=author&query=Song%2C+Shuran) | [查看档案](people/Shuran%20Song.md) |
 | Sicheng Gao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Sicheng) | [查看档案](people/Sicheng%20Gao.md) |
@@ -171,6 +177,7 @@
 | Xinlei Yu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Xinlei) | [查看档案](people/Xinlei%20Yu.md) |
 | Xinyu Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Xinyu) | [查看档案](people/Xinyu%20Zhou.md) |
 | Xometry, Inc. | [website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html) | [查看档案](companies/Xometry%2C%20Inc..md) |
+| Yaobo Liang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liang%2C+Yaobo) | [查看档案](people/Yaobo%20Liang.md) |
 | Yifan Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Yifan) | [查看档案](people/Yifan%20Li.md) |
 | Yihang Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Yihang) | [查看档案](people/Yihang%20Luo.md) |
 | Yipeng Gao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Yipeng) | [查看档案](people/Yipeng%20Gao.md) |
@@ -186,6 +193,7 @@
 | Zequn Chen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chen%2C+Zequn) | [查看档案](people/Zequn%20Chen.md) |
 | Zhaoxi Chen | [arXiv](https://arxiv.org/search/?query=Zhaoxi+Chen&searchtype=author) | [查看档案](people/Zhaoxi%20Chen.md) |
 | Zhengxu Yan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yan%2C+Zhengxu) | [查看档案](people/Zhengxu%20Yan.md) |
+| Zhiying Du | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Du%2C+Zhiying) | [查看档案](people/Zhiying%20Du.md) |
 | Zhiyuan Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Zhiyuan) | [查看档案](people/Zhiyuan%20Zhou.md) |
 | Zhou Jingyu | [Personal Website](https://zhoujingyu.com/) | [查看档案](companies/Zhou%20Jingyu.md) |
 | zhourui9813 | [Hugging Face](https://huggingface.co/zhourui9813) | [查看档案](people/zhourui9813.md) |
@@ -244,7 +252,7 @@
 | Chancharik Mitra | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mitra%2C+Chancharik) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | Chancharik Mitra arXiv 作者索引 | [查看档案](people/Chancharik%20Mitra.md) |
 | Chaoyang Wang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Chaoyang) | [VLA-Thinker: Boosting Vision-Language-Action …](https://arxiv.org/html/2603.14523v1) | 1 | 1 | 2 | VLA-Thinker 第一作者 | [查看档案](people/Chaoyang%20Wang.md) |
 | Charles Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Charles) | [Robotic Data Inoculation (arXiv:2610.39054v1)](https://arxiv.org/pdf/2610.39054) | 1 | 1 | 1 | UC Berkeley RAIL Lab / BAIR 研究员 | [查看档案](people/Charles%20Xu.md) |
-| Chelsea Finn | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Finn%2C+Chelsea) | [π0.5 (pi0.5): A Vision-Language-Action Model …](https://arxiv.org/abs/2504.16054) +1 | 2 | 2 | 0 | — | [查看档案](people/Chelsea%20Finn.md) |
+| Chelsea Finn | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Finn%2C+Chelsea) | [π0.5 (pi0.5): A Vision-Language-Action Model …](https://arxiv.org/abs/2504.16054) +2 | 3 | 3 | 0 | — | [查看档案](people/Chelsea%20Finn.md) |
 | Chen Change Loy | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Chen%20Change%20Loy.md) |
 | Cheng Chi | [X](https://x.com/chichengcc) | [Cheng Chi (@chichengcc): Full-stack roboticis…](https://x.com/chichengcc/status/2128564074443321830) | 2 | 1 | 7 | CTO 一手工程与全栈观点发布账号 | [查看档案](people/Cheng%20Chi.md) |
 | Chenwei Dong | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dong%2C+Chenwei) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Chenwei%20Dong.md) |
@@ -259,12 +267,14 @@
 | Danfei Xu | [个人学术主页](https://faculty.cc.gatech.edu/~danfei/) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) | 3 | 1 | 12 | 佐治亚理工助理教授、NVIDIA研究员，主研模仿学习、世界模型与机器人人类数据规模化 | [查看档案](people/Danfei%20Xu.md) |
 | Danijar Hafner | [X](https://x.com/danijar)、[Personal Website](https://danijar.com/) | [Introducing Embo](https://embo.com/introducing-embo) +1 | 1 | 2 | 4 | Embo CEO、Dreamer 系列世界模型创始人 Danijar Hafner 个人主页与论文代码汇总 | [查看档案](people/Danijar%20Hafner.md) |
 | Dantong Niu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Niu%2C+Dantong)、[GitHub](https://github.com/Dantong88) | [ARM4R: Pre-training Auto-regressive Robotic M…](https://arxiv.org/abs/2502.13142) +1 | 2 | 2 | 0 | — | [查看档案](people/Dantong%20Niu.md) |
+| Darin Djapri | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Djapri%2C+Darin) | [Scaling Embodiments for Robot Manipulation](https://arxiv.org/abs/2612.31577v1) | 1 | 1 | 0 | — | [查看档案](people/Darin%20Djapri.md) |
 | David Chang | — | 待补 | 1 | 0 | 8 | — | [查看档案](people/David%20Chang.md) |
 | Deepak Pathak | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+Deepak) | [Pixel-UMI: Learning Environment-Aware Whole-B…](https://arxiv.org/abs/2611.03647) +1 | 2 | 2 | 4 | — | [查看档案](people/Deepak%20Pathak.md) |
 | Deepak Pathak (arXiv) | [arxiv](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+Deepak) | [COWBOY: A Scalable Sim-to-Real Framework for …](https://arxiv.org/abs/2610.28948v1) | 1 | 1 | 2 | — | [查看档案](people/Deepak%20Pathak%20%28arXiv%29.md) |
 | Deepu Talla | [UT Austin ECE Alumni](https://ece.utexas.edu/people/alumni/deepu-talla)、[X (Twitter)](https://x.com/deeputalla) | [The Information AI Deep Dive: Deepu Talla (NV…](https://www.youtube.com/watch?v=rarKwkLN-Bg) | 1 | 1 | 3 | NVIDIA VP of Robotics and Edge AI（商业产品与端侧生态 P&L 第一负责人），统筹 Jetson（Orin/… | [查看档案](people/Deepu%20Talla.md) |
 | Dorsa Sadigh | — | 待补 | 1 | 0 | 6 | — | [查看档案](people/Dorsa%20Sadigh.md) |
 | Elon Musk | [X](https://x.com/elonmusk) | [Elon Musk on FSD v15 Reality View, Universal …](https://x.com/elonmusk/status/2124458557525397780) | 3 | 1 | 14 | — | [查看档案](people/Elon%20Musk.md) |
+| Etienne Casanova | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Casanova%2C+Etienne) | [Scaling Embodiments for Robot Manipulation](https://arxiv.org/abs/2612.31577v1) | 1 | 1 | 0 | — | [查看档案](people/Etienne%20Casanova.md) |
 | Eugen Solowjow | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Eugen%20Solowjow.md) |
 | Eva Steinman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Steinman%2C+Eva) | [Infinite Hands: Healthcare’s Robotics Moment](https://www.a16z.news/p/infinite-hands-healthcares-robotics) | 1 | 1 | 2 | — | [查看档案](people/Eva%20Steinman.md) |
 | Evans Han | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Han%2C+Evans) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Evans Han arXiv 作者索引 | [查看档案](people/Evans%20Han.md) |
@@ -302,6 +312,7 @@
 | Jian Yao | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jian%20Yao.md) |
 | Jiangong Xiao | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Xiao%2C+J) | [\[2609.16684\] MEgoVista: Multi-view Ego-aware …](https://arxiv.org/abs/2609.16684) | 1 | 1 | 2 | 论文第一贡献者，聚焦 4D 手部与头部自我感知运动估计。 | [查看档案](people/Jiangong%20Xiao.md) |
 | Jianwen Xie | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xie%2C+Jianwen) | [I3L: Iterative Interactive Imitation Learning…](https://arxiv.org/pdf/2610.17748v2) | 1 | 1 | 8 | Jianwen Xie arXiv 作者索引 | [查看档案](people/Jianwen%20Xie.md) |
+| Jiaqi Leng | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Leng%2C+Jiaqi) | [TARGET-VLA: Mask-Guided Visual Retrieval for …](https://arxiv.org/abs/2612.32937v1) | 1 | 1 | 0 | — | [查看档案](people/Jiaqi%20Leng.md) |
 | Jiatong Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Jiatong) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Jiatong%20Ye.md) |
 | Jim Fan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Fan%2C+Linxi)、[X (Twitter)](https://x.com/DrJimFan) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) +3 | 4 | 4 | 5 | — | [查看档案](people/Jim%20Fan.md) |
 | Jing Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Jing) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) | 1 | 1 | 1 | — | [查看档案](people/Jing%20Wang.md) |
@@ -315,6 +326,7 @@
 | Johan Bjorck | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Bjorck%2C+Johan) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) | 1 | 1 | 1 | — | [查看档案](people/Johan%20Bjorck.md) |
 | John Schulman | [arXiv](https://arxiv.org/search/?searchtype=author&query=Schulman%2C+John) | [Proximal Policy Optimization Algorithms (arXi…](https://arxiv.org/abs/1707.06347) | 1 | 1 | 2 | arXiv 作者索引 | [查看档案](people/John%20Schulman.md) |
 | Josh Gruenstein | — | 待补 | 1 | 0 | 6 | — | [查看档案](people/Josh%20Gruenstein.md) |
+| Junke Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Junke) | [TARGET-VLA: Mask-Guided Visual Retrieval for …](https://arxiv.org/abs/2612.32937v1) | 1 | 1 | 0 | — | [查看档案](people/Junke%20Wang.md) |
 | Junsheng Zhou（周俊昇） | [arXiv](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Junsheng) | [Uni3D: Exploring Unified 3D Representation at…](https://arxiv.org/abs/2310.06773) | 1 | 1 | 4 | 清华大学软件学院博士（导师刘玉申 / Yu-Shen Liu，百度奖学金得主），主要研究 3D 统一表征（Uni3D）与 4D 动态高斯重建… | [查看档案](people/Junsheng%20Zhou%EF%BC%88%E5%91%A8%E4%BF%8A%E6%98%87%EF%BC%89.md) |
 | Junyi Zhang | [个人学术主页](https://www.junyi42.com/) | [Visual Imitation Enables Contextual Humanoid …](https://arxiv.org/abs/2505.03729) | 1 | 1 | 2 | • UC Berkeley在读博士，师从Trevor Darrell。 • 本科毕业于上海交通大学，主研视觉运控。 • VideoMimic… | [查看档案](people/Junyi%20Zhang.md) |
 | Justine Moore | [X](https://x.com/venturetwins) | [Investing in Embo](https://a16z.com/announcement/investing-in-embo/) | 1 | 1 | 4 | a16z AI Partner | [查看档案](people/Justine%20Moore.md) |
@@ -343,6 +355,7 @@
 | Lizhi Yang (arXiv) | [arXiv](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Lizhi) | [MorphMimic: One World, One Policy](https://lzyang2000.github.io/morphmimic/) | 1 | 1 | 1 | 学术署名索引入口。 | [查看档案](people/Lizhi%20Yang%20%28arXiv%29.md) |
 | Lucid (@staylucid9) | [X](https://x.com/staylucid9) | [回看过去几年 3D 视觉的演进：从 NeRF 到 3DGS 再到 4DGS 与经典图形学脱…](https://x.com/staylucid9/status/2131142461624082595) +1 | 2 | 2 | 2 | Independent commentator on 3D vision, world models, and AI engineering… | [查看档案](people/Lucid%20%28%40staylucid9%29.md) |
 | Mahi Shafiullah | [Personal Homepage](https://mahis.life/) | [Do as I Do: Dexterous Manipulation Data from …](https://arxiv.org/html/2606.19333v1) | 1 | 1 | 3 | Mahi Shafiullah 个人学术主页 | [查看档案](people/Mahi%20Shafiullah.md) |
+| Marcel Torne | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Torne%2C+Marcel) | [Scaling Embodiments for Robot Manipulation](https://arxiv.org/abs/2612.31577v1) | 1 | 1 | 0 | — | [查看档案](people/Marcel%20Torne.md) |
 | Mark Chen | — | 待补 | 1 | 0 | 8 | — | [查看档案](people/Mark%20Chen.md) |
 | Mathilde Papillon | [arXiv作者检索](https://arxiv.org/search/cs?searchtype=author&query=Papillon%2C+Mathilde) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 加州大学圣塔芭芭拉分校（UCSB）Geometric Intelligence Lab（导师Nina Miolane）与Goodfire A… | [查看档案](people/Mathilde%20Papillon.md) |
 | Matthew Kowal | [学者个人主页](https://mkowal2.github.io/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | Goodfire AI研究科学家，专注视频理解、具身VLA策略内部表征几何与概念干预，arXiv:2610.20840共同资深作者。 | [查看档案](people/Matthew%20Kowal.md) |
@@ -396,6 +409,7 @@
 | Seohong Park | [Personal Website](https://seohong.me/) | [Behavioral cloning mystery](https://seohong.me/blog/behavioral-cloning-mystery/) | 1 | 1 | 6 | 研究离线强化学习与行为克隆分布偏移 | [查看档案](people/Seohong%20Park.md) |
 | Seonghyeon Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Seonghyeon) | [Future Representation Distillation for Imagin…](https://arxiv.org/pdf/2611.04527v2) | 1 | 1 | 2 | KAIST 博士候选人兼 NVIDIA GEAR Lab 研究实习生（DreamZero 一作） | [查看档案](people/Seonghyeon%20Ye.md) |
 | Sergey Levine | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Levine%2C+Sergey) | [π0.5 (pi0.5): A Vision-Language-Action Model …](https://arxiv.org/abs/2504.16054) +1 | 2 | 2 | 1 | UC Berkeley EECS/BAIR 教授，Physical Intelligence 联合创始人 | [查看档案](people/Sergey%20Levine.md) |
+| Shresth Grover | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Grover%2C+Shresth) | [Scaling Embodiments for Robot Manipulation](https://arxiv.org/abs/2612.31577v1) | 1 | 1 | 0 | — | [查看档案](people/Shresth%20Grover.md) |
 | Shunlin Lu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lu%2C+Shunlin) | [TouchMem: Improving Embodied Coding Agents wi…](https://arxiv.org/abs/2612.01109v1) | 1 | 1 | 0 | — | [查看档案](people/Shunlin%20Lu.md) |
 | Shuran Song | [arXiv](https://arxiv.org/search/?searchtype=author&query=Song%2C+Shuran) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) | 1 | 1 | 1 | 斯坦福大学副教授（REAL Lab），机器人策略学习与具身表征共同导师。 | [查看档案](people/Shuran%20Song.md) |
 | Sicheng Gao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Gao%2C+Sicheng) | [VLA-Thinker: Boosting Vision-Language-Action …](https://arxiv.org/html/2603.14523v1) | 1 | 1 | 2 | VLA-Thinker 合著者 | [查看档案](people/Sicheng%20Gao.md) |
@@ -439,6 +453,7 @@
 | Xinlei Yu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yu%2C+Xinlei) | [RoboCodeVerse: Scaling Sim-Verified Articulat…](https://arxiv.org/abs/2612.10470v1) +1 | 1 | 2 | 1 | RoboCodeVerse 共同第一作者（University of Southern California） | [查看档案](people/Xinlei%20Yu.md) |
 | Xinyu Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Xinyu) | [Spatially Prompted Visual Trajectory Predicti…](https://arxiv.org/abs/2605.20085v2) | 1 | 1 | 1 | — | [查看档案](people/Xinyu%20Zhou.md) |
 | Yanjie Ze | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Ze%2C+Y) | [TWIST2: Scalable, Portable, and Holistic Huma…](https://arxiv.org/abs/2511.02832) | 1 | 1 | 4 | • 论文作者，聚焦可扩展便携式人形机器人采集。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Yanjie%20Ze.md) |
+| Yaobo Liang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liang%2C+Yaobo) | [TARGET-VLA: Mask-Guided Visual Retrieval for …](https://arxiv.org/abs/2612.32937v1) | 1 | 1 | 0 | — | [查看档案](people/Yaobo%20Liang.md) |
 | Yen-Chen Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Yen-Chen%20Lin.md) |
 | Yevgen Chebotar | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Chebotar%2C+Yevgen) | [RoboTTT: Context Scaling for Robot Policies —…](https://arxiv.org/abs/2607.15275) +1 | 2 | 2 | 2 | — | [查看档案](people/Yevgen%20Chebotar.md) |
 | Yichen Lin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lin%2C+Yichen) | [HoloMotion-1 Technical Report: Humanoid Whole…](https://arxiv.org/abs/2605.15336) | 1 | 1 | 0 | — | [查看档案](people/Yichen%20Lin.md) |
@@ -473,8 +488,9 @@
 | Zhengdi Yu | [github](https://github.com/ZhengdiYu) | [Dyn-HaMR: Recovering 4D Interacting Hand Moti…](https://arxiv.org/abs/2412.12861) | 1 | 1 | 1 | Dyn-HaMR 第一作者 GitHub | [查看档案](people/Zhengdi%20Yu.md) |
 | Zhengxu Yan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yan%2C+Zhengxu) | [What Your Policy Cannot See: Robot Data Curat…](https://arxiv.org/abs/2612.29411v1) | 1 | 1 | 0 | — | [查看档案](people/Zhengxu%20Yan.md) |
 | Zhiding Yu | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Yu%2C+Z) | [VFlash: Fast, Accurate Visual Planning via Fl…](https://research.nvidia.com/labs/lpr/vflash/) | 1 | 1 | 3 | • 英伟达LPR实验室首席研究科学家，CMU博士。 • 主攻多模态视觉语言模型、自动驾驶与物理AI规划。 • VFlash通讯作者与项目负责… | [查看档案](people/Zhiding%20Yu.md) |
-| Zhihao Sun | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao)、[个人主页](https://sunzhihao18.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +3 | 4 | 4 | 1 | • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第… | [查看档案](people/Zhihao%20Sun.md) |
+| Zhihao Sun | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Zhihao)、[个人主页](https://sunzhihao18.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +4 | 5 | 5 | 1 | • 复旦大学视觉与学习实验室（Fudan V&L Lab）研究者，师从吴祖煊教授。 • Ego4WAM（arXiv:2609.40341）第… | [查看档案](people/Zhihao%20Sun.md) |
 | Zhiqi Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Zhiqi)、[GitHub](https://github.com/zhiqi-li) | [Vesta: A Generalist Embodied Reasoning Model](https://arxiv.org/abs/2606.20905v1) +1 | 2 | 2 | 9 | 维护 BEVFormer 官方代码仓库 | [查看档案](people/Zhiqi%20Li.md) |
+| Zhiying Du | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Du%2C+Zhiying) | [TARGET-VLA: Mask-Guided Visual Retrieval for …](https://arxiv.org/abs/2612.32937v1) | 1 | 1 | 0 | — | [查看档案](people/Zhiying%20Du.md) |
 | Zhiyuan Zhou | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhou%2C+Zhiyuan) | [Robotic Data Inoculation (arXiv:2610.39054v1)](https://arxiv.org/pdf/2610.39054) | 1 | 1 | 1 | UC Berkeley RAIL Lab / BAIR 博士生 | [查看档案](people/Zhiyuan%20Zhou.md) |
 | Zhou Jingyu | [GitHub](https://github.com/zhojyu) | [Neural Deformable Optimizer](https://zhoujingyu.com/nedo.pdf) +1 | 1 | 2 | 2 | — | [查看档案](people/Zhou%20Jingyu.md) |
 | zhourui9813 | [GitHub](https://github.com/zhourui9813)、[Hugging Face](https://huggingface.co/zhourui9813) | [DexRoam: Learning Mobile Bimanual Dexterous M…](https://arxiv.org/abs/2609.35761) +4 | 1 | 5 | 2 | DexRoam 策略训练仓库维护者。 DexRoam 数据集发布入口。 | [查看档案](people/zhourui9813.md) |
@@ -592,7 +608,7 @@
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
-| microagi | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/microagi.md) |
+| MicroAGI | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/MicroAGI.md) |
 | mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |

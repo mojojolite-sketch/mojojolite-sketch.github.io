@@ -6,9 +6,9 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 90 | 68 | 56 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 124 | 250 | 98 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 8 | 25 | 18 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [👤 个人与学者 (People)](#people) | 92 | 69 | 57 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 127 | 282 | 130 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
@@ -18,6 +18,8 @@
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
 | 37signals | [Official Site](https://37signals.com/) | [查看档案](companies/37signals.md) |
+| @aleximm (X) | [X](https://x.com/aleximm) | [查看档案](companies/%40aleximm%20%28X%29.md) |
+| @illscience (X) | [X](https://x.com/illscience) | [查看档案](companies/%40illscience%20%28X%29.md) |
 | @OwenColby (X) | [X](https://x.com/OwenColby) | [查看档案](companies/%40OwenColby%20%28X%29.md) |
 | @VirtualElena (X) | [X](https://x.com/VirtualElena) | [查看档案](companies/%40VirtualElena%20%28X%29.md) |
 | @YODELAGARZA (X) | [X](https://x.com/YODELAGARZA) | [查看档案](companies/%40YODELAGARZA%20%28X%29.md) |
@@ -26,7 +28,7 @@
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [查看档案](people/Alec%20Flowers.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | Anthropic | [Official Site](https://claude.com/) | [查看档案](companies/Anthropic.md) |
-| Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [GitHub](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | Arjun Shukla | [GitHub](https://github.com/arjun988) | [查看档案](people/Arjun%20Shukla.md) |
 | BeyondMath | [LinkedIn](https://www.linkedin.com/company/beyondmath/) | [查看档案](companies/BeyondMath.md) |
 | BeyondMath | [X (Twitter)](https://x.com/BeyondMathLtd) | [查看档案](companies/BeyondMath.md) |
@@ -111,8 +113,10 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +2 | 3 | 3 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
+| @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +3 | 4 | 4 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshelman (X) | [X](https://x.com/joshelman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40joshelman%20%28X%29.md) |
+| @melvinjohnsonp (X) | [X](https://x.com/melvinjohnsonp) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40melvinjohnsonp%20%28X%29.md) |
+| @OfficialLoganK (X) | [X](https://x.com/OfficialLoganK) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40OfficialLoganK%20%28X%29.md) |
 | @reidhoffman (X) | [X](https://x.com/reidhoffman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40reidhoffman%20%28X%29.md) |
 | @steph\_zhang (X) | [X](https://x.com/steph_zhang) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](people/%40steph_zhang%20%28X%29.md) |
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [Run Any Inference Engine in Its Own Container…](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/) | 1 | 1 | 0 | — | [查看档案](people/Alec%20Flowers.md) |
@@ -210,6 +214,8 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 37signals | [Official Site](https://37signals.com/) | [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) +1 | 1 | 2 | 2 | Basecamp / HEY 开发主体 | [查看档案](companies/37signals.md) |
+| @aleximm (X) | [X](https://x.com/aleximm) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](companies/%40aleximm%20%28X%29.md) |
+| @illscience (X) | [X](https://x.com/illscience) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](companies/%40illscience%20%28X%29.md) |
 | @OwenColby (X) | [X](https://x.com/OwenColby) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40OwenColby%20%28X%29.md) |
 | @VirtualElena (X) | [X](https://x.com/VirtualElena) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40VirtualElena%20%28X%29.md) |
 | @YODELAGARZA (X) | [X](https://x.com/YODELAGARZA) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40YODELAGARZA%20%28X%29.md) |
@@ -218,7 +224,7 @@
 | Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [Amazon and Instinct partner to make agentic s…](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) | 1 | 1 | 0 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | — | [查看档案](companies/AMD.md) |
 | Anduril | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Anduril.md) |
-| Anthropic | [github](https://github.com/anthropics)、[web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +19 | 16 | 20 | 20 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
+| Anthropic | [GitHub](https://github.com/anthropics)、[web](https://www.anthropic.com/)、[Official Site](https://claude.com/) | [Akamai Q3 2026 Form 10-Q & Financial Results:…](https://www.akamai.com/newsroom/press-release/akamai-reports-third-quarter-2026-financial-results) +20 | 17 | 21 | 20 | Claude 官方入口 | [查看档案](companies/Anthropic.md) |
 | Arda Industries | [LinkedIn](https://www.linkedin.com/company/arda-industries/) | [Arda Industries – AI for Manufacturing](https://arda.ai/) | 1 | 1 | 3 | • 制造业AI助手，把设计转为可产工艺。 • 案例披露Anduril部署。 • CNBC称2026-10融资\$230m，估值\$1.5b。 | [查看档案](companies/Arda%20Industries.md) |
 | AspenTech | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AspenTech.md) |
 | AVEVA | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/AVEVA.md) |
@@ -285,6 +291,7 @@
 | NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +8 | 7 | 9 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Ollama | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ollama.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
+| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) +29 | 30 | 30 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [web](https://openai.com/) | [Accelerating engineering for the physical wor…](https://openai.com/index/accelerating-engineering-for-the-physical-world/) +6 | 7 | 7 | 3 | — | [查看档案](companies/OpenAI.md) |
 | Orca (@orca\_build) | [X](https://x.com/orca_build) | [Orca Bots: Bots Inside Your Agent IDE & Offic…](https://orca.dev/bots) | 1 | 1 | 2 | Orca 官方 X 账号 | [查看档案](companies/Orca%20%28%40orca_build%29.md) |
 | OSIsoft | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OSIsoft.md) |
@@ -302,7 +309,7 @@
 | SaaStr | [website](https://www.saastr.com/) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) +4 | 1 | 5 | 3 | B2B 软件创始人社区与基准研究发布平台。 | [查看档案](companies/SaaStr.md) |
 | Safran Tech | [Official Website](https://www.safran-group.com/) | [PLAID: A Unified Data Model for Machine Learn…](https://arxiv.org/abs/2505.02974) | 1 | 1 | 2 | Safran 集团工业研发中心 | [查看档案](companies/Safran%20Tech.md) |
 | Salesforce | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Salesforce.md) |
-| Scale AI Labs | [web](https://labs.scale.com/)、[github](https://github.com/scaleapi)、[web](https://scale.com/)、[huggingface](https://huggingface.co/ScaleAI) | [scaleapi/mcp-atlas — MCP Atlas](https://github.com/scaleapi/mcp-atlas) +5 | 3 | 6 | 2 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
+| Scale AI Labs | [web](https://labs.scale.com/)、[github](https://github.com/scaleapi)、[web](https://scale.com/)、[huggingface](https://huggingface.co/ScaleAI) | [scaleapi/mcp-atlas — MCP Atlas](https://github.com/scaleapi/mcp-atlas) +6 | 4 | 7 | 2 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Schneider Electric | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Schneider%20Electric.md) |
 | SemiAnalysis | [website](https://semianalysis.com/)、[substack](https://newsletter.semianalysis.com/)、[website](https://gdpx.semianalysis.com/) | [GDPx: Measuring Frontier Model Capabilities A…](https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities) | 1 | 1 | 2 | 半导体与 AI 基础设施研究机构 SemiAnalysis 主站 SemiAnalysis Substack 研究通讯入口 GDPx 官方评… | [查看档案](companies/SemiAnalysis.md) |
 | Sequoia Capital | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Sequoia%20Capital.md) |
@@ -341,7 +348,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +16 | 12 | 17 | 19 | — | [查看档案](funds/a16z.md) |
+| a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [The \$1 Trillion AI Buildout \| State of Market…](https://a16z.com/podcast/the-1-trillion-ai-buildout-state-of-markets/) +17 | 13 | 18 | 19 | — | [查看档案](funds/a16z.md) |
 | a16z News | [substack](https://www.a16z.news/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +2 | 3 | 3 | 12 | — | [查看档案](funds/a16z%20News.md) |
 | Basis Set Ventures | [机构官网](https://www.basisset.ventures/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) | 1 | 1 | 8 | • 专注于AI、自动化与开发者基础设施的早期风投基金。 • 早期投资Tigris Data并参与其2500万美元Series A轮融资。 | [查看档案](funds/Basis%20Set%20Ventures.md) |
 | David George | [Official Site](https://a16z.com/author/david-george/) | [There are only two paths left for software](https://a16z.com/there-are-only-two-paths-left-for-software/) | 1 | 1 | 2 | State of Markets 系列及 Software Two Paths 原文作者。 | [查看档案](funds/David%20George.md) |

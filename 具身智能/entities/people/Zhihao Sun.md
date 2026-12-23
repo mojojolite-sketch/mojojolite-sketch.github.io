@@ -32,6 +32,19 @@
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation
+
+2026-12-20 · 来源：arXiv:2612.32937 · TARGET-VLA · 状态：已整理
+
+原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2612.32937v1) · [本地原件](../../../../raw/0d8114afb04c4ce7f21b9857deb936964c8f34abb618d1c133f72da2b5a2c228) · 固定版本 `digest-material-0d8114afb04c4ce7f21b9857deb936964c8f34abb618d1c133f72da2b5a2c228@1`
+
+> 【信源巡检核心摘要】 Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models.
+
+关联一手材料：
+
+- TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation（Zhihao Sun）· [原站](https://arxiv.org/abs/2612.32937v1) · [本地原件](../../../../raw/0d8114afb04c4ce7f21b9857deb936964c8f34abb618d1c133f72da2b5a2c228) · 版本 `digest-material-0d8114afb04c4ce7f21b9857deb936964c8f34abb618d1c133f72da2b5a2c228@1`
+  > 【信源巡检核心摘要】 Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models. — 原文提取
+
 ### WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning
 
 2026-12-03 · 来源：arXiv:2612.06185 · WAX · 状态：已整理
@@ -97,6 +110,7 @@
 
 > 追查结论摘要：观点：第一人称人类数据扩展须以任务样本密度优先，搭配纯视频预训练与联合注意力可将世界动作模型成功率拉升 4.5 倍；固定百小时真机微调下，均值成功率由 3.15% 升至 14.35%。
 
+- 《TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation》：Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models. A key challenge is to retrieve information relevant to the current task and interaction from their dense, scen…
 - 《WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning》：Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn shared representations across embod…
 - [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。
 - 《Rethinking Representations for World-Action Modeling》：World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction. We study the design of this space through controlled comparisons, finding that neither reconstruction…

@@ -3474,6 +3474,10 @@ dialog.reader-dialog {
     flex-shrink: 1;
     overflow: hidden;
   }
+  .topbar-left:has(.topbar-nav) {
+    overflow: visible;
+    flex-shrink: 0;
+  }
   .topbar-right {
     flex-wrap: nowrap;
     align-items: center;
