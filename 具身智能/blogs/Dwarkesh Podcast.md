@@ -15,7 +15,7 @@ status: "processed_with_gaps"
 primary_topic: "仿真与评测基准"
 secondary_topics: ["模型与策略架构"]
 topic_confidence: 0.3971
-doc_kind: "interview"
+doc_kind: "dialogue"
 research_lens: "tech_arch"
 ---
 

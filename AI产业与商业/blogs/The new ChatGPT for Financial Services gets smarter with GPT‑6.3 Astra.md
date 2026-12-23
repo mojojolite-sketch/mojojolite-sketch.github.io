@@ -15,8 +15,8 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["AI并购运营与企业转型", "模型经济学与护城河"]
 topic_confidence: 0.363
-doc_kind: "release"
-research_lens: "product_market"
+doc_kind: "engineering"
+research_lens: "company_deal"
 ---
 
 <a id="digest-02e2957c3aa0d799"></a>

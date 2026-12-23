@@ -15,7 +15,7 @@ status: "processed_with_gaps"
 primary_topic: "能力评测与基准缺口"
 topic_confidence: 0.9119
 doc_kind: "research"
-research_lens: "product_market"
+research_lens: "tech_arch"
 ---
 
 <a id="digest-d3388c716502937f"></a>
