@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#f8f7f2" />
-  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-11：具身智能 · AI产业与商业 · 分布式计算 · AI训练与数据 · AI应用与开发工具（3 篇主动收录 · 6 篇信源推荐：大晓机器人 (ACE Robotics) · Mundo与官方通稿、Anthropic, PBC (IPO 路演 · S-1/A)、Sam Padilla (@theSamPadilla) · By Crux、Physical Intelligence (π)、SEC 10-Q Filings (Vertiv / Modine / nVent)）" />
+  <meta name="description" content="ResearchWorkbench 研究日报 2026-11-11：具身智能 · AI产业与商业 · 分布式计算 · AI训练与数据 · AI应用与开发工具（3 篇主动收录 · 6 篇信源推荐：大晓机器人 (ACE Robotics) · Mundo与官方通稿、Anthropic, PBC (IPO 路演 · S-1/A)、Sam Padilla (@theSamPadilla) · By Crux、Physical Intelligence / arXiv:2603.03596、SEC 10-Q Filings (Vertiv / Modine / nVent)）" />
   <meta property="og:title" content="研究日报 · 2026-11-11 | ResearchWorkbench" />
-  <meta property="og:description" content="具身智能 · AI产业与商业 · 分布式计算 · AI训练与数据 · AI应用与开发工具（3 篇主动收录 · 6 篇信源推荐：大晓机器人 (ACE Robotics) · Mundo与官方通稿、Anthropic, PBC (IPO 路演 · S-1/A)、Sam Padilla (@theSamPadilla) · By Crux、Physical Intelligence (π)、SEC 10-Q Filings (Vertiv / Modine / nVent)）" />
+  <meta property="og:description" content="具身智能 · AI产业与商业 · 分布式计算 · AI训练与数据 · AI应用与开发工具（3 篇主动收录 · 6 篇信源推荐：大晓机器人 (ACE Robotics) · Mundo与官方通稿、Anthropic, PBC (IPO 路演 · S-1/A)、Sam Padilla (@theSamPadilla) · By Crux、Physical Intelligence / arXiv:2603.03596、SEC 10-Q Filings (Vertiv / Modine / nVent)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-11-11 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261215b" />
-  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -329,10 +342,61 @@
     @media (max-width: 760px) {
       .signal-item { padding: 14px 0; }
       .signal-hub { margin-left: 0; width: 100%; }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
-        min-height: 44px;
+      h1 { text-wrap: balance; }
+      .sig-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 100%;
+        padding-right: 20px;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+      }
+      .sig-filter-bar::-webkit-scrollbar { display: none; }
+      .sig-pill { flex: 0 0 auto; white-space: nowrap; }
+      .daily-pager a {
+        min-height: 40px;
+        padding: 4px 8px;
         display: inline-flex;
         align-items: center;
+      }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .rec-table td[data-label]::before,
+      .bw-table td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 44px;
+        margin-right: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--muted);
+        vertical-align: baseline;
       }
       .signal-media .living-frame { height: 210px; }
       .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
@@ -356,6 +420,10 @@
         padding: 3px 0;
       }
     }
+    @media (max-width: 480px) {
+      .signal-media .living-frame { height: 184px; }
+      .signal-item { padding: 12px 0; }
+    }
   </style>
 </head>
 <body>
@@ -363,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-11-11</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-11-10.html">‹ 上一期</a><a href="2026-11-12.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -378,12 +448,16 @@
         <h1>2026-11-11（周三） 研究日报</h1>
         <span class="folio-stats">9 篇</span>
       </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-11-10.html">‹ 上一期</a><a href="2026-11-12.html">下一期 ›</a></span>
+      </div>
     </div>
 
     <section class="panel" id="signals">
       
       <div class="signal-list" id="daily-signal-list">
-        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录</h3><span>3 篇</span></div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h2>主动收录</h2><span>3 篇</span></div>
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-sec">具身智能</span>
@@ -432,22 +506,24 @@
                 </div>
               </div>
             </article>
-            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达</h3><span>6 篇</span></div>
-            <article class="signal-item is-ledger" data-sector="具身智能">
-              <div class="signal-ledger">
-                <div class="signal-rail">
-                  <div class="signal-rail-head">
+            </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h2>信源雷达</h2><span>6 篇</span></div>
+                <article class="signal-item has-plate" data-sector="具身智能">
+                  <div class="signal-meta">
                     <span class="signal-sec">具身智能</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2603.03596" target="_blank" rel="noopener">Physical Intelligence / arXiv:2603.03596 ↗</a></span>
                   </div>
-                  <div class="signal-rail-src">信源：<a href="https://www.pi.website/blog/pi-api-beta" target="_blank" rel="noopener">Physical Intelligence (π) ↗</a></div>
-                </div>
-                <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md">Physical Intelligence Releases Pi API Beta &amp; π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation</a></h3>
-                  <p class="signal-takeaway">Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。架构层引入 Multi-Scale Embodied Memory (MEM) 突破 10 分钟以上长程操作记忆瓶颈，并结合在线强化学习（Online RL Extraction）快速收敛精细灵巧操作策略…</p>
-                </div>
-              </div>
-            </article>
-            
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md">Physical Intelligence Releases Pi API Beta &amp; π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation</a></h3>
+                      <p class="signal-takeaway">Physical Intelligence 推出托管开发者服务 Pi API Beta（2026-10），支持外部机器人团队上传自有遥操作演示数据、在云端微调 π0.7 基础模型并部署跨本体推理。架构层引入 Multi-Scale Embodied Memory (MEM) 突破 10 分钟以上长程操作记忆瓶颈，并结合在线强化学习（Online RL Extraction）快速收敛精细灵巧操作策略…</p>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:1" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ffd12c35_fig1.webp" alt="Physical Intelligence Releases Pi API Beta &amp; π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation" width="1075" height="714" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
             <article class="signal-item is-ledger" data-sector="分布式计算">
               <div class="signal-ledger">
                 <div class="signal-rail">
@@ -539,44 +615,44 @@
             <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://github.com/Physical-Intelligence" target="_blank" rel="noopener" class="rec-name">Physical Intelligence ↗</a><div class="rec-sub">试用转正 · 具身智能 · 公司 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://github.com/Physical-Intelligence" target="_blank" rel="noopener">GitHub @Physical-Intelligence ↗</a><br><a href="https://www.pi.website/" target="_blank" rel="noopener">官网 (pi.website) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Physical Intelligence ─引用→ Sam Padilla (@theSamPadilla) · X账号</div><div><span class="muted">中枢：</span>具身智能 · M 硬件寿命约束与商业落地分化</div><div><span class="muted">代表作：</span><a href="https://x.com/i/article/2116833690626248704" target="_blank" rel="noopener">Where Physical AI Is Heading (SF Field Report &amp; Thesis) ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.89</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=4)</div><div class="rec-act">建议继续验证/转正</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://github.com/Physical-Intelligence" target="_blank" rel="noopener">GitHub @Physical-Intelligence ↗</a><br><a href="https://www.pi.website/" target="_blank" rel="noopener">官网 (pi.website) ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Physical Intelligence ─引用→ Sam Padilla (@theSamPadilla) · X账号</div><div><span class="muted">中枢：</span>具身智能 · M 硬件寿命约束与商业落地分化</div><div><span class="muted">代表作：</span><a href="https://x.com/i/article/2116833690626248704" target="_blank" rel="noopener">Where Physical AI Is Heading (SF Field Report &amp; Thesis) ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.89</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=4)</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan (@DrJimFan) ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan (@DrJimFan) ─合著→ NVIDIA GEAR Lab</div><div><span class="muted">中枢：</span>具身智能 · P / A / B / C 三大物理与工程瓶颈</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.88</div><div class="rec-sub">先验 0.80 · 品味 0.77 (n=2)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Jim Fan (@DrJimFan) ─合著→ NVIDIA GEAR Lab</div><div><span class="muted">中枢：</span>具身智能 · P / A / B / C 三大物理与工程瓶颈</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.88</div><div class="rec-sub">先验 0.80 · 品味 0.77 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://generalintuition.com/" target="_blank" rel="noopener" class="rec-name">General Intuition ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://generalintuition.com/" target="_blank" rel="noopener">官网 (generalintuition.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>General Intuition ─合著→ Alex Zheng (@AIex_3)</div><div><span class="muted">中枢：</span>具身智能 · P / A / B / C 三大物理与工程瓶颈</div><div><span class="muted">代表作：</span><a href="https://x.com/i/article/2116833690626248704" target="_blank" rel="noopener">Where Physical AI Is Heading (SF Field Report &amp; Thesis) ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.87</div><div class="rec-sub">先验 0.85 · 品味 0.81 (n=1)</div><div class="rec-act">建议继续验证/转正</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://generalintuition.com/" target="_blank" rel="noopener">官网 (generalintuition.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>General Intuition ─合著→ Alex Zheng (@AIex_3)</div><div><span class="muted">中枢：</span>具身智能 · P / A / B / C 三大物理与工程瓶颈</div><div><span class="muted">代表作：</span><a href="https://x.com/i/article/2116833690626248704" target="_blank" rel="noopener">Where Physical AI Is Heading (SF Field Report &amp; Thesis) ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.87</div><div class="rec-sub">先验 0.85 · 品味 0.81 (n=1)</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://research.google/" target="_blank" rel="noopener" class="rec-name">Google Research ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://research.google/" target="_blank" rel="noopener">官网 (research.google) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Google Research ─任职→ Sam Padilla (@theSamPadilla) · X账号</div><div><span class="muted">中枢：</span>AI应用与开发工具 · P / A 从被动指令到主动议程与后台调度</div><div><span class="muted">代表作：</span><a href="https://research.google/pubs/proactive-ai-for-superintelligent-agents/" target="_blank" rel="noopener">Proactive AI for Superintelligent Agents ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.80</div><div class="rec-sub">先验 0.73 · 品味 0.72 (n=2)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://research.google/" target="_blank" rel="noopener">官网 (research.google) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Google Research ─任职→ Sam Padilla (@theSamPadilla) · X账号</div><div><span class="muted">中枢：</span>AI应用与开发工具 · P / A 从被动指令到主动议程与后台调度</div><div><span class="muted">代表作：</span><a href="https://research.google/pubs/proactive-ai-for-superintelligent-agents/" target="_blank" rel="noopener">Proactive AI for Superintelligent Agents ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.80</div><div class="rec-sub">先验 0.73 · 品味 0.72 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Wang%2C+Sarah" target="_blank" rel="noopener" class="rec-name">Sarah Wang ↗</a><div class="rec-sub">血缘拓荒 · AI应用与开发工具 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Wang%2C+Sarah" target="_blank" rel="noopener">arXiv [Wang, Sarah] ↗</a><div class="rec-sub">作者检索</div></td>
-              <td class="col-rec-ev"><div><span class="muted">代表作：</span><a href="https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets" target="_blank" rel="noopener">The a16z Show: The $1 Trillion AI Buildout (State of Markets) &amp; Ragh ↗</a></div><div class="rec-accent">当日巡检直接命中</div></td>
-              <td class="col-rec-score"><div class="rec-score">0.48</div><div class="rec-sub">先验 0.44 · 品味 0.51 (n=1)</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Wang%2C+Sarah" target="_blank" rel="noopener">arXiv [Wang, Sarah] ↗</a><div class="rec-sub">作者检索</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">代表作：</span><a href="https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets" target="_blank" rel="noopener">The a16z Show: The $1 Trillion AI Buildout (State of Markets) &amp; Ragh ↗</a></div><div class="rec-accent">当日巡检直接命中</div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.48</div><div class="rec-sub">先验 0.44 · 品味 0.51 (n=1)</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Casado%2C+Martin" target="_blank" rel="noopener" class="rec-name">Martin Casado ↗</a><div class="rec-sub">血缘拓荒 · 跨赛道前沿 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Casado%2C+Martin" target="_blank" rel="noopener">arXiv [Casado, Martin] ↗</a><div class="rec-sub">作者检索</div></td>
-              <td class="col-rec-ev"><div class="rec-accent">当日巡检直接命中</div></td>
-              <td class="col-rec-score"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.44 · 品味 0.44 (n=0)</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Casado%2C+Martin" target="_blank" rel="noopener">arXiv [Casado, Martin] ↗</a><div class="rec-sub">作者检索</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div class="rec-accent">当日巡检直接命中</div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.44 · 品味 0.44 (n=0)</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
           </table>
@@ -628,7 +704,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了", "sector": "具身智能", "source": "大晓机器人 (ACE Robotics) · Mundo与官方通稿", "date": "2026-11-11", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A5%E7%AE%A1%E9%85%92%E5%BA%97%E6%B4%97%E8%A1%A3%EF%BC%81%E5%8F%8C%E8%84%91%E5%8D%8F%E5%90%8C%2BRSI%EF%BC%8C%E9%A1%B6%E7%BA%A7Astra%E9%A9%BE%E9%A9%B6%E5%91%98%E6%9D%A5%E4%BA%86.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_efe724a4_fig1.webp", "isDark": true, "w": 1080, "h": 502}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_efe724a4_fig2.webp", "isDark": true, "w": 1080, "h": 416}]}, "u:2": {"title": "Anthropic 路演纪要全文+PPT", "sector": "AI产业与商业", "source": "Anthropic, PBC (IPO 路演 · S-1/A)", "date": "2026-11-11", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_01.png", "isDark": false, "w": 1285, "h": 722}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_02.png", "isDark": false, "w": 1285, "h": 722}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_03.png", "isDark": false, "w": 1285, "h": 722}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_04.png", "isDark": false, "w": 1285, "h": 722}]}, "d:4": {"title": "The a16z Show: The $1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure", "sector": "AI应用与开发工具", "source": "The a16z Show · State of Markets (Sep 2026)", "date": "2026-11-11", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig1.webp", "isDark": false, "w": 1600, "h": 1395}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig2.webp", "isDark": false, "w": 1600, "h": 1459}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig3.webp", "isDark": false, "w": 1600, "h": 1404}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig4.webp", "isDark": false, "w": 1600, "h": 1166}]}, "d:6": {"title": "alexzh3/OpenHumanoid — OpenHumanoid provides voice-controlled locomotion for a Unitree G1 humanoid robot. Won 2nd place at ETH Robotics Club hackathon.", "sector": "具身智能", "source": "GitHub · alexzh3/OpenHumanoid (Alex Zheng)", "date": "2026-11-11", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=alexzh3_OpenHumanoid%20%E2%80%94%20OpenHumanoid%20provides%20voice-controlled%20locomotion%20for%20a%20Unitree%20G1%20humanoid%20robot.%20Won%20.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_8f7f868c_fig1.webp", "isDark": false, "w": 1376, "h": 768}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_8f7f868c_fig2.webp", "isDark": false, "w": 1376, "h": 768}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了", "sector": "具身智能", "source": "大晓机器人 (ACE Robotics) · Mundo与官方通稿", "date": "2026-11-11", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A5%E7%AE%A1%E9%85%92%E5%BA%97%E6%B4%97%E8%A1%A3%EF%BC%81%E5%8F%8C%E8%84%91%E5%8D%8F%E5%90%8C%2BRSI%EF%BC%8C%E9%A1%B6%E7%BA%A7Astra%E9%A9%BE%E9%A9%B6%E5%91%98%E6%9D%A5%E4%BA%86.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_efe724a4_fig1.webp", "isDark": true, "w": 1080, "h": 502}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_efe724a4_fig2.webp", "isDark": true, "w": 1080, "h": 416}]}, "u:2": {"title": "Anthropic 路演纪要全文+PPT", "sector": "AI产业与商业", "source": "Anthropic, PBC (IPO 路演 · S-1/A)", "date": "2026-11-11", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_01.png", "isDark": false, "w": 1285, "h": 722}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_02.png", "isDark": false, "w": 1285, "h": 722}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_03.png", "isDark": false, "w": 1285, "h": 722}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/anthropic-roadshow-20261111/slide_04.png", "isDark": false, "w": 1285, "h": 722}]}, "d:1": {"title": "Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Horizon Manipulation", "sector": "具身智能", "source": "Physical Intelligence / arXiv:2603.03596", "date": "2026-11-11", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Physical%20Intelligence%20Releases%20Pi%20API%20Beta%20%26%20%CF%800.7%20with%20Multi-Scale%20Embodied%20Memory%20%28MEM%29%20for%2010%2B%20Min%20Long-Hori.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ffd12c35_fig1.webp", "isDark": false, "w": 1075, "h": 714}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ffd12c35_fig2.webp", "isDark": false, "w": 1062, "h": 383}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ffd12c35_fig3.webp", "isDark": false, "w": 529, "h": 443}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_ffd12c35_fig4.webp", "isDark": false, "w": 537, "h": 535}]}, "d:4": {"title": "The a16z Show: The $1 Trillion AI Buildout (State of Markets) & Raghu Raghuram on AI, Robotics and the Rebirth of Infrastructure", "sector": "AI应用与开发工具", "source": "The a16z Show · State of Markets (Sep 2026)", "date": "2026-11-11", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=The%20a16z%20Show_%20The%20%241%20Trillion%20AI%20Buildout%20%28State%20of%20Markets%29%20%26%20Raghu%20Raghuram%20on%20AI%2C%20Robotics%20and%20the%20Rebirth.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig1.webp", "isDark": false, "w": 1600, "h": 1395}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig2.webp", "isDark": false, "w": 1600, "h": 1459}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig3.webp", "isDark": false, "w": 1600, "h": 1404}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e78fd425_fig4.webp", "isDark": false, "w": 1600, "h": 1166}]}, "d:6": {"title": "alexzh3/OpenHumanoid — OpenHumanoid provides voice-controlled locomotion for a Unitree G1 humanoid robot. Won 2nd place at ETH Robotics Club hackathon.", "sector": "具身智能", "source": "GitHub · alexzh3/OpenHumanoid (Alex Zheng)", "date": "2026-11-11", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=alexzh3_OpenHumanoid%20%E2%80%94%20OpenHumanoid%20provides%20voice-controlled%20locomotion%20for%20a%20Unitree%20G1%20humanoid%20robot.%20Won%20.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_8f7f868c_fig1.webp", "isDark": false, "w": 1376, "h": 768}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_8f7f868c_fig2.webp", "isDark": false, "w": 1376, "h": 768}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };

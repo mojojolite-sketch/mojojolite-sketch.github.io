@@ -31,11 +31,11 @@
       "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
-      "blog_rel_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. Erik Torenberg and Josh Elman sit down with Hoffman to …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.87
     },
     {
@@ -49,11 +49,11 @@
       "title": "DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies",
       "source": "arXiv:2505.07813 · DexWild",
       "origin_url": "https://arxiv.org/abs/2505.07813v2",
-      "blog_rel_url": "https://arxiv.org/abs/2505.07813v2",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. While teleoperation pr…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.86
     },
     {
@@ -67,11 +67,11 @@
       "title": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
       "source": "MarketBeat",
       "origin_url": "https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/",
-      "blog_rel_url": "https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Cloudflare signed a seven-year agreement exceeding $8.6 billion with an unnamed U.S. frontier AI lab, combining $7.9 billion in dedicated CPU infrastructure (~$2.3B incremental capex) with over $750 million in software and service…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.86
     },
     {
@@ -85,11 +85,11 @@
       "title": "Voliro and Foxglove Data Visualization",
       "source": "Foxglove",
       "origin_url": "https://www.youtube.com/watch?v=Si92MsSjDLM",
-      "blog_rel_url": "https://www.youtube.com/watch?v=Si92MsSjDLM",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Voliro builds aerial robots for contact-based inspection and maintenance at height. Its fleet flies 600–700 flights a week across wind, oil and gas, and other industrial sites, and Foxglove is the data layer that turns those fligh…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.81
     },
     {
@@ -103,11 +103,11 @@
       "title": "Skild AI's CEO on building one brain for every robot",
       "source": "Sources (Alex Heath)",
       "origin_url": "https://www.youtube.com/watch?v=h51fVa5XE4Y",
-      "blog_rel_url": "https://www.youtube.com/watch?v=h51fVa5XE4Y",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Skild AI CEO Deepak Pathak sat down with me at the 2026 World Economic Forum in Davos to discuss his robotics AI company's $1.4 billion raise at a $14 billion valuation, why teleoperation will never produce enough data to make rob…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.81
     },
     {
@@ -139,11 +139,11 @@
       "title": "What comes after the AI coding boom",
       "source": "Sources (Alex Heath)",
       "origin_url": "https://www.youtube.com/watch?v=aqhn7NuW7WQ",
-      "blog_rel_url": "https://www.youtube.com/watch?v=aqhn7NuW7WQ",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Jonathan Siddharth, CEO of Turing, predicts that evaluating and training AI models will become one of the most common jobs in the world — a part-time role for millions of people across every industry. In this conversation from Dav…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.76
     },
     {
@@ -157,11 +157,11 @@
       "title": "Detecting and Mitigating Query-Based System Prompt Leakage Attacks",
       "source": "arXiv:2610.36295 · Detecting and Mitigating",
       "origin_url": "https://arxiv.org/abs/2610.36295v1",
-      "blog_rel_url": "https://arxiv.org/abs/2610.36295v1",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Large Language Models (LLMs) rely on proprietary system prompts to enforce task directives, safety policies, and access controls. These prompts are vulnerable to query-based leakage attacks, where black-box adversaries extract con…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.75
     },
     {
@@ -175,11 +175,11 @@
       "title": "Summaries of July 2026 Commission Meeting (Docket No. RD26-7-000 Computational Load Integration)",
       "source": "Federal Energy Regulatory Commission (FERC)",
       "origin_url": "https://www.ferc.gov/news-events/news/summaries-july-2026-commission-meeting",
-      "blog_rel_url": "https://www.ferc.gov/news-events/news/summaries-july-2026-commission-meeting",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "FERC issued order 196 FERC ¶ 61,031 (Docket No. RD26-7-000) directing NERC to submit mandatory reliability standards and registry criteria revisions by Dec 31, 2026 for large computational loads such as AI data centers connecting …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.74
     },
     {
@@ -193,11 +193,11 @@
       "title": "Nobody could explain the quote, so Adam Neumann priced it himself",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://www.youtube.com/shorts/UD5QSH03xqE",
-      "blog_rel_url": "https://www.youtube.com/shorts/UD5QSH03xqE",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building. Neumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven …",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.7
     },
     {
@@ -211,11 +211,11 @@
       "title": "Building AI for Creators | Luma & Phota Labs",
       "source": "Yoko Li",
       "origin_url": "https://a16z.com/podcast/building-ai-for-creators-luma-phota-labs/",
-      "blog_rel_url": "https://a16z.com/podcast/building-ai-for-creators-luma-phota-labs/",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "The a16z Show podcast episode hosted by Yoko Li with Luma's Matt Tancik and Phota Labs' Zach Xia discussing how generative AI and agentic design tools are transforming creative and photography workflows.",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.7
     },
     {
@@ -715,11 +715,11 @@
       "title": "Xometry, Inc. · SEC Form 8-K (2024-12-12)",
       "source": "Xometry 26Q3 财报 / SEC 10-Q",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024135797/xmtr-20241212.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024135797/xmtr-20241212.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2024-12-12。 8-K 事项代码：8.01",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.66
     },
     {
@@ -733,11 +733,11 @@
       "title": "Xometry, Inc. · SEC Form 8-K (2024-04-11)",
       "source": "Xometry 26Q3 财报 / SEC 10-Q",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312524093254/d752880d8k.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312524093254/d752880d8k.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2024-04-11。 8-K 事项代码：5.02",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.66
     },
     {
@@ -751,11 +751,11 @@
       "title": "Xometry, Inc. · SEC Form 8-K (2023-11-29)",
       "source": "Xometry 26Q3 财报 / SEC 10-Q",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017023066759/xmtr-20231129.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017023066759/xmtr-20231129.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2023-11-29。 8-K 事项代码：5.02",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.66
     },
     {
@@ -769,11 +769,11 @@
       "title": "Modular: ModCon 2026: Open source, open cloud, open silicon",
       "source": "Qualcomm HBC 实硅公告 · FY26 10-K",
       "origin_url": "https://www.modular.com/blog/modcon-announcements",
-      "blog_rel_url": "https://www.modular.com/blog/modcon-announcements",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "ModCon 2026: Open source, open cloud, open silicon",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.66
     },
     {
@@ -805,11 +805,11 @@
       "title": "Xometry, Inc. · SEC Form 10-K (2026-02-24)",
       "source": "Xometry 26Q3 财报 / SEC 10-Q",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526066959/xmtr-20251231.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526066959/xmtr-20251231.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：10-K；披露日期：2026-02-24",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -823,11 +823,11 @@
       "title": "Xometry, Inc. · SEC Form 10-K (2025-02-25)",
       "source": "Xometry 26Q3 财报 / SEC 10-Q",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017025026655/xmtr-20241231.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017025026655/xmtr-20241231.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：10-K；披露日期：2025-02-25",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -841,11 +841,11 @@
       "title": "Xometry, Inc. · SEC Form 10-K (2024-02-29)",
       "source": "Xometry 26Q3 财报 / SEC 10-Q",
       "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024023214/xmtr-20231231.htm",
-      "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024023214/xmtr-20231231.htm",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：10-K；披露日期：2024-02-29",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.65
     },
     {
@@ -985,11 +985,11 @@
       "title": "Broadcom, Micron emerge as 'preferred picks' as AI hardware faces risks in 2027: GF",
       "source": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
       "origin_url": "https://www.tradingview.com/news/seekingalpha:6703b961a094b:0-broadcom-micron-emerge-as-preferred-picks-as-ai-hardware-faces-risks-in-2027-gf/",
-      "blog_rel_url": "https://www.tradingview.com/news/seekingalpha:6703b961a094b:0-broadcom-micron-emerge-as-preferred-picks-as-ai-hardware-faces-risks-in-2027-gf/",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "GF Securities analysts Jeff Pu and Henry Huang issued a Dec 14, 2026 report remaining selective on AI hardware entering 2027—citing industry de-leveraging (Nscale's campus halt, Nvidia's shift toward GPU leasing, and U.S. BIS rest…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.51
     },
     {
@@ -1003,11 +1003,11 @@
       "title": "Modular: Qualcomm Completes Acquisition of Modular",
       "source": "Qualcomm HBC 实硅公告 · FY26 10-K",
       "origin_url": "https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular",
-      "blog_rel_url": "https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Qualcomm Completes Acquisition of Modular",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.45
     }
   ],
@@ -1045,11 +1045,11 @@
         "title": "DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies",
         "source": "arXiv:2505.07813 · DexWild",
         "origin_url": "https://arxiv.org/abs/2505.07813v2",
-        "blog_rel_url": "https://arxiv.org/abs/2505.07813v2",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Large-scale, diverse robot datasets have emerged as a promising path toward enabling dexterous manipulation policies to generalize to novel environments, but acquiring such datasets presents many challenges. While teleoperation pr…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.86
       },
       {
@@ -1063,11 +1063,11 @@
         "title": "Voliro and Foxglove Data Visualization",
         "source": "Foxglove",
         "origin_url": "https://www.youtube.com/watch?v=Si92MsSjDLM",
-        "blog_rel_url": "https://www.youtube.com/watch?v=Si92MsSjDLM",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Voliro builds aerial robots for contact-based inspection and maintenance at height. Its fleet flies 600–700 flights a week across wind, oil and gas, and other industrial sites, and Foxglove is the data layer that turns those fligh…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.81
       },
       {
@@ -1081,11 +1081,11 @@
         "title": "Skild AI's CEO on building one brain for every robot",
         "source": "Sources (Alex Heath)",
         "origin_url": "https://www.youtube.com/watch?v=h51fVa5XE4Y",
-        "blog_rel_url": "https://www.youtube.com/watch?v=h51fVa5XE4Y",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Skild AI CEO Deepak Pathak sat down with me at the 2026 World Economic Forum in Davos to discuss his robotics AI company's $1.4 billion raise at a $14 billion valuation, why teleoperation will never produce enough data to make rob…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.81
       }
     ],
@@ -1101,11 +1101,11 @@
         "title": "Reid Hoffman on How AI Will Reach the Rest of the Economy",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
-        "blog_rel_url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "AI is making coding, experimentation, and company building dramatically cheaper, but Reid Hoffman argues that the transformation will arrive unevenly rather than all at once. Erik Torenberg and Josh Elman sit down with Hoffman to …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.87
       },
       {
@@ -1119,11 +1119,11 @@
         "title": "What comes after the AI coding boom",
         "source": "Sources (Alex Heath)",
         "origin_url": "https://www.youtube.com/watch?v=aqhn7NuW7WQ",
-        "blog_rel_url": "https://www.youtube.com/watch?v=aqhn7NuW7WQ",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Jonathan Siddharth, CEO of Turing, predicts that evaluating and training AI models will become one of the most common jobs in the world — a part-time role for millions of people across every industry. In this conversation from Dav…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.76
       },
       {
@@ -1137,11 +1137,11 @@
         "title": "Detecting and Mitigating Query-Based System Prompt Leakage Attacks",
         "source": "arXiv:2610.36295 · Detecting and Mitigating",
         "origin_url": "https://arxiv.org/abs/2610.36295v1",
-        "blog_rel_url": "https://arxiv.org/abs/2610.36295v1",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Large Language Models (LLMs) rely on proprietary system prompts to enforce task directives, safety policies, and access controls. These prompts are vulnerable to query-based leakage attacks, where black-box adversaries extract con…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.75
       },
       {
@@ -1155,11 +1155,11 @@
         "title": "Building AI for Creators | Luma & Phota Labs",
         "source": "Yoko Li",
         "origin_url": "https://a16z.com/podcast/building-ai-for-creators-luma-phota-labs/",
-        "blog_rel_url": "https://a16z.com/podcast/building-ai-for-creators-luma-phota-labs/",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "The a16z Show podcast episode hosted by Yoko Li with Luma's Matt Tancik and Phota Labs' Zach Xia discussing how generative AI and agentic design tools are transforming creative and photography workflows.",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.7
       }
     ],
@@ -1193,11 +1193,11 @@
         "title": "Summaries of July 2026 Commission Meeting (Docket No. RD26-7-000 Computational Load Integration)",
         "source": "Federal Energy Regulatory Commission (FERC)",
         "origin_url": "https://www.ferc.gov/news-events/news/summaries-july-2026-commission-meeting",
-        "blog_rel_url": "https://www.ferc.gov/news-events/news/summaries-july-2026-commission-meeting",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "FERC issued order 196 FERC ¶ 61,031 (Docket No. RD26-7-000) directing NERC to submit mandatory reliability standards and registry criteria revisions by Dec 31, 2026 for large computational loads such as AI data centers connecting …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.74
       },
       {
@@ -1319,11 +1319,11 @@
         "title": "Broadcom, Micron emerge as 'preferred picks' as AI hardware faces risks in 2027: GF",
         "source": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
         "origin_url": "https://www.tradingview.com/news/seekingalpha:6703b961a094b:0-broadcom-micron-emerge-as-preferred-picks-as-ai-hardware-faces-risks-in-2027-gf/",
-        "blog_rel_url": "https://www.tradingview.com/news/seekingalpha:6703b961a094b:0-broadcom-micron-emerge-as-preferred-picks-as-ai-hardware-faces-risks-in-2027-gf/",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "GF Securities analysts Jeff Pu and Henry Huang issued a Dec 14, 2026 report remaining selective on AI hardware entering 2027—citing industry de-leveraging (Nscale's campus halt, Nvidia's shift toward GPU leasing, and U.S. BIS rest…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.51
       }
     ],
@@ -1339,11 +1339,11 @@
         "title": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
         "source": "MarketBeat",
         "origin_url": "https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/",
-        "blog_rel_url": "https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Cloudflare signed a seven-year agreement exceeding $8.6 billion with an unnamed U.S. frontier AI lab, combining $7.9 billion in dedicated CPU infrastructure (~$2.3B incremental capex) with over $750 million in software and service…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.86
       },
       {
@@ -1357,11 +1357,11 @@
         "title": "Nobody could explain the quote, so Adam Neumann priced it himself",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://www.youtube.com/shorts/UD5QSH03xqE",
-        "blog_rel_url": "https://www.youtube.com/shorts/UD5QSH03xqE",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Adam Neumann, founder of WeWork and Flow, on what happened when he asked contractors to break down a flooring quote for WeWork’s second building. Neumann co-founded WeWork with Miguel McKelvey in 2010. He told the story to Steven …",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.7
       },
       {
@@ -1861,11 +1861,11 @@
         "title": "Xometry, Inc. · SEC Form 8-K (2024-12-12)",
         "source": "Xometry 26Q3 财报 / SEC 10-Q",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024135797/xmtr-20241212.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024135797/xmtr-20241212.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2024-12-12。 8-K 事项代码：8.01",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.66
       },
       {
@@ -1879,11 +1879,11 @@
         "title": "Xometry, Inc. · SEC Form 8-K (2024-04-11)",
         "source": "Xometry 26Q3 财报 / SEC 10-Q",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312524093254/d752880d8k.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312524093254/d752880d8k.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2024-04-11。 8-K 事项代码：5.02",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.66
       },
       {
@@ -1897,11 +1897,11 @@
         "title": "Xometry, Inc. · SEC Form 8-K (2023-11-29)",
         "source": "Xometry 26Q3 财报 / SEC 10-Q",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017023066759/xmtr-20231129.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017023066759/xmtr-20231129.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：8-K；披露日期：2023-11-29。 8-K 事项代码：5.02",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.66
       },
       {
@@ -1915,11 +1915,11 @@
         "title": "Modular: ModCon 2026: Open source, open cloud, open silicon",
         "source": "Qualcomm HBC 实硅公告 · FY26 10-K",
         "origin_url": "https://www.modular.com/blog/modcon-announcements",
-        "blog_rel_url": "https://www.modular.com/blog/modcon-announcements",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "ModCon 2026: Open source, open cloud, open silicon",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.66
       },
       {
@@ -1933,11 +1933,11 @@
         "title": "Xometry, Inc. · SEC Form 10-K (2026-02-24)",
         "source": "Xometry 26Q3 财报 / SEC 10-Q",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526066959/xmtr-20251231.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526066959/xmtr-20251231.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：10-K；披露日期：2026-02-24",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       },
       {
@@ -1951,11 +1951,11 @@
         "title": "Xometry, Inc. · SEC Form 10-K (2025-02-25)",
         "source": "Xometry 26Q3 财报 / SEC 10-Q",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017025026655/xmtr-20241231.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017025026655/xmtr-20241231.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：10-K；披露日期：2025-02-25",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       },
       {
@@ -1969,11 +1969,11 @@
         "title": "Xometry, Inc. · SEC Form 10-K (2024-02-29)",
         "source": "Xometry 26Q3 财报 / SEC 10-Q",
         "origin_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024023214/xmtr-20231231.htm",
-        "blog_rel_url": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024023214/xmtr-20231231.htm",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "法定披露主体：Xometry, Inc. (CIK 0001657573)；表格：10-K；披露日期：2024-02-29",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.65
       },
       {
@@ -2023,11 +2023,11 @@
         "title": "Modular: Qualcomm Completes Acquisition of Modular",
         "source": "Qualcomm HBC 实硅公告 · FY26 10-K",
         "origin_url": "https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular",
-        "blog_rel_url": "https://www.modular.com/blog/qualcomm-completes-acquisition-of-modular",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Qualcomm Completes Acquisition of Modular",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.45
       }
     ]

@@ -410,9 +410,12 @@
     const scriptSrc = scriptEl ? (scriptEl.getAttribute('src') || '') : '';
     const rootPrefix = (scriptSrc.match(/^(?:\.\.\/)+/) || [''])[0];
 
-    let curSector = '';
+    let curSector = (document.documentElement.getAttribute('data-sector') || document.getElementById('main-content')?.getAttribute('data-sector') || '').trim();
     const secDataEl = document.getElementById('sector-data');
-    if (secDataEl) {
+    if (!curSector && window.RW_SECTOR_DATA && window.RW_SECTOR_DATA.sector) {
+      curSector = String(window.RW_SECTOR_DATA.sector);
+    }
+    if (!curSector && secDataEl) {
       try {
         const parsed = JSON.parse(secDataEl.textContent || '{}');
         if (parsed && parsed.sector) curSector = String(parsed.sector);
@@ -427,34 +430,36 @@
 
     function buildDomFallbackItems() {
       const out = [];
-      if (secDataEl) {
-        try {
-          const d = JSON.parse(secDataEl.textContent || '{}');
-          const sec = String(d.sector || '');
-          const qSec = encodeURIComponent(sec);
-          (d.allBlogs || []).forEach(function (b) {
-            out.push({
-              k: 'b',
-              s: sec,
-              t: b.displayTitle || b.title || '',
-              d: b.date || '',
-              src: b.source || '',
-              sub: String(b.summary || '').slice(0, 70),
-              u: qSec + '/index.html' + (b.deepHash || ('#blog=' + encodeURIComponent(b.rawFile || ''))),
-            });
+      let secObj = window.RW_SECTOR_DATA || null;
+      if (!secObj && secDataEl) {
+        try { secObj = JSON.parse(secDataEl.textContent || '{}'); } catch (_e) {}
+      }
+      if (secObj) {
+        const d = secObj;
+        const sec = String(d.sector || curSector || '');
+        const qSec = encodeURIComponent(sec);
+        (d.allBlogs || []).forEach(function (b) {
+          out.push({
+            k: 'b',
+            s: sec,
+            t: b.displayTitle || b.title || '',
+            d: b.date || '',
+            src: b.source || '',
+            sub: String(b.summary || '').slice(0, 70),
+            u: qSec + '/index.html' + (b.deepHash || ('#blog=' + encodeURIComponent(b.rawFile || ''))),
           });
-          (d.allEntities || []).forEach(function (e) {
-            out.push({
-              k: 'e',
-              s: sec,
-              t: e.name || '',
-              d: '',
-              src: e.catBadge || '',
-              sub: String(e.positioning || '').slice(0, 70),
-              u: qSec + '/index.html' + (e.deepHash || ('#entity=' + encodeURIComponent(e.id || ''))),
-            });
+        });
+        (d.allEntities || []).forEach(function (e) {
+          out.push({
+            k: 'e',
+            s: sec,
+            t: e.name || '',
+            d: '',
+            src: e.catBadge || '',
+            sub: String(e.positioning || '').slice(0, 70),
+            u: qSec + '/index.html' + (e.deepHash || ('#entity=' + encodeURIComponent(e.id || ''))),
           });
-        } catch (_e) {}
+        });
       }
       const arcEl = document.getElementById('archive-data');
       if (arcEl && !out.length) {
@@ -841,15 +846,23 @@
     }
 
     function injectAllOmniboxes() {
-      const topbarLeftNav = document.querySelector('.site-topbar .topbar-left .topbar-nav');
-      if (topbarLeftNav && topbarLeftNav.parentElement) {
-        mountOmnibox(topbarLeftNav.parentElement, '', true);
+      const topbarRightNav = document.querySelector('.site-topbar .topbar-right .topbar-nav');
+      if (topbarRightNav && topbarRightNav.parentElement) {
+        mountOmnibox(topbarRightNav.parentElement, '', true);
       } else {
-        const topbarRight = document.querySelector('.site-topbar .topbar-right');
-        if (topbarRight) mountOmnibox(topbarRight, '', false);
+        const topbarLeftNav = document.querySelector('.site-topbar .topbar-left .topbar-nav');
+        if (topbarLeftNav && topbarLeftNav.parentElement) {
+          mountOmnibox(topbarLeftNav.parentElement, '', true);
+        } else {
+          const topbarRight = document.querySelector('.site-topbar .topbar-right');
+          if (topbarRight) mountOmnibox(topbarRight, '', false);
+        }
       }
       const readerTopbarRight = document.querySelector('.reader-topbar .reader-topbar-right');
-      if (readerTopbarRight) mountOmnibox(readerTopbarRight, '-reader', false);
+      if (readerTopbarRight) {
+        const hasReaderNav = Boolean(readerTopbarRight.querySelector('.topbar-nav'));
+        mountOmnibox(readerTopbarRight, '-reader', hasReaderNav);
+      }
     }
 
     function activeOmnibox() {
@@ -1428,25 +1441,41 @@
 
     function resolvePillPalette(el) {
       if (!el || !el.matches || !el.matches(PILL_SELECTOR)) return null;
+      const ltab = el.getAttribute('data-ltab');
+      if (ltab === 'topics') return { main: '#26c29b', ink: '#146e5b' };
+      if (ltab === 'network') return { main: '#3d8ef0', ink: '#1a4f9c' };
+      if (ltab === 'stack') return { main: '#f2a922', ink: '#9e6208' };
+      if (ltab === 'focus') return { main: '#f06449', ink: '#b3321d' };
+      const acat = el.getAttribute('data-acat');
+      if (acat === 'blogs') return { main: '#26c29b', ink: '#146e5b' };
+      if (acat === 'entities') return { main: '#f06449', ink: '#b3321d' };
+      if (el.hasAttribute('data-charts-only') || el.id === 'archive-charts-only-btn') return { main: '#3d8ef0', ink: '#1a4f9c' };
+      if (el.id === 'archive-week-all') return { main: '#29b8cc', ink: '#0e6c7a' };
+      const ngroup = el.getAttribute('data-ngroup');
+      if (ngroup === 'all') return { main: '#29b8cc', ink: '#0e6c7a' };
+      if (ngroup === 'invest') return { main: '#f2a922', ink: '#9e6208' };
+      if (ngroup === 'supply') return { main: '#3d8ef0', ink: '#1a4f9c' };
+      if (ngroup === 'compete') return { main: '#f06449', ink: '#b3321d' };
+      if (ngroup === 'lineage') return { main: '#8f74e8', ink: '#543eb0' };
       const kind = el.getAttribute('data-kind');
-      if (kind === 'blog') return { main: '#1aa384', ink: '#146e5b' };
-      if (kind === 'charts') return { main: '#2474d6', ink: '#1a4f9c' };
-      if (kind === 'entity') return { main: '#e54d34', ink: '#b3321d' };
-      if (kind === 'clear') return { main: '#18a0b5', ink: '#0e6c7a' };
+      if (kind === 'blog') return { main: '#26c29b', ink: '#146e5b' };
+      if (kind === 'charts') return { main: '#3d8ef0', ink: '#1a4f9c' };
+      if (kind === 'entity') return { main: '#f06449', ink: '#b3321d' };
+      if (kind === 'clear') return { main: '#29b8cc', ink: '#0e6c7a' };
       const bdate = el.getAttribute('data-bdate');
-      if (bdate === 'all') return { main: '#18a0b5', ink: '#0e6c7a' };
-      if (bdate) return { main: '#e59a16', ink: '#9e6208' };
+      if (bdate === 'all') return { main: '#29b8cc', ink: '#0e6c7a' };
+      if (bdate) return { main: '#f2a922', ink: '#9e6208' };
       const erole = el.getAttribute('data-erole');
-      if (erole === 'all') return { main: '#18a0b5', ink: '#0e6c7a' };
-      if (erole === 'companies') return { main: '#e54d34', ink: '#b3321d' };
-      if (erole === 'people') return { main: '#7b61d8', ink: '#543eb0' };
-      if (erole === 'org') return { main: '#2474d6', ink: '#1a4f9c' };
+      if (erole === 'all') return { main: '#29b8cc', ink: '#0e6c7a' };
+      if (erole === 'companies') return { main: '#f06449', ink: '#b3321d' };
+      if (erole === 'people') return { main: '#8f74e8', ink: '#543eb0' };
+      if (erole === 'org') return { main: '#3d8ef0', ink: '#1a4f9c' };
       const esort = el.getAttribute('data-esort');
-      if (esort === 'weight') return { main: '#e59a16', ink: '#9e6208' };
-      if (esort === 'alpha') return { main: '#1aa384', ink: '#146e5b' };
-      if (el.getAttribute('data-csec') === 'all') return { main: '#2474d6', ink: '#1a4f9c' };
-      if (el.matches('.blog-date-step, .living-step, .wk-range-btn')) return { main: '#e59a16', ink: '#9e6208' };
-      if (el.matches('.rw-scope-pill, .ab-pill')) return { main: '#18a0b5', ink: '#0e6c7a' };
+      if (esort === 'weight') return { main: '#f2a922', ink: '#9e6208' };
+      if (esort === 'alpha') return { main: '#26c29b', ink: '#146e5b' };
+      if (el.getAttribute('data-csec') === 'all') return { main: '#3d8ef0', ink: '#1a4f9c' };
+      if (el.matches('.blog-date-step, .living-step, .wk-range-btn')) return { main: '#f2a922', ink: '#9e6208' };
+      if (el.matches('.rw-scope-pill, .ab-pill')) return { main: '#29b8cc', ink: '#0e6c7a' };
       return null;
     }
 

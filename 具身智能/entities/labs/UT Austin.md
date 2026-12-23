@@ -10,7 +10,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Soroush Nasiriany](../people/Soroush%20Nasiriany.md) · 任职 / 隶属（rule_verified/verified）
-- ← [Dwarkesh Patel](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/people/Dwarkesh%20Patel.md) · 任职 / 隶属 · Alumnus (CS 2021)（曾任） [已离任/曾任]（rule_verified/verified）
+- ← [Dwarkesh Patel](../people/Dwarkesh%20Patel.md) · 任职 / 隶属 · Alumnus (CS 2021)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [NVIDIA GEAR Lab](../labs/NVIDIA%20GEAR%20Lab.md) · 合作 / 联合研发 · RoboTTT（rule_verified/verified）
 - ← [Yuke Zhu](../people/Yuke%20Zhu.md) · 任职 / 隶属 · Faculty / Co-author（rule_verified/verified）
 - ← [Devvrit Khatri](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/people/Devvrit%20Khatri.md) · 任职 / 隶属 · researcher（rule_verified/verified）

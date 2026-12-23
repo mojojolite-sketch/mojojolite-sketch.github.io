@@ -1,25 +1,38 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="leuchtturm">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
+<meta name="theme-color" content="#f8f7f2">
 <title>Nature Will (自然意志) · 深度公司研究 Tearsheet</title>
-<link rel="stylesheet" href="../../../assets/leuchtturm-base.css?v=20261222b">
+<script>
+(function(){
+  var valid={pine:'#f8f7f2',cobalt:'#fafaf8',slate:'#f8fafb',leuchtturm:'#faf7f0'};
+  try{
+    var t=localStorage.getItem('rw-theme');
+    if(!t||!valid[t]) t='pine';
+    document.documentElement.setAttribute('data-theme',t);
+    var m=document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content',valid[t]);
+  }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
+})();
+</script>
+<link rel="stylesheet" href="../../../assets/leuchtturm-base.css?v=20261223g">
+<script defer src="../../../assets/workbench-common.js?v=20261223g"></script>
 <script src="../../../assets/tearsheet-shell.js?v=20261222b" defer></script>
 </head>
 <body class="reader-page">
+<main class="notebook-sheet reader-sheet" id="main-content">
 <div class="reader-topbar">
   <div class="reader-topbar-left">
-    <a href="../../index.html" class="reader-back-btn">← 返回赛道图谱 (具身智能)</a>
-    <a href="../../../index.html" class="reader-home-link">← 研究总览</a>
-    <span class="reader-breadcrumb">Research Workbench / 具身智能 / /w 深度研究</span>
+    <a href="../../index.html" class="topbar-back-link" title="返回 具身智能">← 具身智能</a>
+    <span class="topbar-sep" aria-hidden="true">·</span>
+    <span class="topbar-datum"><span class="topbar-datum-val">2026-12-01</span></span>
   </div>
   <div class="reader-topbar-right">
-    <a href="../../index.html#entity=companies%2FNature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md" class="reader-action-pill">主体档案：Nature Will</a>
-    <a href="../../index.html#entity=people%2F%E4%B8%81%E5%AE%81%20%28Ning%20Ding%29.md" class="reader-action-pill">创始人：丁宁</a>
-    <a href="../../index.html#entity=people%2F%E7%8E%8B%E6%97%AD%E4%BD%A9.md" class="reader-action-pill">法人：王旭佩</a>
-    <a href="../research.md" class="reader-action-pill" target="_blank" rel="noopener">Markdown 原稿</a>
+    <nav class="topbar-nav" aria-label="主导航"><a href="../../../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a><a href="../../../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a></nav>
   </div>
 </div>
 
@@ -42,6 +55,7 @@
         <li><a class="ts-side-link" href="https://docs.wuji.tech/docs/zh/wuji-hand/latest/overview.md" target="_blank" rel="noopener">末端硬件 · Wuji Hand 2.2 Docs</a></li>
         <li><a class="ts-side-link" href="../../index.html#blog=Unitree%20Dex5-S%201_1%20Human-Scale%20Five-Finger%20Dexterous%20Hand%20Release_%2022%20Active%20DoF%2C%20620g%20Weight%20%26%20RMB%2039%2C900%20%28%246.md">寿限对标 · Unitree Dex5-S 30万次磨损</a></li>
         <li><a class="ts-side-link" href="../../index.html#entity=companies%2F%E8%9A%82%E8%9A%81%E7%81%B5%E6%B3%A2%EF%BC%88Robbyant%EF%BC%89.md">同门对照 · 蚂蚁灵波 (Robbyant)</a></li>
+        <li><a class="ts-side-link" href="../research.md" target="_blank" rel="noopener">Markdown 原稿</a></li>
       </ul>
     </div>
   </aside>
@@ -476,5 +490,6 @@
     </div>
   </article>
 </div>
+</main>
 </body>
 </html>

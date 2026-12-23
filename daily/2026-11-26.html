@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-11-26：具身智能 · AI应用与开发工具 · Longevity · AI产业与商业 · AI训练与数据（6 篇主动收录 · 8 篇信源推荐：一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)、格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文、MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)、Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO、Deakin University / Free Radical Biology &amp; Medicine (2016 RCT) · Nutrition &amp; Diabetes (2026)）" />
   <meta property="og:title" content="研究日报 · 2026-11-26 | ResearchWorkbench" />
   <meta property="og:description" content="具身智能 · AI应用与开发工具 · Longevity · AI产业与商业 · AI训练与数据（6 篇主动收录 · 8 篇信源推荐：一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)、格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文、MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)、Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO、Deakin University / Free Radical Biology &amp; Medicine (2016 RCT) · Nutrition &amp; Diabetes (2026)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-11-26 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261215b" />
-  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -329,10 +342,61 @@
     @media (max-width: 760px) {
       .signal-item { padding: 14px 0; }
       .signal-hub { margin-left: 0; width: 100%; }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
-        min-height: 44px;
+      h1 { text-wrap: balance; }
+      .sig-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 100%;
+        padding-right: 20px;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+      }
+      .sig-filter-bar::-webkit-scrollbar { display: none; }
+      .sig-pill { flex: 0 0 auto; white-space: nowrap; }
+      .daily-pager a {
+        min-height: 40px;
+        padding: 4px 8px;
         display: inline-flex;
         align-items: center;
+      }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .rec-table td[data-label]::before,
+      .bw-table td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 44px;
+        margin-right: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--muted);
+        vertical-align: baseline;
       }
       .signal-media .living-frame { height: 210px; }
       .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
@@ -356,6 +420,10 @@
         padding: 3px 0;
       }
     }
+    @media (max-width: 480px) {
+      .signal-media .living-frame { height: 184px; }
+      .signal-item { padding: 12px 0; }
+    }
   </style>
 </head>
 <body>
@@ -363,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-11-26</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-11-25.html">‹ 上一期</a><a href="2026-11-27.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -378,12 +448,16 @@
         <h1>2026-11-26（周四） 研究日报</h1>
         <span class="folio-stats">14 篇</span>
       </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-11-25.html">‹ 上一期</a><a href="2026-11-27.html">下一期 ›</a></span>
+      </div>
     </div>
 
     <section class="panel" id="signals">
       <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (14)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (4)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (3)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (3)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录</h3><span>6 篇</span></div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h2>主动收录</h2><span>6 篇</span></div>
                 <article class="signal-item has-plate" data-sector="具身智能">
                   <div class="signal-meta">
                     <span class="signal-sec">具身智能</span>
@@ -430,7 +504,7 @@
                       <p class="signal-takeaway">本工作台推断，编程语言对智能体 token 成本的决定权正在从「语法写得短（Output 压缩 12%）」转向「少错、少重读与快验证（Input 与迭代轮次压缩）」：在 minisql 实测中，MoonBit 凭借无所有权注释与效应类型在代码密度上切实领先 Rust，但训练语料先验不足迫使每次调用重读 11.7k-token Primer 所增加的输入税（+\$1.39）…</p>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate is-dark" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_36ff1fc5_fig1.webp" alt="沈向洋刚讲了好多AI非共识啊" width="1080" height="554" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                      <div class="living-plate" data-living-key="u:3" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_36ff1fc5_fig1.webp" alt="沈向洋刚讲了好多AI非共识啊" width="943" height="626" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/3</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -485,7 +559,7 @@
                     </div>
                   </div>
                 </article>
-                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达</h3><span>8 篇</span></div>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h2>信源雷达</h2><span>8 篇</span></div>
             <article class="signal-item is-ledger" data-sector="具身智能">
               <div class="signal-ledger">
                 <div class="signal-rail">
@@ -624,44 +698,44 @@
             <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Li Fei-Fei</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Li Fei-Fei</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─引用→ NVIDIA</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Jim Fan ─引用→ NVIDIA</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/OpenAI" target="_blank" rel="noopener" class="rec-name">OpenAI ↗</a><div class="rec-sub">血缘拓荒 · 具身智能 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/OpenAI" target="_blank" rel="noopener">X @OpenAI ↗</a><br><a href="https://openai.com/" target="_blank" rel="noopener">官网 (openai.com) ↗</a><br><a href="https://orchestra.bio/" target="_blank" rel="noopener">官网 (orchestra.bio) ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>OpenAI ─引用→ The a16z Show (a16z Podcast) ─合著/同一主体/引用→ The a16z Show (a16z Podcast)</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/1707.06347" target="_blank" rel="noopener">Proximal Policy Optimization Algorithms (arXiv:1707.06347) ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.65</div><div class="rec-sub">先验 0.85 · 品味 0.46 (n=10) · 关系网 6 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/OpenAI" target="_blank" rel="noopener">X @OpenAI ↗</a><br><a href="https://openai.com/" target="_blank" rel="noopener">官网 (openai.com) ↗</a><br><a href="https://orchestra.bio/" target="_blank" rel="noopener">官网 (orchestra.bio) ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>OpenAI ─引用→ The a16z Show (a16z Podcast) ─合著/同一主体/引用→ The a16z Show (a16z Podcast)</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/1707.06347" target="_blank" rel="noopener">Proximal Policy Optimization Algorithms (arXiv:1707.06347) ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.65</div><div class="rec-sub">先验 0.85 · 品味 0.46 (n=10) · 关系网 6 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener" class="rec-name">Amazon.com, Inc. (NASDAQ: AMZN) ↗</a><div class="rec-sub">试用转正 · 分布式计算 · 公司 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener">SEC CIK:0001018724 ↗</a><br><a href="https://ir.aboutamazon.com/" target="_blank" rel="noopener">官网 (ir.aboutamazon.com) ↗</a><br><a href="https://www.aboutamazon.com/" target="_blank" rel="noopener">官网 (aboutamazon.com) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─引用→ a16z ─同一主体→ a16z · YouTube频道</div><div><span class="muted">代表作：</span><a href="https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results" target="_blank" rel="noopener">Amazon.com Announces Third Quarter Results (Q3 2026 Earnings Release ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.45 · 品味 0.53 (n=4) · 关系网 5 边</div><div class="rec-act">建议继续验证/转正</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener">SEC CIK:0001018724 ↗</a><br><a href="https://ir.aboutamazon.com/" target="_blank" rel="noopener">官网 (ir.aboutamazon.com) ↗</a><br><a href="https://www.aboutamazon.com/" target="_blank" rel="noopener">官网 (aboutamazon.com) ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─引用→ a16z ─同一主体→ a16z · YouTube频道</div><div><span class="muted">代表作：</span><a href="https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results" target="_blank" rel="noopener">Amazon.com Announces Third Quarter Results (Q3 2026 Earnings Release ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.45 · 品味 0.53 (n=4) · 关系网 5 边</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.ucsc.edu/" target="_blank" rel="noopener" class="rec-name">UC Santa Cruz ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://www.ucsc.edu/" target="_blank" rel="noopener">官网 (ucsc.edu) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>UC Santa Cruz ─同一主体→ UC Santa Cruz ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.ucsc.edu/" target="_blank" rel="noopener">官网 (ucsc.edu) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>UC Santa Cruz ─同一主体→ UC Santa Cruz ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://elorian.ai/" target="_blank" rel="noopener" class="rec-name">Elorian ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://elorian.ai/" target="_blank" rel="noopener">官网 (elorian.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Elorian ─同一主体→ Elorian ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.48 (n=1) · 关系网 4 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://elorian.ai/" target="_blank" rel="noopener">官网 (elorian.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Elorian ─同一主体→ Elorian ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.48 (n=1) · 关系网 4 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
           </table>
@@ -713,7 +787,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌", "sector": "具身智能", "source": "一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)", "date": "2026-11-26", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_665944b4_fig1.webp", "isDark": true, "w": 1080, "h": 580}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_665944b4_fig2.webp", "isDark": false, "w": 1080, "h": 572}]}, "u:2": {"title": "苹果背后的华人科学家，要做一家物理AI独角兽", "sector": "具身智能", "source": "格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文", "date": "2026-11-26", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig1.webp", "isDark": false, "w": 1022, "h": 611}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig2.webp", "isDark": false, "w": 1023, "h": 641}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig3.webp", "isDark": false, "w": 1022, "h": 696}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig4.webp", "isDark": false, "w": 1090, "h": 1175}]}, "u:3": {"title": "沈向洋刚讲了好多AI非共识啊", "sector": "AI应用与开发工具", "source": "MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)", "date": "2026-11-26", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_36ff1fc5_fig1.webp", "isDark": true, "w": 1080, "h": 554}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_36ff1fc5_fig2.webp", "isDark": true, "w": 1080, "h": 538}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_36ff1fc5_fig3.webp", "isDark": true, "w": 1080, "h": 544}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_36ff1fc5_fig4.webp", "isDark": true, "w": 1080, "h": 554}]}, "u:4": {"title": "为何坚持运动的我体检结果还是亮红灯？顶刊《metabolism》的答案：久坐如何独立于身体活动对身体健康产生影响", "sector": "Longevity", "source": "Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO", "date": "2026-11-26", "blogUrl": "../Longevity/index.html#blog=%E4%B8%BA%E4%BD%95%E5%9D%9A%E6%8C%81%E8%BF%90%E5%8A%A8%E7%9A%84%E6%88%91%E4%BD%93%E6%A3%80%E7%BB%93%E6%9E%9C%E8%BF%98%E6%98%AF%E4%BA%AE%E7%BA%A2%E7%81%AF%EF%BC%9F%E9%A1%B6%E5%88%8A%E3%80%8Ametabolism%E3%80%8B%E7%9A%84%E7%AD%94%E6%A1%88%EF%BC%9A%E4%B9%85%E5%9D%90%E5%A6%82%E4%BD%95%E7%8B%AC%E7%AB%8B%E4%BA%8E%E8%BA%AB%E4%BD%93%E6%B4%BB%E5%8A%A8%E5%AF%B9%E8%BA%AB%E4%BD%93%E5%81%A5%E5%BA%B7%E4%BA%A7%E7%94%9F%E5%BD%B1%E5%93%8D.md", "frames": [{"src": "../Longevity/blogs/assets/sedentary_3h_fmd_and_lpl_axis.svg", "isDark": false, "w": 960, "h": 580}]}, "u:5": {"title": "临床研究|每日1000mg维生素C，连续4月，糖尿病患者胰岛素敏感性提升20%，让葡萄糖消耗能力提升56%！并改善肌肉胰岛素抵抗", "sector": "Longevity", "source": "Deakin University / Free Radical Biology & Medicine (2016 RCT) · Nutrition & Diabetes (2026)", "date": "2026-11-26", "blogUrl": "../Longevity/index.html#blog=%E4%B8%B4%E5%BA%8A%E7%A0%94%E7%A9%B6_%E6%AF%8F%E6%97%A51000mg%E7%BB%B4%E7%94%9F%E7%B4%A0C%EF%BC%8C%E8%BF%9E%E7%BB%AD4%E6%9C%88%EF%BC%8C%E7%B3%96%E5%B0%BF%E7%97%85%E6%82%A3%E8%80%85%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%95%8F%E6%84%9F%E6%80%A7%E6%8F%90%E5%8D%8720%25%EF%BC%8C%E8%AE%A9%E8%91%A1%E8%90%84%E7%B3%96%E6%B6%88%E8%80%97%E8%83%BD%E5%8A%9B%E6%8F%90%E5%8D%8756%25%EF%BC%81%E5%B9%B6%E6%94%B9%E5%96%84%E8%82%8C%E8%82%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97.md", "frames": [{"src": "../Longevity/blogs/assets/vitc_2014_2026_redox_immunity.svg", "isDark": false, "w": 960, "h": 473}]}, "u:6": {"title": "融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？", "sector": "AI应用与开发工具", "source": "GC AI 官方博客与融资公告 (Cecilia Ziniti / Bardia Pourvakil)", "date": "2026-11-26", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/gc_ai_graph_engineering_loop.svg", "isDark": false, "w": 960, "h": 466}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/gc_ai_vs_harvey_efficiency.svg", "isDark": false, "w": 960, "h": 509}]}, "d:2": {"title": "The 10x Wall", "sector": "AI产业与商业", "source": "Tomasz Tunguz", "date": "2026-11-26", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=The%2010x%20Wall.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_f3b167bc_fig1.webp", "isDark": false, "w": 1600, "h": 1065}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_f3b167bc_fig2.webp", "isDark": false, "w": 1600, "h": 1065}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_f3b167bc_bar.svg", "isDark": false, "w": 960, "h": 526}]}, "d:5": {"title": "Soft Contamination Means Benchmarks Test Shallow Generalization", "sector": "AI训练与数据", "source": "Arb Research (Spiesberger et al.) · arXiv:2602.12413", "date": "2026-11-26", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig1.webp", "isDark": false, "w": 825, "h": 340}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig2.webp", "isDark": false, "w": 828, "h": 385}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig3.webp", "isDark": false, "w": 830, "h": 387}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig4.webp", "isDark": false, "w": 827, "h": 522}]}, "d:6": {"title": "Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill", "sector": "AI训练与数据", "source": "MTS (Monitoring the Situation) · Charlie O'Neill (Baseten / Base Labs)", "date": "2026-11-26", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_53dac0d2_fig1.webp", "isDark": false, "w": 1600, "h": 721}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "百亿具身独角兽破壁，玩家集体涌向它的牌桌", "sector": "具身智能", "source": "一目科技官网 (yimu.ai · R-AGI / Sentra / Dextra)", "date": "2026-11-26", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%99%BE%E4%BA%BF%E5%85%B7%E8%BA%AB%E7%8B%AC%E8%A7%92%E5%85%BD%E7%A0%B4%E5%A3%81%EF%BC%8C%E7%8E%A9%E5%AE%B6%E9%9B%86%E4%BD%93%E6%B6%8C%E5%90%91%E5%AE%83%E7%9A%84%E7%89%8C%E6%A1%8C.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_665944b4_fig1.webp", "isDark": true, "w": 1080, "h": 580}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_665944b4_fig2.webp", "isDark": false, "w": 1080, "h": 572}]}, "u:2": {"title": "苹果背后的华人科学家，要做一家物理AI独角兽", "sector": "具身智能", "source": "格秩科技 Envision AI（权龙团队 2026-11-25 首发专访）· DreamTech Direct3D-V3 / HKUST MVSNet 一手论文", "date": "2026-11-26", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig1.webp", "isDark": false, "w": 1022, "h": 611}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig2.webp", "isDark": false, "w": 1023, "h": 641}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig3.webp", "isDark": false, "w": 1022, "h": 696}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_77d4ca33_fig4.webp", "isDark": false, "w": 1090, "h": 1175}]}, "u:3": {"title": "沈向洋刚讲了好多AI非共识啊", "sector": "AI应用与开发工具", "source": "MoonBit 官方技术博客与基准仓库 · IDEA 研究院 (SWE-AGI / BioKinema) · 视启未来 (EgoTwin)", "date": "2026-11-26", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E6%B2%88%E5%90%91%E6%B4%8B%E5%88%9A%E8%AE%B2%E4%BA%86%E5%A5%BD%E5%A4%9AAI%E9%9D%9E%E5%85%B1%E8%AF%86%E5%95%8A.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_36ff1fc5_fig1.webp", "isDark": false, "w": 943, "h": 626}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_36ff1fc5_fig2.webp", "isDark": false, "w": 944, "h": 491}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_36ff1fc5_fig3.webp", "isDark": false, "w": 954, "h": 267}]}, "u:4": {"title": "为何坚持运动的我体检结果还是亮红灯？顶刊《metabolism》的答案：久坐如何独立于身体活动对身体健康产生影响", "sector": "Longevity", "source": "Maastricht University (NUTRIM) / Hasselt University · Metabolism (2025) · Restaino Lab · WHO", "date": "2026-11-26", "blogUrl": "../Longevity/index.html#blog=%E4%B8%BA%E4%BD%95%E5%9D%9A%E6%8C%81%E8%BF%90%E5%8A%A8%E7%9A%84%E6%88%91%E4%BD%93%E6%A3%80%E7%BB%93%E6%9E%9C%E8%BF%98%E6%98%AF%E4%BA%AE%E7%BA%A2%E7%81%AF%EF%BC%9F%E9%A1%B6%E5%88%8A%E3%80%8Ametabolism%E3%80%8B%E7%9A%84%E7%AD%94%E6%A1%88%EF%BC%9A%E4%B9%85%E5%9D%90%E5%A6%82%E4%BD%95%E7%8B%AC%E7%AB%8B%E4%BA%8E%E8%BA%AB%E4%BD%93%E6%B4%BB%E5%8A%A8%E5%AF%B9%E8%BA%AB%E4%BD%93%E5%81%A5%E5%BA%B7%E4%BA%A7%E7%94%9F%E5%BD%B1%E5%93%8D.md", "frames": [{"src": "../Longevity/blogs/assets/sedentary_3h_fmd_and_lpl_axis.svg", "isDark": false, "w": 960, "h": 580}]}, "u:5": {"title": "临床研究|每日1000mg维生素C，连续4月，糖尿病患者胰岛素敏感性提升20%，让葡萄糖消耗能力提升56%！并改善肌肉胰岛素抵抗", "sector": "Longevity", "source": "Deakin University / Free Radical Biology & Medicine (2016 RCT) · Nutrition & Diabetes (2026)", "date": "2026-11-26", "blogUrl": "../Longevity/index.html#blog=%E4%B8%B4%E5%BA%8A%E7%A0%94%E7%A9%B6_%E6%AF%8F%E6%97%A51000mg%E7%BB%B4%E7%94%9F%E7%B4%A0C%EF%BC%8C%E8%BF%9E%E7%BB%AD4%E6%9C%88%EF%BC%8C%E7%B3%96%E5%B0%BF%E7%97%85%E6%82%A3%E8%80%85%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%95%8F%E6%84%9F%E6%80%A7%E6%8F%90%E5%8D%8720%25%EF%BC%8C%E8%AE%A9%E8%91%A1%E8%90%84%E7%B3%96%E6%B6%88%E8%80%97%E8%83%BD%E5%8A%9B%E6%8F%90%E5%8D%8756%25%EF%BC%81%E5%B9%B6%E6%94%B9%E5%96%84%E8%82%8C%E8%82%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97.md", "frames": [{"src": "../Longevity/blogs/assets/vitc_2014_2026_redox_immunity.svg", "isDark": false, "w": 960, "h": 473}]}, "u:6": {"title": "融资 8000 万美元、估值 5.55 亿，两个零大模型背景的创始人如何拿下 10% 的财富百强法务部？", "sector": "AI应用与开发工具", "source": "GC AI 官方博客与融资公告 (Cecilia Ziniti / Bardia Pourvakil)", "date": "2026-11-26", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%9E%8D%E8%B5%84%208000%20%E4%B8%87%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%205.55%20%E4%BA%BF%EF%BC%8C%E4%B8%A4%E4%B8%AA%E9%9B%B6%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%83%8C%E6%99%AF%E7%9A%84%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%8B%BF%E4%B8%8B%2010%25%20%E7%9A%84%E8%B4%A2%E5%AF%8C%E7%99%BE%E5%BC%BA%E6%B3%95%E5%8A%A1%E9%83%A8%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/gc_ai_graph_engineering_loop.svg", "isDark": false, "w": 960, "h": 466}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/gc_ai_vs_harvey_efficiency.svg", "isDark": false, "w": 960, "h": 509}]}, "d:2": {"title": "The 10x Wall", "sector": "AI产业与商业", "source": "Tomasz Tunguz", "date": "2026-11-26", "blogUrl": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=The%2010x%20Wall.md", "frames": [{"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_f3b167bc_fig1.webp", "isDark": false, "w": 1600, "h": 1065}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_web_f3b167bc_fig2.webp", "isDark": false, "w": 1600, "h": 1065}, {"src": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/blogs/assets/auto_f3b167bc_bar.svg", "isDark": false, "w": 960, "h": 526}]}, "d:5": {"title": "Soft Contamination Means Benchmarks Test Shallow Generalization", "sector": "AI训练与数据", "source": "Arb Research (Spiesberger et al.) · arXiv:2602.12413", "date": "2026-11-26", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Soft%20Contamination%20Means%20Benchmarks%20Test%20Shallow%20Generalization.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig1.webp", "isDark": false, "w": 825, "h": 340}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig2.webp", "isDark": false, "w": 828, "h": 385}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig3.webp", "isDark": false, "w": 830, "h": 387}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_e3358442_fig4.webp", "isDark": false, "w": 827, "h": 522}]}, "d:6": {"title": "Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill", "sector": "AI训练与数据", "source": "MTS (Monitoring the Situation) · Charlie O'Neill (Baseten / Base Labs)", "date": "2026-11-26", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Why%20AI%20Research%20Won%27t%20Hit%20Fast%20Takeoff%20_%20Charlie%20O%27Neill.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_web_53dac0d2_fig1.webp", "isDark": false, "w": 1600, "h": 721}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };

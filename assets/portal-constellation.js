@@ -511,34 +511,65 @@
       });
     }
 
-    function setPanel(html) {
+    function setPanel(html, mode) {
       if (!panelEl || !railFeedEl) return;
       stopCtaBoil();
       if (!html) {
+        railFeedEl.classList.remove('is-rail-covered');
+        railFeedEl.removeAttribute('aria-hidden');
         railFeedEl.hidden = false;
         panelEl.hidden = true;
         panelEl.innerHTML = '';
+        panelEl.classList.remove('is-floating-card', 'is-blooming');
+        panelEl.style.left = '';
+        panelEl.style.top = '';
+        panelEl.style.transformOrigin = '';
+        delete panelEl.dataset.panelMode;
         return;
       }
-      railFeedEl.hidden = true;
+      var isHubCard = (mode === 'hub');
+      if (isHubCard) {
+        railFeedEl.classList.remove('is-rail-covered');
+        railFeedEl.removeAttribute('aria-hidden');
+        railFeedEl.hidden = false;
+        panelEl.dataset.panelMode = 'hub';
+        panelEl.classList.add('is-floating-card');
+      } else {
+        railFeedEl.hidden = false;
+        railFeedEl.classList.add('is-rail-covered');
+        railFeedEl.setAttribute('aria-hidden', 'true');
+        panelEl.dataset.panelMode = 'sector';
+        panelEl.classList.remove('is-floating-card', 'is-blooming');
+        panelEl.style.left = '';
+        panelEl.style.top = '';
+        panelEl.style.transformOrigin = '';
+      }
       panelEl.hidden = false;
       panelEl.innerHTML = html;
       panelEl.scrollTop = 0;
       var cb = panelEl.querySelector('#pc-close');
       if (cb) {
-        cb.addEventListener('click', clearSelection);
+        cb.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          clearSelection();
+        });
       }
       panelEl.querySelectorAll('[data-jump-hub]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
+        btn.addEventListener('click', function (ev) {
+          ev.stopPropagation();
           selectHub(Number(btn.getAttribute('data-jump-hub')), true);
         });
       });
-      mountCtaWash();
-      if (typeof window !== 'undefined' && window.innerWidth <= 980) {
+      if (isHubCard && typeof window !== 'undefined' && typeof window.rwPortalPositionCard === 'function') {
+        requestAnimationFrame(function () { window.rwPortalPositionCard(true); });
+      } else {
+        mountCtaWash();
+      }
+      if (!isHubCard && typeof window !== 'undefined' && window.innerWidth <= 760) {
         var targetTitle = panelEl.querySelector('.pnp-title') || panelEl;
         if (targetTitle && typeof targetTitle.scrollIntoView === 'function') {
           var tr = targetTitle.getBoundingClientRect();
-          if (tr.top > window.innerHeight * 0.62 || tr.top < 52) {
+          if (tr.top < 52 || tr.top > window.innerHeight - 140) {
             targetTitle.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
           }
         }
@@ -673,7 +704,8 @@
         + '<h3 class="pnp-title">' + escHtml(h.name) + '</h3>'
         + '<p class="pnp-det-body" style="margin-bottom:10px;">涉及赛道：' + escHtml(h.secs.join(' · ')) + '</p>'
         + (nbrChips ? '<div class="pnp-subhead">共现引力邻居</div><div class="pnp-edge-chips">' + nbrChips + '</div>' : '')
-        + '<div class="pnp-subhead">全部关联导读（' + (h.artIdxs || []).length + '）</div><div class="pnp-art-list">' + artRows + '</div>'
+        + '<div class="pnp-subhead">全部关联导读（' + (h.artIdxs || []).length + '）</div><div class="pnp-art-list">' + artRows + '</div>',
+        'hub'
       );
     }
 
@@ -706,6 +738,9 @@
           + '<div class="pnp-art-ttl"><a href="' + escHtml(a.href) + '">' + escHtml(a.title) + '</a></div>'
           + '</div>';
       }).join('');
+      var sTsRows = (s.tearsheets || []).map(function (ts) {
+        return '<div class="pnp-art-row"><div class="pnp-art-ttl"><a href="' + escHtml(ts.href) + '" title="' + escHtml(ts.title) + '">↳ ' + escHtml(ts.title) + '</a></div></div>';
+      }).join('');
       setPanel(
         '<div class="pnp-head">'
         + '<div class="pnp-meta"><span class="pnp-id"><i class="pnp-arm-dot" style="background:' + dotC + '"></i>赛道</span><span>' + s.count + ' 篇 · ' + s.entities + ' 主体</span></div>'
@@ -714,8 +749,10 @@
         + '<h3 class="pnp-title">' + escHtml(s.sector) + '</h3>'
         + (s.leadCopy ? '<p class="pnp-det-body" style="margin-bottom:10px;">' + escHtml(s.leadCopy) + '</p>' : '')
         + '<a class="pnp-sector-cta arm-' + s.arm + '" data-cta-arm="' + s.arm + '" href="' + escHtml(s.url) + '"><svg class="cta-yuasa-svg" aria-hidden="true"></svg><span class="pnp-sector-cta-lbl">进入「' + escHtml(s.sector) + '」完整专栏 →</span></a>'
+        + (sTsRows ? '<div class="pnp-subhead">深度报告</div><div class="pnp-art-list" style="margin-bottom:12px;">' + sTsRows + '</div>' : '')
         + (hChips ? '<div class="pnp-subhead">该赛道引力枢纽</div><div class="pnp-edge-chips">' + hChips + '</div>' : '')
-        + '<div class="pnp-subhead">近期导读</div><div class="pnp-art-list">' + aRows + '</div>'
+        + '<div class="pnp-subhead">近期导读</div><div class="pnp-art-list">' + aRows + '</div>',
+        'sector'
       );
     }
 
@@ -832,18 +869,28 @@
       hubsLayer.appendChild(g);
     });
 
-    // Color-synced sector dock (no 01..09 numbers, no duplicate action bar / cancel button)
+    // Color-synced vertical sector legend & directory in right rail
     dockEl.innerHTML = '<svg class="dock-yuasa-svg" id="portal-dock-svg" aria-hidden="true"></svg>'
       + sectors.map(function (s) {
-        return '<button type="button" class="sec-chip arm-' + s.arm + '" data-arm="' + s.arm + '" data-sec="' + escHtml(s.sector) + '" data-url="' + escHtml(s.url) + '" title="单击聚焦（再点取消）· 双击直达专栏">'
-          + '<span class="sec-chip-dot"></span>'
-          + '<span class="sec-chip-name">' + escHtml(s.sector) + '</span>'
-          + '</button>';
+        var thesisHtml = (s.shortThesis || s.leadCopy) ? '<span class="sec-chip-thesis">' + escHtml(s.shortThesis || s.leadCopy) + '</span>' : '';
+        return '<div role="button" tabindex="0" class="sec-chip arm-' + s.arm + '" data-arm="' + s.arm + '" data-sec="' + escHtml(s.sector) + '" data-url="' + escHtml(s.url) + '" title="单击聚焦并看详情">'
+          + '<span class="sec-chip-head">'
+          + '<span class="sec-chip-title-grp"><span class="sec-chip-dot"></span><span class="sec-chip-name">' + escHtml(s.sector) + '</span></span>'
+          + '</span>'
+          + thesisHtml
+          + '</div>';
       }).join('');
+    var dockSvgEl = dockEl.querySelector('#portal-dock-svg');
+    if (dockSvgEl) dockSvgEl.setAttribute('preserveAspectRatio', 'none');
+    dockEl.querySelectorAll('.sec-chip-ts-link').forEach(function (lnk) {
+      lnk.addEventListener('click', function (ev) { ev.stopPropagation(); });
+      lnk.addEventListener('dblclick', function (ev) { ev.stopPropagation(); });
+    });
     dockEl.querySelectorAll('.sec-chip').forEach(function (btn) {
       var sec = btn.getAttribute('data-sec');
       var url = btn.getAttribute('data-url');
       btn.addEventListener('click', function (ev) {
+        if (ev.target && ev.target.closest && ev.target.closest('a')) return;
         if (ev.detail > 0 && typeof btn.blur === 'function') btn.blur();
         if (ev.metaKey || ev.ctrlKey) {
           if (typeof window !== 'undefined') window.open(url, '_blank', 'noopener');
@@ -851,8 +898,17 @@
         }
         selectSector(sec);
       });
-      btn.addEventListener('dblclick', function () {
-        if (typeof window !== 'undefined') window.location.href = url;
+      btn.addEventListener('keydown', function (ev) {
+        if (ev.target !== btn) return;
+        if (ev.key === 'Enter' || ev.key === ' ') {
+          ev.preventDefault();
+          selectSector(sec);
+        }
+      });
+      btn.addEventListener('dblclick', function (ev) {
+        if (ev.target && ev.target.closest && ev.target.closest('a')) return;
+        ev.preventDefault();
+        ev.stopPropagation();
       });
       btn.addEventListener('mouseenter', function () {
         if (!canHover) return;
@@ -873,7 +929,7 @@
       if (hintEl) {
         hintEl.textContent = isTouchOrMobile
           ? '点赛道看详情与直达 · 点枢纽锁邻居 · 点星开导读'
-          : '点赛道聚焦（再点取消）· 双击直达 · 点星点开导读';
+          : '点赛道聚焦（再点取消）· 点星点开导读';
       }
       var mobFs = getMobileLabelFont();
       var placed = [];
@@ -937,20 +993,33 @@
 
     svgEl.addEventListener('mouseleave', function () { hideTip(); restoreFocus(); });
     svgEl.addEventListener('click', function (ev) {
+      if (svgEl.dataset.justDragged === '1') return;
       if (ev.target !== svgEl) return;
       var sr = svgEl.getBoundingClientRect();
       if (sr.width > 0 && sr.height > 0 && typeof ev.clientX === 'number') {
-        var scaleX = sr.width / W, scaleY = sr.height / H;
-        var px = ev.clientX - sr.left, py = ev.clientY - sr.top;
+        var px = 0, py = 0;
+        var zg = svgEl.querySelector('#m1-zoom-g') || svgEl;
+        var ctm = zg.getScreenCTM ? zg.getScreenCTM() : null;
+        if (ctm && typeof svgEl.createSVGPoint === 'function') {
+          var pt = svgEl.createSVGPoint();
+          pt.x = ev.clientX;
+          pt.y = ev.clientY;
+          var wp = pt.matrixTransform(ctm.inverse());
+          px = wp.x;
+          py = wp.y;
+        } else {
+          px = (ev.clientX - sr.left) * (W / sr.width);
+          py = (ev.clientY - sr.top) * (H / sr.height);
+        }
         var bestHub = null, bestHubD = 26;
         hubs.forEach(function (h) {
-          var d = Math.hypot(h.x * scaleX - px, h.y * scaleY - py);
+          var d = Math.hypot(h.x - px, h.y - py);
           if (d < bestHubD) { bestHubD = d; bestHub = h; }
         });
         if (bestHub) { selectHub(bestHub.i); return; }
         var bestArt = null, bestArtD = 18;
         arts.forEach(function (a) {
-          var d = Math.hypot(a.x * scaleX - px, a.y * scaleY - py);
+          var d = Math.hypot(a.x - px, a.y - py);
           if (d < bestArtD) { bestArtD = d; bestArt = a; }
         });
         if (bestArt && typeof window !== 'undefined') {

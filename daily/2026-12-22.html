@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-12-22：分布式计算 · 视频与传感器分析 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · BookList · AI医药 · 具身智能 · 宏观与金融（31 篇一手研究更新：SEC EDGAR（Eco Wave Power 6-K）、SEC EDGAR（Hesai Group 6-K）、SEC EDGAR（Airship AI Holdings 8-K）、Anthropic（GitHub）、DeepSeek（GitHub））" />
   <meta property="og:title" content="研究日报 · 2026-12-22 | ResearchWorkbench" />
   <meta property="og:description" content="分布式计算 · 视频与传感器分析 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · BookList · AI医药 · 具身智能 · 宏观与金融（31 篇一手研究更新：SEC EDGAR（Eco Wave Power 6-K）、SEC EDGAR（Hesai Group 6-K）、SEC EDGAR（Airship AI Holdings 8-K）、Anthropic（GitHub）、DeepSeek（GitHub））" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-12-22 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223a" />
-  <script defer src="../assets/workbench-common.js?v=20261223a"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223p" />
+  <script defer src="../assets/workbench-common.js?v=20261223q"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -355,6 +368,25 @@
         display: inline-flex;
         align-items: center;
       }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
       .rec-table td[data-label]::before,
       .bw-table td[data-label]::before {
         content: attr(data-label);
@@ -399,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-12-22</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-12-21.html">‹ 上一期</a><a href="2026-12-23.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -413,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-12-22（周二） 研究日报</h1>
         <span class="folio-stats">31 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-12-21.html">‹ 上一期</a><a href="2026-12-23.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -429,7 +467,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1846715/000121390026131135/ea031612301ex99-1.htm" target="_blank" rel="noopener">SEC EDGAR（Eco Wave Power 6-K） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Eco%20Wave%20Power%EF%BC%88WAVE%EF%BC%896-K%EF%BC%9A%E9%9B%85%E6%B3%95%E6%B8%AF%E6%B3%A2%E6%B5%AA%E8%83%BD%E7%94%B5%E7%AB%99%E5%8D%87%E7%BA%A7%E5%90%8E%E5%8F%91%E7%94%B5%E9%87%8F%E5%A2%9E%2017.3%25.md">Eco Wave Power Global AB (publ) (WAVE) (6-K) — 重大合同/订单披露 (2026-12-21)</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Eco%20Wave%20Power%EF%BC%88WAVE%EF%BC%896-K%EF%BC%9A%E9%9B%85%E6%B3%95%E6%B8%AF%E6%B3%A2%E6%B5%AA%E8%83%BD%E7%94%B5%E7%AB%99%E5%8D%87%E7%BA%A7%E5%90%8E%E5%8F%91%E7%94%B5%E9%87%8F%E5%A2%9E%2017.3%25.md">Eco Wave Power Global AB (publ) (WAVE) (6-K) — 重大合同/订单披露 (2026-12-21)</a></h2>
                   <p class="signal-takeaway">SEC 6-K (Items: N/A, SIC: 4911) | ... oximately 77% of comparable wave intervals as Eco Wave Power advances its 833.7 MW global project pipeline and AI data center energy strategy. Tel Aviv, Israel – December 21, 2026 – Eco Wave P…</p>
                 </div>
               </div>
@@ -444,7 +482,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1861737/000110465926139435/tm2632445d1_ex99-2.htm" target="_blank" rel="noopener">SEC EDGAR（Hesai Group 6-K） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80%EF%BC%88HSAI_2525%EF%BC%896-K%EF%BC%9A%E4%B8%8E%20Sharpa%20%E7%BB%AD%E7%AD%BE%E4%BA%A7%E5%93%81%E4%BE%9B%E5%BA%94%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%EF%BC%882027%E2%80%932028%20%E4%B8%8A%E9%99%90%208%20%E4%BA%BF_15%20%E4%BA%BF%E5%85%83%EF%BC%89.md">Hesai Group (HSAI, HSIGF) (6-K) — 重大合同/订单披露 (2026-12-21)</a></h3>
+                  <h2 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80%EF%BC%88HSAI_2525%EF%BC%896-K%EF%BC%9A%E4%B8%8E%20Sharpa%20%E7%BB%AD%E7%AD%BE%E4%BA%A7%E5%93%81%E4%BE%9B%E5%BA%94%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%EF%BC%882027%E2%80%932028%20%E4%B8%8A%E9%99%90%208%20%E4%BA%BF_15%20%E4%BA%BF%E5%85%83%EF%BC%89.md">Hesai Group (HSAI, HSIGF) (6-K) — 重大合同/订单披露 (2026-12-21)</a></h2>
                   <p class="signal-takeaway">SEC 6-K (Items: N/A, SIC: 3569) | ... k, the specific terms of which shall be agreed by the parties in writing in the purchase order. 1 IMPLICATIONS UNDER THE LISTING RULES As at the date of this announcement, the Co-Founders toge…</p>
                 </div>
               </div>
@@ -459,7 +497,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1842566/000165495426010674/airsp_8k.htm" target="_blank" rel="noopener">SEC EDGAR（Airship AI Holdings 8-K） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Airship%20AI%EF%BC%88AISP%EF%BC%898-K%EF%BC%9A%E5%B9%B4%E5%BA%A6%E8%82%A1%E4%B8%9C%E5%A4%A7%E4%BC%9A%E9%80%9A%E8%BF%87%E8%91%A3%E4%BA%8B%E9%80%89%E4%B8%BE%EF%BC%8C%E8%BF%81%E5%86%8C%E5%86%85%E5%8D%8E%E8%BE%BE%E5%B7%9E%E6%8F%90%E6%A1%88%E6%9C%AA%E8%BF%87%E5%8D%8A%E8%90%BD%E8%B4%A5.md">Airship AI Holdings, Inc. · SEC Form 8-K (2026-12-21) — FORM 8-K</a></h3>
+                  <h2 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Airship%20AI%EF%BC%88AISP%EF%BC%898-K%EF%BC%9A%E5%B9%B4%E5%BA%A6%E8%82%A1%E4%B8%9C%E5%A4%A7%E4%BC%9A%E9%80%9A%E8%BF%87%E8%91%A3%E4%BA%8B%E9%80%89%E4%B8%BE%EF%BC%8C%E8%BF%81%E5%86%8C%E5%86%85%E5%8D%8E%E8%BE%BE%E5%B7%9E%E6%8F%90%E6%A1%88%E6%9C%AA%E8%BF%87%E5%8D%8A%E8%90%BD%E8%B4%A5.md">Airship AI Holdings, Inc. · SEC Form 8-K (2026-12-21) — FORM 8-K</a></h2>
                   <p class="signal-takeaway">法定披露主体：Airship AI Holdings, Inc. (CIK 0001842566)；表格：8-K；披露日期：2026-12-21。 8-K 事项代码：5.02,5.07,9.01</p>
                 </div>
               </div>
@@ -474,7 +512,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/defending-code-reference-harness" target="_blank" rel="noopener">Anthropic（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md">anthropics/defending-code-reference-harness — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md">anthropics/defending-code-reference-harness — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize (Stars: 8099, Language: Python)</p>
                 </div>
               </div>
@@ -489,7 +527,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/deepseek-ai/DeepSeek-LLM" target="_blank" rel="noopener">DeepSeek（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DeepSeek-LLM%20%E5%88%9D%E4%BB%A3%E5%BC%80%E6%BA%90%E5%BD%92%E6%A1%A3%EF%BC%9A2%20%E4%B8%87%E4%BA%BF%E5%8F%8C%E8%AF%AD%20Token%20%E9%A2%84%E8%AE%AD%E7%BB%83%207B_67B%20%E5%9F%BA%E5%BA%A7%E4%B8%8E%E5%9F%BA%E5%87%86%E5%AF%B9%E7%85%A7.md">deepseek-ai/DeepSeek-LLM — DeepSeek LLM: Let there be answers</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=DeepSeek-LLM%20%E5%88%9D%E4%BB%A3%E5%BC%80%E6%BA%90%E5%BD%92%E6%A1%A3%EF%BC%9A2%20%E4%B8%87%E4%BA%BF%E5%8F%8C%E8%AF%AD%20Token%20%E9%A2%84%E8%AE%AD%E7%BB%83%207B_67B%20%E5%9F%BA%E5%BA%A7%E4%B8%8E%E5%9F%BA%E5%87%86%E5%AF%B9%E7%85%A7.md">deepseek-ai/DeepSeek-LLM — DeepSeek LLM: Let there be answers</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：DeepSeek LLM: Let there be answers (Stars: 7277, Language: Makefile)</p>
                 </div>
               </div>
@@ -504,7 +542,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/claude-for-legal" target="_blank" rel="noopener">Anthropic（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md">anthropics/claude-for-legal — A suite of plugins for legal workflows</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md">anthropics/claude-for-legal — A suite of plugins for legal workflows</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：A suite of plugins for legal workflows (Stars: 10297, Language: Python)</p>
                 </div>
               </div>
@@ -519,7 +557,7 @@
                   <div class="signal-rail-src">信源：<a href="https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze">From Xbox to Roblox: The New Rules of Consumer AI</a></h3>
+                  <h2 class="signal-title"><a href="https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze">From Xbox to Roblox: The New Rules of Consumer AI</a></h2>
                   <p class="signal-takeaway">a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, Yo…</p>
                 </div>
               </div>
@@ -533,7 +571,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md">Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents bu</a></h3>
+                      <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md">Modal-Bench: measuring coding agent performance on production cloud workloads Modal-Bench is an open-source benchmark that measures how well AI coding agents bu</a></h2>
                       <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                     </div>
                     <div class="signal-media">
@@ -551,7 +589,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener">Anthropic（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md">anthropics/claude-code — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md">anthropics/claude-code — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natu…</p>
                 </div>
               </div>
@@ -566,7 +604,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/claude-code-base-action" target="_blank" rel="noopener">Anthropic（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md">anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md">anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：This repo is a mirror of the contents of base-action in (Stars: 1109, Language: TypeScript)</p>
                 </div>
               </div>
@@ -581,7 +619,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/claude-code-action" target="_blank" rel="noopener">Anthropic（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md">anthropics/claude-code-action — GitHub Repository Update</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md">anthropics/claude-code-action — GitHub Repository Update</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新： (Stars: 10406, Language: TypeScript)</p>
                 </div>
               </div>
@@ -596,7 +634,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/shorts/9-t4vh4azEA" target="_blank" rel="noopener">Founders Podcast ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.youtube.com/shorts/9-t4vh4azEA">How Uber Beat Lyft</a></h3>
+                  <h2 class="signal-title"><a href="https://www.youtube.com/shorts/9-t4vh4azEA">How Uber Beat Lyft</a></h2>
                   <p class="signal-takeaway">Travis Kalanick says Uber beat Lyft with an efficiency edge that let it subsidize less. Easier signups and shorter pickups meant Uber grew faster.</p>
                 </div>
               </div>
@@ -611,7 +649,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/prompt-eng-interactive-tutorial" target="_blank" rel="noopener">Anthropic（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md">anthropics/prompt-eng-interactive-tutorial — Anthropic&#x27;s Interactive Prompt Engineering Tutorial</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md">anthropics/prompt-eng-interactive-tutorial — Anthropic&#x27;s Interactive Prompt Engineering Tutorial</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Anthropic&#x27;s Interactive Prompt Engineering Tutorial (Stars: 40912, Language: Jupyter Notebook)</p>
                 </div>
               </div>
@@ -626,7 +664,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/via-align" target="_blank" rel="noopener">Anthropic, PBC（GitHub） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md">anthropics/via-align — Fast search and alignment of protein structures.</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20via-align%EF%BC%9AC%2B%2B%20%E8%9B%8B%E7%99%BD%E8%B4%A8%E7%BB%93%E6%9E%84%E5%BF%AB%E9%80%9F%E6%A3%80%E7%B4%A2%E4%B8%8E%20Z-score%20%E6%AF%94%E5%AF%B9%E7%A0%94%E7%A9%B6%E5%B7%A5%E5%85%B7.md">anthropics/via-align — Fast search and alignment of protein structures.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Fast search and alignment of protein structures. (Stars: 71, Language: C++)</p>
                 </div>
               </div>
@@ -641,7 +679,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/" target="_blank" rel="noopener">Xometry Resources ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md">Tackling Drill Bits Part 02: Chipped Lips and Damaged Points</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md">Tackling Drill Bits Part 02: Chipped Lips and Damaged Points</a></h2>
                   <p class="signal-takeaway">In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more.</p>
                 </div>
               </div>
@@ -656,7 +694,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/NVIDIA/NeMo-Retriever" target="_blank" rel="noopener">NVIDIA ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/NVIDIA/NeMo-Retriever">NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/NVIDIA/NeMo-Retriever">NVIDIA/NeMo-Retriever — NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract text, tables, charts and images that you can use in downstream generative applications.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract tex…</p>
                 </div>
               </div>
@@ -671,7 +709,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm" target="_blank" rel="noopener">SEC EDGAR 美股设备与硬科技大额合同公告（8-K ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm">Trane Technologies plc (TT) (8-K/A) — 重大合同/订单披露 (2026-12-21)</a></h3>
+                  <h2 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm">Trane Technologies plc (TT) (8-K/A) — 重大合同/订单披露 (2026-12-21)</a></h2>
                   <p class="signal-takeaway">SEC 8-K/A (Items: 1.01, 7.01, 9.01, SIC: 3822) | ... ters 35 5.12. Intellectual Property 36 5.13. Data Privacy and Security 38 5.14. Contracts 39 5.15. Legal Compliance; Permits 41 5.16. CFIUS 41 i 5.17. Sanctions and Trade Contro…</p>
                 </div>
               </div>
@@ -686,7 +724,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/" target="_blank" rel="noopener">Xometry 26Q3 财报 / SEC 10-Q ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/">8 Ways to Extend Tool Life</a></h3>
+                  <h2 class="signal-title"><a href="https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/">8 Ways to Extend Tool Life</a></h2>
                   <p class="signal-takeaway">Extending tool life can be beneficial for manufacturers in terms of cost and profitability. Learn how you can do it too.</p>
                 </div>
               </div>
@@ -701,7 +739,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.xometry.com/resources/machining/g-code-and-m-code-differences/" target="_blank" rel="noopener">Xometry 26Q3 财报 / SEC 10-Q ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.xometry.com/resources/machining/g-code-and-m-code-differences/">G-Code and M-Code Differences in CNC Programming</a></h3>
+                  <h2 class="signal-title"><a href="https://www.xometry.com/resources/machining/g-code-and-m-code-differences/">G-Code and M-Code Differences in CNC Programming</a></h2>
                   <p class="signal-takeaway">【具身智能】一手信源：涉及 SEC EDGAR, Siemens AG；关联未决问题「Xometry, Inc. · SEC Form」</p>
                 </div>
               </div>
@@ -716,7 +754,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.xometry.com/resources/machining/climb-milling-vs-conventional-milling/" target="_blank" rel="noopener">Xometry 26Q3 财报 / SEC 10-Q ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.xometry.com/resources/machining/climb-milling-vs-conventional-milling/">Climb Milling vs. Conventional Milling: Their Key Differences</a></h3>
+                  <h2 class="signal-title"><a href="https://www.xometry.com/resources/machining/climb-milling-vs-conventional-milling/">Climb Milling vs. Conventional Milling: Their Key Differences</a></h2>
                   <p class="signal-takeaway">【具身智能】一手信源：涉及 SEC EDGAR, Siemens AG；关联未决问题「Xometry, Inc. · SEC Form」</p>
                 </div>
               </div>
@@ -731,7 +769,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.xometry.com/resources/machining/how-to-prevent-ridges-tool-gouges-and-scratches-when-machining/" target="_blank" rel="noopener">Xometry 26Q3 财报 / SEC 10-Q ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.xometry.com/resources/machining/how-to-prevent-ridges-tool-gouges-and-scratches-when-machining/">How to Prevent Ridges, Tool Gouges, and Scratches When Machining</a></h3>
+                  <h2 class="signal-title"><a href="https://www.xometry.com/resources/machining/how-to-prevent-ridges-tool-gouges-and-scratches-when-machining/">How to Prevent Ridges, Tool Gouges, and Scratches When Machining</a></h2>
                   <p class="signal-takeaway">While minor tool marks may be unavoidable, significant surface defects like ridges, tool gouges, and scratches can be prevented. Let’s take a look at how these surface defects are formed and what steps can be taken to prevent them…</p>
                 </div>
               </div>
@@ -746,7 +784,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.boj.or.jp/research/imes/dps/dps261221b.htm" target="_blank" rel="noopener">日本銀行 (Bank of Japan) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.boj.or.jp/research/imes/dps/dps261221b.htm">（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡</a></h3>
+                  <h2 class="signal-title"><a href="https://www.boj.or.jp/research/imes/dps/dps261221b.htm">（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -761,7 +799,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.linkedin.com/posts/maxinsights-ai_2027-robotics-and-automation-predictions-activity-7539099511097569280-Du28" target="_blank" rel="noopener">Maxinsights ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.linkedin.com/posts/maxinsights-ai_2027-robotics-and-automation-predictions-activity-7539099511097569280-Du28">Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280 Du28</a></h3>
+                  <h2 class="signal-title"><a href="https://www.linkedin.com/posts/maxinsights-ai_2027-robotics-and-automation-predictions-activity-7539099511097569280-Du28">Maxinsights Ai 2027 Robotics And Automation Predictions Activity 7539099511097569280 Du28</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -776,7 +814,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.xometry.com/resources/machining/how-to-avoid-poor-surface-finishes-on-machined-parts/" target="_blank" rel="noopener">Xometry 26Q3 财报 / SEC 10-Q ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.xometry.com/resources/machining/how-to-avoid-poor-surface-finishes-on-machined-parts/">How to Avoid Poor Surface Finishes on Machined Parts</a></h3>
+                  <h2 class="signal-title"><a href="https://www.xometry.com/resources/machining/how-to-avoid-poor-surface-finishes-on-machined-parts/">How to Avoid Poor Surface Finishes on Machined Parts</a></h2>
                   <p class="signal-takeaway">Scrapping parts due to poor surface finish is an outcome no manufacturer ever wants. Let’s take a look at some tips, tools, and processes that can help limit the number of visible tool marks and to ensure excellent as-machined sur…</p>
                 </div>
               </div>
@@ -791,7 +829,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.boj.or.jp/research/imes/dps/dps261221a.htm" target="_blank" rel="noopener">日本銀行 (Bank of Japan) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.boj.or.jp/research/imes/dps/dps261221a.htm">（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割</a></h3>
+                  <h2 class="signal-title"><a href="https://www.boj.or.jp/research/imes/dps/dps261221a.htm">（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -806,7 +844,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/anthropics/FlashProve" target="_blank" rel="noopener">OnePWR Solutions ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/anthropics/FlashProve">anthropics/FlashProve — A research prototype for zero-knowledge proofs of AI inference. Not maintained.</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/anthropics/FlashProve">anthropics/FlashProve — A research prototype for zero-knowledge proofs of AI inference. Not maintained.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：A research prototype for zero-knowledge proofs of AI inference. Not maintained. (Stars: 1338, Language: Lean)</p>
                 </div>
               </div>
@@ -821,7 +859,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.eqs-news.com/news/ad-hoc/pva-tepla-ag-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/22552629-f50b-4ede-97ca-6ed64941819c_en" target="_blank" rel="noopener">EQS News 欧洲中小设备商大额订单公告（Ad-hoc ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.eqs-news.com/news/ad-hoc/pva-tepla-ag-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/22552629-f50b-4ede-97ca-6ed64941819c_en">PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations</a></h3>
+                  <h2 class="signal-title"><a href="https://www.eqs-news.com/news/ad-hoc/pva-tepla-ag-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/22552629-f50b-4ede-97ca-6ed64941819c_en">PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations</a></h2>
                   <p class="signal-takeaway">[Ad-hoc] PVA TePla AG (ISIN: DE0007461006) — PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations | PVA TePla AG / Key word(s): Results / Full year/Foreca…</p>
                 </div>
               </div>
@@ -836,7 +874,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping" target="_blank" rel="noopener">Amazon Web Services (AWS) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping">Amazon and Instinct partner to make agentic shopping easier</a></h3>
+                  <h2 class="signal-title"><a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping">Amazon and Instinct partner to make agentic shopping easier</a></h2>
                   <p class="signal-takeaway">Alexa for Shopping brings relevant items from Amazon’s broad selection of products at everyday low prices with fast delivery to Instinct, helping users find the products that are right for them.</p>
                 </div>
               </div>
@@ -851,7 +889,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/shorts/nXfPca0RoO0" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.youtube.com/shorts/nXfPca0RoO0">Airtable founder on why AI changes the rules of business</a></h3>
+                  <h2 class="signal-title"><a href="https://www.youtube.com/shorts/nXfPca0RoO0">Airtable founder on why AI changes the rules of business</a></h2>
                   <p class="signal-takeaway">Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.</p>
                 </div>
               </div>
@@ -866,7 +904,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.nber.org/index%2Ephp/research/videos/2026-methods-lecture-melissa-dell-and-ashesh-rambachan-estimation-and-inference-ai-generated-data" target="_blank" rel="noopener">NBER (National Bureau of Economic Research) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.nber.org/index%2Ephp/research/videos/2026-methods-lecture-melissa-dell-and-ashesh-rambachan-estimation-and-inference-ai-generated-data">2026, Methods Lecture, Melissa Dell and Ashesh Rambachan, &quot;Estimation and Inference with AI-Generated Data&quot;</a></h3>
+                  <h2 class="signal-title"><a href="https://www.nber.org/index%2Ephp/research/videos/2026-methods-lecture-melissa-dell-and-ashesh-rambachan-estimation-and-inference-ai-generated-data">2026, Methods Lecture, Melissa Dell and Ashesh Rambachan, &quot;Estimation and Inference with AI-Generated Data&quot;</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -881,7 +919,7 @@
                   <div class="signal-rail-src">信源：<a href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener">OpenAI ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://openai.com/index/introducing-gpt-6-2-cyber">Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</a></h3>
+                  <h2 class="signal-title"><a href="https://openai.com/index/introducing-gpt-6-2-cyber">Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</a></h2>
                   <p class="signal-takeaway">Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>
                 </div>
               </div>

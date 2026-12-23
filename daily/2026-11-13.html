@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-11-13：AI医药 · 分布式计算 · 视频与传感器分析 · 具身智能（6 篇一手研究更新：GRAIL, Inc. (2026Q3 10-Q · NHS-Galleri)、Caterpillar Inc. (2026Q3 Form 10-Q)、Solaris Energy &amp; FTAI Aviation (2026Q3 10-Q)、Doosan Enerbility 官方公告 &amp; NuScale SMR、Ouster, Inc. (2026Q3 Form 10-Q · IR)）" />
   <meta property="og:title" content="研究日报 · 2026-11-13 | ResearchWorkbench" />
   <meta property="og:description" content="AI医药 · 分布式计算 · 视频与传感器分析 · 具身智能（6 篇一手研究更新：GRAIL, Inc. (2026Q3 10-Q · NHS-Galleri)、Caterpillar Inc. (2026Q3 Form 10-Q)、Solaris Energy &amp; FTAI Aviation (2026Q3 10-Q)、Doosan Enerbility 官方公告 &amp; NuScale SMR、Ouster, Inc. (2026Q3 Form 10-Q · IR)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-11-13 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261215b" />
-  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -329,10 +342,61 @@
     @media (max-width: 760px) {
       .signal-item { padding: 14px 0; }
       .signal-hub { margin-left: 0; width: 100%; }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
-        min-height: 44px;
+      h1 { text-wrap: balance; }
+      .sig-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 100%;
+        padding-right: 20px;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+      }
+      .sig-filter-bar::-webkit-scrollbar { display: none; }
+      .sig-pill { flex: 0 0 auto; white-space: nowrap; }
+      .daily-pager a {
+        min-height: 40px;
+        padding: 4px 8px;
         display: inline-flex;
         align-items: center;
+      }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .rec-table td[data-label]::before,
+      .bw-table td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 44px;
+        margin-right: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--muted);
+        vertical-align: baseline;
       }
       .signal-media .living-frame { height: 210px; }
       .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
@@ -356,6 +420,10 @@
         padding: 3px 0;
       }
     }
+    @media (max-width: 480px) {
+      .signal-media .living-frame { height: 184px; }
+      .signal-item { padding: 12px 0; }
+    }
   </style>
 </head>
 <body>
@@ -363,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-11-13</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-11-12.html">‹ 上一期</a><a href="2026-11-14.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -377,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-11-13（周五） 研究日报</h1>
         <span class="folio-stats">6 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-11-12.html">‹ 上一期</a><a href="2026-11-14.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -393,7 +467,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001699031" target="_blank" rel="noopener">GRAIL, Inc. (2026Q3 10-Q · NHS-Galleri) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md">GRAIL Q3 2026 Form 10-Q &amp; NHS-Galleri Readout: Galleri Volume +24% YoY (&gt;56,000 Tests, $37.3M Revenue), $788.7M Cash &amp; Early 2027Q1 FDA PMA Target</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20Q3%202026%20Form%2010-Q%20%26%20NHS-Galleri%20Readout_%20Galleri%20Volume%20%2B24%25%20YoY%20%28_56%2C000%20Tests%2C%20%2437.3M%20Revenue%29%2C%20%24788.7.md">GRAIL Q3 2026 Form 10-Q &amp; NHS-Galleri Readout: Galleri Volume +24% YoY (&gt;56,000 Tests, $37.3M Revenue), $788.7M Cash &amp; Early 2027Q1 FDA PMA Target</a></h2>
                   <p class="signal-takeaway">GRAIL（NASDAQ: GRAL, CIK 0001699031）2026Q3 Form 10-Q 与临床/监管更新：单季总营收 $37.5M，多癌种早筛 Galleri 收入 $37.3M（+14% YoY）、检测量逾 56,000 例（+24% YoY，9M 累计 $119.7M / &gt;174,000 例），受 9 月促销定价影响 ASP 同比回落约 9%（约 $666/例，低于 Guardant Shield &gt;$800 ASP）…</p>
                 </div>
               </div>
@@ -408,7 +482,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/0000018230-26-000057-index.htm" target="_blank" rel="noopener">Caterpillar Inc. (2026Q3 Form 10-Q) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Caterpillar%20Q3%202026%20Form%2010-Q_%20Power%20Generation%20Sales%20%2B30%25%20YoY%20to%20%243.42B%20Driven%20by%20AI%20Data%20Center%20Turbines%20%26%20R.md">Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to $3.42B Driven by AI Data Center Turbines &amp; Record $78B Enterprise Backlog</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Caterpillar%20Q3%202026%20Form%2010-Q_%20Power%20Generation%20Sales%20%2B30%25%20YoY%20to%20%243.42B%20Driven%20by%20AI%20Data%20Center%20Turbines%20%26%20R.md">Caterpillar Q3 2026 Form 10-Q: Power Generation Sales +30% YoY to $3.42B Driven by AI Data Center Turbines &amp; Record $78B Enterprise Backlog</a></h2>
                   <p class="signal-takeaway">Caterpillar（NYSE: CAT, CIK 0000018230）2026Q3 Form 10-Q 法定报表：全集团营收 $20.682B（+17% YoY），期末在手订单积压（Order Backlog）创历史新高至 $78.0B；其中 Power &amp; Energy 分部营收跃居第一大板块达 $8.784B（+18% YoY）、分部利润 $2.143B（+31% YoY，OPM 24.4%）…</p>
                 </div>
               </div>
@@ -423,7 +497,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001697500" target="_blank" rel="noopener">Solaris Energy &amp; FTAI Aviation (2026Q3 10-Q) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md">Solaris Energy Infrastructure &amp; FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power $284.2M (~1 GW Fleet, &gt;$16B Backlog) vs FTAI Power &gt;100 Mod-1 Turbines (&gt;2.5 GW, $234M Deposits)</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md">Solaris Energy Infrastructure &amp; FTAI Aviation Q3 2026 Form 10-Q Audit: Solaris Power $284.2M (~1 GW Fleet, &gt;$16B Backlog) vs FTAI Power &gt;100 Mod-1 Turbines (&gt;2.5 GW, $234M Deposits)</a></h2>
                   <p class="signal-takeaway">北美 AI 数据中心表后移动式/航改燃机双龙头 2026Q3 Form 10-Q 交叉审计：（1）Solaris Energy Infrastructure（NYSE: SEI, CIK 0001697500）单季总营收翻倍至 $341.09M（+104.5% YoY），其中数据中心主阵地 Solaris Power Solutions 贡献 $284.2M（占比 83%），在运装机约 1 GW，长期合同积压超 $16B…</p>
                 </div>
               </div>
@@ -438,7 +512,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.doosanenerbility.com/en/about/news/21000829" target="_blank" rel="noopener">Doosan Enerbility 官方公告 &amp; NuScale SMR ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md">Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center &amp; Signs NuScale SMR URPV Contract</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Doosan%20Enerbility%20Ships%20First%20Korean-Built%20380MW%20H-Class%20Gas%20Turbine%20%28DGT6-300H%20S2%29%20to%20U.S.%20for%20SpaceXAI%20Data%20.md">Doosan Enerbility Ships First Korean-Built 380MW H-Class Gas Turbine (DGT6-300H S2) to U.S. for SpaceXAI Data Center &amp; Signs NuScale SMR URPV Contract</a></h2>
                   <p class="signal-takeaway">韩国斗山能源（Doosan Enerbility）昌原总装厂官方公告：正式向美国发运首台韩国自主研发超大型 380MW H 级燃气轮机（型号 DGT6-300H S2），按 SpaceXAI 技术规范定制交付北美 AI 数据中心自备电基础设施，同时针对超大规模云厂缺电痛点推出 90MW 中型燃机产品线；核电侧同步与美国 NuScale Power 签署商用小型模块化反应堆（SMR）首套上部反应堆压力容器（URPV）模块制造合同…</p>
                 </div>
               </div>
@@ -453,7 +527,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/edgar/browse/?CIK=0001816581" target="_blank" rel="noopener">Ouster, Inc. (2026Q3 Form 10-Q · IR) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md">Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to $59.33M, &gt;27,000 Physical AI LiDAR &amp; Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin</a></h3>
+                  <h2 class="signal-title"><a href="../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md">Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to $59.33M, &gt;27,000 Physical AI LiDAR &amp; Stereolabs Camera Sensors Shipped at 47% Non-GAAP Gross Margin</a></h2>
                   <p class="signal-takeaway">物理 AI 视觉与激光雷达传感器龙头 Ouster（NYSE: OUST, CIK 0001816581）2026Q3 Form 10-Q 法定报表：单季总营收达 $59.33M（+50% YoY，含约 $3M 专利授权收入），GAAP 毛利率 43%、Non-GAAP 毛利率稳定在 47%；单季确认收入的传感器总出货量突破 27,000 台套，其中数字激光雷达（LiDAR）占比约 27%（&gt;7,000 台）…</p>
                 </div>
               </div>
@@ -467,7 +541,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Flow%20Policy%20Gradients%20for%20Robot%20Control%20%28FPO%2B%2B%29_%20Likelihood-Free%20Online%20RL%20for%20Expressive%20Humanoid%20%26%20Manipulat.md">Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid &amp; Manipulation Policies (CoRL 2026 Oral · arXiv:2602.02481)</a></h3>
+                      <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Flow%20Policy%20Gradients%20for%20Robot%20Control%20%28FPO%2B%2B%29_%20Likelihood-Free%20Online%20RL%20for%20Expressive%20Humanoid%20%26%20Manipulat.md">Flow Policy Gradients for Robot Control (FPO++): Likelihood-Free Online RL for Expressive Humanoid &amp; Manipulation Policies (CoRL 2026 Oral · arXiv:2602.02481)</a></h2>
                       <p class="signal-takeaway">CoRL 2026 Oral 报告（Amazon FAR 联合 UC Berkeley、Stanford、CMU、HKU，项目与代码公开于 PPO）依赖可微高斯动作似然，导致多峰灵巧操作策略表达受限；本文提出 FPO++（Flow Policy Optimization），以流匹配（Flow Matching）训练误差作为代理绕开显式似然积分，并通过梯度方差缩减与熵正则防止策略坍缩，实现从零训练及微调流匹配连续控制策略，在四…</p>
                     </div>
                     <div class="signal-media">
@@ -488,44 +562,44 @@
             <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan (@DrJimFan) ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan (@DrJimFan) ─合著→ NVIDIA GEAR Lab</div><div><span class="muted">中枢：</span>具身智能 · P / A / B / C 三大物理与工程瓶颈</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.90</div><div class="rec-sub">先验 0.85 · 品味 0.77 (n=2)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Jim Fan (@DrJimFan) ─合著→ NVIDIA GEAR Lab</div><div><span class="muted">中枢：</span>具身智能 · P / A / B / C 三大物理与工程瓶颈</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.90</div><div class="rec-sub">先验 0.85 · 品味 0.77 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.zhengyiluo.com/" target="_blank" rel="noopener" class="rec-name">罗正宜 ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://www.zhengyiluo.com/" target="_blank" rel="noopener">官网 (zhengyiluo.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>罗正宜 ─合著→ NVIDIA GEAR Lab</div><div><span class="muted">中枢：</span>具身智能 · S0 通用运控小脑与视触力毫秒级闭环</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2511.07820" target="_blank" rel="noopener">SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body C ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.87</div><div class="rec-sub">先验 0.85 · 品味 0.80 (n=1)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.zhengyiluo.com/" target="_blank" rel="noopener">官网 (zhengyiluo.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>罗正宜 ─合著→ NVIDIA GEAR Lab</div><div><span class="muted">中枢：</span>具身智能 · S0 通用运控小脑与视触力毫秒级闭环</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2511.07820" target="_blank" rel="noopener">SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body C ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.87</div><div class="rec-sub">先验 0.85 · 品味 0.80 (n=1)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://bair.berkeley.edu/" target="_blank" rel="noopener" class="rec-name">BAIR ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://bair.berkeley.edu/" target="_blank" rel="noopener">官网 (bair.berkeley.edu) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>BAIR ─合著→ Trevor Darrell</div><div><span class="muted">中枢：</span>具身智能 · S0 通用运控小脑与视触力毫秒级闭环</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2505.03729" target="_blank" rel="noopener">Visual Imitation Enables Contextual Humanoid Control ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.86</div><div class="rec-sub">先验 0.85 · 品味 0.79 (n=1)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://bair.berkeley.edu/" target="_blank" rel="noopener">官网 (bair.berkeley.edu) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>BAIR ─合著→ Trevor Darrell</div><div><span class="muted">中枢：</span>具身智能 · S0 通用运控小脑与视触力毫秒级闭环</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2505.03729" target="_blank" rel="noopener">Visual Imitation Enables Contextual Humanoid Control ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.86</div><div class="rec-sub">先验 0.85 · 品味 0.79 (n=1)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Foody%2C+Brendan" target="_blank" rel="noopener" class="rec-name">Brendan Foody ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Foody%2C+Brendan" target="_blank" rel="noopener">arXiv [Foody, Brendan] ↗</a><div class="rec-sub">作者检索</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Brendan Foody ─合著/引用→ Mercor</div><div><span class="muted">中枢：</span>AI应用与开发工具 · C 规则组件化、FDE 驻场、上岗前仿真验证器与实验室 RL 环境飞轮</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.81</div><div class="rec-sub">先验 0.85 · 品味 0.73 (n=2)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Foody%2C+Brendan" target="_blank" rel="noopener">arXiv [Foody, Brendan] ↗</a><div class="rec-sub">作者检索</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Brendan Foody ─合著/引用→ Mercor</div><div><span class="muted">中枢：</span>AI应用与开发工具 · C 规则组件化、FDE 驻场、上岗前仿真验证器与实验室 RL 环境飞轮</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.81</div><div class="rec-sub">先验 0.85 · 品味 0.73 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener" class="rec-name">Bertie Vidgen ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener">arXiv [Vidgen, Bertie] ↗</a><div class="rec-sub">作者检索</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Bertie Vidgen ─合著/引用→ Mercor</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.73</div><div class="rec-sub">先验 0.85 · 品味 0.73 (n=2)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener">arXiv [Vidgen, Bertie] ↗</a><div class="rec-sub">作者检索</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Bertie Vidgen ─合著/引用→ Mercor</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.73</div><div class="rec-sub">先验 0.85 · 品味 0.73 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://huggingface.co/ScaleAI" target="_blank" rel="noopener" class="rec-name">ScaleAI (Hugging Face) ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://huggingface.co/ScaleAI" target="_blank" rel="noopener">官网 (huggingface.co) ↗</a><br><a href="https://labs.scale.com/blog/fineart" target="_blank" rel="noopener">官网 (labs.scale.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>ScaleAI (Hugging Face) ─同一主体→ Scale AI / Hugging Face ─合著→ Scale AI Labs</div><div><span class="muted">中枢：</span>AI训练与数据 · S / Q 研究立场与待验证项</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.68</div><div class="rec-sub">先验 0.65 · 品味 0.63 (n=2)</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://huggingface.co/ScaleAI" target="_blank" rel="noopener">官网 (huggingface.co) ↗</a><br><a href="https://labs.scale.com/blog/fineart" target="_blank" rel="noopener">官网 (labs.scale.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>ScaleAI (Hugging Face) ─同一主体→ Scale AI / Hugging Face ─合著→ Scale AI Labs</div><div><span class="muted">中枢：</span>AI训练与数据 · S / Q 研究立场与待验证项</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.68</div><div class="rec-sub">先验 0.65 · 品味 0.63 (n=2)</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
           </table>

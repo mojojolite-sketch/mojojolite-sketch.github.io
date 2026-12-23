@@ -5,8 +5,8 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
+  - Official Site（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
   - web（Scale AI）：[机构／作者主页](https://scale.com/) · 登记对象 `digest-publisher-07988b08822af96329575969`
-  - web（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
 
 <!-- curated-profile:begin -->
 ## 0. 核心研究定位与基准实证画像（Curated Dossier）

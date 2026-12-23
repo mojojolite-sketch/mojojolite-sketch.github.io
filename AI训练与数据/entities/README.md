@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 77 | 36 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 46 | 69 | 39 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 45 | 67 | 37 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -89,7 +89,7 @@
 | Deepak Pathak (arXiv Author Index) | [arXiv](https://arxiv.org/search/?searchtype=author&query=Pathak%2C+D) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](people/Deepak%20Pathak%20%28arXiv%20Author%20Index%29.md) |
 | Deming Li | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Deming%20Li.md) |
 | Deva Ramanan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 教授 | [查看档案](people/Deva%20Ramanan.md) |
-| Dwarkesh Patel | [Substack / Website](https://www.dwarkesh.com/) | [Responding to objections to recursive self-im…](https://www.dwarkesh.com/p/rsiobjections) +1 | 2 | 2 | 3 | — | [查看档案](people/Dwarkesh%20Patel.md) |
+| Dwarkesh Patel | [Substack](https://www.dwarkesh.com/) | [Responding to objections to recursive self-im…](https://www.dwarkesh.com/p/rsiobjections) +1 | 2 | 2 | 3 | — | [查看档案](people/Dwarkesh%20Patel.md) |
 | Edward Hu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Hu%2C+Edward) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Edward%20Hu.md) |
 | Ezra Erives | [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) | 1 | 1 | 2 | MIT 6.S184 Flow Matching and Diffusion Models 讲义共同作者。 | [查看档案](people/Ezra%20Erives.md) |
 | Feng Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Feng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | — | [查看档案](people/Feng%20Luo.md) |
@@ -163,7 +163,7 @@
 | DC-Bench Project | [GitHub Pages](https://dc-bench-memory.github.io/) | [DC-Bench: Does Agent Memory Keep What Decisio…](https://arxiv.org/abs/2612.01503v1) | 1 | 1 | 2 | — | [查看档案](companies/DC-Bench%20Project.md) |
 | dc-bench-memory | [Hugging Face](https://huggingface.co/dc-bench-memory) | [DC-Bench: Does Agent Memory Keep What Decisio…](https://arxiv.org/abs/2612.01503v1) | 1 | 1 | 2 | — | [查看档案](companies/dc-bench-memory.md) |
 | deepseek-ai | [Hugging Face](https://huggingface.co/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) | 1 | 1 | 1 | — | [查看档案](companies/deepseek-ai.md) |
-| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/)、[github](https://github.com/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) +3 | 3 | 4 | 2 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/)、[github](https://github.com/deepseek-ai) | [deepseek-ai/DeepSpec — DeepSpec: a full-stack…](https://github.com/deepseek-ai/DeepSpec) +2 | 2 | 3 | 2 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | Discovery Loop | [Official Site](https://www.discoveryloop.com/)、[X](https://x.com/DiscoLoopAI) | [Our Seed Round — Discovery Loop](https://www.discoveryloop.com/blog/our-seed-round/) +2 | 1 | 3 | 2 | Continuous Exploration Discovery Loop 官方 X 账号 | [查看档案](companies/Discovery%20Loop.md) |
 | Elorian | [机构官网](https://elorian.ai/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | — | [查看档案](companies/Elorian.md) |
 | facebook (AI at Meta) | [Hugging Face](https://huggingface.co/facebook) | [facebook/universal-brain-base](https://huggingface.co/facebook/universal-brain-base) | 1 | 1 | 3 | — | [查看档案](companies/facebook%20%28AI%20at%20Meta%29.md) |
@@ -185,12 +185,11 @@
 | Modal | [Official Site](https://modal.com/) | [Modal-Bench: measuring coding agent performan…](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) | 1 | 1 | 1 | — | [查看档案](companies/Modal.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA, Ineffable Intelligence Team Up to Bui…](https://www.ineffable.ai/blog/nvidia-ineffable-intelligence-team-up-to-build-the-future-of-reinforcement-learning-infrastructure) +1 | 2 | 2 | 4 | — | [查看档案](companies/NVIDIA.md) |
-| OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [anthropics/multi-agent-political-economy — Pr…](https://github.com/anthropics/multi-agent-political-economy) +1 | 2 | 2 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
-| OpenAI | [web](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Official Site](https://openai.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | — | [查看档案](companies/OpenAI.md) |
 | OpenWorldEngineer Leaderboard | [Official Site](https://openworldengineer.mercor.com/) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | OWE-Bench 官方榜单站点 | [查看档案](companies/OpenWorldEngineer%20Leaderboard.md) |
 | ORC (Orchestrator) | [Website](https://orc.ai/) | [ORC AI (Orchestrator) — Multi-Agent Coding Pl…](https://orc.ai/) | 1 | 1 | 3 | — | [查看档案](companies/ORC%20%28Orchestrator%29.md) |
 | Safe Superintelligence | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Safe%20Superintelligence.md) |
-| Scale AI Labs | [web](https://labs.scale.com/)、[huggingface](https://huggingface.co/ScaleAI)、[github](https://github.com/scaleapi) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) +5 | 4 | 6 | 4 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
+| Scale AI Labs | [Official Site](https://labs.scale.com/)、[huggingface](https://huggingface.co/ScaleAI)、[github](https://github.com/scaleapi) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) +6 | 5 | 7 | 5 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
 | Skild AI | [official](https://www.skild.ai/) | [Generalist AI GEN-1.5 One-Shot Physical Promp…](https://generalistai.com/blog/gen-1-5) | 1 | 1 | 1 | 通用机器人模型与全栈部署公司 | [查看档案](companies/Skild%20AI.md) |
 | Substrate Magazine (Cat Tang) | [Substack](https://read.substratemag.com/) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 承载一手长篇文字实录与音频节目。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29.md) |
 | Substrate Magazine (Cat Tang) YouTube | [YouTube](https://www.youtube.com/@substratemag) | [Open Source AI with Baseten's Co-Head of Rese…](https://read.substratemag.com/p/open-source-ai-with-basetens-co-head-4a9306ca) | 1 | 1 | 2 | 对应库内既有主体档案 Substrate Magazine（Cat Tang）登记之 YouTube 入口。 | [查看档案](companies/Substrate%20Magazine%20%28Cat%20Tang%29%20YouTube.md) |
@@ -238,7 +237,7 @@
 | MTS | [YouTube](https://www.youtube.com/@mtsituation) | [Why AI Research Won't Hit Fast Takeoff \| Char…](https://www.youtube.com/watch?v=xE3ZtaomcxI) | 1 | 1 | 2 | Monitoring the Situation (MTS) 科技与商业直播访谈频道 | [查看档案](labs/MTS.md) |
 | Nanyang Technological University | [机构官网](https://www.ntu.edu.sg/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 新加坡南洋理工大学（NTU），Gelei Deng 参与 AI 安全与对齐失效零样本检测研究。 | [查看档案](labs/Nanyang%20Technological%20University.md) |
 | No Priors | [youtube](https://www.youtube.com/@NoPriorsPodcast) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 5 | — | [查看档案](labs/No%20Priors.md) |
-| NVIDIA | [Research Website](https://research.nvidia.com/) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) +2 | 2 | 3 | 4 | — | [查看档案](labs/NVIDIA.md) |
+| NVIDIA | [Official Site](https://research.nvidia.com/) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) +2 | 2 | 3 | 4 | — | [查看档案](labs/NVIDIA.md) |
 | NYU Courant Institute | [机构官网](https://cims.nyu.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann Le… | [查看档案](labs/NYU%20Courant%20Institute.md) |
 | TechCrunch | [web](https://techcrunch.com/) | [Trajectory raises \$45M to make AI model train…](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts) +3 | 4 | 4 | 13 | — | [查看档案](labs/TechCrunch.md) |
 | TTS-Eval-VisGen | [official\_site](https://tts-eval-visgen.github.io/) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](labs/TTS-Eval-VisGen.md) |

@@ -5,9 +5,9 @@
 - 主体类别：🏢 公司与产业主体 (Companies)
 - 定位与说明：—
 - 关联账号与官方入口：
+  - Official Site（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
   - github（Scale AI Labs）：[账号主页](https://github.com/scaleapi) · 登记对象 `digest-publisher-56928904d8bd5b7425e416bf`
   - huggingface（ScaleAI (Hugging Face)）：[账号主页](https://huggingface.co/ScaleAI) · 登记对象 `digest-publisher-ab5ec3c3c0cebbf67d459ce1`
-  - web（Scale AI Labs）：[机构／作者主页](https://labs.scale.com/) · 登记对象 `digest-publisher-11ab626d68d50461e40c8045`
 
 <!-- curated-profile:begin -->
 ## 0. 核心研究定位与基准实证画像（Curated Dossier）
@@ -56,6 +56,21 @@
 
 - Evaluation and Alignment Dec 22, 2026 Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise Deployment The majority of today’s enterprise bench（Scale AI Labs）· [原站](https://labs.scale.com/blog/agentic-co) · [本地原件](../../../../raw/89803b8cb981ddc404ca984fdc004ba537e5569dacd80373195b3fcf21e16ae6) · 版本 `digest-material-89803b8cb981ddc404ca984fdc004ba537e5569dacd80373195b3fcf21e16ae6@1`
   > Evaluation and Alignment Dec 22, 2026 Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise Deployment The majority of today’s enterprise bench 一手发布主体：Scale AI — 原文提取
+
+### [Scale Labs 发布 Agentic Co. 真实企业基准：顶尖模型全通率仅 23.6%，八成失败源于过时证据](../../blogs/Scale%20Labs%20%E5%8F%91%E5%B8%83%20Agentic%20Co.%20%E7%9C%9F%E5%AE%9E%E4%BC%81%E4%B8%9A%E5%9F%BA%E5%87%86%EF%BC%9A%E9%A1%B6%E5%B0%96%E6%A8%A1%E5%9E%8B%E5%85%A8%E9%80%9A%E7%8E%87%E4%BB%85%2023.6%25%EF%BC%8C%E5%85%AB%E6%88%90%E5%A4%B1%E8%B4%A5%E6%BA%90%E4%BA%8E%E8%BF%87%E6%97%B6%E8%AF%81%E6%8D%AE.md)
+
+2026-12-22 · 来源：Scale AI Labs · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Scale%20Labs%20%E5%8F%91%E5%B8%83%20Agentic%20Co.%20%E7%9C%9F%E5%AE%9E%E4%BC%81%E4%B8%9A%E5%9F%BA%E5%87%86%EF%BC%9A%E9%A1%B6%E5%B0%96%E6%A8%A1%E5%9E%8B%E5%85%A8%E9%80%9A%E7%8E%87%E4%BB%85%2023.6%25%EF%BC%8C%E5%85%AB%E6%88%90%E5%A4%B1%E8%B4%A5%E6%BA%90%E4%BA%8E%E8%BF%87%E6%97%B6%E8%AF%81%E6%8D%AE.md) · [微信原件](../../../../raw/d3388c716502937f48fc044e0f00ba4f055f011e0702ac049dadfd61b241976e) · 固定版本 `digest-material-d3388c716502937f48fc044e0f00ba4f055f011e0702ac049dadfd61b241976e@1`
+
+> Many of today’s agent benchmarks evaluate performance in carefully constructed environments with well-defined tasks and relatively clean data.
+
+> To understand how well agents can perform real enterprise work, we need evaluations that capture how organizations actually operate, how information evolves over time, and how agents respond when records are incomplete, outdated, or contradictory.
+
+关联一手材料：
+
+- Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise Deployment（Scale AI Labs）· [原站](https://labs.scale.com/blog/agentic-co) · [本地原件](../../../../raw/d3388c716502937f48fc044e0f00ba4f055f011e0702ac049dadfd61b241976e) · 版本 `digest-material-d3388c716502937f48fc044e0f00ba4f055f011e0702ac049dadfd61b241976e@2`
+  > Many of today’s agent benchmarks evaluate performance in carefully constructed environments with well-defined tasks and relatively clean data. — 原文提取
 
 ### scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)
 
@@ -109,6 +124,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：官方博客未公开全部 14 个参评模型的完整榜单明细，也未给出按 10 个 MCP 应用拆分的单应用失败率分布（关联：[《Scale Labs 发布 Agentic Co. 真实企业基准：顶尖模型全通率仅 23.6%，八成失败源于过时证据》](../../blogs/Scale%20Labs%20%E5%8F%91%E5%B8%83%20Agentic%20Co.%20%E7%9C%9F%E5%AE%9E%E4%BC%81%E4%B8%9A%E5%9F%BA%E5%87%86%EF%BC%9A%E9%A1%B6%E5%B0%96%E6%A8%A1%E5%9E%8B%E5%85%A8%E9%80%9A%E7%8E%87%E4%BB%85%2023.6%25%EF%BC%8C%E5%85%AB%E6%88%90%E5%A4%B1%E8%B4%A5%E6%BA%90%E4%BA%8E%E8%BF%87%E6%97%B6%E8%AF%81%E6%8D%AE.md)）
 - `unavailable`：Scale Labs 技术报告页面 (labs.scale.com/papers/cooperation-bench) 启用 Cloudflare 防护返回 403/5xx，未能抓取完整 PDF；核心方法、22 款模型 75 题榜单与 25 题公开数据已通过官方博客全文及 Hugging Face ScaleAI/cooperation-bench 数据集文档与排行榜 JSON 核验。 [线索](https://labs.scale.com/papers/cooperation-bench)（关联：[《Introducing Cooperation Bench: Measuring How Well AI Agents Work with People》](../../blogs/Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md)）
 - `not_disclosed`：75 项任务中的 50 项私有留存测试集（private held-out set）题目文本、评分细则与轨迹不对外公开，外部仅能复现 25 项公开任务（占 25/75）与 1,650 条公开轨迹。 [线索](https://huggingface.co/datasets/ScaleAI/cooperation-bench)（关联：[《Introducing Cooperation Bench: Measuring How Well AI Agents Work with People》](../../blogs/Introducing%20Cooperation%20Bench_%20Measuring%20How%20Well%20AI%20Agents%20Work%20with%20People.md)）
 - `not_disclosed`：ScaleAI/HSS 已将全部 522 道公开题目与 723 条原子评分细则全量开源于 Hugging Face，论文未披露单独隔离的私有留存测试集（private held-out split），无法直接观测各厂商后续合成数据微调是否存在题型过拟合。 [线索](https://huggingface.co/datasets/ScaleAI/HSS)（关联：[《Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temporal Scene Reasoning in Multimodal Models (arXiv:2610.08966)》](../../blogs/Humanity%27s%20Sixth%20Sense%20%28HSS%29_%20Benchmarking%20Intuitive%20Visual%20and%20Temporal%20Scene%20Reasoning%20in%20Multimodal%20Models%20.md)）

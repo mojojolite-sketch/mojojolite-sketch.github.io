@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-12-09：Longevity · 具身智能 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · 视频与传感器分析 · 宏观与金融 · BookList · 分布式计算（19 篇主动收录 · 9 篇信源推荐：Foods (Zhao 2024; 2024b) · Heliyon (2019) · Metabolites (Nabot 2024) · Nutrients (Ockermann 2021) · USDA FDC、Hyperhands (中科慧思) · GITEX 2026 / YouTube / GitHub &amp; 中科慧灵 CASBOT、Sunday Robotics、NVIDIA Seattle Robotics Lab (Astranomy · CoRL 2026 LBR)、arXiv:2609.22753 (UTS · Delong Li 等)）" />
   <meta property="og:title" content="研究日报 · 2026-12-09 | ResearchWorkbench" />
   <meta property="og:description" content="Longevity · 具身智能 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · 视频与传感器分析 · 宏观与金融 · BookList · 分布式计算（19 篇主动收录 · 9 篇信源推荐：Foods (Zhao 2024; 2024b) · Heliyon (2019) · Metabolites (Nabot 2024) · Nutrients (Ockermann 2021) · USDA FDC、Hyperhands (中科慧思) · GITEX 2026 / YouTube / GitHub &amp; 中科慧灵 CASBOT、Sunday Robotics、NVIDIA Seattle Robotics Lab (Astranomy · CoRL 2026 LBR)、arXiv:2609.22753 (UTS · Delong Li 等)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-12-09 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261215b" />
-  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -329,10 +342,61 @@
     @media (max-width: 760px) {
       .signal-item { padding: 14px 0; }
       .signal-hub { margin-left: 0; width: 100%; }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
-        min-height: 44px;
+      h1 { text-wrap: balance; }
+      .sig-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 100%;
+        padding-right: 20px;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+      }
+      .sig-filter-bar::-webkit-scrollbar { display: none; }
+      .sig-pill { flex: 0 0 auto; white-space: nowrap; }
+      .daily-pager a {
+        min-height: 40px;
+        padding: 4px 8px;
         display: inline-flex;
         align-items: center;
+      }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .rec-table td[data-label]::before,
+      .bw-table td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 44px;
+        margin-right: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--muted);
+        vertical-align: baseline;
       }
       .signal-media .living-frame { height: 210px; }
       .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
@@ -356,6 +420,10 @@
         padding: 3px 0;
       }
     }
+    @media (max-width: 480px) {
+      .signal-media .living-frame { height: 184px; }
+      .signal-item { padding: 12px 0; }
+    }
   </style>
 </head>
 <body>
@@ -363,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-12-09</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-12-08.html">‹ 上一期</a><a href="2026-12-10.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -378,12 +448,16 @@
         <h1>2026-12-09（周三） 研究日报</h1>
         <span class="folio-stats">28 篇</span>
       </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-12-08.html">‹ 上一期</a><a href="2026-12-10.html">下一期 ›</a></span>
+      </div>
     </div>
 
     <section class="panel" id="signals">
       <div class="sig-filter-bar" role="group" aria-label="按赛道筛选当日更新"><button type="button" class="sig-pill is-active" data-sec-filter="all" aria-pressed="true">全部 (28)</button><button type="button" class="sig-pill" data-sec-filter="Longevity" aria-pressed="false">Longevity (1)</button><button type="button" class="sig-pill" data-sec-filter="具身智能" aria-pressed="false">具身智能 (10)</button><button type="button" class="sig-pill" data-sec-filter="AI应用与开发工具" aria-pressed="false">AI应用与开发工具 (7)</button><button type="button" class="sig-pill" data-sec-filter="AI训练与数据" aria-pressed="false">AI训练与数据 (2)</button><button type="button" class="sig-pill" data-sec-filter="AI产业与商业" aria-pressed="false">AI产业与商业 (3)</button><button type="button" class="sig-pill" data-sec-filter="视频与传感器分析" aria-pressed="false">视频与传感器分析 (1)</button><button type="button" class="sig-pill" data-sec-filter="宏观与金融" aria-pressed="false">宏观与金融 (2)</button><button type="button" class="sig-pill" data-sec-filter="BookList" aria-pressed="false">BookList (1)</button><button type="button" class="sig-pill" data-sec-filter="分布式计算" aria-pressed="false">分布式计算 (1)</button></div>
       <div class="signal-list" id="daily-signal-list">
-        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h3>主动收录</h3><span>19 篇</span></div>
+        <div class="signal-group" data-sig-group="direct"><div class="signal-group-head"><h2>主动收录</h2><span>19 篇</span></div>
                 <article class="signal-item has-plate" data-sector="Longevity">
                   <div class="signal-meta">
                     <span class="signal-sec">Longevity</span>
@@ -498,7 +572,7 @@
                       <p class="signal-takeaway">本工作台推断，Microsoft LLM-as-Jev 实证击穿了闭源 System One 模型的架构神秘感——现代 4B 级开源因果语言模型原生即具备已校准的概率决策能力（冻结 Qwen3.5-4B 即达 81.4%、Thinking Jev 4,096 tokens 达 94.8%），且商业定价可由开源托管直接锚定在 \$0.034–\$0.046/MTok；专有模型商真正的竞争壁垒已收缩至高质量去污染决策数据配比、长短上下文抗退化锚定…</p>
                     </div>
                     <div class="signal-media">
-                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_61252402_bar.svg" alt="Computer Science &gt; Computation and Language" width="960" height="742" loading="lazy"></div></div></div>
+                      <div class="living-plate" data-living-key="u:7" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_61252402_fig1.webp" alt="Computer Science &gt; Computation and Language" width="1008" height="420" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
                     </div>
                   </div>
                 </article>
@@ -696,7 +770,7 @@
                     </div>
                   </div>
                 </article>
-                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h3>信源雷达</h3><span>9 篇</span></div>
+                </div><div class="signal-group" data-sig-group="radar"><div class="signal-group-head"><h2>信源雷达</h2><span>9 篇</span></div>
             <article class="signal-item is-ledger" data-sector="视频与传感器分析">
               <div class="signal-ledger">
                 <div class="signal-rail">
@@ -848,44 +922,44 @@
             <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Yuke Zhu</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 5 边</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Yuke Zhu</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 5 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─引用→ Seonghyeon Ye</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 5 边</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Jim Fan ─引用→ Seonghyeon Ye</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 5 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://github.com/mihail911" target="_blank" rel="noopener" class="rec-name">Mihail Eric ↗</a><div class="rec-sub">血缘拓荒 · AI应用与开发工具 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://github.com/mihail911" target="_blank" rel="noopener">GitHub @mihail911 ↗</a><br><a href="https://x.com/mihail_eric" target="_blank" rel="noopener">X @mihail_eric ↗</a><br><a href="https://www.mihaileric.com/" target="_blank" rel="noopener">官网 (mihaileric.com) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Mihail Eric ─同一主体→ Mihail Eric ─任职→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://github.com/mihail911/modern-software-dev-assignments" target="_blank" rel="noopener">mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.63</div><div class="rec-sub">先验 0.70 · 品味 0.47 (n=1) · 关系网 5 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://github.com/mihail911" target="_blank" rel="noopener">GitHub @mihail911 ↗</a><br><a href="https://x.com/mihail_eric" target="_blank" rel="noopener">X @mihail_eric ↗</a><br><a href="https://www.mihaileric.com/" target="_blank" rel="noopener">官网 (mihaileric.com) ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Mihail Eric ─同一主体→ Mihail Eric ─任职→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://github.com/mihail911/modern-software-dev-assignments" target="_blank" rel="noopener">mihail911/modern-software-dev-assignments (Fall 2026 Week 1–5 Offici ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.63</div><div class="rec-sub">先验 0.70 · 品味 0.47 (n=1) · 关系网 5 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.amd.com/" target="_blank" rel="noopener" class="rec-name">AMD ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://www.amd.com/" target="_blank" rel="noopener">官网 (amd.com) ↗</a><br><a href="https://ir.amd.com/" target="_blank" rel="noopener">官网 (ir.amd.com) ↗</a><br><a href="https://www.worldlabs.ai/" target="_blank" rel="noopener">官网 (worldlabs.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>AMD ─合著/同一主体→ AMD ─投资→ Anthropic, PBC ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://conductor.build/" target="_blank" rel="noopener">Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.55</div><div class="rec-sub">先验 0.60 · 品味 0.60 (n=8) · 关系网 16 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.amd.com/" target="_blank" rel="noopener">官网 (amd.com) ↗</a><br><a href="https://ir.amd.com/" target="_blank" rel="noopener">官网 (ir.amd.com) ↗</a><br><a href="https://www.worldlabs.ai/" target="_blank" rel="noopener">官网 (worldlabs.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>AMD ─合著/同一主体→ AMD ─投资→ Anthropic, PBC ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://conductor.build/" target="_blank" rel="noopener">Meta Acquisition of Conductor (Melty Labs), Multi-Agent Sandbox Arch ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.55</div><div class="rec-sub">先验 0.60 · 品味 0.60 (n=8) · 关系网 16 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://github.com/fal-ai" target="_blank" rel="noopener" class="rec-name">Fal (fal.ai) ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://github.com/fal-ai" target="_blank" rel="noopener">GitHub @fal-ai ↗</a><br><a href="https://fal.ai/" target="_blank" rel="noopener">官网 (fal.ai) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Fal (fal.ai) ─同一主体→ Fal (fal.ai) ─投资→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)</div><div><span class="muted">代表作：</span><a href="https://www.tigrisdata.com/blog/dropbox-acquires-tigris/" target="_blank" rel="noopener">Dropbox $350M Acquisition of Tigris Data, DBX Agent Cloud Launch &amp; Q ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.54</div><div class="rec-sub">先验 0.49 · 品味 0.52 (n=3) · 关系网 14 边</div><div class="rec-act">建议继续验证/转正</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://github.com/fal-ai" target="_blank" rel="noopener">GitHub @fal-ai ↗</a><br><a href="https://fal.ai/" target="_blank" rel="noopener">官网 (fal.ai) ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Fal (fal.ai) ─同一主体→ Fal (fal.ai) ─投资→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)</div><div><span class="muted">代表作：</span><a href="https://www.tigrisdata.com/blog/dropbox-acquires-tigris/" target="_blank" rel="noopener">Dropbox $350M Acquisition of Tigris Data, DBX Agent Cloud Launch &amp; Q ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.54</div><div class="rec-sub">先验 0.49 · 品味 0.52 (n=3) · 关系网 14 边</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener" class="rec-name">Dwarkesh Podcast · YouTube频道 ↗</a><div class="rec-sub">血缘拓荒 · 分布式计算 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener">YouTube @DwarkeshPatel ↗</a><br><a href="https://substack.com/@dwarkesh" target="_blank" rel="noopener">Substack RSS ↗</a><br><a href="https://twitter.com/dwarkesh_sp" target="_blank" rel="noopener">X @dwarkesh_sp ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://x.com/elonmusk/status/2013676764099199156" target="_blank" rel="noopener">SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.43 · 品味 0.53 (n=22) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.youtube.com/@DwarkeshPatel" target="_blank" rel="noopener">YouTube @DwarkeshPatel ↗</a><br><a href="https://substack.com/@dwarkesh" target="_blank" rel="noopener">Substack RSS ↗</a><br><a href="https://twitter.com/dwarkesh_sp" target="_blank" rel="noopener">X @dwarkesh_sp ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Dwarkesh Podcast · YouTube频道 ─同台→ John Schulman ─任职/联创→ OpenAI ─投资→ Amazon.com, Inc. (NASDAQ: AMZN)</div><div><span class="muted">代表作：</span><a href="https://x.com/elonmusk/status/2013676764099199156" target="_blank" rel="noopener">SpaceX StarMind (AI1) Orbital AI Data Center Thermodynamics, Radiato ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.43 · 品味 0.53 (n=22) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
           </table>
@@ -901,122 +975,122 @@
             <thead><tr><th>事件日期</th><th>公司与赛道</th><th>融资 / 峰值估值</th><th>结局与触发机制</th><th>一手来源</th></tr></thead>
             <tbody>
             <tr>
-              <td class="col-bw-date">2026-11-29</td>
+              <td class="col-bw-date" data-label="日期">2026-11-29</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Rocket (Rocket.new / DhiWise)</div>
                 <div class="rec-sub"><span class="bw-status">关服清算</span> · AI应用与开发工具 · 投资方：Salesforce Ventures、Accel、Together Fund</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 $25.2M</div>
                 <div class="rec-sub">峰值 约 $60M 实收估值（曾按 $500M 洽谈 B 轮）</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服</div>
                 <div class="rec-sub">冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）</div>
               </td>
-              <td class="col-bw-src"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">一手报道 ↗</a> · <a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md">导读</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">一手报道 ↗</a> · <a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md">导读</a></td>
             </tr>
             
             <tr>
-              <td class="col-bw-date">2026-10-13</td>
+              <td class="col-bw-date" data-label="日期">2026-10-13</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Character.AI</div>
                 <div class="rec-sub"><span class="bw-status">破产重整</span> · AI产业与商业</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 $150M+ 股权融资</div>
                 <div class="rec-sub">峰值 $2.7B（2024 Google 交易口径；2022 独角兽）</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney</div>
                 <div class="rec-sub">核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压</div>
               </td>
-              <td class="col-bw-src"><a href="https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             
             <tr>
-              <td class="col-bw-date">2025-05-20</td>
+              <td class="col-bw-date" data-label="日期">2025-05-20</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Builder.ai (Engineer.ai)</div>
                 <div class="rec-sub"><span class="bw-status">破产重整</span> · AI应用与开发工具 · 投资方：Qatar Investment Authority、Microsoft、Insight Partners</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 逾 $450M</div>
                 <div class="rec-sub">峰值 逾 $1B（约 $1.5B）</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零</div>
                 <div class="rec-sub">多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付</div>
               </td>
-              <td class="col-bw-src"><a href="https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             
             <tr>
-              <td class="col-bw-date">2025-02-18</td>
+              <td class="col-bw-date" data-label="日期">2025-02-18</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Humane</div>
                 <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Sam Altman、Tiger Global、SoftBank</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 逾 $230M</div>
                 <div class="rec-sub">峰值 未公开披露</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服</div>
                 <div class="rec-sub">无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半</div>
               </td>
-              <td class="col-bw-src"><a href="https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             
             <tr>
-              <td class="col-bw-date">2024-11-13</td>
+              <td class="col-bw-date" data-label="日期">2024-11-13</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Forward (Forward Health)</div>
                 <div class="rec-sub"><span class="bw-status">关服清算</span> · AI医药 · 投资方：Khosla Ventures、Founders Fund、SoftBank</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 逾 $400M（报道口径约 $657M）</div>
                 <div class="rec-sub">峰值 $1B</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人</div>
                 <div class="rec-sub">脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本</div>
               </td>
-              <td class="col-bw-src"><a href="https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods" target="_blank" rel="noopener">一手报道 ↗</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             
             <tr>
-              <td class="col-bw-date">2024-06-28</td>
+              <td class="col-bw-date" data-label="日期">2024-06-28</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Adept AI</div>
                 <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI应用与开发工具 · 投资方：NVIDIA、Microsoft、Atlassian</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 逾 $415M</div>
                 <div class="rec-sub">峰值 约 $1B</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型</div>
                 <div class="rec-sub">同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛</div>
               </td>
-              <td class="col-bw-src"><a href="https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             
             <tr>
-              <td class="col-bw-date">2024-03-21</td>
+              <td class="col-bw-date" data-label="日期">2024-03-21</td>
               <td class="col-bw-subj">
                 <div class="bw-co">Inflection AI</div>
                 <div class="rec-sub"><span class="bw-status">折价出售/人才并购</span> · AI产业与商业 · 投资方：Microsoft、Reid Hoffman、Greylock</div>
               </td>
-              <td class="col-bw-cap">
+              <td class="col-bw-cap" data-label="资本">
                 <div>融资 约 $1.525B</div>
                 <div class="rec-sub">峰值 约 $4B</div>
               </td>
-              <td class="col-bw-mech">
+              <td class="col-bw-mech" data-label="机制">
                 <div>2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室</div>
                 <div class="rec-sub">面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金</div>
               </td>
-              <td class="col-bw-src"><a href="https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/" target="_blank" rel="noopener">一手报道 ↗</a></td>
+              <td class="col-bw-src" data-label="出处"><a href="https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/" target="_blank" rel="noopener">一手报道 ↗</a></td>
             </tr>
             </tbody>
           </table>
@@ -1056,7 +1130,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排", "sector": "Longevity", "source": "Foods (Zhao 2024; 2024b) · Heliyon (2019) · Metabolites (Nabot 2024) · Nutrients (Ockermann 2021) · USDA FDC", "date": "2026-12-09", "blogUrl": "../Longevity/index.html#blog=%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md", "frames": [{"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig1.webp", "isDark": false, "w": 762, "h": 1195}, {"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig2.webp", "isDark": false, "w": 797, "h": 795}, {"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig3.webp", "isDark": false, "w": 793, "h": 250}, {"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig4.webp", "isDark": false, "w": 768, "h": 720}]}, "u:2": {"title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！", "sector": "具身智能", "source": "Hyperhands (中科慧思) · GITEX 2026 / YouTube / GitHub & 中科慧灵 CASBOT", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%9B%BD%E4%BA%A7%E7%81%B5%E5%B7%A7%E6%89%8B%E8%B5%9B%E9%81%93%E8%B7%91%E5%87%BA%E9%BB%91%E9%A9%AC%EF%BC%81%E6%88%90%E7%AB%8B%E5%8D%8A%E5%B9%B4%EF%BC%8C%E5%9C%A8%E8%BF%AA%E6%8B%9C%E7%88%86%E7%81%AB%EF%BC%81.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_cc986cd6_fig1.webp", "isDark": false, "w": 1080, "h": 607}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_cc986cd6_fig2.webp", "isDark": false, "w": 1080, "h": 607}]}, "u:3": {"title": "聚焦｜走进20户家庭后，Sunday的难题从数据换成了评测、硬件与控制", "sector": "具身智能", "source": "Sunday Robotics", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%81%9A%E7%84%A6%EF%BD%9C%E8%B5%B0%E8%BF%9B20%E6%88%B7%E5%AE%B6%E5%BA%AD%E5%90%8E%EF%BC%8CSunday%E7%9A%84%E9%9A%BE%E9%A2%98%E4%BB%8E%E6%95%B0%E6%8D%AE%E6%8D%A2%E6%88%90%E4%BA%86%E8%AF%84%E6%B5%8B%E3%80%81%E7%A1%AC%E4%BB%B6%E4%B8%8E%E6%8E%A7%E5%88%B6.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_acaa19db_fig1.webp", "isDark": false, "w": 1600, "h": 900}]}, "u:4": {"title": "Astranomy: An empirical study of GPT-6 Astra as a native robot policy", "sector": "具身智能", "source": "NVIDIA Seattle Robotics Lab (Astranomy · CoRL 2026 LBR)", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig1.webp", "isDark": false, "w": 640, "h": 480}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig2.webp", "isDark": false, "w": 640, "h": 480}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig3.webp", "isDark": false, "w": 640, "h": 480}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig4.webp", "isDark": false, "w": 640, "h": 480}]}, "u:5": {"title": "Computer Science > Distributed, Parallel, and Cluster Computing", "sector": "AI应用与开发工具", "source": "arXiv:2609.22753 (UTS · Delong Li 等)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Computer%20Science%20_%20Distributed%2C%20Parallel%2C%20and%20Cluster%20Computing.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig1.webp", "isDark": false, "w": 518, "h": 475}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig2.webp", "isDark": false, "w": 1041, "h": 493}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig3.webp", "isDark": false, "w": 1043, "h": 330}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig4.webp", "isDark": false, "w": 1101, "h": 892}]}, "u:6": {"title": "Computer Science > Artificial Intelligence", "sector": "AI训练与数据", "source": "arXiv:2609.29429 (Griffith / NTU / UNSW · Ruoqi Guo 等)", "date": "2026-12-09", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Computer%20Science%20_%20Artificial%20Intelligence.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig1.webp", "isDark": false, "w": 825, "h": 515}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig2.webp", "isDark": false, "w": 825, "h": 657}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig3.webp", "isDark": false, "w": 825, "h": 496}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig4.webp", "isDark": false, "w": 825, "h": 529}]}, "u:7": {"title": "Computer Science > Computation and Language", "sector": "AI应用与开发工具", "source": "arXiv:2610.02076 (Microsoft · Yinheng Li & Justin Wagle)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Computer%20Science%20_%20Computation%20and%20Language.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_61252402_bar.svg", "isDark": false, "w": 960, "h": 742}]}, "u:8": {"title": "CoRL2026 SuperMimic：用世界模型加速人形机器人控制", "sector": "具身智能", "source": "UC Berkeley BAIR · CoRL 2026 Oral & HybridRobotics", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig1.webp", "isDark": false, "w": 825, "h": 384}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig2.webp", "isDark": false, "w": 825, "h": 405}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig3.webp", "isDark": false, "w": 825, "h": 497}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig4.webp", "isDark": false, "w": 825, "h": 519}]}, "u:9": {"title": "西门子最新发布：工业软件跑步进入Agent时代", "sector": "AI应用与开发工具", "source": "Siemens Digital Industries Software (Simcenter)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig1.webp", "isDark": false, "w": 1600, "h": 480}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig2.webp", "isDark": false, "w": 1600, "h": 1309}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig3.webp", "isDark": false, "w": 1189, "h": 846}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig4.webp", "isDark": false, "w": 1600, "h": 900}]}, "u:12": {"title": "斯坦福 Jeannette Bohg：我们还需要灵巧手吗？", "sector": "具身智能", "source": "Stanford IPRL · Jeannette Bohg (Montreal Robotics / arXiv:2602.16863 等)", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%96%AF%E5%9D%A6%E7%A6%8F%20Jeannette%20Bohg%EF%BC%9A%E6%88%91%E4%BB%AC%E8%BF%98%E9%9C%80%E8%A6%81%E7%81%B5%E5%B7%A7%E6%89%8B%E5%90%97%EF%BC%9F.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig1.webp", "isDark": false, "w": 1160, "h": 645}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig2.webp", "isDark": false, "w": 1062, "h": 523}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig3.webp", "isDark": false, "w": 1083, "h": 559}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig4.webp", "isDark": false, "w": 1062, "h": 541}]}, "u:13": {"title": "AI模型预测仿真结果0误差，隐含的是下一代AI仿真方向", "sector": "AI应用与开发工具", "source": "PhysicsX Official Blog (Douglas Boubert)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fca947a7_fig1.webp", "isDark": false, "w": 501, "h": 343}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fca947a7_fig2.webp", "isDark": false, "w": 492, "h": 231}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fca947a7_fig4.webp", "isDark": false, "w": 496, "h": 222}]}, "u:15": {"title": "Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节", "sector": "具身智能", "source": "Kevin Zakka & Qiayuan Liao (UC Berkeley BAIR)", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig1.webp", "isDark": false, "w": 690, "h": 722}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig2.webp", "isDark": false, "w": 1080, "h": 810}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig3.webp", "isDark": false, "w": 1080, "h": 915}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig4.webp", "isDark": false, "w": 1080, "h": 702}]}, "u:16": {"title": "NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果", "sector": "AI应用与开发工具", "source": "NVIDIA Research AI-Aided Engineering (arXiv:2609.36806)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fa89134c_fig1.webp", "isDark": false, "w": 975, "h": 451}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fa89134c_fig3.webp", "isDark": false, "w": 975, "h": 779}]}, "u:19": {"title": "2026 年底了，YC 最新一期 230 多家公司，到底都在押注什么？", "sector": "AI应用与开发工具", "source": "Y Combinator (Fall 2026 Startup Directory & Launch)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=2026%20%E5%B9%B4%E5%BA%95%E4%BA%86%EF%BC%8CYC%20%E6%9C%80%E6%96%B0%E4%B8%80%E6%9C%9F%20230%20%E5%A4%9A%E5%AE%B6%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%88%B0%E5%BA%95%E9%83%BD%E5%9C%A8%E6%8A%BC%E6%B3%A8%E4%BB%80%E4%B9%88%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e7218fbe_fig1.webp", "isDark": false, "w": 1080, "h": 852}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e7218fbe_fig2.webp", "isDark": false, "w": 1080, "h": 608}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e7218fbe_fig3.webp", "isDark": false, "w": 1080, "h": 608}]}, "d:3": {"title": "PhySpark: Physics-Aligned Post-Training for Video World Models", "sector": "AI训练与数据", "source": "NVIDIA · UT Austin · JHU · Harvard (arXiv:2612.08573)", "date": "2026-12-09", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig1.webp", "isDark": false, "w": 1028, "h": 557}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig2.webp", "isDark": false, "w": 1022, "h": 740}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig3.webp", "isDark": false, "w": 505, "h": 281}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig4.webp", "isDark": false, "w": 1024, "h": 527}]}, "d:4": {"title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation", "sector": "具身智能", "source": "arXiv:2612.10470 · RoboCodeVerse", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RoboCodeVerse_%20Scaling%20Sim-Verified%20Articulated%20Assets%20as%20Code%20for%20Robot%20Manipulation.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig1.webp", "isDark": false, "w": 1027, "h": 491}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig2.webp", "isDark": false, "w": 1027, "h": 568}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig3.webp", "isDark": false, "w": 507, "h": 326}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig4.webp", "isDark": false, "w": 509, "h": 686}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:1": {"title": "花青素不输蓝莓，近期大量上市，这种食物推荐给孩子多安排", "sector": "Longevity", "source": "Foods (Zhao 2024; 2024b) · Heliyon (2019) · Metabolites (Nabot 2024) · Nutrients (Ockermann 2021) · USDA FDC", "date": "2026-12-09", "blogUrl": "../Longevity/index.html#blog=%E8%8A%B1%E9%9D%92%E7%B4%A0%E4%B8%8D%E8%BE%93%E8%93%9D%E8%8E%93%EF%BC%8C%E8%BF%91%E6%9C%9F%E5%A4%A7%E9%87%8F%E4%B8%8A%E5%B8%82%EF%BC%8C%E8%BF%99%E7%A7%8D%E9%A3%9F%E7%89%A9%E6%8E%A8%E8%8D%90%E7%BB%99%E5%AD%A9%E5%AD%90%E5%A4%9A%E5%AE%89%E6%8E%92.md", "frames": [{"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig1.webp", "isDark": false, "w": 762, "h": 1195}, {"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig2.webp", "isDark": false, "w": 797, "h": 795}, {"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig3.webp", "isDark": false, "w": 793, "h": 250}, {"src": "../Longevity/blogs/assets/auto_web_e5ada1ec_fig4.webp", "isDark": false, "w": 768, "h": 720}]}, "u:2": {"title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！", "sector": "具身智能", "source": "Hyperhands (中科慧思) · GITEX 2026 / YouTube / GitHub & 中科慧灵 CASBOT", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%9B%BD%E4%BA%A7%E7%81%B5%E5%B7%A7%E6%89%8B%E8%B5%9B%E9%81%93%E8%B7%91%E5%87%BA%E9%BB%91%E9%A9%AC%EF%BC%81%E6%88%90%E7%AB%8B%E5%8D%8A%E5%B9%B4%EF%BC%8C%E5%9C%A8%E8%BF%AA%E6%8B%9C%E7%88%86%E7%81%AB%EF%BC%81.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_cc986cd6_fig1.webp", "isDark": false, "w": 1080, "h": 607}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_cc986cd6_fig2.webp", "isDark": false, "w": 1080, "h": 607}]}, "u:3": {"title": "聚焦｜走进20户家庭后，Sunday的难题从数据换成了评测、硬件与控制", "sector": "具身智能", "source": "Sunday Robotics", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%81%9A%E7%84%A6%EF%BD%9C%E8%B5%B0%E8%BF%9B20%E6%88%B7%E5%AE%B6%E5%BA%AD%E5%90%8E%EF%BC%8CSunday%E7%9A%84%E9%9A%BE%E9%A2%98%E4%BB%8E%E6%95%B0%E6%8D%AE%E6%8D%A2%E6%88%90%E4%BA%86%E8%AF%84%E6%B5%8B%E3%80%81%E7%A1%AC%E4%BB%B6%E4%B8%8E%E6%8E%A7%E5%88%B6.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_acaa19db_fig1.webp", "isDark": false, "w": 1600, "h": 900}]}, "u:4": {"title": "Astranomy: An empirical study of GPT-6 Astra as a native robot policy", "sector": "具身智能", "source": "NVIDIA Seattle Robotics Lab (Astranomy · CoRL 2026 LBR)", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig1.webp", "isDark": false, "w": 640, "h": 480}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig2.webp", "isDark": false, "w": 640, "h": 480}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig3.webp", "isDark": false, "w": 640, "h": 480}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_975fa621_fig4.webp", "isDark": false, "w": 640, "h": 480}]}, "u:5": {"title": "Computer Science > Distributed, Parallel, and Cluster Computing", "sector": "AI应用与开发工具", "source": "arXiv:2609.22753 (UTS · Delong Li 等)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Computer%20Science%20_%20Distributed%2C%20Parallel%2C%20and%20Cluster%20Computing.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig1.webp", "isDark": false, "w": 518, "h": 475}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig2.webp", "isDark": false, "w": 1041, "h": 493}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig3.webp", "isDark": false, "w": 1043, "h": 330}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_07c88d9b_fig4.webp", "isDark": false, "w": 1101, "h": 892}]}, "u:6": {"title": "Computer Science > Artificial Intelligence", "sector": "AI训练与数据", "source": "arXiv:2609.29429 (Griffith / NTU / UNSW · Ruoqi Guo 等)", "date": "2026-12-09", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Computer%20Science%20_%20Artificial%20Intelligence.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig1.webp", "isDark": false, "w": 825, "h": 515}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig2.webp", "isDark": false, "w": 825, "h": 657}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig3.webp", "isDark": false, "w": 825, "h": 496}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_c734b2a7_fig4.webp", "isDark": false, "w": 825, "h": 529}]}, "u:7": {"title": "Computer Science > Computation and Language", "sector": "AI应用与开发工具", "source": "arXiv:2610.02076 (Microsoft · Yinheng Li & Justin Wagle)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Computer%20Science%20_%20Computation%20and%20Language.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_61252402_fig1.webp", "isDark": false, "w": 1008, "h": 420}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_61252402_fig2.webp", "isDark": false, "w": 862, "h": 304}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_61252402_fig3.webp", "isDark": false, "w": 1007, "h": 381}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_61252402_fig4.webp", "isDark": false, "w": 1010, "h": 397}]}, "u:8": {"title": "CoRL2026 SuperMimic：用世界模型加速人形机器人控制", "sector": "具身智能", "source": "UC Berkeley BAIR · CoRL 2026 Oral & HybridRobotics", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=CoRL2026%20SuperMimic%EF%BC%9A%E7%94%A8%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig1.webp", "isDark": false, "w": 825, "h": 384}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig2.webp", "isDark": false, "w": 825, "h": 405}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig3.webp", "isDark": false, "w": 825, "h": 497}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_03109bfc_fig4.webp", "isDark": false, "w": 825, "h": 519}]}, "u:9": {"title": "西门子最新发布：工业软件跑步进入Agent时代", "sector": "AI应用与开发工具", "source": "Siemens Digital Industries Software (Simcenter)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E8%A5%BF%E9%97%A8%E5%AD%90%E6%9C%80%E6%96%B0%E5%8F%91%E5%B8%83%EF%BC%9A%E5%B7%A5%E4%B8%9A%E8%BD%AF%E4%BB%B6%E8%B7%91%E6%AD%A5%E8%BF%9B%E5%85%A5Agent%E6%97%B6%E4%BB%A3.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig1.webp", "isDark": false, "w": 1600, "h": 480}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig2.webp", "isDark": false, "w": 1600, "h": 1309}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig3.webp", "isDark": false, "w": 1189, "h": 846}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_50bcef29_fig4.webp", "isDark": false, "w": 1600, "h": 900}]}, "u:12": {"title": "斯坦福 Jeannette Bohg：我们还需要灵巧手吗？", "sector": "具身智能", "source": "Stanford IPRL · Jeannette Bohg (Montreal Robotics / arXiv:2602.16863 等)", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E6%96%AF%E5%9D%A6%E7%A6%8F%20Jeannette%20Bohg%EF%BC%9A%E6%88%91%E4%BB%AC%E8%BF%98%E9%9C%80%E8%A6%81%E7%81%B5%E5%B7%A7%E6%89%8B%E5%90%97%EF%BC%9F.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig1.webp", "isDark": false, "w": 1160, "h": 645}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig2.webp", "isDark": false, "w": 1062, "h": 523}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig3.webp", "isDark": false, "w": 1083, "h": 559}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_1a952196_fig4.webp", "isDark": false, "w": 1062, "h": 541}]}, "u:13": {"title": "AI模型预测仿真结果0误差，隐含的是下一代AI仿真方向", "sector": "AI应用与开发工具", "source": "PhysicsX Official Blog (Douglas Boubert)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI%E6%A8%A1%E5%9E%8B%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C0%E8%AF%AF%E5%B7%AE%EF%BC%8C%E9%9A%90%E5%90%AB%E7%9A%84%E6%98%AF%E4%B8%8B%E4%B8%80%E4%BB%A3AI%E4%BB%BF%E7%9C%9F%E6%96%B9%E5%90%91.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fca947a7_fig1.webp", "isDark": false, "w": 501, "h": 343}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fca947a7_fig2.webp", "isDark": false, "w": 492, "h": 231}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fca947a7_fig4.webp", "isDark": false, "w": 496, "h": 222}]}, "u:15": {"title": "Closing the loop：如何在 MuJoCo 中建模 Unitree G1 的推杆式踝关节", "sector": "具身智能", "source": "Kevin Zakka & Qiayuan Liao (UC Berkeley BAIR)", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Closing%20the%20loop%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8%20MuJoCo%20%E4%B8%AD%E5%BB%BA%E6%A8%A1%20Unitree%20G1%20%E7%9A%84%E6%8E%A8%E6%9D%86%E5%BC%8F%E8%B8%9D%E5%85%B3%E8%8A%82.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig1.webp", "isDark": false, "w": 690, "h": 722}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig2.webp", "isDark": false, "w": 1080, "h": 810}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig3.webp", "isDark": false, "w": 1080, "h": 915}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_web_1982393b_fig4.webp", "isDark": false, "w": 1080, "h": 702}]}, "u:16": {"title": "NVIDIA新模型架构CANTO：跳过格式转换，直接基于可编辑CAD预测仿真结果", "sector": "AI应用与开发工具", "source": "NVIDIA Research AI-Aided Engineering (arXiv:2609.36806)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%E6%96%B0%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84CANTO%EF%BC%9A%E8%B7%B3%E8%BF%87%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%9F%BA%E4%BA%8E%E5%8F%AF%E7%BC%96%E8%BE%91CAD%E9%A2%84%E6%B5%8B%E4%BB%BF%E7%9C%9F%E7%BB%93%E6%9E%9C.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fa89134c_fig1.webp", "isDark": false, "w": 975, "h": 451}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_pdf_fa89134c_fig3.webp", "isDark": false, "w": 975, "h": 779}]}, "u:19": {"title": "2026 年底了，YC 最新一期 230 多家公司，到底都在押注什么？", "sector": "AI应用与开发工具", "source": "Y Combinator (Fall 2026 Startup Directory & Launch)", "date": "2026-12-09", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=2026%20%E5%B9%B4%E5%BA%95%E4%BA%86%EF%BC%8CYC%20%E6%9C%80%E6%96%B0%E4%B8%80%E6%9C%9F%20230%20%E5%A4%9A%E5%AE%B6%E5%85%AC%E5%8F%B8%EF%BC%8C%E5%88%B0%E5%BA%95%E9%83%BD%E5%9C%A8%E6%8A%BC%E6%B3%A8%E4%BB%80%E4%B9%88%EF%BC%9F.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e7218fbe_fig1.webp", "isDark": false, "w": 1080, "h": 852}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e7218fbe_fig2.webp", "isDark": false, "w": 1080, "h": 608}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_e7218fbe_fig3.webp", "isDark": false, "w": 1080, "h": 608}]}, "d:3": {"title": "PhySpark: Physics-Aligned Post-Training for Video World Models", "sector": "AI训练与数据", "source": "NVIDIA · UT Austin · JHU · Harvard (arXiv:2612.08573)", "date": "2026-12-09", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=PhySpark_%20Physics-Aligned%20Post-Training%20for%20Video%20World%20Models.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig1.webp", "isDark": false, "w": 1028, "h": 557}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig2.webp", "isDark": false, "w": 1022, "h": 740}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig3.webp", "isDark": false, "w": 505, "h": 281}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_a968289e_fig4.webp", "isDark": false, "w": 1024, "h": 527}]}, "d:4": {"title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation", "sector": "具身智能", "source": "arXiv:2612.10470 · RoboCodeVerse", "date": "2026-12-09", "blogUrl": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=RoboCodeVerse_%20Scaling%20Sim-Verified%20Articulated%20Assets%20as%20Code%20for%20Robot%20Manipulation.md", "frames": [{"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig1.webp", "isDark": false, "w": 1027, "h": 491}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig2.webp", "isDark": false, "w": 1027, "h": 568}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig3.webp", "isDark": false, "w": 507, "h": 326}, {"src": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/blogs/assets/auto_pdf_4f543ac5_fig4.webp", "isDark": false, "w": 509, "h": 686}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };

@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 127 | 125 | 78 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 17 | 14 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 22 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 23 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -73,7 +73,7 @@
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [Reduced-Mass Orbital AI Inference via Integra…](https://arxiv.org/abs/2604.07760) | 1 | 1 | 2 | University of Austin (UATX) 科学学院院长兼计算机科学教授，arXiv:2604.07760 共同作者。 | [查看档案](people/Clinton%20Staley.md) |
 | Dave G Investing | [YouTube](https://www.youtube.com/@daveginvesting) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。 | [查看档案](people/Dave%20G%20Investing.md) |
 | Devvrit Khatri | [arxiv](https://arxiv.org/search/?searchtype=author&query=Khatri%2C+Devvrit) | [The Art of Scaling Reinforcement Learning Com…](https://arxiv.org/abs/2510.13786) | 1 | 1 | 2 | UT Austin / Meta；ScaleRL (arXiv:2510.13786) 第一作者 | [查看档案](people/Devvrit%20Khatri.md) |
-| Dwarkesh Patel | [Substack / Website](https://www.dwarkesh.com/) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) | 2 | 1 | 4 | — | [查看档案](people/Dwarkesh%20Patel.md) |
+| Dwarkesh Patel | [Substack](https://www.dwarkesh.com/) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) | 2 | 1 | 4 | — | [查看档案](people/Dwarkesh%20Patel.md) |
 | Elon Musk | [X](https://x.com/elonmusk) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +3 | 4 | 4 | 8 | — | [查看档案](people/Elon%20Musk.md) |
 | Gerard Williams III | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Gerard%20Williams%20III.md) |
 | Guido Appenzeller | [X](https://x.com/appenz) | [The a16z Show: What the Internet Boom Teaches…](https://podcasts.apple.com/in/podcast/what-the-internet-boom-teaches-us-about-the-ai/id842818711?i=1000801194308) | 1 | 1 | 2 | Simplecast Show Notes 显式列明的本期主持之一。 | [查看档案](people/Guido%20Appenzeller.md) |
@@ -198,7 +198,7 @@
 | nVent Electric | [Investor Relations](https://investors.nvent.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/nVent%20Electric.md) |
 | NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA GB200 NVL72 Official Architecture & Sp…](https://www.nvidia.com/en-sg/data-center/gb200-nvl72/) +4 | 5 | 5 | 10 | — | [查看档案](companies/NVIDIA.md) |
 | OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) | 1 | 1 | 3 | — | [查看档案](companies/OnePWR%20Solutions.md) |
-| OpenAI | [web](https://openai.com/) | [From better models to faster inference with E…](https://openai.com/index/faster-inference-with-etched) | 1 | 1 | 1 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Official Site](https://openai.com/) | [From better models to faster inference with E…](https://openai.com/index/faster-inference-with-etched) | 1 | 1 | 1 | — | [查看档案](companies/OpenAI.md) |
 | OPPO | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OPPO.md) |
 | Opus Bloom Capital | — | 待补 | 1 | 0 | 9 | — | [查看档案](companies/Opus%20Bloom%20Capital.md) |
 | Oracle | [机构官网](https://www.oracle.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 全球云基础设施与数据库巨头（NYSE: ORCL）。 • Stargate与新墨西哥州Project Jupiter主承租人。 • 因天… | [查看档案](companies/Oracle.md) |
@@ -283,6 +283,7 @@
 | IMDA Singapore | [IMDA Official Site](https://www.imda.gov.sg/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 新加坡数字基础设施与AI算力准入核心监管机构。 | [查看档案](labs/IMDA%20Singapore.md) |
 | Lawrence Berkeley National Laboratory | [机构官网](https://www.lbl.gov/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • 美国能源部下属国家实验室，John Shalf 长期从事超算体系结构与互连研究。 • HotI 2026 论文合作方，提供 HPC 互连… | [查看档案](labs/Lawrence%20Berkeley%20National%20Laboratory.md) |
 | NTT Device Technology Laboratories | [机构官网](https://www.rd.ntt/e/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主… | [查看档案](labs/NTT%20Device%20Technology%20Laboratories.md) |
+| NVIDIA | [Official Site](https://research.nvidia.com/) | [A Code-Agnostic Streaming AI Decoder for Real…](https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction) | 1 | 1 | 1 | — | [查看档案](labs/NVIDIA.md) |
 | Ohio Chamber of Commerce Research Foundation | [Official Website](https://ohiochamberfoundation.com/) | [Ohio Chamber Foundation: Water Readiness and …](https://ohiochamberfoundation.com/wp-content/uploads/Ohio-Water-Readiness_6-8-26.pdf) | 1 | 1 | 3 | 发布俄亥俄州数据中心水资源与基础设施官方研究报告 | [查看档案](labs/Ohio%20Chamber%20of%20Commerce%20Research%20Foundation.md) |
 | Peking University | [Peking University](https://www.pku.edu.cn/) | [MFlashKV: LLM Model and Storage Infrastructur…](https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf) | 2 | 1 | 7 | 北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构 | [查看档案](labs/Peking%20University.md) |
 | PJM Interconnection | [website](https://www.pjm.com/) | [PJM Plan Would Cut Interconnection Process Ti…](https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/) | 1 | 1 | 2 | 负责北美 13 州及华盛顿特区电网调度与容量市场（含北弗吉尼亚 Data Center Alley），2026-11-16 向 FERC 提… | [查看档案](labs/PJM%20Interconnection.md) |

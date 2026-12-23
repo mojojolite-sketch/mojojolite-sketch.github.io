@@ -5,7 +5,7 @@
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - Research Website（NVIDIA）：[机构／作者主页](https://research.nvidia.com/) · 登记对象 `digest-publisher-ecad5c7a37dbc96da62c7f96`
+  - Official Site（NVIDIA）：[机构／作者主页](https://research.nvidia.com/) · 登记对象 `digest-publisher-ecad5c7a37dbc96da62c7f96`
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）

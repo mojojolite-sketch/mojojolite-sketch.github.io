@@ -22,19 +22,6 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### Scaling Embodiments for Robot Manipulation
-
-2026-12-18 · 来源：arXiv:2612.31577 · Scaling Embodiments for Robot · 状态：已整理
-
-原文留档（待 V4/V3 导读） · [一手原站](https://arxiv.org/abs/2612.31577v1) · [本地原件](../../../../raw/3f048225bbea0f35830e82e75f1d2291f801f17f4495ef58ee7a91744b2ac9b9) · 固定版本 `digest-material-3f048225bbea0f35830e82e75f1d2291f801f17f4495ef58ee7a91744b2ac9b9@1`
-
-> 【信源巡检核心摘要】 Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer.
-
-关联一手材料：
-
-- Scaling Embodiments for Robot Manipulation（Chelsea Finn）· [原站](https://arxiv.org/abs/2612.31577v1) · [本地原件](../../../../raw/3f048225bbea0f35830e82e75f1d2291f801f17f4495ef58ee7a91744b2ac9b9) · 版本 `digest-material-3f048225bbea0f35830e82e75f1d2291f801f17f4495ef58ee7a91744b2ac9b9@1`
-  > 【信源巡检核心摘要】 Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer. — 原文提取
-
 ### What Your Policy Cannot See: Robot Data Curation via Observability Estimation
 
 2026-12-17 · 来源：arXiv:2612.29411 · What Your Policy Cannot See · 状态：已整理
@@ -66,6 +53,5 @@
 
 ### 📌 归属范围与核验边界
 
-- 《Scaling Embodiments for Robot Manipulation》：Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer. We introduce a training recipe that e…
 - 《What Your Policy Cannot See: Robot Data Curation via Observability Estimation》：Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, …
 - [《π0.5 (pi0.5): A Vision-Language-Action Model with Open-World Generalization (arXiv:2504.16054)》](../../blogs/%CF%800.5%20%28pi0.5%29_%20A%20Vision-Language-Action%20Model%20with%20Open-World%20Generalization%20%28arXiv_2504.16054%29.md)：Physical Intelligence 发布 π0.5 (pi0.5) 开放世界泛化视觉-语言-动作 (VLA) 基础模型论文（https://arxiv.org/abs/2504.16054）并更新开源权重仓库 https://github.com/Physical-Intelligence/openpi 。模型基于超 10,000 小时跨本体真机灵巧操作数据、互联网多模态数据与高层语义子任务预测进行异构协同训练（Co-training），引入知识绝缘（Knowledge Insulation）机制阻断离散 …

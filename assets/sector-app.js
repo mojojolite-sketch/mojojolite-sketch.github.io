@@ -1,5 +1,5 @@
 RWCommon.initThemeSwitcher();
-const DATA = JSON.parse(document.getElementById('sector-data').textContent);
+const DATA = window.RW_SECTOR_DATA || JSON.parse(document.getElementById('sector-data')?.textContent || '{}');
 let readerLoadSeq = 0;
 const _blogDetailInflight = new Map();
 const _entityDetailInflight = new Map();
@@ -709,6 +709,11 @@ function closeReaderFromRouter() {
 function openFullPageReader(targetHash, updateHash) {
   document.body.style.overflow = 'hidden';
   if (!readerDialog.open) readerDialog.showModal();
+  const backBtn = document.getElementById('rd-back-btn');
+  if (backBtn && document.activeElement === backBtn && typeof backBtn.blur === 'function') backBtn.blur();
+  if (typeof readerDialog.focus === 'function') {
+    try { readerDialog.focus({ preventScroll: true }); } catch (_e) { readerDialog.focus(); }
+  }
   readerDialog.scrollTop = 0;
   if (updateHash && window.location.hash !== targetHash) {
     if (window.history.state && window.history.state.readerOpen && (window.location.hash.startsWith('#blog=') || window.location.hash.startsWith('#entity='))) {
@@ -801,6 +806,8 @@ function openEntityModal(entityRef, updateHash = true) {
   const hasArticles = Boolean(ent.articleCount > 0 || hasOntoMeta || ent.hasSec1 || ent.hasHighlights || ent.hasSec2 || (ent.sec1 && ent.sec1.trim()) || (ent.secHighlights && ent.secHighlights.trim()) || (ent.sec2 && ent.sec2.trim()));
   const bcType = document.getElementById('rd-breadcrumb-type');
   if (bcType) bcType.textContent = (ts ? '主体档案与专题报告 · ' : '主体档案 · ') + ent.catBadge;
+  const rdDatum = document.getElementById('rd-topbar-datum');
+  if (rdDatum) rdDatum.textContent = ent.latestDate || DATA.latestDate || '';
   document.getElementById('rd-badge').textContent = ts
     ? ('主体档案 · ' + ent.catBadge + ' · ' + (ts.badge || '专题报告'))
     : ('主体档案 · ' + ent.catBadge);
@@ -1713,6 +1720,8 @@ function openBlogModal(blogRef, updateHash = true) {
   }
   const bcType = document.getElementById('rd-breadcrumb-type');
   if (bcType) bcType.textContent = '单篇导读 · ' + (b.source || '一手信源');
+  const rdDatum = document.getElementById('rd-topbar-datum');
+  if (rdDatum) rdDatum.textContent = b.date || DATA.latestDate || '';
   const badgeEl = document.getElementById('rd-badge');
   if (badgeEl) {
     const badgeParts = ['单篇导读', b.date].filter(Boolean).map(escHtml);

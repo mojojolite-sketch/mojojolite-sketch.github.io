@@ -7,6 +7,7 @@
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-23 | 大芯片液冷防翘曲：Cerebras 四角打孔分布式紧固的力学原理 | 普热喾冷（微信公众号） | 1 | 有来源缺口 | [查看导读](%E5%A4%A7%E8%8A%AF%E7%89%87%E6%B6%B2%E5%86%B7%E9%98%B2%E7%BF%98%E6%9B%B2%EF%BC%9ACerebras%20%E5%9B%9B%E8%A7%92%E6%89%93%E5%AD%94%E5%88%86%E5%B8%83%E5%BC%8F%E7%B4%A7%E5%9B%BA%E7%9A%84%E5%8A%9B%E5%AD%A6%E5%8E%9F%E7%90%86.md) |
+| 2026-12-22 | OpenAI ChatGPT for Financial Services 升级：GPT-6.3 A… | OpenAI 官方发布 | 1 | 有来源缺口 | [查看导读](The%20new%20ChatGPT%20for%20Financial%20Services%20gets%20smarter%20with%20GPT%E2%80%916.3%20Astra.md) |
 | 2026-12-22 | Nature Neuroscience：腹肌收缩经椎静脉丛充当大脑「液压泵」 | SCI医学科研论文助手（微信公众号） | 1 | 有来源缺口 | [查看导读](Nature%20Neuroscience%EF%BC%9A%E8%85%B9%E8%82%8C%E6%94%B6%E7%BC%A9%E7%BB%8F%E6%A4%8E%E9%9D%99%E8%84%89%E4%B8%9B%E5%85%85%E5%BD%93%E5%A4%A7%E8%84%91%E3%80%8C%E6%B6%B2%E5%8E%8B%E6%B3%B5%E3%80%8D.md) |
 | 2026-12-20 | Elad Gil：2027 年 AI 将迎来十倍加速（24 条趋势预判与中译） | Elad Gil（具身阿尔法 / Berryxia.AI 译） | 1 | 有来源缺口 | [查看导读](Elad%20Gil%EF%BC%9A2027%20%E5%B9%B4%20AI%20%E5%B0%86%E8%BF%8E%E6%9D%A5%E5%8D%81%E5%80%8D%E5%8A%A0%E9%80%9F%EF%BC%8824%20%E6%9D%A1%E8%B6%8B%E5%8A%BF%E9%A2%84%E5%88%A4%E4%B8%8E%E4%B8%AD%E8%AF%91%EF%BC%89.md) |
 | 2026-12-20 | 250亿到10亿：卡尔·伊坎的暮年困局、SEC 账单核验与过度自信陷阱 | Icahn Enterprises SEC Filings (8-K/10-Q) · 多德村民丙的复利笔记 | 3 | 有来源缺口 | [查看导读](250%E4%BA%BF%E5%88%B010%E4%BA%BF%EF%BC%9A%E5%8D%A1%E5%B0%94%C2%B7%E4%BC%8A%E5%9D%8E%E7%9A%84%E6%9A%AE%E5%B9%B4%E6%82%B2%E6%AD%8C%E4%B8%8E%E8%BF%87%E5%BA%A6%E8%87%AA%E4%BF%A1%E9%99%B7%E9%98%B1.md) |

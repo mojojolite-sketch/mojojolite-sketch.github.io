@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-12-19：AI应用与开发工具 · AI医药 · 宏观与金融 · 具身智能 · 视频与传感器分析 · AI训练与数据 · 分布式计算（18 篇一手研究更新：The a16z Show (a16z Podcast)、GRAIL, Inc. (SEC Form 8-K)、arXiv:2609.38163 · Rethinking Representations、arXiv:2612.29411 · What Your Policy Cannot See）" />
   <meta property="og:title" content="研究日报 · 2026-12-19 | ResearchWorkbench" />
   <meta property="og:description" content="AI应用与开发工具 · AI医药 · 宏观与金融 · 具身智能 · 视频与传感器分析 · AI训练与数据 · 分布式计算（18 篇一手研究更新：The a16z Show (a16z Podcast)、GRAIL, Inc. (SEC Form 8-K)、arXiv:2609.38163 · Rethinking Representations、arXiv:2612.29411 · What Your Policy Cannot See）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-12-19 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223a" />
-  <script defer src="../assets/workbench-common.js?v=20261223a"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223p" />
+  <script defer src="../assets/workbench-common.js?v=20261223q"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -355,6 +368,25 @@
         display: inline-flex;
         align-items: center;
       }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
       .rec-table td[data-label]::before,
       .bw-table td[data-label]::before {
         content: attr(data-label);
@@ -399,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-12-19</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-12-18.html">‹ 上一期</a><a href="2026-12-20.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -413,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-12-19（周六） 研究日报</h1>
         <span class="folio-stats">18 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-12-18.html">‹ 上一期</a><a href="2026-12-20.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -429,7 +467,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/stripe-and-the-apis-of-the-future" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md">Stripe &amp; the APIs of the Future</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Stripe%20%E4%B8%8E%E6%9C%AA%E6%9D%A5%20API%EF%BC%9A%E4%BB%8E%E8%B5%84%E9%87%91%E6%B5%81%E5%88%B0%E6%99%BA%E8%83%BD%E6%B5%81%E4%B8%8E%20Agent%20%E5%95%86%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD.md">Stripe &amp; the APIs of the Future</a></h2>
                   <p class="signal-takeaway">“The secret to being a Silicon Valley founder,” John Collison joked last spring, “is you have to get lucky many years in a row and then you go back and pretend that was your plan all along.” John is being modest. Stripe has caught…</p>
                 </div>
               </div>
@@ -444,7 +482,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1699031/000162828026080381/gral-20261216.htm" target="_blank" rel="noopener">GRAIL, Inc. (SEC Form 8-K) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20%28GRAL%29%20%E5%AE%8C%E6%88%90%E5%85%AC%E5%BC%80%E5%8F%91%E8%A1%8C%E5%8B%9F%E8%B5%84%EF%BC%9A%E9%A2%84%E8%AE%A1%E5%87%80%E7%AD%B9%E8%B5%84%E7%BA%A6%203.286%20%E4%BA%BF%E7%BE%8E%E5%85%83.md">GRAIL, Inc. · SEC Form 8-K (2026-12-18)</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20%28GRAL%29%20%E5%AE%8C%E6%88%90%E5%85%AC%E5%BC%80%E5%8F%91%E8%A1%8C%E5%8B%9F%E8%B5%84%EF%BC%9A%E9%A2%84%E8%AE%A1%E5%87%80%E7%AD%B9%E8%B5%84%E7%BA%A6%203.286%20%E4%BA%BF%E7%BE%8E%E5%85%83.md">GRAIL, Inc. · SEC Form 8-K (2026-12-18)</a></h2>
                   <p class="signal-takeaway">法定披露主体：GRAIL, Inc. (CIK 0001699031)；表格：8-K；披露日期：2026-12-18。 8-K 事项代码：8.01,9.01</p>
                 </div>
               </div>
@@ -459,7 +497,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=TBuAG_EuwH4" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.youtube.com/watch?v=TBuAG_EuwH4">How Blue Owl Went From Lending Money to Building Data Centers With Meta</a></h3>
+                  <h2 class="signal-title"><a href="https://www.youtube.com/watch?v=TBuAG_EuwH4">How Blue Owl Went From Lending Money to Building Data Centers With Meta</a></h2>
                   <p class="signal-takeaway">AI may look like a software revolution, but financing it is becoming an infrastructure problem measured in trillions of dollars. a16z’s David Haber sits down with Blue Owl co-CEO Marc Lipschultz to discuss how private markets evol…</p>
                 </div>
               </div>
@@ -474,7 +512,7 @@
                   <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2609.38163v1" target="_blank" rel="noopener">arXiv:2609.38163 · Rethinking Representations ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://arxiv.org/abs/2609.38163v1">Rethinking Representations for World-Action Modeling</a></h3>
+                  <h2 class="signal-title"><a href="https://arxiv.org/abs/2609.38163v1">Rethinking Representations for World-Action Modeling</a></h2>
                   <p class="signal-takeaway">World-action models jointly learn robot policies and predict future observations, making the representation space an interface between control and prediction. We study the design of this space through controlled comparisons, findi…</p>
                 </div>
               </div>
@@ -489,7 +527,7 @@
                   <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2612.29411v1" target="_blank" rel="noopener">arXiv:2612.29411 · What Your Policy Cannot See ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://arxiv.org/abs/2612.29411v1">What Your Policy Cannot See: Robot Data Curation via Observability Estimation</a></h3>
+                  <h2 class="signal-title"><a href="https://arxiv.org/abs/2612.29411v1">What Your Policy Cannot See: Robot Data Curation via Observability Estimation</a></h2>
                   <p class="signal-takeaway">Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data …</p>
                 </div>
               </div>
@@ -504,7 +542,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance" target="_blank" rel="noopener">PrismaX ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance">previously mentioned</a></h3>
+                  <h2 class="signal-title"><a href="https://www.prismax.ai/blog/latency-vs-pi05-rollout-performance">previously mentioned</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -519,7 +557,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.prismax.ai/blog/category/robot-learning" target="_blank" rel="noopener">PrismaX ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.prismax.ai/blog/category/robot-learning">Robot Learning</a></h3>
+                  <h2 class="signal-title"><a href="https://www.prismax.ai/blog/category/robot-learning">Robot Learning</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -534,7 +572,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en" target="_blank" rel="noopener">EQS News 欧洲中小设备商大额订单公告（Ad-hoc ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en">artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance</a></h3>
+                  <h2 class="signal-title"><a href="https://www.eqs-news.com/news/ad-hoc/artec-technologies-ag-receives-major-order-for-xentaurix-media-intelligence-system-and-adjusts-2026-guidance/87980234-5780-4ab3-a941-6d00e76c22ce_en">artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance</a></h2>
                   <p class="signal-takeaway">[Ad-hoc] artec technologies ag (ISIN: DE0005209589) — artec technologies AG receives major order for XENTAURIX® Media Intelligence System and adjusts 2026 guidance | artec technologies AG / Key word(s): Forecast / Full year/Signif…</p>
                 </div>
               </div>
@@ -549,7 +587,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.prismax.ai/blog/openpi-pi05-fine-tuning" target="_blank" rel="noopener">PrismaX ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.prismax.ai/blog/openpi-pi05-fine-tuning">openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca</a></h3>
+                  <h2 class="signal-title"><a href="https://www.prismax.ai/blog/openpi-pi05-fine-tuning">openpi / π0.5 Fine-Tuning: How-To and Tips A walk through a number of ablation tests for a simple openpi fine-tuning run. Our data blend is proprietary so we ca</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -564,7 +602,7 @@
                   <div class="signal-rail-src">信源：<a href="https://claude.com/resources/articles/how-teams-evaluate-new-models" target="_blank" rel="noopener">OnePWR Solutions ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://claude.com/resources/articles/how-teams-evaluate-new-models">How to evaluate new models: four best practices from six teams</a></h3>
+                  <h2 class="signal-title"><a href="https://claude.com/resources/articles/how-teams-evaluate-new-models">How to evaluate new models: four best practices from six teams</a></h2>
                   <p class="signal-takeaway">【AI训练与数据】一手信源：涉及 OnePWR Solutions；关联未决问题「Beyond 1M Hours: The Dat」</p>
                 </div>
               </div>
@@ -579,7 +617,7 @@
                   <div class="signal-rail-src">信源：<a href="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start" target="_blank" rel="noopener">OnePWR Solutions ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start">The path to an AI-native SDLC: where and how to start</a></h3>
+                  <h2 class="signal-title"><a href="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start">The path to an AI-native SDLC: where and how to start</a></h2>
                   <p class="signal-takeaway">【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「Beyond 1M Hours: The Dat」</p>
                 </div>
               </div>
@@ -594,7 +632,7 @@
                   <div class="signal-rail-src">信源：<a href="https://claude.com/resources/articles/how-t-mobile-uses-claude" target="_blank" rel="noopener">OnePWR Solutions ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://claude.com/resources/articles/how-t-mobile-uses-claude">How T-Mobile uses Claude to reimagine the customer experience</a></h3>
+                  <h2 class="signal-title"><a href="https://claude.com/resources/articles/how-t-mobile-uses-claude">How T-Mobile uses Claude to reimagine the customer experience</a></h2>
                   <p class="signal-takeaway">【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「How Spawn Uses Claude to」</p>
                 </div>
               </div>
@@ -609,7 +647,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.prismax.ai/blog/intro-to-ai-for-robotics" target="_blank" rel="noopener">PrismaX ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.prismax.ai/blog/intro-to-ai-for-robotics">Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.</a></h3>
+                  <h2 class="signal-title"><a href="https://www.prismax.ai/blog/intro-to-ai-for-robotics">Intro to AI for Robotics An introduction to AI-native robotics, covering learning loops, teleoperation data, and how modern robots move from demos to real work.</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>
@@ -624,7 +662,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm" target="_blank" rel="noopener">SEC EDGAR 美股设备与硬科技大额合同公告（8-K ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm">E-Power Inc. (EPOW) (6-K) — 重大合同/订单披露 (2026-12-18)</a></h3>
+                  <h2 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1780731/000121390026130938/ea031524101ex99-2.htm">E-Power Inc. (EPOW) (6-K) — 重大合同/订单披露 (2026-12-18)</a></h2>
                   <p class="signal-takeaway">SEC 6-K (Items: N/A, SIC: 3690) | EX-99.2 3 ea031524101ex99-2.htm MANAGEMENT&#x27;S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS Exhibit 99.2 MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND R…</p>
                 </div>
               </div>
@@ -639,7 +677,7 @@
                   <div class="signal-rail-src">信源：<a href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener">OnePWR Solutions ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://claude.com/resources/articles/talk-instead-of-type">Talk instead of type with Claude in more apps and languages</a></h3>
+                  <h2 class="signal-title"><a href="https://claude.com/resources/articles/talk-instead-of-type">Talk instead of type with Claude in more apps and languages</a></h2>
                   <p class="signal-takeaway">【AI应用与开发工具】一手信源：涉及 OnePWR Solutions；关联未决问题「40岁后到底哪些补剂能真正抗衰 —— 第七篇：免」</p>
                 </div>
               </div>
@@ -654,7 +692,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement" target="_blank" rel="noopener">Amazon Web Services (AWS) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement">Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers</a></h3>
+                  <h2 class="signal-title"><a href="https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement">Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers</a></h2>
                   <p class="signal-takeaway">Zipline will enable drone delivery from smaller Amazon Now quick commerce sites, complementing Prime Air drone delivery from Amazon’s larger fulfillment sites.</p>
                 </div>
               </div>
@@ -669,7 +707,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/scaleapi/vero" target="_blank" rel="noopener">Scale AI Labs ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/scaleapi/vero">scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/scaleapi/vero">scaleapi/vero — VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better performance using git version control.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：VeRO is an evaluation harness for using coding agents to optimize LLM-based agents and workflows. It treats agent code as a versioned artifact — making changes, evaluating results, and hill-climbing toward better perfo…</p>
                 </div>
               </div>
@@ -684,7 +722,7 @@
                   <div class="signal-rail-src">信源：<a href="https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories" target="_blank" rel="noopener">Scale AI Labs ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories">Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a</a></h3>
+                  <h2 class="signal-title"><a href="https://labs.scale.com/blog/feal-the-first-exam-for-agentic-laboratories">Science Dec 16, 2026 FEAL: The First Exam for Agentic Laboratories Scientific discovery is limited by ideas, and also by hours. This work is careful, skilled, a</a></h2>
                   <p class="signal-takeaway">站点增量发现链接（来源入口：</p>
                 </div>
               </div>

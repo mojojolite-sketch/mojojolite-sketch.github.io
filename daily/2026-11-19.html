@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-11-19：AI应用与开发工具 · 具身智能 · 分布式计算 · AI训练与数据（2 篇主动收录 · 7 篇信源推荐：SpaceXSI (xAI) · Cursor (pstack)、NVIDIA (auto-ontology &amp; auto-ontology-eval)、NVIDIA、PJM Interconnection、Andreessen Horowitz (a16z)）" />
   <meta property="og:title" content="研究日报 · 2026-11-19 | ResearchWorkbench" />
   <meta property="og:description" content="AI应用与开发工具 · 具身智能 · 分布式计算 · AI训练与数据（2 篇主动收录 · 7 篇信源推荐：SpaceXSI (xAI) · Cursor (pstack)、NVIDIA (auto-ontology &amp; auto-ontology-eval)、NVIDIA、PJM Interconnection、Andreessen Horowitz (a16z)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-11-19 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261215b" />
-  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -329,10 +342,61 @@
     @media (max-width: 760px) {
       .signal-item { padding: 14px 0; }
       .signal-hub { margin-left: 0; width: 100%; }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
-        min-height: 44px;
+      h1 { text-wrap: balance; }
+      .sig-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 100%;
+        padding-right: 20px;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+      }
+      .sig-filter-bar::-webkit-scrollbar { display: none; }
+      .sig-pill { flex: 0 0 auto; white-space: nowrap; }
+      .daily-pager a {
+        min-height: 40px;
+        padding: 4px 8px;
         display: inline-flex;
         align-items: center;
+      }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .rec-table td[data-label]::before,
+      .bw-table td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 44px;
+        margin-right: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--muted);
+        vertical-align: baseline;
       }
       .signal-media .living-frame { height: 210px; }
       .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
@@ -356,6 +420,10 @@
         padding: 3px 0;
       }
     }
+    @media (max-width: 480px) {
+      .signal-media .living-frame { height: 184px; }
+      .signal-item { padding: 12px 0; }
+    }
   </style>
 </head>
 <body>
@@ -363,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-11-19</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-11-18.html">‹ 上一期</a><a href="2026-11-20.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -377,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-11-19（周四） 研究日报</h1>
         <span class="folio-stats">9 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-11-18.html">‹ 上一期</a><a href="2026-11-20.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -393,7 +467,7 @@
                   <div class="signal-rail-src">信源：<a href="https://x.ai/bot/guides/grok-bot-101" target="_blank" rel="noopener">SpaceXSI (xAI) · Cursor (pstack) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md">@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%400xCodez%20%28Codez%29%EF%BC%9ASpaceXAI%20engineer%2C%20Lauren%20Tan%20just%20dropped%20a%20free%201-hour%20masterclass.md">@0xCodez (Codez)：SpaceXAI engineer, Lauren Tan just dropped a free 1-hour masterclass</a></h2>
                   <p class="signal-takeaway">本工作台推断，Grok Bot 与 pstack 的交汇揭示了高并发 Agent 工程的真实瓶颈在于「外环脏上下文隔离」与「内环确定性验证门禁」的分层解耦——当个人云端桌面 Agent 承担跨应用状态采集与提示词组装，而编码 Harness 借助多模型对抗审查、运行时取证与类型/CI 固化守住代码下限时，开发者的核心工作正从手写胶水代码转向设计权限边界、验证准则与可复用的技能路由表</p>
                 </div>
               </div>
@@ -407,7 +481,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md">NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界</a></h3>
+                      <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md">NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界</a></h2>
                       <p class="signal-takeaway">已完成一手信源穿透：将触发线索 warmwater.dev（2026-11-13 技术博客拆解）降级为 trigger_source，穿透定位至上游官方仓库 NVIDIA/auto-ontology（Apache-2.0，v1.3.0）及配套评测库 NVIDIA/auto-ontology-eval（NeMo Gym 对照基准）。实体统一归口至母体 NVIDIA（GitHub 与官网入口），不拆分子项目壳…</p>
                     </div>
                     <div class="signal-media">
@@ -425,7 +499,7 @@
                   <div class="signal-rail-src">信源：<a href="https://blogs.nvidia.com/blog/practice-makes-precise-at-corl-nvidia-and-partners-reveal-how-robots-rehearse-delicate-work-in-simulation/" target="_blank" rel="noopener">NVIDIA ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Practice%20Makes%20Precise_%20At%20CoRL%2C%20NVIDIA%20and%20Partners%20Reveal%20How%20Robots%20Rehearse%20Delicate%20Work%20in%20Simulation.md">Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Practice%20Makes%20Precise_%20At%20CoRL%2C%20NVIDIA%20and%20Partners%20Reveal%20How%20Robots%20Rehearse%20Delicate%20Work%20in%20Simulation.md">Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation</a></h2>
                   <p class="signal-takeaway">NVIDIA 于 2026 年 11 月 9 日在 CoRL 2026 发布 Isaac Lab 3.0 与开源物理引擎 Newton 的深度集成及 20 亿参数 World Action Model——GR00T 2，标志具身智能向高精度灵巧操作迈进。将精确建模缆线/织物等软体与多指手接触动力学的 Newton 接入 Isaac Lab 3.0 的 RL 训练管线后，视觉灵巧操作基准吞吐提升最高达 2.5 倍…</p>
                 </div>
               </div>
@@ -440,7 +514,7 @@
                   <div class="signal-rail-src">信源：<a href="https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/" target="_blank" rel="noopener">PJM Interconnection ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=PJM%20Files%20_Fast%20Energization_%20Tariff%20Overhaul%20%28FERC%20Docket%20ER27-531-000%29%20and%2050%20MW%20Ride-Through%20Standards.md">PJM Files &quot;Fast Energization&quot; Tariff Overhaul (FERC Docket ER27-531-000) and 50 MW Ride-Through Standards</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=PJM%20Files%20_Fast%20Energization_%20Tariff%20Overhaul%20%28FERC%20Docket%20ER27-531-000%29%20and%2050%20MW%20Ride-Through%20Standards.md">PJM Files &quot;Fast Energization&quot; Tariff Overhaul (FERC Docket ER27-531-000) and 50 MW Ride-Through Standards</a></h2>
                   <p class="signal-takeaway">美国最大电网运营商 PJM 于 2026 年 11 月 16 日向 FERC 提交 1,067 页“快速通电（Fast Energization）”费率修订案（Docket ER27-531-000），拟合并发电、输电与大型负荷研究并将并网评估周期从约 2 年缩短至 12 个月（4 个月筛查 + 7 个月系统影响研究 + 1 个月协议），同时前置保证金与场址控制审核…</p>
                 </div>
               </div>
@@ -455,7 +529,7 @@
                   <div class="signal-rail-src">信源：<a href="https://a16z.com/investing-in-eka-robotics/" target="_blank" rel="noopener">Andreessen Horowitz (a16z) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20Eka%20Robotics.md">Investing in Eka Robotics</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Investing%20in%20Eka%20Robotics.md">Investing in Eka Robotics</a></h2>
                   <p class="signal-takeaway">Yoko Li 与 Raghu Raghuram 于 2026 年 10 月 20 日联合署名的 a16z 官方投资备忘录（同步分发于 a16z Substack），宣布与 F-Prime 联合领投物理 AI 初创公司 Eka Robotics 1.5 亿美元 A 轮融资（投后估值约 14.5 亿美元）。针对制造业与电子装配等非结构化接触场景，Eka 将专有 Vision-Force-Action（VFA）模型与传感器、控制器及硬件协同设计…</p>
                 </div>
               </div>
@@ -469,7 +543,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Rewriting%20Scaling%20Laws%20for%20Synthetic%20Data%20with%20Compute%20and%20Data%20Constraints.md">Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints</a></h3>
+                      <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Rewriting%20Scaling%20Laws%20for%20Synthetic%20Data%20with%20Compute%20and%20Data%20Constraints.md">Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints</a></h2>
                       <p class="signal-takeaway">Nicholas Roberts、Percy Liang 等人于 2026 年 10 月 22 日发表的研究，首次将生成合成改写数据的算力成本正式计入总训练算力预算，并提出联合建模模型规模、训练 token、改写比例与自然数据轮次的缩放律。在算力受限下，最优合成改写比例随算力从 3e18 FLOPs 的不足 10% 升至 1e22 FLOPs 的 32%…</p>
                     </div>
                     <div class="signal-media">
@@ -487,27 +561,29 @@
                   <div class="signal-rail-src">信源：<a href="https://a16z.com/podcast/building-the-cloud-for-ai-agents-aws-ceo-matt-garman/" target="_blank" rel="noopener">The a16z Show ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Building%20the%20Cloud%20for%20AI%20Agents%20_%20AWS%20CEO%20Matt%20Garman%20%28The%20a16z%20Show%20EP1222%29.md">Building the Cloud for AI Agents | AWS CEO Matt Garman (The a16z Show EP1222)</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Building%20the%20Cloud%20for%20AI%20Agents%20_%20AWS%20CEO%20Matt%20Garman%20%28The%20a16z%20Show%20EP1222%29.md">Building the Cloud for AI Agents | AWS CEO Matt Garman (The a16z Show EP1222)</a></h2>
                   <p class="signal-takeaway">Raghu Raghuram 专访 AWS CEO Matt Garman，探讨智能体取代人类成为云平台核心租户后的架构演进（瞬时数据库、上下文细粒度权限与计算沙箱）。Garman 披露亚马逊 2026 年预计资本开支约 2,200 亿美元，当前瓶颈在电力、土建施工与组件供应间轮动而非需求不足，AWS 仍主动为初创公司预留 NVIDIA GPU 及自研 Trainium/Graviton 算力；企业端卡点则集中于工作流重构与自主执行信任建立</p>
                 </div>
               </div>
             </article>
             
-            <article class="signal-item is-ledger" data-sector="分布式计算">
-              <div class="signal-ledger">
-                <div class="signal-rail">
-                  <div class="signal-rail-head">
+                <article class="signal-item has-plate" data-sector="分布式计算">
+                  <div class="signal-meta">
                     <span class="signal-sec">分布式计算</span>
+                    <span class="signal-sep" aria-hidden="true">·</span>
+                    <span class="signal-src">信源：<a href="https://arxiv.org/abs/2510.13786" target="_blank" rel="noopener">arXiv:2510.13786 · The Art of Scaling Reinforcement ↗</a></span>
                   </div>
-                  <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2510.13786" target="_blank" rel="noopener">arXiv:2510.13786 · The Art of Scaling Reinforcement ↗</a></div>
-                </div>
-                <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md">The Art of Scaling Reinforcement Learning Compute for LLMs</a></h3>
-                  <p class="signal-takeaway">ICLR 2026 论文基于超 40 万 GPU 小时的系统性 RL 实验，证明大语言模型 RL 计算缩放遵循可预测的 S 型曲线，可由小规模试验外推至 10 万 GPU 小时级单次运行。消融实验明确区分了两类因素的作用边界：损失目标（CISPO 优于 GRPO/DAPO）与 FP32 输出头数值精度直接决定性能渐近上限，而损失聚合、优势归一化、课程学习与异步离策略（如 PipelineRL）主要调节算力效率而非上限本身</p>
-                </div>
-              </div>
-            </article>
-            
+                  <div class="signal-spread">
+                    <div class="signal-copy">
+                      <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md">The Art of Scaling Reinforcement Learning Compute for LLMs</a></h2>
+                      <p class="signal-takeaway">ICLR 2026 论文基于超 40 万 GPU 小时的系统性 RL 实验，证明大语言模型 RL 计算缩放遵循可预测的 S 型曲线，可由小规模试验外推至 10 万 GPU 小时级单次运行。消融实验明确区分了两类因素的作用边界：损失目标（CISPO 优于 GRPO/DAPO）与 FP32 输出头数值精度直接决定性能渐近上限，而损失聚合、优势归一化、课程学习与异步离策略（如 PipelineRL）主要调节算力效率而非上限本身</p>
+                    </div>
+                    <div class="signal-media">
+                      <div class="living-plate" data-living-key="d:6" data-cur="0"><div class="living-stage" data-lp-open title="点击放大阅图"><div class="living-frame"><img src="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_dac6bf1d_fig2.webp" alt="The Art of Scaling Reinforcement Learning Compute for LLMs" width="976" height="571" loading="lazy"></div></div><div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/4</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div></div>
+                    </div>
+                  </div>
+                </article>
+                
             <article class="signal-item is-ledger" data-sector="分布式计算">
               <div class="signal-ledger">
                 <div class="signal-rail">
@@ -517,7 +593,7 @@
                   <div class="signal-rail-src">信源：<a href="https://x.com/raz_liu/status/2089861699444801785" target="_blank" rel="noopener">Ace of Razgriz (@raz_liu) · X账号 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Ace%20of%20Razgriz%20%28%40raz_liu%29%20%E8%BF%BD%E8%B8%AA%E6%9C%B1%E9%9B%80%E4%B8%89%E5%8F%B7%E9%81%A5%E4%BA%8C%EF%BC%88Zhuque-3%20Y2%EF%BC%89%E5%85%A5%E8%BD%A8%E6%9A%A8%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E9%99%86%E4%B8%8A%E5%9E%82%E7%9B%B4%E5%9B%9E%E6%94%B6%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2.md">Ace of Razgriz (@raz_liu) 追踪朱雀三号遥二（Zhuque-3 Y2）入轨暨中国首次陆上垂直回收现场画面</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Ace%20of%20Razgriz%20%28%40raz_liu%29%20%E8%BF%BD%E8%B8%AA%E6%9C%B1%E9%9B%80%E4%B8%89%E5%8F%B7%E9%81%A5%E4%BA%8C%EF%BC%88Zhuque-3%20Y2%EF%BC%89%E5%85%A5%E8%BD%A8%E6%9A%A8%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E9%99%86%E4%B8%8A%E5%9E%82%E7%9B%B4%E5%9B%9E%E6%94%B6%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2.md">Ace of Razgriz (@raz_liu) 追踪朱雀三号遥二（Zhuque-3 Y2）入轨暨中国首次陆上垂直回收现场画面</a></h2>
                   <p class="signal-takeaway">航天追踪账号 @raz_liu 于 2026 年 8 月 18–19 日在 X 平台持续发布蓝箭航天朱雀三号遥二（Zhuque-3 Y2）发射入轨与戈壁滩首次陆上展开着陆腿垂直回收的现场多角度视频、飞控中心画面及箭体回收后检查细节；此前该账号在 2026 年亦重点记录了长征十号乙（CZ-10B）7 月 10 日首飞海上网捕回收（“领航者”号）与天龙三号 4 月 3 日首飞 T+33 秒发动机舱异常爆炸等中国商业/国有可重复使用火箭关键节点</p>
                 </div>
               </div>
@@ -535,44 +611,44 @@
             <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://substack.com/@raghuraghuram1" target="_blank" rel="noopener" class="rec-name">Raghu Raghuram ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://substack.com/@raghuraghuram1" target="_blank" rel="noopener">Substack RSS ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Raghu Raghuram ─同一主体/引用→ Raghu Raghuram ─任职/合著/引用→ Yoko Li</div><div><span class="muted">代表作：</span><a href="https://www.a16z.news/p/investing-in-tutor-intelligence" target="_blank" rel="noopener">Investing in Tutor Intelligence ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.81</div><div class="rec-sub">先验 0.85 · 品味 0.80 (n=4)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://substack.com/@raghuraghuram1" target="_blank" rel="noopener">Substack RSS ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Raghu Raghuram ─同一主体/引用→ Raghu Raghuram ─任职/合著/引用→ Yoko Li</div><div><span class="muted">代表作：</span><a href="https://www.a16z.news/p/investing-in-tutor-intelligence" target="_blank" rel="noopener">Investing in Tutor Intelligence ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.81</div><div class="rec-sub">先验 0.85 · 品味 0.80 (n=4)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.junyi42.com/" target="_blank" rel="noopener" class="rec-name">Junyi Zhang ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://www.junyi42.com/" target="_blank" rel="noopener">官网 (junyi42.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Junyi Zhang ─合著→ Trevor Darrell</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2505.03729" target="_blank" rel="noopener">Visual Imitation Enables Contextual Humanoid Control ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.82 (n=1)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.junyi42.com/" target="_blank" rel="noopener">官网 (junyi42.com) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Junyi Zhang ─合著→ Trevor Darrell</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2505.03729" target="_blank" rel="noopener">Visual Imitation Enables Contextual Humanoid Control ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.82 (n=1)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><br><a href="https://jimfan.me" target="_blank" rel="noopener">官网 (jimfan.me) ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=7)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><br><a href="https://jimfan.me" target="_blank" rel="noopener">官网 (jimfan.me) ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=7)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><br><a href="https://jimfan.me" target="_blank" rel="noopener">官网 (jimfan.me) ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─合著/引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=7)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><br><a href="https://jimfan.me" target="_blank" rel="noopener">官网 (jimfan.me) ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Jim Fan ─合著/引用→ NVIDIA GEAR Lab</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=7)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener" class="rec-name">Bertie Vidgen ↗</a><div class="rec-sub">试用转正 · AI应用与开发工具 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener">arXiv [Vidgen, Bertie] ↗</a><div class="rec-sub">作者检索</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Bertie Vidgen ─合著/引用→ Mercor</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.74</div><div class="rec-sub">先验 0.85 · 品味 0.74 (n=2)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://arxiv.org/search/?searchtype=author&amp;query=Vidgen%2C+Bertie" target="_blank" rel="noopener">arXiv [Vidgen, Bertie] ↗</a><div class="rec-sub">作者检索</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Bertie Vidgen ─合著/引用→ Mercor</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2601.14242" target="_blank" rel="noopener">Mercor APEX-Agents &amp; AI Consumer Index (ACE): Enterprise Multi-App S ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.74</div><div class="rec-sub">先验 0.85 · 品味 0.74 (n=2)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/shaunmmaguire" target="_blank" rel="noopener" class="rec-name">Shaun Maguire ↗</a><div class="rec-sub">试用转正 · 分布式计算 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/shaunmmaguire" target="_blank" rel="noopener">X @shaunmmaguire ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">代表作：</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaNY93JRHg0GrJg6HcbdvEby7Cn6oA_xIqafO4bCueuHH2eQhY7_5ON3APayZFQU4B8G7RWz0mvSiFg7ZawRaPS60AGI4ept08lph2z5REYC00JBT8maBmWuhJjlTIqgqO4MeA6pRv_aZ13CLlXcb6UbeK89XpRgjJfRTSz1L-ngS1wfvtamUxWfd0-Elrw7SbtO_QuL97sHCEWYabGr_q7oQu-i6R7u_jFLZzmsg=" target="_blank" rel="noopener">Shaun Maguire (@shaunmmaguire): &quot;People don&#x27;t understand SpaceX&quot; — S ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.58</div><div class="rec-sub">先验 0.51 · 品味 0.62 (n=3)</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/shaunmmaguire" target="_blank" rel="noopener">X @shaunmmaguire ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">代表作：</span><a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaNY93JRHg0GrJg6HcbdvEby7Cn6oA_xIqafO4bCueuHH2eQhY7_5ON3APayZFQU4B8G7RWz0mvSiFg7ZawRaPS60AGI4ept08lph2z5REYC00JBT8maBmWuhJjlTIqgqO4MeA6pRv_aZ13CLlXcb6UbeK89XpRgjJfRTSz1L-ngS1wfvtamUxWfd0-Elrw7SbtO_QuL97sHCEWYabGr_q7oQu-i6R7u_jFLZzmsg=" target="_blank" rel="noopener">Shaun Maguire (@shaunmmaguire): &quot;People don&#x27;t understand SpaceX&quot; — S ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.58</div><div class="rec-sub">先验 0.51 · 品味 0.62 (n=3)</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             </tbody>
           </table>
@@ -624,7 +700,7 @@
     </div>
   </dialog>
 
-  <script type="application/json" id="daily-charts-data">{"u:2": {"title": "NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界", "sector": "AI应用与开发工具", "source": "NVIDIA (auto-ontology & auto-ontology-eval)", "date": "2026-11-19", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_d57023a0_fig1.webp", "isDark": false, "w": 1044, "h": 648}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_d57023a0_fig2.webp", "isDark": false, "w": 554, "h": 519}]}, "d:4": {"title": "Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints", "sector": "AI训练与数据", "source": "arXiv:2610.31867 · Rewriting Scaling Laws", "date": "2026-11-19", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Rewriting%20Scaling%20Laws%20for%20Synthetic%20Data%20with%20Compute%20and%20Data%20Constraints.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig1.webp", "isDark": false, "w": 825, "h": 473}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig3.webp", "isDark": false, "w": 825, "h": 451}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig4.webp", "isDark": false, "w": 825, "h": 447}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig5.webp", "isDark": false, "w": 825, "h": 352}]}}</script>
+  <script type="application/json" id="daily-charts-data">{"u:2": {"title": "NVIDIA Auto Ontology 是什麼？拆解 Text-to-SQL Agent 的程式與 LLM 邊界", "sector": "AI应用与开发工具", "source": "NVIDIA (auto-ontology & auto-ontology-eval)", "date": "2026-11-19", "blogUrl": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=NVIDIA%20Auto%20Ontology%20%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%8B%86%E8%A7%A3%20Text-to-SQL%20Agent%20%E7%9A%84%E7%A8%8B%E5%BC%8F%E8%88%87%20LLM%20%E9%82%8A%E7%95%8C.md", "frames": [{"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_d57023a0_fig1.webp", "isDark": false, "w": 1044, "h": 648}, {"src": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/blogs/assets/auto_web_d57023a0_fig2.webp", "isDark": false, "w": 554, "h": 519}]}, "d:4": {"title": "Rewriting Scaling Laws for Synthetic Data with Compute and Data Constraints", "sector": "AI训练与数据", "source": "arXiv:2610.31867 · Rewriting Scaling Laws", "date": "2026-11-19", "blogUrl": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Rewriting%20Scaling%20Laws%20for%20Synthetic%20Data%20with%20Compute%20and%20Data%20Constraints.md", "frames": [{"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig1.webp", "isDark": false, "w": 825, "h": 473}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig3.webp", "isDark": false, "w": 825, "h": 451}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig4.webp", "isDark": false, "w": 825, "h": 447}, {"src": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/blogs/assets/auto_pdf_8570d495_fig5.webp", "isDark": false, "w": 825, "h": 352}]}, "d:6": {"title": "The Art of Scaling Reinforcement Learning Compute for LLMs", "sector": "分布式计算", "source": "arXiv:2510.13786 · The Art of Scaling Reinforcement", "date": "2026-11-19", "blogUrl": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=The%20Art%20of%20Scaling%20Reinforcement%20Learning%20Compute%20for%20LLMs.md", "frames": [{"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_dac6bf1d_fig2.webp", "isDark": false, "w": 976, "h": 571}, {"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_dac6bf1d_fig3.webp", "isDark": false, "w": 974, "h": 416}, {"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_dac6bf1d_fig4.webp", "isDark": false, "w": 976, "h": 441}, {"src": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/blogs/assets/auto_pdf_dac6bf1d_fig5.webp", "isDark": false, "w": 976, "h": 446}]}}</script>
   <script>
   (function initThemeSwitcher() {
     const THEME_BG = { pine: '#f8f7f2', cobalt: '#fafaf8', slate: '#f8fafb', leuchtturm: '#faf7f0' };

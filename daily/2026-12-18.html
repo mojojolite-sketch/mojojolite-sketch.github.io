@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-12-18：具身智能 · 宏观与金融 · 分布式计算 · AI产业与商业 · AI应用与开发工具 · AI训练与数据（1 篇主动收录 · 14 篇信源推荐：李鹏翼（天津大学软件学院副教授 · 小红书首发）、Knowles Corporation (SEC 8-K Exhibit 10.1)、Horizon Robotics World Model Team (arXiv)、FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2)、Elbit Systems Ltd. (SEC 6-K Exhibit 1)）" />
   <meta property="og:title" content="研究日报 · 2026-12-18 | ResearchWorkbench" />
   <meta property="og:description" content="具身智能 · 宏观与金融 · 分布式计算 · AI产业与商业 · AI应用与开发工具 · AI训练与数据（1 篇主动收录 · 14 篇信源推荐：李鹏翼（天津大学软件学院副教授 · 小红书首发）、Knowles Corporation (SEC 8-K Exhibit 10.1)、Horizon Robotics World Model Team (arXiv)、FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2)、Elbit Systems Ltd. (SEC 6-K Exhibit 1)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-12-18 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223a" />
-  <script defer src="../assets/workbench-common.js?v=20261223a"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223p" />
+  <script defer src="../assets/workbench-common.js?v=20261223q"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -355,6 +368,25 @@
         display: inline-flex;
         align-items: center;
       }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
       .rec-table td[data-label]::before,
       .bw-table td[data-label]::before {
         content: attr(data-label);
@@ -399,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-12-18</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-12-17.html">‹ 上一期</a><a href="2026-12-19.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -413,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-12-18（周五） 研究日报</h1>
         <span class="folio-stats">15 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-12-17.html">‹ 上一期</a><a href="2026-12-19.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -428,7 +466,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md">具身进入大仿真时代——基模加仿真（李鹏翼）</a></h3>
+                      <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md">具身进入大仿真时代——基模加仿真（李鹏翼）</a></h2>
                       <p class="signal-takeaway">作者李鹏翼（天津大学软件学院长聘副教授）2026-12-16 晚间首发于小红书，触发稿为智猩猩AI 2026-12-17 整理转载全文；已穿透 OpenAI GPT-6.3 Astra（2026-12-11）与 PEAR（arXiv:2611.18562）及作者学术主页核验技术与身份边界，范围限定于具身智能仿真供给与 Sim2Real 路线判断，不涉及工业制造仿真或引擎底层优化</p>
                     </div>
                     <div class="signal-media">
@@ -445,7 +483,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Knowles%20Corp%20%28KN%29%20%E7%AD%BE%E7%BD%B2%204%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BA%94%E5%B9%B4%E6%9C%9F%E4%BF%AE%E8%AE%A2%E9%87%8D%E8%BF%B0%E5%BE%AA%E7%8E%AF%E4%BF%A1%E8%B4%B7%E5%8D%8F%E8%AE%AE.md">Knowles Corp (KN) (8-K) — 重大合同/订单披露 (2026-12-17)</a></h3>
+                      <h2 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Knowles%20Corp%20%28KN%29%20%E7%AD%BE%E7%BD%B2%204%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BA%94%E5%B9%B4%E6%9C%9F%E4%BF%AE%E8%AE%A2%E9%87%8D%E8%BF%B0%E5%BE%AA%E7%8E%AF%E4%BF%A1%E8%B4%B7%E5%8D%8F%E8%AE%AE.md">Knowles Corp (KN) (8-K) — 重大合同/订单披露 (2026-12-17)</a></h2>
                       <p class="signal-takeaway">SEC 8-K (Items: 1.01, 2.03, 9.01, SIC: 3651) | EX-10.1 2 exhibit101tokn8k121526.htm EX-10.1 exhibit101tokn8k121526 EXECUTION VERSION SECOND AMENDED AND RESTATED CREDIT AGREEMENT dated as of December 15, 2026, among KNOWLES CORPORA…</p>
                     </div>
                     <div class="signal-media">
@@ -462,7 +500,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md">HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling</a></h3>
+                      <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=HWM-0%20%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%EF%BC%9A%E4%BB%A5%E7%BB%9F%E4%B8%80%E4%B8%96%E7%95%8C%E5%8A%A8%E4%BD%9C%E5%BB%BA%E6%A8%A1%E6%89%A9%E5%B1%95%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%9A%E7%94%A8%E5%AD%A6%E4%B9%A0.md">HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling</a></h2>
                       <p class="signal-takeaway">Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and …</p>
                     </div>
                     <div class="signal-media">
@@ -480,7 +518,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm" target="_blank" rel="noopener">FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md">FUELCELL ENERGY INC (FCEL, FCELB) (8-K) — 重大合同/订单披露 (2026-12-17)</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md">FUELCELL ENERGY INC (FCEL, FCELB) (8-K) — 重大合同/订单披露 (2026-12-17)</a></h2>
                   <p class="signal-takeaway">SEC 8-K (Items: 2.02, 7.01, 9.01, SIC: 3620) | ... risk that our bid awards (or other non-binding commitments) will not convert to contracts or that our contracts will not convert to revenue; market acceptance of our products; cha…</p>
                 </div>
               </div>
@@ -495,7 +533,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm" target="_blank" rel="noopener">Elbit Systems Ltd. (SEC 6-K Exhibit 1) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md">ELBIT SYSTEMS LTD (ESLT) (6-K) — 重大合同/订单披露 (2026-12-17)</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md">ELBIT SYSTEMS LTD (ESLT) (6-K) — 重大合同/订单披露 (2026-12-17)</a></h2>
                   <p class="signal-takeaway">SEC 6-K (Items: N/A, SIC: 3728) | EX-99 2 exhibit_1.htm EXHIBIT 1 Exhibit 1 Elbit Systems Awarded Contracts Totaling Approximately $5 Billion to Supply Surface-to-Surface Missiles to the German Armed Forces and Establish a Missile…</p>
                 </div>
               </div>
@@ -510,7 +548,7 @@
                   <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2612.06185v1" target="_blank" rel="noopener">arXiv:2612.06185 · WAX ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://arxiv.org/abs/2612.06185v1">WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning</a></h3>
+                  <h2 class="signal-title"><a href="https://arxiv.org/abs/2612.06185v1">WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning</a></h2>
                   <p class="signal-takeaway">Cross-embodiment learning enables robot models to benefit from a broader range of manipulation experience from humans and diverse robots. However, differences in action spaces and motion patterns make it challenging to learn share…</p>
                 </div>
               </div>
@@ -525,7 +563,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html" target="_blank" rel="noopener">出入国在留管理庁 (Immigration Services Agency of Japan) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html">永住許可に関するガイドライン（令和８年１０月１日改定）｜出入国在留管理庁</a></h3>
+                  <h2 class="signal-title"><a href="https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html">永住許可に関するガイドライン（令和８年１０月１日改定）｜出入国在留管理庁</a></h2>
                   <p class="signal-takeaway">日本法务省入管厅2026-10-01修订版永住许可指南官方页面（检索确认存在 nyukokukanri07_00037.html 及英文版 10_00279.html?lang=en，但直接HTTP请求仍返回403 Forbidden）。据检索摘要，全面新规自2027-04-01起适用，其中「收入」及「不成为公共负担」条款对2026-04-01至2027-03-31过渡期申请亦追溯适用；需通过浏览器人工核查原文PDF以闭合直连403缺口</p>
                 </div>
               </div>
@@ -540,7 +578,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.modular.com/blog/max-26-8-20-new-models-across-13-architectures-and-mojo-1-3-sum-types" target="_blank" rel="noopener">Modular ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=MAX%2026.8%20%E4%B8%8E%20Mojo%201.3%20%E5%8F%91%E5%B8%83%EF%BC%9A20%2B%20%E6%96%B0%E6%A8%A1%E5%9E%8B%E3%80%81%E5%8D%95%E6%96%87%E4%BB%B6%E5%AF%BC%E5%87%BA%E4%B8%8E%E5%92%8C%E7%B1%BB%E5%9E%8B%E8%90%BD%E5%9C%B0.md">Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=MAX%2026.8%20%E4%B8%8E%20Mojo%201.3%20%E5%8F%91%E5%B8%83%EF%BC%9A20%2B%20%E6%96%B0%E6%A8%A1%E5%9E%8B%E3%80%81%E5%8D%95%E6%96%87%E4%BB%B6%E5%AF%BC%E5%87%BA%E4%B8%8E%E5%92%8C%E7%B1%BB%E5%9E%8B%E8%90%BD%E5%9C%B0.md">Modular: MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types</a></h2>
                   <p class="signal-takeaway">MAX 26.8: 20 new models across 13 architectures and Mojo 1.3: Sum types</p>
                 </div>
               </div>
@@ -555,7 +593,7 @@
                   <div class="signal-rail-src">信源：<a href="https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB">The Big Ideas Shaping 2027</a></h3>
+                  <h2 class="signal-title"><a href="https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB">The Big Ideas Shaping 2027</a></h2>
                   <p class="signal-takeaway">What happens as AI moves beyond the screen and starts learning from the physical world? In our annual Big Ideas episode, 11 a16z investors share what they’re watching in 2027, from AI-powered hardware engineering and continuously …</p>
                 </div>
               </div>
@@ -570,7 +608,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.unitree.com/news/40" target="_blank" rel="noopener">宇树科技 (Unitree Robotics) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.unitree.com/news/40">Unitree Announces H2 Plus, an NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research</a></h3>
+                  <h2 class="signal-title"><a href="https://www.unitree.com/news/40">Unitree Announces H2 Plus, an NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research</a></h2>
                   <p class="signal-takeaway">Official Unitree release introducing the H2 Plus full-size humanoid robot integrating Sharpa five-fingered tactile dexterous hands and NVIDIA Jetson Thor compute running the Isaac GR00T platform for academic research.</p>
                 </div>
               </div>
@@ -585,7 +623,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/shorts/2ajG3xHUcoU" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.youtube.com/shorts/2ajG3xHUcoU">How a Bottle of Hot Sauce Started Instacart</a></h3>
+                  <h2 class="signal-title"><a href="https://www.youtube.com/shorts/2ajG3xHUcoU">How a Bottle of Hot Sauce Started Instacart</a></h2>
                   <p class="signal-takeaway">Apoorva Mehta, co-founder of Instacart, on the bet behind Instacart. Source: Fireside chat with Elad Gil, 2023.</p>
                 </div>
               </div>
@@ -600,7 +638,7 @@
                   <div class="signal-rail-src">信源：<a href="https://prismax.ai/blog/introducing-prismax-robotics-data" target="_blank" rel="noopener">PrismaX ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Introducing%20PrismaX%20Robotics%20Data.md">Introducing PrismaX Robotics Data</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Introducing%20PrismaX%20Robotics%20Data.md">Introducing PrismaX Robotics Data</a></h2>
                   <p class="signal-takeaway">PrismaX announcement launching limited release of its robotics data offering—supplying teleoperation, egocentric, and UMI demonstration datasets for physical AI and VLA model training.</p>
                 </div>
               </div>
@@ -615,7 +653,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/scaleapi/nemotron-post-training-deep-research" target="_blank" rel="noopener">Scale AI Labs ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/scaleapi/nemotron-post-training-deep-research">scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/scaleapi/nemotron-post-training-deep-research">scaleapi/nemotron-post-training-deep-research — Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2)</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Evaluation code for Nemotron-3.5-Lightning-30B-A3B-DeepResearch (paper Table 2) (Stars: 0, Language: Python)</p>
                 </div>
               </div>
@@ -630,7 +668,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.chubu-reins.or.jp/pref_report?key=shizuoka" target="_blank" rel="noopener">公益社団法人 中部圏不動産流通機構（中部レインズ） ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.chubu-reins.or.jp/pref_report?key=shizuoka">中部圏市場動向－＜静岡県＞（統計資料 2026年12月14日更新）</a></h3>
+                  <h2 class="signal-title"><a href="https://www.chubu-reins.or.jp/pref_report?key=shizuoka">中部圏市場動向－＜静岡県＞（統計資料 2026年12月14日更新）</a></h2>
                   <p class="signal-takeaway">静冈县及伊豆地区归属中部レインズ而非东日本レインズ（首都圈）；该页于 2026-12-14 更新静冈县全域及静冈市最新 3 个月（2026年7～9月）与二手公寓成交/挂牌价格推移 PDF，但并不提供伊豆全域同品质五年指数及跨区域/用途成交金额权重</p>
                 </div>
               </div>
@@ -645,7 +683,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.unitree.com/news/50" target="_blank" rel="noopener">宇树科技 (Unitree Robotics) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.unitree.com/news/50">Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026</a></h3>
+                  <h2 class="signal-title"><a href="https://www.unitree.com/news/50">Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026</a></h2>
                   <p class="signal-takeaway">Official Unitree News Center release published 2026-12-09 announcing that the Unitree GD01 Transformable Mecha (2.7m, human-piloted bipedal/quadrupedal platform) was selected for TIME&#x27;s Best Inventions of 2026.</p>
                 </div>
               </div>

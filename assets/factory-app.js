@@ -2128,11 +2128,12 @@
         const seg = [
           '<g class="pbS-series" data-pb-series="' + esc(sr.id) + '" tabindex="0" role="button" aria-label="' + esc(sr.name + ' ' + sr.fmtVals.join(' to ')) + '">',
           '<path class="pbS-halo" d="' + d + '" fill="none" stroke="' + sr.color + '" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#pbSDry)"/>',
-          '<path d="' + d + '" fill="none" stroke="transparent" stroke-width="16"/>',
+          '<path d="' + d + '" fill="none" stroke="transparent" stroke-width="8"/>',
           '<path class="pbS-line-main" d="' + d + '" fill="none" stroke="' + sr.color + '" stroke-width="1.45" stroke-opacity="0.88" stroke-linejoin="round"' + dashAttr + '/>',
         ];
         pts.forEach((pt, idx) => {
           seg.push('<circle cx="' + pt[0] + '" cy="' + pt[1].toFixed(1) + '" r="' + (idx === 2 ? '3.7' : '3.0') + '" fill="' + (idx === 0 ? '#f8f7f2' : sr.color) + '" stroke="' + sr.color + '" stroke-width="1.25"/>');
+          seg.push('<circle cx="' + pt[0] + '" cy="' + pt[1].toFixed(1) + '" r="6.5" fill="transparent" stroke="none" pointer-events="all"/>');
           seg.push('<text class="pbS-node-val" x="' + pt[0] + '" y="' + (pt[1] - 9).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(sr.fmtVals[idx]) + '</text>');
         });
         seg.push('</g>');
@@ -2200,11 +2201,17 @@
       out.push('<text x="' + x1 + '" y="' + (hy - 14).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="11.5" font-family="' + SVG_MONO + '">' + s.harnessVal.toFixed(3) + '</text>');
       out.push('<text x="' + x1 + '" y="' + (hy + 19).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.harnessLabel) + '</text>');
       out.push('<text x="' + ((x0 + x1) / 2).toFixed(0) + '" y="' + (((by + hy) / 2) - 14).toFixed(1) + '" text-anchor="middle" fill="' + s.color + '" font-size="10.5" font-family="' + SVG_ZH + '">+' + delta.toFixed(3) + ' · 补齐 ' + gapPct + '% 差距</text>');
-      out.push('<text x="560" y="72" fill="#4b544f" font-size="10.5" letter-spacing="0.06em" font-family="' + SVG_ZH + '">实测变化</text>');
-      (s.highlights || []).forEach((h, i) => {
-        const ry = 100 + i * 28;
-        out.push('<circle cx="564" cy="' + (ry - 3.5) + '" r="2.6" fill="' + s.color + '" fill-opacity="0.72"/>');
-        out.push('<text x="576" y="' + ry + '" fill="#141916" font-size="11" font-family="' + SVG_ZH + '">' + esc(h) + '</text>');
+      const hlList = s.highlights || [];
+      const denseHl = hlList.length >= 4;
+      const hlHeadY = denseHl ? 48 : 72;
+      const hlStartY = denseHl ? 74 : 100;
+      const hlStep = denseHl ? 27 : 28;
+      const hlSize = denseHl ? '10.5' : '11';
+      out.push('<text x="556" y="' + hlHeadY + '" fill="#4b544f" font-size="10.5" letter-spacing="0.06em" font-family="' + SVG_ZH + '">实测变化</text>');
+      hlList.forEach((h, i) => {
+        const ry = hlStartY + i * hlStep;
+        out.push('<circle cx="560" cy="' + (ry - 3.5) + '" r="2.5" fill="' + s.color + '" fill-opacity="0.72"/>');
+        out.push('<text x="572" y="' + ry + '" fill="#141916" font-size="' + hlSize + '" font-family="' + SVG_ZH + '">' + esc(h) + '</text>');
       });
       return out.join('');
     }

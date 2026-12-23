@@ -4,12 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
+<meta name="theme-color" content="#f8f7f2">
 <title>高营养密度饮食：第一性原理四层框架、活性成分图谱与实操拼盘</title>
-<link rel="stylesheet" href="../../../assets/leuchtturm-base.css">
+<script>
+(function(){
+  var valid={pine:'#f8f7f2',cobalt:'#fafaf8',slate:'#f8fafb',leuchtturm:'#faf7f0'};
+  try{
+    var t=localStorage.getItem('rw-theme');
+    if(!t||!valid[t]) t='pine';
+    document.documentElement.setAttribute('data-theme',t);
+    var m=document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content',valid[t]);
+  }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
+})();
+</script>
+<link rel="stylesheet" href="../../../assets/leuchtturm-base.css?v=20261223g">
 <style>
   .notebook-sheet {
-    max-width: 1140px;
-    padding: 32px 44px 60px;
+    padding-bottom: 60px;
   }
   .page-header-links {
     display: inline-flex;
@@ -407,23 +420,48 @@
   .ng-c { background: #d97706; }
   .ng-d { background: #b91c1c; }
   @media (max-width: 720px) {
-    .notebook-sheet { padding: 22px 18px 44px; }
+    .notebook-sheet { padding-bottom: 44px; }
     .hero-title { font-size: 21px; }
     .tier-rank { width: 58px; padding: 6px 4px; }
     .tier-rank-letter { font-size: 20px; }
     .tier-tile { min-width: 120px; flex: 1 1 44%; }
   }
+
+  .ts-submeta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: -6px 0 18px;
+  }
+  .ts-submeta-bar a {
+    color: var(--ink-blue);
+    text-decoration: none;
+  }
+  .ts-submeta-bar a:hover {
+    color: var(--accent);
+  }
+
 </style>
+<script defer src="../../../assets/workbench-common.js?v=20261223g"></script>
 </head>
 <body>
 <main class="notebook-sheet">
-  <header class="page-header">
-    <div>NUTRITION FIRST-PRINCIPLES TEARSHEET · Longevity · 2026-12-03</div>
-    <div class="page-header-links">
-      <a href="../../index.html">返回 Longevity 总览</a>
-      <a href="../../../index.html">返回工作台首页</a>
+  <header class="site-topbar">
+    <div class="topbar-left">
+      <a href="../../index.html" class="topbar-back-link" title="返回 Longevity">← Longevity</a>
+      <span class="topbar-sep" aria-hidden="true">·</span>
+      <span class="topbar-datum"><span class="topbar-datum-val">2026-12-03</span></span>
+    </div>
+    <div class="topbar-right">
+      <nav class="topbar-nav" aria-label="主导航"><a href="../../../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a><a href="../../../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a></nav>
     </div>
   </header>
+  <div class="ts-submeta-bar"><span>NUTRITION FIRST-PRINCIPLES TEARSHEET</span></div>
 
   <h1 class="hero-title">高营养密度饮食：第一性原理四层框架、六类活性成分图谱与实操拼盘</h1>
   <p class="hero-sub">单位热量约束下的营养优化 · 萝卜硫素 / 类胡萝卜素 / 多酚 / EPA+DHA / β-葡聚糖 / K2 · 对照 @ichardrv (飞鱼Fly) 50 元清单文献纠偏</p>

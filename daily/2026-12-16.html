@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-12-16：分布式计算 · 具身智能 · 宏观与金融 · 视频与传感器分析 · AI医药 · AI产业与商业 · AI训练与数据 · AI应用与开发工具（35 篇一手研究更新：SEC EDGAR / Electrovaya Inc. (Form 6-K Ex. 99.1)、Dealroom News / Maxinsights、CoRL 2026 Oral (OpenReview / arXiv:2609.18117)、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、財務省 (Ministry of Finance Japan)）" />
   <meta property="og:title" content="研究日报 · 2026-12-16 | ResearchWorkbench" />
   <meta property="og:description" content="分布式计算 · 具身智能 · 宏观与金融 · 视频与传感器分析 · AI医药 · AI产业与商业 · AI训练与数据 · AI应用与开发工具（35 篇一手研究更新：SEC EDGAR / Electrovaya Inc. (Form 6-K Ex. 99.1)、Dealroom News / Maxinsights、CoRL 2026 Oral (OpenReview / arXiv:2609.18117)、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、財務省 (Ministry of Finance Japan)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-12-16 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261222g" />
-  <script defer src="../assets/workbench-common.js?v=20261222j"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -355,6 +368,25 @@
         display: inline-flex;
         align-items: center;
       }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
       .rec-table td[data-label]::before,
       .bw-table td[data-label]::before {
         content: attr(data-label);
@@ -399,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-12-16</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-12-15.html">‹ 上一期</a><a href="2026-12-17.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -413,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-12-16（周三） 研究日报</h1>
         <span class="folio-stats">35 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-12-15.html">‹ 上一期</a><a href="2026-12-17.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -429,7 +467,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1844450/000149315226056741/ex99-1.htm" target="_blank" rel="noopener">SEC EDGAR / Electrovaya Inc. (Form 6-K Ex. 99.1) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Electrovaya%20%28ELVA%29%206-K%20%E5%85%AC%E5%91%8A%EF%BC%9AFY2026%20%E5%87%80%E8%90%A5%E6%94%B6%207%2C050%20%E4%B8%87%E7%BE%8E%E5%85%83%EF%BC%8CAI%20%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%82%A8%E8%83%BD%20ElvaPulse%20%E5%B7%B2%E6%8F%90%E4%BA%A4%203%20%E4%BB%BD%E6%AD%A3%E5%BC%8F%E6%8A%95%E6%A0%87.md">Electrovaya Inc. (ELVA) (6-K) — 重大合同/订单披露 (2026-12-15)</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Electrovaya%20%28ELVA%29%206-K%20%E5%85%AC%E5%91%8A%EF%BC%9AFY2026%20%E5%87%80%E8%90%A5%E6%94%B6%207%2C050%20%E4%B8%87%E7%BE%8E%E5%85%83%EF%BC%8CAI%20%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%82%A8%E8%83%BD%20ElvaPulse%20%E5%B7%B2%E6%8F%90%E4%BA%A4%203%20%E4%BB%BD%E6%AD%A3%E5%BC%8F%E6%8A%95%E6%A0%87.md">Electrovaya Inc. (ELVA) (6-K) — 重大合同/订单披露 (2026-12-15)</a></h2>
                   <p class="signal-takeaway">SEC 6-K (Items: N/A, SIC: 3690) | ... ts Fourth Quarter and Fiscal Year 2026 Results Fiscal 2026 Gross Revenue of $71 Million and Net Revenue of $70.5 Million, Up 10%; Gross Margin Expands to 33.0%; Adjusted EBITDA¹ of $8.8 Millio…</p>
                 </div>
               </div>
@@ -444,7 +482,7 @@
                   <div class="signal-rail-src">信源：<a href="https://dealroom.co/news/165132-maxinsights-raises-30m-seed-to-feed-robots-real-world-training-data/" target="_blank" rel="noopener">Dealroom News / Maxinsights ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Maxinsights%20%E5%AE%8C%E6%88%90%203%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A200%20%E4%B8%87%E5%B0%8F%E6%97%B6%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92%E8%A7%86%E9%A2%91%E4%B8%8E%20MaxGlove%20%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%BA%BF.md">Maxinsights raises $30M seed to feed robots real-world training data</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Maxinsights%20%E5%AE%8C%E6%88%90%203%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A200%20%E4%B8%87%E5%B0%8F%E6%97%B6%E7%AC%AC%E4%B8%80%E8%A7%86%E8%A7%92%E8%A7%86%E9%A2%91%E4%B8%8E%20MaxGlove%20%E8%A7%A6%E8%A7%89%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%BA%BF.md">Maxinsights raises $30M seed to feed robots real-world training data</a></h2>
                   <p class="signal-takeaway">Reports Maxinsights&#x27; operational scale: over 5,000 contractors across six countries wearing custom ego-centric camera hardware have captured 2M+ hours of real-world footage (1.5M hours model-ready) for robotics and physical AI fou…</p>
                 </div>
               </div>
@@ -459,7 +497,7 @@
                   <div class="signal-rail-src">信源：<a href="https://openreview.net/forum?id=wLgEYxjqid" target="_blank" rel="noopener">CoRL 2026 Oral (OpenReview / arXiv:2609.18117) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=OPENDEXGRASP%EF%BC%88CoRL%202026%20Oral%EF%BC%89%EF%BC%9A%E5%8F%8C%E6%BA%90%E6%95%B0%E6%8D%AE%E9%85%8D%E6%96%B9%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E4%B9%89-%E5%87%A0%E4%BD%95%E6%BD%9C%E7%A9%BA%E9%97%B4%E7%9A%84%E5%BC%80%E6%94%BE%E8%AF%8D%E6%B1%87%E7%81%B5%E5%B7%A7%E6%8A%93%E5%8F%96.md">OPENDEXGRASP: Open-vocabulary Task-Oriented Dexterous Grasping</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=OPENDEXGRASP%EF%BC%88CoRL%202026%20Oral%EF%BC%89%EF%BC%9A%E5%8F%8C%E6%BA%90%E6%95%B0%E6%8D%AE%E9%85%8D%E6%96%B9%E4%B8%8E%E5%85%B1%E4%BA%AB%E8%AF%AD%E4%B9%89-%E5%87%A0%E4%BD%95%E6%BD%9C%E7%A9%BA%E9%97%B4%E7%9A%84%E5%BC%80%E6%94%BE%E8%AF%8D%E6%B1%87%E7%81%B5%E5%B7%A7%E6%8A%93%E5%8F%96.md">OPENDEXGRASP: Open-vocabulary Task-Oriented Dexterous Grasping</a></h2>
                   <p class="signal-takeaway">CoRL 2026 Oral paper (arXiv:2609.18117) introducing OpenDexGrasp and OpenDexVerse, a unified data and generative modeling framework pairing open-vocabulary vision-language context with dexterous grasp generation in a shared semant…</p>
                 </div>
               </div>
@@ -474,7 +512,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/887225/000119312526496737/d184949d6k.htm" target="_blank" rel="noopener">SEC EDGAR 美股设备与硬科技大额合同公告（8-K ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/887225/000119312526496737/d184949d6k.htm">KOREA ELECTRIC POWER CORP (KEP) (6-K) — 重大合同/订单披露 (2026-12-15)</a></h3>
+                  <h2 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/887225/000119312526496737/d184949d6k.htm">KOREA ELECTRIC POWER CORP (KEP) (6-K) — 重大合同/订单披露 (2026-12-15)</a></h2>
                   <p class="signal-takeaway">SEC 6-K (Items: N/A, SIC: 4911) | ... ranslation of registrant’s name into English) 55 Jeollyeok-ro, Naju-si, Jeonnam-Gwangju Special Metropolitan City, 58322, Korea (Address of principal executive offices) Indicate by check mark …</p>
                 </div>
               </div>
@@ -489,7 +527,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd.html" target="_blank" rel="noopener">財務省 (Ministry of Finance Japan) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E6%97%A5%E6%9C%AC%E8%B4%A2%E5%8A%A1%E7%9C%81%E7%AC%AC%20122%20%E5%9B%9E%E5%9B%BD%E5%80%BA%20PD%20%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%EF%BC%9AFY2027%20%E8%B6%85%E9%95%BF%E6%9C%9F%E5%80%BA%E7%8E%B0%E5%87%8F%E9%A2%9D%E5%88%86%E6%AD%A7%EF%BC%8C%E4%B8%AD%E7%9F%AD%E6%9C%9F%E5%80%BE%E5%90%91%E7%94%B1%202%20%E5%B9%B4%E5%80%BA%E8%BD%AC%E5%85%A5%E7%9F%AD%E5%80%BA.md">国債市場特別参加者会合（第122回）議事の要点｜財務省</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%E6%97%A5%E6%9C%AC%E8%B4%A2%E5%8A%A1%E7%9C%81%E7%AC%AC%20122%20%E5%9B%9E%E5%9B%BD%E5%80%BA%20PD%20%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81%EF%BC%9AFY2027%20%E8%B6%85%E9%95%BF%E6%9C%9F%E5%80%BA%E7%8E%B0%E5%87%8F%E9%A2%9D%E5%88%86%E6%AD%A7%EF%BC%8C%E4%B8%AD%E7%9F%AD%E6%9C%9F%E5%80%BE%E5%90%91%E7%94%B1%202%20%E5%B9%B4%E5%80%BA%E8%BD%AC%E5%85%A5%E7%9F%AD%E5%80%BA.md">国債市場特別参加者会合（第122回）議事の要点｜財務省</a></h2>
                   <p class="signal-takeaway">日本财务省2026-12-14召开第122回国债市场特别参加者（PD）会议讨论令和9年度（FY2027）国债发行计划：超长期债存在维持现行发行额与继续减额两派意见，中短期债倾向由2年债向短期国债倾斜；令和9年1-3月期物价连动债（每次2,500亿日元）与流动性供给维持现状。FY2027正式内阁预算案与最终国债发行计划截至2026-12-16尚未正式公布（通常12月下旬发布）</p>
                 </div>
               </div>
@@ -504,7 +542,7 @@
                   <div class="signal-rail-src">信源：<a href="https://ouster.gcs-web.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026" target="_blank" rel="noopener">Ouster, Inc. (SEC 10-Q) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://ouster.gcs-web.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026">Ouster Announces Results for the Third Quarter 2026</a></h3>
+                  <h2 class="signal-title"><a href="https://ouster.gcs-web.com/news-releases/news-release-details/ouster-announces-results-third-quarter-2026">Ouster Announces Results for the Third Quarter 2026</a></h2>
                   <p class="signal-takeaway">Official Ouster Q3 2026 earnings release on ouster.gcs-web.com reporting $59.3M revenue, over 27,000 lidar and camera sensors shipped, 43% GAAP gross margin, $14.2M GAAP net loss, and $421.2M total cash, restricted cash, and short…</p>
                 </div>
               </div>
@@ -519,7 +557,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.cbre.co.jp/insights/figures/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%93%E3%83%A5%E3%83%BC-2026%E5%B9%B4%E7%AC%AC3%E5%9B%9B%E5%8D%8A%E6%9C%9F" target="_blank" rel="noopener">CBRE Japan ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.cbre.co.jp/insights/figures/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%93%E3%83%A5%E3%83%BC-2026%E5%B9%B4%E7%AC%AC3%E5%9B%9B%E5%8D%8A%E6%9C%9F">ジャパンリテールマーケットビュー 2026年第3四半期</a></h3>
+                  <h2 class="signal-title"><a href="https://www.cbre.co.jp/insights/figures/%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%AA%E3%83%86%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%83%93%E3%83%A5%E3%83%BC-2026%E5%B9%B4%E7%AC%AC3%E5%9B%9B%E5%8D%8A%E6%9C%9F">ジャパンリテールマーケットビュー 2026年第3四半期</a></h2>
                   <p class="signal-takeaway">CBRE 2026Q3 日本零售市场报告（2026-10-30 发布）：仅统计全国 10 个主要都市核心商圈（含东京 4 个 prime 商圈：银座、表参道/原宿、新宿、涩谷，以及心斋桥、京都、神户、荣、天神等），其中银座、新宿、涩谷、心斋桥、神户 5 个区域 prime 空置率降至 0.0%；该披露不涵盖神奈川、埼玉、千叶三都县全域全部商铺的五年可比空置率序列</p>
                 </div>
               </div>
@@ -534,7 +572,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/gral-20261215.htm" target="_blank" rel="noopener">GRAIL ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/gral-20261215.htm">GRAIL, Inc. · SEC Form 8-K (2026-12-15)</a></h3>
+                  <h2 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1699031/000162828026079335/gral-20261215.htm">GRAIL, Inc. · SEC Form 8-K (2026-12-15)</a></h2>
                   <p class="signal-takeaway">法定披露主体：GRAIL, Inc. (CIK 0001699031)；表格：8-K；披露日期：2026-12-15。 8-K 事项代码：7.01,8.01,9.01</p>
                 </div>
               </div>
@@ -549,7 +587,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex10-1.htm" target="_blank" rel="noopener">SEC EDGAR 美股设备与硬科技大额合同公告（8-K ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex10-1.htm">Navitas Semiconductor Corp (NVTS) (8-K) — 重大合同/订单披露 (2026-12-15)</a></h3>
+                  <h2 class="signal-title"><a href="https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex10-1.htm">Navitas Semiconductor Corp (NVTS) (8-K) — 重大合同/订单披露 (2026-12-15)</a></h2>
                   <p class="signal-takeaway">SEC 8-K (Items: 1.01, 7.01, 9.01, SIC: 3674) | ... rchasing commitments. 1.6 “Created Supply Chain” means the tools, equipment, subcontracting arrangements and capacity implemented at the Lubbock facility using the Supply Chain Cr…</p>
                 </div>
               </div>
@@ -564,7 +602,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/3q26/3q26-caterpillar-inc-financial-results.pdf" target="_blank" rel="noopener">Caterpillar Inc. (SEC 10-Q) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/3q26/3q26-caterpillar-inc-financial-results.pdf">Caterpillar Reports Third-Quarter 2026 Results</a></h3>
+                  <h2 class="signal-title"><a href="https://www.caterpillar.com/content/dam/caterpillarDotCom/releases/3q26/3q26-caterpillar-inc-financial-results.pdf">Caterpillar Reports Third-Quarter 2026 Results</a></h2>
                   <p class="signal-takeaway">Caterpillar&#x27;s Q3 2026 earnings release reporting sales and revenues of $20.7 billion (+17% YoY vs. $17.6 billion in Q3 2025), GAAP EPS of $7.13 ($7.20 adjusted), 20.4% operating margin (20.6% adjusted), $4.4 billion enterprise ope…</p>
                 </div>
               </div>
@@ -579,7 +617,7 @@
                   <div class="signal-rail-src">信源：<a href="https://a16z.simplecast.com/episodes/ai-needs-a-new-capital-playbook-alan-waxman-XeHhP76J" target="_blank" rel="noopener">The a16z Show (a16z Podcast) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=AI%20%E8%B5%84%E6%9C%AC%E5%91%A8%E6%9C%9F%E9%87%8D%E6%9E%84%EF%BC%9AAlan%20Waxman%20%E6%8B%86%E8%A7%A3%202%2C000%20%E4%BA%BF%E7%BE%8E%E5%85%83%E8%8A%AF%E7%89%87%E5%BA%93%E5%AD%98%E9%94%99%E9%85%8D%E4%B8%8E%E7%AE%97%E5%8A%9B%E4%BF%A1%E7%94%A8%E9%9B%86%E4%B8%AD%E5%BA%A6%E4%B8%8A%E9%99%90.md">AI Needs a New Capital Playbook | Alan Waxman</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=AI%20%E8%B5%84%E6%9C%AC%E5%91%A8%E6%9C%9F%E9%87%8D%E6%9E%84%EF%BC%9AAlan%20Waxman%20%E6%8B%86%E8%A7%A3%202%2C000%20%E4%BA%BF%E7%BE%8E%E5%85%83%E8%8A%AF%E7%89%87%E5%BA%93%E5%AD%98%E9%94%99%E9%85%8D%E4%B8%8E%E7%AE%97%E5%8A%9B%E4%BF%A1%E7%94%A8%E9%9B%86%E4%B8%AD%E5%BA%A6%E4%B8%8A%E9%99%90.md">AI Needs a New Capital Playbook | Alan Waxman</a></h2>
                   <p class="signal-takeaway">Sixth Street co-founder and CEO Alan Waxman joins a16z General Partner David Haber to discuss why the capital intensity of AI is forcing Silicon Valley to rethink a playbook built for businesses where the marginal cost of adding a…</p>
                 </div>
               </div>
@@ -594,7 +632,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=cg-hhrSNXtg" target="_blank" rel="noopener">Y Combinator (Garry Tan &amp; Andy Fang) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=DoorDash%20%E8%81%94%E5%88%9B%20Andy%20Fang%20%E8%AE%BF%E8%B0%88%EF%BC%9AAI%20%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%AF%8F%E5%AD%A3%E5%BA%A6%E9%87%8D%E5%AF%BB%20PMF%E3%80%81%E9%AB%98%20Token%20%E9%A2%84%E7%AE%97%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%A4%96%E8%B4%AD%E9%97%A8%E6%A7%9B%E4%B8%8A%E7%A7%BB.md">AI Startups Need To Find Product Market Fit Every Quarter</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=DoorDash%20%E8%81%94%E5%88%9B%20Andy%20Fang%20%E8%AE%BF%E8%B0%88%EF%BC%9AAI%20%E5%88%9B%E4%B8%9A%E5%85%AC%E5%8F%B8%E6%AF%8F%E5%AD%A3%E5%BA%A6%E9%87%8D%E5%AF%BB%20PMF%E3%80%81%E9%AB%98%20Token%20%E9%A2%84%E7%AE%97%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%A4%96%E8%B4%AD%E9%97%A8%E6%A7%9B%E4%B8%8A%E7%A7%BB.md">AI Startups Need To Find Product Market Fit Every Quarter</a></h2>
                   <p class="signal-takeaway">DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations in two weeks that would once have taken a team an …</p>
                 </div>
               </div>
@@ -609,7 +647,7 @@
                   <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2606.12406v2" target="_blank" rel="noopener">arXiv:2606.12406v2 (CMU / FACTR 2) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=FACTR%202%EF%BC%88arXiv_2606.12406%EF%BC%89%EF%BC%9A%E7%BA%AF%E8%BD%AF%E4%BB%B6%E5%A4%96%E5%8A%9B%E7%9F%A9%E4%BC%B0%E8%AE%A1%20NEXT%20%E4%B8%8E%E6%8E%A5%E8%A7%A6%E5%89%8D%E9%87%8D%E9%87%87%E6%A0%B7%20FIRST%20%E8%B5%8B%E4%BA%88%E5%BB%89%E4%BB%B7%E6%9C%BA%E6%A2%B0%E8%87%82%E5%8A%9B%E6%84%9F%E7%9F%A5.md">FACTR 2: Learning External Force Sensing for Commodity Robot Arms Improves Policy Learning</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=FACTR%202%EF%BC%88arXiv_2606.12406%EF%BC%89%EF%BC%9A%E7%BA%AF%E8%BD%AF%E4%BB%B6%E5%A4%96%E5%8A%9B%E7%9F%A9%E4%BC%B0%E8%AE%A1%20NEXT%20%E4%B8%8E%E6%8E%A5%E8%A7%A6%E5%89%8D%E9%87%8D%E9%87%87%E6%A0%B7%20FIRST%20%E8%B5%8B%E4%BA%88%E5%BB%89%E4%BB%B7%E6%9C%BA%E6%A2%B0%E8%87%82%E5%8A%9B%E6%84%9F%E7%9F%A5.md">FACTR 2: Learning External Force Sensing for Commodity Robot Arms Improves Policy Learning</a></h2>
                   <p class="signal-takeaway">Contact-rich manipulation requires force sensitivity, but many robot arms lack dedicated force sensors due to their high cost. We present Neural External Torque Estimation (NEXT), a data-driven method that estimates external joint…</p>
                 </div>
               </div>
@@ -624,7 +662,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.a16z.news/p/investing-in-manifest" target="_blank" rel="noopener">Andreessen Horowitz (a16z) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=a16z%20%E9%A2%86%E6%8A%95%20Manifest%20%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E5%91%A8%E5%A4%84%E7%90%86%20600%20%E4%B8%87%E4%BA%BF%20Token%20%E7%9A%84%20Harbor%20%E6%A1%86%E6%9E%B6%E4%B8%8E%20Harbor%20Hub%20%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%BB%BA.md">Investing in Manifest</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=a16z%20%E9%A2%86%E6%8A%95%20Manifest%20%E7%A7%8D%E5%AD%90%E8%BD%AE%EF%BC%9A%E5%91%A8%E5%A4%84%E7%90%86%20600%20%E4%B8%87%E4%BA%BF%20Token%20%E7%9A%84%20Harbor%20%E6%A1%86%E6%9E%B6%E4%B8%8E%20Harbor%20Hub%20%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%BB%BA.md">Investing in Manifest</a></h2>
                   <p class="signal-takeaway">a16z announcement co-leading Manifest&#x27;s seed round, built by the Terminal-Bench / Harbor team to standardize agent evaluation harnesses; Harbor processes over 600T tokens and $400M in token spend per week across coding model evalu…</p>
                 </div>
               </div>
@@ -639,7 +677,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/s3-wal-conformance-tests" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/s3-wal-conformance-tests">tigrisdata/s3-wal-conformance-tests — Conformance suite for the object-store contract for shared-log workloads, derived from the LogDrive paper (OSDI &#x27;26)</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/s3-wal-conformance-tests">tigrisdata/s3-wal-conformance-tests — Conformance suite for the object-store contract for shared-log workloads, derived from the LogDrive paper (OSDI &#x27;26)</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Conformance suite for the object-store contract for shared-log workloads, derived from the LogDrive paper (OSDI &#x27;26) (Stars: 0, Language: Go)</p>
                 </div>
               </div>
@@ -654,7 +692,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/watch?v=CWBCiBqCdZU" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Scale%20AI%20CEO%20Jason%20Droege%20%E8%AE%BF%E8%B0%88%EF%BC%9A%E8%B6%85%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%B9%B4%E5%8C%96%E8%90%A5%E6%94%B6%E3%80%81%E5%89%8D%E6%B2%BF%E4%B8%93%E5%AE%B6%E6%95%B0%E6%8D%AE%E4%B8%8E%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%20%E6%9C%80%E5%90%8E%E4%B8%80%E5%85%AC%E9%87%8C.md">Scale CEO on what it takes to build good AI agents</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Scale%20AI%20CEO%20Jason%20Droege%20%E8%AE%BF%E8%B0%88%EF%BC%9A%E8%B6%85%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%B9%B4%E5%8C%96%E8%90%A5%E6%94%B6%E3%80%81%E5%89%8D%E6%B2%BF%E4%B8%93%E5%AE%B6%E6%95%B0%E6%8D%AE%E4%B8%8E%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%20%E6%9C%80%E5%90%8E%E4%B8%80%E5%85%AC%E9%87%8C.md">Scale CEO on what it takes to build good AI agents</a></h2>
                   <p class="signal-takeaway">Jason Droege, the new CEO of Scale AI, breaks down the company&#x27;s rare success story: becoming stronger after founder Alexandr Wang left for Meta in a $14.5 billion deal. Scale hit a billion-dollar run rate in Q4 while other AI sta…</p>
                 </div>
               </div>
@@ -669,7 +707,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.tigrisdata.com/blog/what-availability-sounds-like/" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.tigrisdata.com/blog/what-availability-sounds-like/">This is what 99.99% sounds like</a></h3>
+                  <h2 class="signal-title"><a href="https://www.tigrisdata.com/blog/what-availability-sounds-like/">This is what 99.99% sounds like</a></h2>
                   <p class="signal-takeaway">Most of us look at our metrics. We keep a Grafana tab open and trust that a red line will catch our eye. A few weeks ago I started thinking, is there a way to listen to our metrics? Could we make them sound like something you coul…</p>
                 </div>
               </div>
@@ -684,7 +722,7 @@
                   <div class="signal-rail-src">信源：<a href="https://openreview.net/group?id=robot-learning.org%2FCoRL%2F2026%2FConference" target="_blank" rel="noopener">CoRL Proceedings ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://openreview.net/group?id=robot-learning.org%2FCoRL%2F2026%2FConference">CoRL 2026 Conference Proceedings (10th Annual Conference on Robot Learning)</a></h3>
+                  <h2 class="signal-title"><a href="https://openreview.net/group?id=robot-learning.org%2FCoRL%2F2026%2FConference">CoRL 2026 Conference Proceedings (10th Annual Conference on Robot Learning)</a></h2>
                   <p class="signal-takeaway">Official OpenReview proceedings portal for CoRL 2026 (held November 9–11, 2026 in Austin, Texas), hosting accepted Orals, Spotlights, and Posters across robot learning.</p>
                 </div>
               </div>
@@ -699,7 +737,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.eqs-news.com/news/corporate/pgim-and-partners-group-launch-private-markets-multi-asset-fund/81a5b1f0-9e1d-402e-9bc3-e044bec1ad09_en" target="_blank" rel="noopener">EQS News 欧洲中小设备商大额订单公告（Ad-hoc ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.eqs-news.com/news/corporate/pgim-and-partners-group-launch-private-markets-multi-asset-fund/81a5b1f0-9e1d-402e-9bc3-e044bec1ad09_en">Partners Group AG: PGIM and Partners Group launch private markets multi-asset fund</a></h3>
+                  <h2 class="signal-title"><a href="https://www.eqs-news.com/news/corporate/pgim-and-partners-group-launch-private-markets-multi-asset-fund/81a5b1f0-9e1d-402e-9bc3-e044bec1ad09_en">Partners Group AG: PGIM and Partners Group launch private markets multi-asset fund</a></h2>
                   <p class="signal-takeaway">[Corporate] Partners Group AG (ISIN: CH0024608827) — PGIM and Partners Group launch private markets multi-asset fund | Partners Group / Key word(s): Funds PGIM and Partners Group launch private markets multi-asset fund 15.12.2026 …</p>
                 </div>
               </div>
@@ -714,7 +752,7 @@
                   <div class="signal-rail-src">信源：<a href="https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai" target="_blank" rel="noopener">Tutor Intelligence ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai">Building a 100-Robot Data Factory Toward Factory-Ready AI</a></h3>
+                  <h2 class="signal-title"><a href="https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai">Building a 100-Robot Data Factory Toward Factory-Ready AI</a></h2>
                   <p class="signal-takeaway">Announcement of Data Factory 1 (DF1) in Watertown, Massachusetts—a 100-robot farm of Sonny bimanual manipulators—alongside early results for TI-0, Tutor&#x27;s vision-language-action model trained entirely on DF1 data.</p>
                 </div>
               </div>
@@ -729,7 +767,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/mcp-oidc-provider" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/mcp-oidc-provider">tigrisdata/mcp-oidc-provider — Open-sourced mcp-oidc-provider: a minimal, vendor-neutral OIDC layer that sits between MCP clients and your upstream IdP (Auth0/Clerk/Okta).</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/mcp-oidc-provider">tigrisdata/mcp-oidc-provider — Open-sourced mcp-oidc-provider: a minimal, vendor-neutral OIDC layer that sits between MCP clients and your upstream IdP (Auth0/Clerk/Okta).</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Open-sourced mcp-oidc-provider: a minimal, vendor-neutral OIDC layer that sits between MCP clients and your upstream IdP (Auth0/Clerk/Okta). (Stars: 14, Language: TypeScript)</p>
                 </div>
               </div>
@@ -744,7 +782,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/storage" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/storage">tigrisdata/storage — Tigris is a globally distributed S3-compatible object storage service that provides low latency anywhere in the world, enabling developers to store and access any amount of data for a wide range of use cases.</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/storage">tigrisdata/storage — Tigris is a globally distributed S3-compatible object storage service that provides low latency anywhere in the world, enabling developers to store and access any amount of data for a wide range of use cases.</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Tigris is a globally distributed S3-compatible object storage service that provides low latency anywhere in the world, enabling developers to store and access any amount of data for a wide range of use cases. (Stars: 9…</p>
                 </div>
               </div>
@@ -759,7 +797,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/fdb-exporter" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/fdb-exporter">tigrisdata/fdb-exporter — Expose fdb metrics in Prometheus format</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/fdb-exporter">tigrisdata/fdb-exporter — Expose fdb metrics in Prometheus format</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Expose fdb metrics in Prometheus format (Stars: 23, Language: Go)</p>
                 </div>
               </div>
@@ -774,7 +812,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/skills" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/skills">tigrisdata/skills — Agent skills for interacting with object storage</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/skills">tigrisdata/skills — Agent skills for interacting with object storage</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Agent skills for interacting with object storage (Stars: 3, Language: Shell)</p>
                 </div>
               </div>
@@ -789,7 +827,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/tigrisfs" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/tigrisfs">tigrisdata/tigrisfs — High performance FUSE filesystem for AI workloads with S3 compatible backends</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/tigrisfs">tigrisdata/tigrisfs — High performance FUSE filesystem for AI workloads with S3 compatible backends</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：High performance FUSE filesystem for AI workloads with S3 compatible backends (Stars: 257, Language: Go)</p>
                 </div>
               </div>
@@ -804,7 +842,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/ocache" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/ocache">tigrisdata/ocache — A cache service that supports both in-memory and disk-based storage</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/ocache">tigrisdata/ocache — A cache service that supports both in-memory and disk-based storage</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：A cache service that supports both in-memory and disk-based storage (Stars: 3, Language: Go)</p>
                 </div>
               </div>
@@ -819,7 +857,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/fdb-profile-analyzer" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/fdb-profile-analyzer">tigrisdata/fdb-profile-analyzer — Analyze foundationdb profiles in clickhouse</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/fdb-profile-analyzer">tigrisdata/fdb-profile-analyzer — Analyze foundationdb profiles in clickhouse</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Analyze foundationdb profiles in clickhouse (Stars: 2, Language: Go)</p>
                 </div>
               </div>
@@ -834,7 +872,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/fs-correctness" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/fs-correctness">tigrisdata/fs-correctness — Differential POSIX correctness testing for macOS filesystems, with an APFS control baseline</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/fs-correctness">tigrisdata/fs-correctness — Differential POSIX correctness testing for macOS filesystems, with an APFS control baseline</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Differential POSIX correctness testing for macOS filesystems, with an APFS control baseline (Stars: 0, Language: Shell)</p>
                 </div>
               </div>
@@ -849,7 +887,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/auxesia" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/auxesia">tigrisdata/auxesia — An AI-native documentation server with search and skills built in</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/auxesia">tigrisdata/auxesia — An AI-native documentation server with search and skills built in</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：An AI-native documentation server with search and skills built in (Stars: 6, Language: Rust)</p>
                 </div>
               </div>
@@ -864,7 +902,7 @@
                   <div class="signal-rail-src">信源：<a href="https://claude.com/resources/articles/introducing-reseller-program" target="_blank" rel="noopener">Anthropic (Claude Resources) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%20%E5%90%AF%E5%8A%A8%E6%97%A5%E9%9F%A9%20Claude%20Partner%20Network%20%E7%BB%8F%E9%94%80%E5%95%86%E8%AE%A1%E5%88%92%EF%BC%9A9%20%E5%AE%B6%E5%A4%B4%E9%83%A8%20SI%20%E9%A6%96%E6%89%B9%E5%85%A5%E5%B1%80%EF%BC%8C%E6%97%A5%E6%9C%AC%E4%BC%81%E4%B8%9A%E5%AE%A2%E6%88%B7%E5%B9%B4%E5%A2%9E%E5%8D%81%E5%80%8D.md">Introducing the reseller program for the Claude Partner Network</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%20%E5%90%AF%E5%8A%A8%E6%97%A5%E9%9F%A9%20Claude%20Partner%20Network%20%E7%BB%8F%E9%94%80%E5%95%86%E8%AE%A1%E5%88%92%EF%BC%9A9%20%E5%AE%B6%E5%A4%B4%E9%83%A8%20SI%20%E9%A6%96%E6%89%B9%E5%85%A5%E5%B1%80%EF%BC%8C%E6%97%A5%E6%9C%AC%E4%BC%81%E4%B8%9A%E5%AE%A2%E6%88%B7%E5%B9%B4%E5%A2%9E%E5%8D%81%E5%80%8D.md">Introducing the reseller program for the Claude Partner Network</a></h2>
                   <p class="signal-takeaway">【AI产业与商业】一手信源：涉及 OnePWR Solutions；关联未决问题「The avalanche that hit m」</p>
                 </div>
               </div>
@@ -879,7 +917,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/objgit" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/objgit">tigrisdata/objgit — Git backed by object storage</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/objgit">tigrisdata/objgit — Git backed by object storage</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Git backed by object storage (Stars: 153, Language: Go)</p>
                 </div>
               </div>
@@ -894,7 +932,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/tigris-langgraph" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/tigris-langgraph">tigrisdata/tigris-langgraph — GitHub Repository Update</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/tigris-langgraph">tigrisdata/tigris-langgraph — GitHub Repository Update</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新： (Stars: 1, Language: Python)</p>
                 </div>
               </div>
@@ -909,7 +947,7 @@
                   <div class="signal-rail-src">信源：<a href="https://github.com/tigrisdata/fly-exporter" target="_blank" rel="noopener">Dropbox &amp; Tigris 官方博客 ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://github.com/tigrisdata/fly-exporter">tigrisdata/fly-exporter — Exposes fly machine state in prometheus format</a></h3>
+                  <h2 class="signal-title"><a href="https://github.com/tigrisdata/fly-exporter">tigrisdata/fly-exporter — Exposes fly machine state in prometheus format</a></h2>
                   <p class="signal-takeaway">GitHub 仓库更新：Exposes fly machine state in prometheus format (Stars: 0, Language: Go)</p>
                 </div>
               </div>
@@ -924,7 +962,7 @@
                   <div class="signal-rail-src">信源：<a href="https://arxiv.org/abs/2502.17432v2" target="_blank" rel="noopener">arXiv:2502.17432 · FACTR ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://arxiv.org/abs/2502.17432v2">FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning</a></h3>
+                  <h2 class="signal-title"><a href="https://arxiv.org/abs/2502.17432v2">FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning</a></h2>
                   <p class="signal-takeaway">Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. However, this force information, which is readily available in most robot arms, is not commonly used in te…</p>
                 </div>
               </div>
@@ -939,7 +977,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.youtube.com/shorts/vHfFV46xFJQ" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="https://www.youtube.com/shorts/vHfFV46xFJQ">AI CEO says agents can do the work of 10 extra hires</a></h3>
+                  <h2 class="signal-title"><a href="https://www.youtube.com/shorts/vHfFV46xFJQ">AI CEO says agents can do the work of 10 extra hires</a></h2>
                   <p class="signal-takeaway">Thanks to the show’s premier sponsors: Atlassian, Granola, and Mercury.</p>
                 </div>
               </div>

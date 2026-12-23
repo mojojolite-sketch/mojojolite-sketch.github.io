@@ -1,37 +1,5 @@
 RWCommon.initThemeSwitcher();
 
-const ARCHIVE = JSON.parse(document.getElementById('archive-data').textContent);
-const RECS = JSON.parse(document.getElementById('rec-data').textContent);
-const PORTAL_SECTORS = JSON.parse(document.getElementById('portal-sectors-data').textContent);
-const PORTAL_CHARTS = JSON.parse(document.getElementById('portal-charts-data').textContent || '[]');
-const CHART_BY_KEY = Object.fromEntries(PORTAL_CHARTS.map(c => [c.key, c]));
-const qInput = document.getElementById('archive-q');
-const resultsEl = document.getElementById('archive-results');
-const clearBtn = document.getElementById('archive-clear');
-let activeKind = 'blog';
-let activeEntityRole = 'all';
-let activeEntitySort = 'weight';
-let activeChartSector = 'all';
-const BLOG_PAGE_STEP = 10;
-const BLOG_LOAD_INCREMENT = 20;
-const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
-const BLOG_ITEMS = ARCHIVE.filter(item => item.kind === 'blog');
-const BLOG_DATE_COUNTS = new Map();
-let BLOG_UNDATED_COUNT = 0;
-for (const item of BLOG_ITEMS) {
-  const d = String(item.date || '').trim();
-  if (ISO_DATE_RE.test(d)) {
-    BLOG_DATE_COUNTS.set(d, (BLOG_DATE_COUNTS.get(d) || 0) + 1);
-  } else {
-    BLOG_UNDATED_COUNT += 1;
-  }
-}
-const BLOG_ISO_DATES = [...BLOG_DATE_COUNTS.keys()].sort((a, b) => b.localeCompare(a));
-const RECENT_BLOG_DATES = BLOG_ISO_DATES.slice(0, 5);
-let chartsPageSize = 12;
-let blogPageSize = BLOG_PAGE_STEP;
-let activeBlogDate = 'all';
-
 const escHtml = RWCommon.escHtml;
 
 (function initPortalConstellation() {
@@ -44,384 +12,525 @@ const escHtml = RWCommon.escHtml;
   } catch (_e) {
     return;
   }
-  window.PortalConstellation.mount({
+  const tipEl = document.getElementById('portal-constellation-tip');
+  const dockEl = document.getElementById('sector-dock');
+  const railFeedEl = document.getElementById('portal-rail-feed');
+  const panelEl = document.getElementById('portal-node-panel');
+  const api = window.PortalConstellation.mount({
     svgEl,
-    tipEl: document.getElementById('portal-constellation-tip'),
-    dockEl: document.getElementById('sector-dock'),
-    railFeedEl: document.getElementById('portal-rail-feed'),
-    panelEl: document.getElementById('portal-node-panel'),
+    tipEl,
+    dockEl,
+    railFeedEl,
+    panelEl,
     data: constellationData,
   });
-})();
 
-function fmtSummary(s, maxLen = 96) {
-  const str = String(s || '').trim();
-  if (!str) return '';
-  return str.length > maxLen ? str.slice(0, maxLen) + '…' : str;
-}
-
-function rowHtml(item, summary, showSec = true) {
-  const rawDate = String(item.date || '').trim();
-  const dateStr = rawDate && rawDate !== '日期未披露' ? rawDate : '';
-  return `
-    <tr>
-      <td class="r-badge">${escHtml(item.badge)}</td>
-      ${showSec ? `<td class="r-sec">${escHtml(item.sector)}${dateStr ? `<span class="r-date">${escHtml(dateStr)}</span>` : ''}</td>` : ''}
-      <td>
-        <a class="r-title" href="${escHtml(item.url)}">${escHtml(item.title)}</a>
-        ${summary ? '<span class="r-sum">' + escHtml(summary) + '</span>' : ''}
-      </td>
-    </tr>`;
-}
-
-function isEntityKind(kind) {
-  return kind === 'companies' || kind === 'people' || kind === 'funds' || kind === 'labs';
-}
-
-function entityCntLabel(item) {
-  if (item.articleCount > 0) return item.articleCount + '篇';
-  if (item.relCount > 0) return item.relCount + '边';
-  return '';
-}
-
-function entityHubCardHtml(item) {
-  return RWCommon.renderEntityHubCardHtml({
-    href: item.url,
-    titleAttr: (item.badge || '') + ' · ' + (item.sector || ''),
-    ecat: item.kind,
-    name: item.title,
-    stat: entityCntLabel(item),
-    meta: item.sector,
-    summary: fmtSummary(item.summary, 64),
-  });
-}
-
-function entityIdxItemHtml(item) {
-  const tip = (item.badge || '') + ' · ' + (item.sector || '') + (item.summary ? ' — ' + item.summary : '');
-  return RWCommon.renderEntityIdxItemHtml({
-    href: item.url,
-    titleAttr: tip,
-    ecat: item.kind,
-    name: item.title,
-    stat: entityCntLabel(item),
-  });
-}
-
-function renderPortalLivingPlate(c) {
-  const frames = c.frames || [];
-  if (!frames.length) return '';
-  const f0 = frames[0];
-  const darkCls = f0.isDark ? ' is-dark' : '';
-  const controlsHtml = frames.length > 1
-    ? `<div class="living-controls"><div class="living-nav"><button type="button" class="living-step" data-lp-prev aria-label="上一张图表">‹</button><span class="living-idx" data-lp-idx>1/${frames.length}</span><button type="button" class="living-step" data-lp-next aria-label="下一张图表">›</button></div><button type="button" class="living-zoom" data-lp-open>放大</button></div>`
-    : '';
-  return `<div class="living-plate${darkCls}" data-living-key="${escHtml(c.key)}" data-cur="0">`
-    + `<div class="living-stage" data-lp-open title="点击放大阅图">`
-    + `<div class="living-frame" style="height:160px;"><img src="${escHtml(f0.src)}" alt="${escHtml(c.title)}" width="${Number(f0.w) || 1200}" height="${Number(f0.h) || 675}" loading="lazy"></div>`
-    + `</div>`
-    + controlsHtml
-    + `</div>`;
-}
-
-function renderArchive() {
-  const q = qInput ? qInput.value.trim().toLowerCase() : '';
-  const hasActiveArchiveFilter = Boolean(q)
-    || (activeKind === 'blog' && activeBlogDate !== 'all')
-    || (activeKind === 'charts' && activeChartSector !== 'all')
-    || (activeKind === 'entity' && (activeEntityRole !== 'all' || activeEntitySort !== 'weight'));
-  clearBtn.style.display = hasActiveArchiveFilter ? 'inline-block' : 'none';
-
-  if (activeKind === 'charts') {
-    const qMatched = PORTAL_CHARTS.filter(c =>
-      !q || (c.title + ' ' + c.fullTitle + ' ' + c.source + ' ' + c.sector + ' ' + c.primaryTopic + ' ' + c.summary).toLowerCase().includes(q)
-    );
-    const secCounts = new Map();
-    for (const c of qMatched) {
-      secCounts.set(c.sector, (secCounts.get(c.sector) || 0) + 1);
-    }
-    const orderedSecs = [...secCounts.entries()].sort((a, b) => b[1] - a[1]);
-    const barHtml = '<div class="ent-bar">'
-      + '<div class="ent-subpills">'
-      + `<button type="button" class="ent-role-btn${activeChartSector === 'all' ? ' is-active' : ''}" data-csec="all">全部赛道 (${qMatched.length})</button>`
-      + orderedSecs.map(([sec, cnt]) =>
-          `<button type="button" class="ent-role-btn${activeChartSector === sec ? ' is-active' : ''}" data-csec="${escHtml(sec)}">${escHtml(sec)} (${cnt})</button>`
-        ).join('')
-      + '</div></div>';
-    const filtered = activeChartSector === 'all'
-      ? qMatched
-      : qMatched.filter(c => c.sector === activeChartSector);
-    if (!filtered.length) {
-      resultsEl.innerHTML = barHtml + '<p class="archive-empty-note">没有匹配的专题附图。换一个关键词或切换赛道再试。</p>';
-    } else {
-      const shown = filtered.slice(0, chartsPageSize);
-      const cardsHtml = shown.map(c =>
-        `<article class="dispatch-article">`
-        + `<div class="dispatch-meta"><span>${escHtml(c.sector)} · ${escHtml(c.source)}</span><span>${escHtml(c.date)}</span></div>`
-        + `<h3 class="dispatch-title"><a href="${escHtml(c.blogUrl)}">${escHtml(c.title)}</a></h3>`
-        + `<div class="dispatch-body">${renderPortalLivingPlate(c)}<p>${escHtml(fmtSummary(c.summary, 180))}</p></div>`
-        + (c.originUrl ? `<div class="dispatch-foot"><a href="${escHtml(c.originUrl)}" target="_blank" rel="noopener">原件 ↗</a></div>` : '')
-        + `</article>`
-      ).join('');
-      const moreHtml = filtered.length > shown.length
-        ? `<div class="charts-more-bar"><button type="button" class="ent-role-btn" id="charts-load-more">展开更多专题附图（剩余 ${filtered.length - shown.length} 篇） ↓</button></div>`
-        : '';
-      resultsEl.innerHTML = barHtml + `<div class="broadsheet-columns" id="portal-charts-gallery">${cardsHtml}</div>` + moreHtml;
-    }
-    resultsEl.querySelectorAll('[data-csec]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activeChartSector = btn.getAttribute('data-csec') || 'all';
-        chartsPageSize = 12;
-        renderArchive();
-      });
-    });
-    resultsEl.querySelector('#charts-load-more')?.addEventListener('click', () => {
-      chartsPageSize += 18;
-      renderArchive();
-    });
-    return;
-  }
-
-  if (activeKind === 'entity') {
-    const allEnts = ARCHIVE.filter(item => isEntityKind(item.kind));
-    const roleMatched = allEnts.filter(item => {
-      if (activeEntityRole === 'org') return item.kind === 'funds' || item.kind === 'labs';
-      if (activeEntityRole === 'companies' || activeEntityRole === 'people') return item.kind === activeEntityRole;
-      return true;
-    });
-    const filtered = roleMatched.filter(item =>
-      !q || (item.title + ' ' + item.summary + ' ' + item.sector + ' ' + item.badge).toLowerCase().includes(q)
-    );
-    const ordered = [...filtered].sort((a, b) => {
-      if (activeEntitySort === 'alpha') return String(a.title || '').localeCompare(String(b.title || ''), 'zh-Hans-CN');
-      return (b.weight || 0) - (a.weight || 0) || (b.articleCount || 0) - (a.articleCount || 0) || String(a.title || '').localeCompare(String(b.title || ''));
-    });
-    const rCounts = {
-      all: allEnts.length,
-      companies: allEnts.filter(x => x.kind === 'companies').length,
-      people: allEnts.filter(x => x.kind === 'people').length,
-      org: allEnts.filter(x => x.kind === 'funds' || x.kind === 'labs').length,
+  // Anchored floating hub card positioner & dismissal
+  if (panelEl) {
+    let cardRaf = 0;
+    const triggerBloom = () => {
+      panelEl.classList.remove('is-blooming');
+      void panelEl.offsetWidth;
+      panelEl.classList.add('is-blooming');
     };
-    const barHtml = '<div class="ent-bar">'
-      + '<div class="ent-subpills">'
-      + `<button type="button" class="ent-role-btn${activeEntityRole === 'all' ? ' is-active' : ''}" data-erole="all">全部 (${rCounts.all})</button>`
-      + `<button type="button" class="ent-role-btn${activeEntityRole === 'companies' ? ' is-active' : ''}" data-erole="companies">公司 (${rCounts.companies})</button>`
-      + `<button type="button" class="ent-role-btn${activeEntityRole === 'people' ? ' is-active' : ''}" data-erole="people">人物 (${rCounts.people})</button>`
-      + `<button type="button" class="ent-role-btn${activeEntityRole === 'org' ? ' is-active' : ''}" data-erole="org">基金与实验室 (${rCounts.org})</button>`
-      + '</div>'
-      + `<div class="ent-subpills">`
-      + `<button type="button" class="ent-role-btn${activeEntitySort === 'weight' ? ' is-active' : ''}" data-esort="weight">按权重</button>`
-      + `<button type="button" class="ent-role-btn${activeEntitySort === 'alpha' ? ' is-active' : ''}" data-esort="alpha">A–Z</button>`
-      + '</div></div>';
+    const positionCard = (shouldBloom) => {
+      if (panelEl.hidden || !panelEl.classList.contains('is-floating-card')) {
+        panelEl.classList.remove('is-blooming');
+        return;
+      }
+      const vw = window.innerWidth || 1280;
+      const vh = window.innerHeight || 900;
+      if (vw <= 640) {
+        panelEl.style.left = '';
+        panelEl.style.top = '';
+        panelEl.style.transformOrigin = 'center bottom';
+        if (shouldBloom) triggerBloom();
+        return;
+      }
+      const hubBead = svgEl.querySelector('.cs-hub-g.is-active .cs-hub-bead');
+      if (!hubBead) return;
+      const ar = hubBead.getBoundingClientRect();
+      const cardW = Math.min(322, vw - 32);
+      const maxH = Math.min(388, Math.max(200, vh - 96));
+      const estH = Math.min(maxH, Math.max(180, panelEl.scrollHeight || 280));
+      const gap = 16;
+      let left = 16;
+      let origin = 'left ';
+      if (ar.right + gap + cardW <= vw - 16) {
+        left = ar.right + gap;
+        origin = 'left ';
+      } else if (ar.left - gap - cardW >= 16) {
+        left = ar.left - gap - cardW;
+        origin = 'right ';
+      } else {
+        left = Math.max(16, Math.min(vw - cardW - 16, ar.left + ar.width * 0.5 - cardW * 0.5));
+        origin = 'center ';
+      }
+      const cy = ar.top + ar.height * 0.5;
+      const top = Math.max(60, Math.min(vh - estH - 18, cy - 48));
+      origin += Math.round(Math.max(12, Math.min(estH - 12, cy - top))) + 'px';
+      panelEl.style.left = Math.round(left) + 'px';
+      panelEl.style.top = Math.round(top) + 'px';
+      panelEl.style.transformOrigin = origin;
+      if (shouldBloom) triggerBloom();
+    };
+    window.rwPortalPositionCard = positionCard;
 
-    let bodyHtml = '';
-    if (!ordered.length) {
-      bodyHtml = '<p class="archive-empty-note">没有匹配的主体。换一个公司、人物或技术关键词再试。</p>';
-    } else if (!q && activeEntitySort === 'weight' && ordered.length > 20) {
-      const hubs = ordered.slice(0, 20);
-      const rest = ordered.slice(20);
-      bodyHtml = '<div class="ent-subhead">核心枢纽 · Top 20</div>'
-        + '<div class="ent-hub-grid">' + hubs.map(entityHubCardHtml).join('') + '</div>'
-        + `<div class="ent-subhead">书末索引 · 其余 ${rest.length} 项</div>`
-        + '<div class="ent-book-index">' + rest.map(entityIdxItemHtml).join('') + '</div>';
-    } else if (q && ordered.length <= 12) {
-      bodyHtml = `<div class="ent-subhead">命中主体（${ordered.length}）</div>`
-        + '<div class="ent-hub-grid">' + ordered.map(entityHubCardHtml).join('') + '</div>';
-    } else {
-      bodyHtml = `<div class="ent-subhead">主体索引（${ordered.length}）</div>`
-        + '<div class="ent-book-index">' + ordered.map(entityIdxItemHtml).join('') + '</div>';
-    }
-    resultsEl.innerHTML = barHtml + bodyHtml;
-    resultsEl.querySelectorAll('[data-erole]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activeEntityRole = btn.getAttribute('data-erole') || 'all';
-        renderArchive();
+    const scheduleReposition = () => {
+      if (panelEl.hidden || !panelEl.classList.contains('is-floating-card')) return;
+      if (cardRaf) cancelAnimationFrame(cardRaf);
+      cardRaf = requestAnimationFrame(() => {
+        cardRaf = 0;
+        positionCard(false);
       });
+    };
+    window.addEventListener('resize', scheduleReposition, { passive: true });
+    window.addEventListener('scroll', scheduleReposition, { passive: true });
+
+    document.addEventListener('click', (ev) => {
+      if (panelEl.hidden) return;
+      const t = ev.target;
+      if (!t || !t.closest || !t.isConnected) return;
+      if (t.closest('#portal-node-panel') || t.closest('.cs-hub-g') || t.closest('.sec-chip')) return;
+      if (t.closest('#portal-constellation-svg') || t.closest('.cos-zoom-bar')) return;
+      if (api && typeof api.clear === 'function') api.clear();
     });
-    resultsEl.querySelectorAll('[data-esort]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activeEntitySort = btn.getAttribute('data-esort') || 'weight';
-        renderArchive();
-      });
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape' && !panelEl.hidden) {
+        if (api && typeof api.clear === 'function') api.clear();
+      }
     });
-    return;
   }
 
-  if (activeKind === 'blog') {
-    const qMatched = BLOG_ITEMS.filter(item =>
-      !q || (item.title + ' ' + item.summary + ' ' + item.sector + ' ' + item.badge + ' ' + (item.date || '')).toLowerCase().includes(q)
-    );
-    const qDateCounts = new Map();
-    let qUndatedCount = 0;
-    for (const item of qMatched) {
-      const d = String(item.date || '').trim();
-      if (ISO_DATE_RE.test(d)) {
-        qDateCounts.set(d, (qDateCounts.get(d) || 0) + 1);
-      } else {
-        qUndatedCount += 1;
-      }
-    }
-    const curDateIdx = BLOG_ISO_DATES.indexOf(activeBlogDate);
-    const prevDisabled = !BLOG_ISO_DATES.length
-      || activeBlogDate === 'undated'
-      || curDateIdx >= BLOG_ISO_DATES.length - 1;
-    const nextDisabled = !BLOG_ISO_DATES.length
-      || activeBlogDate === 'all'
-      || activeBlogDate === 'undated'
-      || curDateIdx <= 0;
-    const chipsHtml = RECENT_BLOG_DATES.map(d => {
-      const cnt = qDateCounts.get(d) || 0;
-      const shortD = d.slice(5);
-      return `<button type="button" class="ent-role-btn${activeBlogDate === d ? ' is-active' : ''}" data-bdate="${escHtml(d)}">${escHtml(shortD)} (${cnt})</button>`;
-    }).join('');
-    const selectOptsHtml = `<option value="all"${activeBlogDate === 'all' ? ' selected' : ''}>全部日期 (${qMatched.length})</option>`
-      + BLOG_ISO_DATES.map(d => {
-          const cnt = qDateCounts.get(d) || 0;
-          return `<option value="${escHtml(d)}"${activeBlogDate === d ? ' selected' : ''}>${escHtml(d)} (${cnt})</option>`;
-        }).join('')
-      + (BLOG_UNDATED_COUNT > 0
-          ? `<option value="undated"${activeBlogDate === 'undated' ? ' selected' : ''}>日期未披露 (${qUndatedCount})</option>`
-          : '');
-    const barHtml = '<div class="ent-bar blog-date-bar">'
-      + '<div class="ent-subpills">'
-      + `<button type="button" class="ent-role-btn${activeBlogDate === 'all' ? ' is-active' : ''}" data-bdate="all">全部 (${qMatched.length})</button>`
-      + chipsHtml
-      + '</div>'
-      + '<div class="blog-date-nav">'
-      + `<button type="button" class="ent-role-btn blog-date-step" id="blog-date-prev"${prevDisabled ? ' disabled' : ''}>‹ 前一天</button>`
-      + `<select id="blog-date-select" class="blog-date-select" aria-label="按日期筛选导读">${selectOptsHtml}</select>`
-      + `<button type="button" class="ent-role-btn blog-date-step" id="blog-date-next"${nextDisabled ? ' disabled' : ''}>后一天 ›</button>`
-      + '</div></div>';
-    const filtered = activeBlogDate === 'all'
-      ? qMatched
-      : activeBlogDate === 'undated'
-        ? qMatched.filter(item => !ISO_DATE_RE.test(String(item.date || '').trim()))
-        : qMatched.filter(item => String(item.date || '').trim() === activeBlogDate);
-    let bodyHtml = '';
-    if (!filtered.length) {
-      bodyHtml = '<p class="archive-empty-note">该日期或筛选条件下暂无导读。可切换日期或点击「全部」。</p>';
-    } else {
-      const cap = blogPageSize;
-      const moreBlogsHtml = filtered.length > cap
-        ? `<div class="charts-more-bar"><button type="button" class="ent-role-btn" id="blogs-load-more">展开更多导读（已显示 ${cap} / 共 ${filtered.length} 条） ↓</button></div>`
-        : '';
-      bodyHtml = '<table class="res-table"><tbody>'
-        + filtered.slice(0, cap).map(item => rowHtml(item, fmtSummary(item.summary, 96))).join('')
-        + '</tbody></table>'
-        + moreBlogsHtml;
-    }
-    resultsEl.innerHTML = barHtml + bodyHtml;
-    resultsEl.querySelectorAll('[data-bdate]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        activeBlogDate = btn.getAttribute('data-bdate') || 'all';
-        blogPageSize = BLOG_PAGE_STEP;
-        renderArchive();
-      });
-    });
-    resultsEl.querySelector('#blog-date-select')?.addEventListener('change', (ev) => {
-      activeBlogDate = ev.target.value || 'all';
-      blogPageSize = BLOG_PAGE_STEP;
-      renderArchive();
-    });
-    resultsEl.querySelector('#blog-date-prev')?.addEventListener('click', () => {
-      if (!BLOG_ISO_DATES.length || activeBlogDate === 'undated') return;
-      if (activeBlogDate === 'all') {
-        activeBlogDate = BLOG_ISO_DATES[0];
-      } else {
-        const idx = BLOG_ISO_DATES.indexOf(activeBlogDate);
-        if (idx >= 0 && idx < BLOG_ISO_DATES.length - 1) activeBlogDate = BLOG_ISO_DATES[idx + 1];
-      }
-      blogPageSize = BLOG_PAGE_STEP;
-      renderArchive();
-    });
-    resultsEl.querySelector('#blog-date-next')?.addEventListener('click', () => {
-      const idx = BLOG_ISO_DATES.indexOf(activeBlogDate);
-      if (idx > 0) {
-        activeBlogDate = BLOG_ISO_DATES[idx - 1];
-        blogPageSize = BLOG_PAGE_STEP;
-        renderArchive();
-      }
-    });
-    resultsEl.querySelector('#blogs-load-more')?.addEventListener('click', () => {
-      blogPageSize += BLOG_LOAD_INCREMENT;
-      renderArchive();
-    });
-    return;
-  }
+  // Constellation zoom, pan, semantic LOD, and clickable article labels
+  const baseW = Number(constellationData.w || 1000);
+  const baseH = Number(constellationData.h || 640);
+  const hubs = constellationData.hubs || [];
+  const arts = constellationData.articles || [];
+  const gridBg = svgEl.closest('.cos-grid-bg');
+  const SVG_NS = 'http://www.w3.org/2000/svg';
 
-  const filtered = ARCHIVE.filter(item => {
-    if (item.kind === 'deep_dive') return false;
-    const qMatch = !q || (item.title + ' ' + item.summary + ' ' + item.sector + ' ' + item.badge).toLowerCase().includes(q);
-    return qMatch;
+  const zoomG = document.createElementNS(SVG_NS, 'g');
+  zoomG.setAttribute('id', 'm1-zoom-g');
+  ['pc-wash-layer', 'pc-fil-layer', 'pc-vec-layer', 'pc-stars-layer', 'pc-hubs-layer', 'pc-labels-layer'].forEach((lid) => {
+    const node = svgEl.querySelector('#' + lid);
+    if (node) zoomG.appendChild(node);
   });
-  if (filtered.length === 0) {
-    resultsEl.innerHTML = '<p class="archive-empty-note">没有匹配条目。换一个公司、人物或技术关键词再试。</p>';
-    return;
-  }
-  const cap = 80;
-  const moreHtml = filtered.length > cap
-    ? `<p class="archive-empty-note">显示前 ${cap} 条，共匹配 ${filtered.length} 条。继续输入关键词可缩小范围。</p>`
-    : '';
-  resultsEl.innerHTML = '<table class="res-table"><tbody>' + filtered.slice(0, cap).map(item => rowHtml(item, fmtSummary(item.summary, 96))).join('') + '</tbody></table>'
-    + moreHtml;
-}
+  const artLabelsLayer = document.createElementNS(SVG_NS, 'g');
+  artLabelsLayer.setAttribute('id', 'pc-art-labels-layer');
+  const labelsLayer = zoomG.querySelector('#pc-labels-layer');
+  if (labelsLayer) zoomG.insertBefore(artLabelsLayer, labelsLayer);
+  else zoomG.appendChild(artLabelsLayer);
+  svgEl.appendChild(zoomG);
 
-qInput?.addEventListener('input', () => {
-  blogPageSize = BLOG_PAGE_STEP;
-  chartsPageSize = 12;
-  renderArchive();
-});
-for (const btn of document.querySelectorAll('#archive-pills button[data-kind]')) {
-  btn.addEventListener('click', () => {
-    const k = btn.getAttribute('data-kind');
-    if (k === 'clear') {
-      activeKind = 'blog';
-      activeEntityRole = 'all';
-      activeEntitySort = 'weight';
-      activeChartSector = 'all';
-      activeBlogDate = 'all';
-      chartsPageSize = 12;
-      blogPageSize = BLOG_PAGE_STEP;
-      if (qInput) qInput.value = '';
-      document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b.getAttribute('data-kind') === 'blog'));
-      renderArchive();
+  const lblNodes = Array.from(zoomG.querySelectorAll('#pc-labels-layer .cs-hub-lbl'));
+  const hubNodes = Array.from(zoomG.querySelectorAll('#pc-hubs-layer .cs-hub-g'));
+  const starNodes = Array.from(zoomG.querySelectorAll('#pc-stars-layer .cs-star'));
+  const filHubNodes = Array.from(zoomG.querySelectorAll('#pc-fil-layer .cs-fil-hub'));
+  const filArtNodes = Array.from(zoomG.querySelectorAll('#pc-fil-layer .cs-fil-art'));
+  const baseStarRs = starNodes.map((c, i) => Number(c.getAttribute('r') || (arts[i] && arts[i].r) || 1.8));
+  const baseBeadRs = hubNodes.map((g) => {
+    const b = g.querySelector('.cs-hub-bead');
+    return b ? Number(b.getAttribute('r') || 5) : 5;
+  });
+  const restFlags = hubs.map((h) => Boolean(h.showLbl));
+
+  let zoom = 1;
+  let tx = 0;
+  let ty = 0;
+  const MIN_Z = 1;
+  const MAX_Z = 3.8;
+
+  const readoutEl = document.getElementById('cos-zoom-readout');
+  const resetBtn = document.getElementById('cos-zoom-reset');
+  const hintEl = document.getElementById('cos-zoom-hint');
+  const zoomInBtn = document.getElementById('cos-zoom-in');
+  const zoomOutBtn = document.getElementById('cos-zoom-out');
+
+  const clientToSvgPt = (cx, cy) => {
+    const ctm = svgEl.getScreenCTM ? svgEl.getScreenCTM() : null;
+    if (!ctm || typeof svgEl.createSVGPoint !== 'function') {
+      const sr = svgEl.getBoundingClientRect();
+      return {
+        x: ((cx - sr.left) / Math.max(1, sr.width)) * baseW,
+        y: ((cy - sr.top) / Math.max(1, sr.height)) * baseH,
+      };
+    }
+    const pt = svgEl.createSVGPoint();
+    pt.x = cx;
+    pt.y = cy;
+    const res = pt.matrixTransform(ctm.inverse());
+    return { x: res.x, y: res.y };
+  };
+
+  const getVisibleSvgBounds = () => {
+    const sr = svgEl.getBoundingClientRect();
+    const tl = clientToSvgPt(sr.left, sr.top);
+    const br = clientToSvgPt(sr.right, sr.bottom);
+    return { l: tl.x, t: tl.y, r: br.x, b: br.y, w: br.x - tl.x, h: br.y - tl.y };
+  };
+
+  const estW = (str, fs) => {
+    let w = 0;
+    for (let i = 0; i < str.length; i++) w += str.charCodeAt(i) > 127 ? fs * 1.02 : fs * 0.56;
+    return w + fs * 1.25;
+  };
+
+  const shortArtLabel = (raw, maxChars) => {
+    let s = String(raw || '').trim();
+    s = s.replace(/^@[A-Za-z0-9_]+\s*(?:\([^)]*\))?[：:]\s*/, '');
+    s = s.replace(/\s+/g, ' ');
+    if (s.length <= maxChars) return s;
+    return s.slice(0, maxChars - 1).trim() + '…';
+  };
+
+  const clampPan = () => {
+    const vis = getVisibleSvgBounds();
+    if (zoom <= 1.001) {
+      zoom = 1;
+      tx = 0;
+      ty = 0;
       return;
     }
-    activeKind = k;
-    document.querySelectorAll('#archive-pills button').forEach(b => b.classList.toggle('active', b === btn));
-    renderArchive();
-  });
-}
-renderArchive();
+    const spanW = baseW * zoom;
+    const spanH = baseH * zoom;
+    if (spanW <= vis.w + 0.5) tx = vis.l + (vis.w - spanW) * 0.5;
+    else tx = Math.min(vis.l, Math.max(vis.r - spanW, tx));
+    if (spanH <= vis.h + 0.5) ty = vis.t + (vis.h - spanH) * 0.5;
+    else ty = Math.min(vis.t, Math.max(vis.b - spanH, ty));
+  };
 
-RWCommon.initLivingCharts({
-  chartMap: CHART_BY_KEY,
-  onReadBlog: function (st) {
-    if (st && st.blogUrl) window.location.href = st.blogUrl;
-  },
-});
+  const updateLOD = () => {
+    const isMob = (window.innerWidth || 1280) <= 640;
+    const sr = svgEl.getBoundingClientRect();
+    const scale = (sr.width && sr.width > 80 ? sr.width : Math.max(300, (window.innerWidth || 390) - 24)) / baseW;
+    const baseFs = isMob ? Math.min(25, Math.max(10.2, 9.6 / scale)) : 10.2;
+    const invFont = 1 / Math.pow(zoom, 0.72);
+    const fs = Math.max(3.8, baseFs * invFont);
+    const sw = Math.max(0.85, (isMob ? 3.8 : 2.2) * invFont);
+    const showCounts = zoom >= 2.05;
+    const tier = zoom >= 2.05 ? 3 : (zoom >= 1.45 ? 2 : 1);
+
+    const beadFactor = 1 / Math.pow(zoom, 0.52);
+    const starFactor = 1 / Math.pow(zoom, 0.44);
+    const starOp = zoom >= 2.25 ? '0.72' : (zoom >= 1.7 ? '0.56' : '');
+    hubNodes.forEach((g, idx) => {
+      const b = g.querySelector('.cs-hub-bead');
+      if (b) b.setAttribute('r', (baseBeadRs[idx] * beadFactor).toFixed(2));
+    });
+    starNodes.forEach((c, idx) => {
+      c.setAttribute('r', (baseStarRs[idx] * starFactor).toFixed(2));
+      c.style.opacity = starOp;
+    });
+
+    const filHubOp = tier === 3 ? 'rgba(28, 32, 30, 0.13)' : (tier === 2 ? 'rgba(28, 32, 30, 0.095)' : 'rgba(28, 32, 30, 0.075)');
+    const filArtOp = tier === 3 ? 'rgba(28, 32, 30, 0.09)' : (tier === 2 ? 'rgba(28, 32, 30, 0.064)' : 'rgba(28, 32, 30, 0.048)');
+    const filW = Math.max(0.35, 0.9 / Math.pow(zoom, 0.58));
+    const artW = Math.max(0.28, 0.65 / Math.pow(zoom, 0.58));
+    filHubNodes.forEach((el) => { el.style.stroke = filHubOp; el.style.strokeWidth = filW.toFixed(2) + 'px'; });
+    filArtNodes.forEach((el) => { el.style.stroke = filArtOp; el.style.strokeWidth = artW.toFixed(2) + 'px'; });
+
+    const vis = getVisibleSvgBounds();
+    const vx0 = (vis.l - tx) / zoom;
+    const vy0 = (vis.t - ty) / zoom;
+    const vx1 = (vis.r - tx) / zoom;
+    const vy1 = (vis.b - ty) / zoom;
+
+    const rankedIdx = hubs.map((_h, i) => i).sort((a, b) => {
+      const ha = hubs[a], hb = hubs[b];
+      if (tier === 1 && !isMob) {
+        return (restFlags[b] ? 1 : 0) - (restFlags[a] ? 1 : 0) || (hb.cnt - ha.cnt);
+      }
+      const ta = ha.short && !/(?:…|\.\.)$/.test(ha.short) ? 1 : 0;
+      const tb = hb.short && !/(?:…|\.\.)$/.test(hb.short) ? 1 : 0;
+      return (restFlags[b] ? 1 : 0) - (restFlags[a] ? 1 : 0)
+        || ((hb.cross ? 1 : 0) - (ha.cross ? 1 : 0))
+        || (tb - ta)
+        || (hb.cnt - ha.cnt);
+    });
+
+    const maxHubLabels = tier === 3 ? 48 : (tier === 2 ? 30 : (isMob ? 8 : 16));
+    const placed = [];
+    let shownHubs = 0;
+
+    lblNodes.forEach((lbl, idx) => {
+      const h = hubs[idx];
+      if (!h) return;
+      lbl.classList.remove('is-lod-rest', 'is-mob-rest');
+      lbl.style.fontSize = fs.toFixed(2) + 'px';
+      lbl.style.strokeWidth = sw.toFixed(2) + 'px';
+      lbl.textContent = showCounts ? (h.short + ' · ' + h.cnt) : h.short;
+    });
+
+    if (tier === 1 && !isMob) {
+      lblNodes.forEach((lbl, idx) => {
+        if (!restFlags[idx]) return;
+        const h = hubs[idx];
+        if (!h) return;
+        const lw = estW(lbl.textContent || h.short, fs);
+        const lh = fs * 1.65;
+        const cy = Number(lbl.getAttribute('y') || h.lblY);
+        placed.push([h.x - lw * 0.5, cy - lh * 0.65, h.x + lw * 0.5, cy + lh * 0.35]);
+        lbl.classList.add('is-lod-rest');
+      });
+    } else {
+      rankedIdx.forEach((idx) => {
+        if (shownHubs >= maxHubLabels) return;
+        const h = hubs[idx];
+        const lbl = lblNodes[idx];
+        if (!h || !lbl) return;
+        if (tier === 1 && isMob && !restFlags[idx]) return;
+        if (tier === 2 && !restFlags[idx] && !h.cross && h.cnt < 3) return;
+        const txt = lbl.textContent || h.short;
+        const lw = estW(txt, fs);
+        const lh = fs * (isMob ? 1.48 : 1.65);
+        const pad = fs * (isMob ? 0.45 : 0.35);
+        const hr = baseBeadRs[idx] * beadFactor;
+        const cands = [h.y - hr - fs * 0.65, h.y + hr + fs * 1.1];
+        for (let ci = 0; ci < cands.length; ci++) {
+          const cy = cands[ci];
+          const x1 = h.x - lw * 0.5, x2 = h.x + lw * 0.5;
+          const y1 = cy - lh * 0.65, y2 = cy + lh * 0.35;
+          if (x1 < vx0 + 6 || x2 > vx1 - 6 || y1 < vy0 + 6 || y2 > vy1 - 6) continue;
+          let hit = false;
+          for (let pi = 0; pi < placed.length; pi++) {
+            const b = placed[pi];
+            if (!(x2 + pad < b[0] || x1 - pad > b[2] || y2 + pad < b[1] || y1 - pad > b[3])) {
+              hit = true;
+              break;
+            }
+          }
+          if (!hit) {
+            placed.push([x1, y1, x2, y2]);
+            lbl.setAttribute('y', cy.toFixed(1));
+            lbl.classList.add('is-lod-rest');
+            shownHubs += 1;
+            break;
+          }
+        }
+      });
+    }
+
+    artLabelsLayer.innerHTML = '';
+    if (!isMob && zoom >= 1.70) {
+      const artBudget = zoom >= 2.25 ? 32 : 18;
+      const maxChars = zoom >= 2.25 ? 16 : 12;
+      const showDate = zoom >= 2.25;
+      const artFs = Math.max(3.2, 8.8 / Math.pow(zoom, 0.78));
+      const artSw = Math.max(0.32, 0.95 / Math.pow(zoom, 0.78));
+      const artPad = artFs * 0.52;
+      const artLh = artFs * 1.62;
+
+      const candsArt = arts.filter((a) => (
+        a.x >= vx0 + 10 && a.x <= vx1 - 10 && a.y >= vy0 + 10 && a.y <= vy1 - 10
+      )).sort((a, b) => {
+        const da = /^\d{4}-\d{2}-\d{2}$/.test(a.date || '') ? a.date : '';
+        const db = /^\d{4}-\d{2}-\d{2}$/.test(b.date || '') ? b.date : '';
+        if (db !== da) return db.localeCompare(da);
+        return (b.r || 0) - (a.r || 0);
+      });
+
+      let shownArt = 0;
+      for (let ai = 0; ai < candsArt.length && shownArt < artBudget; ai++) {
+        const art = candsArt[ai];
+        const shortT = shortArtLabel(art.title, maxChars);
+        const dm = /^\d{4}-(\d{2})-(\d{2})$/.exec(art.date || '');
+        const dateTag = (showDate && dm) ? (' · ' + dm[1] + '.' + dm[2]) : '';
+        const fullStr = shortT + dateTag;
+        const alw = estW(fullStr, artFs);
+        const ar = (art.r || 1.8) * starFactor;
+        let acy = art.y - ar - artFs * 0.52;
+        const ax1 = art.x - alw * 0.5, ax2 = art.x + alw * 0.5;
+        let ay1 = acy - artLh * 0.65, ay2 = acy + artLh * 0.35;
+        if (ax1 < vx0 + 6 || ax2 > vx1 - 6 || ay1 < vy0 + 6 || ay2 > vy1 - 6) {
+          acy = art.y + ar + artFs * 1.05;
+          ay1 = acy - artLh * 0.65;
+          ay2 = acy + artLh * 0.35;
+          if (ax1 < vx0 + 6 || ax2 > vx1 - 6 || ay1 < vy0 + 6 || ay2 > vy1 - 6) continue;
+        }
+        let aHit = false;
+        for (let pIdx = 0; pIdx < placed.length; pIdx++) {
+          const pb = placed[pIdx];
+          if (!(ax2 + artPad < pb[0] || ax1 - artPad > pb[2] || ay2 + artPad < pb[1] || ay1 - artPad > pb[3])) {
+            aHit = true;
+            break;
+          }
+        }
+        if (aHit) continue;
+        placed.push([ax1, ay1, ax2, ay2]);
+        const txtEl = document.createElementNS(SVG_NS, 'text');
+        txtEl.setAttribute('class', 'cs-art-lbl');
+        txtEl.setAttribute('x', art.x.toFixed(1));
+        txtEl.setAttribute('y', acy.toFixed(1));
+        txtEl.setAttribute('text-anchor', 'middle');
+        txtEl.style.fontSize = artFs.toFixed(2) + 'px';
+        txtEl.style.strokeWidth = artSw.toFixed(2) + 'px';
+        const tt = document.createElementNS(SVG_NS, 'title');
+        tt.textContent = art.title + (art.date ? ' (' + art.date + ')' : '');
+        txtEl.appendChild(tt);
+        txtEl.appendChild(document.createTextNode(shortT));
+        if (dateTag) {
+          const sp = document.createElementNS(SVG_NS, 'tspan');
+          sp.setAttribute('class', 'cs-art-lbl-sub');
+          sp.textContent = dateTag;
+          txtEl.appendChild(sp);
+        }
+        txtEl.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          if (ev.metaKey || ev.ctrlKey) window.open(art.href, '_blank', 'noopener');
+          else window.location.href = art.href;
+        });
+        artLabelsLayer.appendChild(txtEl);
+        shownArt += 1;
+      }
+    }
+  };
+
+  const applyTransform = () => {
+    clampPan();
+    zoomG.setAttribute('transform', 'translate(' + tx.toFixed(2) + ' ' + ty.toFixed(2) + ') scale(' + zoom.toFixed(3) + ')');
+    if (readoutEl) readoutEl.textContent = zoom.toFixed(1) + '×';
+    const isZ = zoom > 1.02;
+    if (resetBtn) resetBtn.hidden = !isZ;
+    if (hintEl) hintEl.textContent = isZ ? '拖拽平移 · ⌘/双指缩放' : '⌘+滚轮/双指缩放';
+    if (gridBg) gridBg.classList.toggle('is-zoomed', isZ);
+    updateLOD();
+    if (panelEl && !panelEl.hidden && panelEl.classList.contains('is-floating-card') && typeof window.rwPortalPositionCard === 'function') {
+      window.rwPortalPositionCard(false);
+    }
+  };
+
+  const zoomAround = (nextZ, svgPx, svgPy) => {
+    const clamped = Math.max(MIN_Z, Math.min(MAX_Z, nextZ));
+    if (Math.abs(clamped - zoom) < 0.005) return;
+    const worldX = (svgPx - tx) / zoom;
+    const worldY = (svgPy - ty) / zoom;
+    zoom = clamped;
+    tx = svgPx - worldX * zoom;
+    ty = svgPy - worldY * zoom;
+    applyTransform();
+  };
+
+  if (zoomInBtn) zoomInBtn.addEventListener('click', () => zoomAround(zoom * 1.4, baseW * 0.5, baseH * 0.5));
+  if (zoomOutBtn) zoomOutBtn.addEventListener('click', () => zoomAround(zoom / 1.4, baseW * 0.5, baseH * 0.5));
+  if (resetBtn) resetBtn.addEventListener('click', () => { zoom = 1; tx = 0; ty = 0; applyTransform(); });
+
+  svgEl.addEventListener('wheel', (ev) => {
+    if (!(ev.ctrlKey || ev.metaKey)) return;
+    ev.preventDefault();
+    const pt = clientToSvgPt(ev.clientX, ev.clientY);
+    zoomAround(zoom * (ev.deltaY < 0 ? 1.14 : (1 / 1.14)), pt.x, pt.y);
+  }, { passive: false });
+
+  svgEl.addEventListener('dblclick', (ev) => {
+    if (ev.target && ev.target.closest && ev.target.closest('.cs-hub-g, .cs-star, .cs-art-lbl')) return;
+    const pt = clientToSvgPt(ev.clientX, ev.clientY);
+    const next = zoom < 1.5 ? 1.85 : (zoom < 2.35 ? 2.55 : 1);
+    zoomAround(next, pt.x, pt.y);
+  });
+
+  // Touch pinch zoom
+  const activeTouches = new Map();
+  let pinchState = null;
+  svgEl.addEventListener('pointerdown', (ev) => {
+    if (ev.pointerType === 'touch') {
+      activeTouches.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (activeTouches.size === 2) {
+        const pts = Array.from(activeTouches.values());
+        pinchState = { dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y), zoom };
+      }
+      return;
+    }
+    if (zoom <= 1.02 || ev.button !== 0) return;
+    dragState = { id: ev.pointerId, startX: ev.clientX, startY: ev.clientY, startTx: tx, startTy: ty, moved: false };
+  });
+  let dragState = null;
+  window.addEventListener('pointermove', (ev) => {
+    if (ev.pointerType === 'touch' && activeTouches.has(ev.pointerId)) {
+      activeTouches.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (activeTouches.size === 2 && pinchState && pinchState.dist > 10) {
+        const pts = Array.from(activeTouches.values());
+        const d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        const mid = clientToSvgPt((pts[0].x + pts[1].x) * 0.5, (pts[0].y + pts[1].y) * 0.5);
+        zoomAround(pinchState.zoom * (d / pinchState.dist), mid.x, mid.y);
+      }
+      return;
+    }
+    if (!dragState || ev.pointerId !== dragState.id) return;
+    const dxPx = ev.clientX - dragState.startX;
+    const dyPx = ev.clientY - dragState.startY;
+    if (!dragState.moved && Math.hypot(dxPx, dyPx) > 4) {
+      dragState.moved = true;
+      if (gridBg) gridBg.classList.add('is-dragging');
+    }
+    if (!dragState.moved) return;
+    const p0 = clientToSvgPt(0, 0);
+    const p1 = clientToSvgPt(dxPx, dyPx);
+    tx = dragState.startTx + (p1.x - p0.x);
+    ty = dragState.startTy + (p1.y - p0.y);
+    applyTransform();
+  });
+  const endPointer = (ev) => {
+    if (ev.pointerType === 'touch') {
+      activeTouches.delete(ev.pointerId);
+      if (activeTouches.size < 2) pinchState = null;
+    }
+    if (!dragState || ev.pointerId !== dragState.id) return;
+    if (dragState.moved) {
+      svgEl.dataset.justDragged = '1';
+      window.setTimeout(() => { delete svgEl.dataset.justDragged; }, 160);
+    }
+    dragState = null;
+    if (gridBg) gridBg.classList.remove('is-dragging');
+  };
+  window.addEventListener('pointerup', endPointer);
+  window.addEventListener('pointercancel', endPointer);
+
+  if (tipEl && gridBg) {
+    svgEl.addEventListener('pointermove', (ev) => {
+      if (zoom <= 1.02 || tipEl.style.display === 'none') return;
+      const gr = gridBg.getBoundingClientRect();
+      const tw = tipEl.offsetWidth || 248;
+      const th = tipEl.offsetHeight || 68;
+      let lx = ev.clientX - gr.left + 14;
+      if (lx + tw > gr.width - 10) lx = ev.clientX - gr.left - tw - 14;
+      lx = Math.max(8, Math.min(gr.width - tw - 8, lx));
+      const ly = Math.max(8, Math.min(gr.height - th - 8, ev.clientY - gr.top - th * 0.5));
+      tipEl.style.left = Math.round(lx) + 'px';
+      tipEl.style.top = Math.round(ly) + 'px';
+    }, { passive: true });
+  }
+
+  applyTransform();
+  requestAnimationFrame(() => window.setTimeout(updateLOD, 36));
+  window.addEventListener('resize', () => window.setTimeout(applyTransform, 36), { passive: true });
+})();
 
 (function initTodayFeedPager() {
   const rawEl = document.getElementById('portal-today-feed');
   const listEl = document.getElementById('today-feed-list');
+  const railFeedEl = document.getElementById('portal-rail-feed');
+  const sectorsEl = document.getElementById('sectors');
+  const pagerEl = document.getElementById('today-feed-pager');
+  const archiveLinkEl = document.getElementById('today-feed-archive-link');
   const idxEl = document.getElementById('feed-page-idx');
   const prevBtn = document.getElementById('feed-prev');
   const nextBtn = document.getElementById('feed-next');
-  if (!rawEl || !listEl) return;
+  if (!rawEl || !listEl || !listEl.classList.contains('feed-list')) return;
   let data = {};
   try { data = JSON.parse(rawEl.textContent || '{}'); } catch (_e) { return; }
-  const entries = data.entries || [];
-  const pageSize = Number(data.pageSize) || 7;
-  const totalPages = Math.max(1, Math.ceil(entries.length / pageSize));
-  if (totalPages <= 1) return;
+  const entries = Array.isArray(data.entries) ? data.entries : [];
+  if (!entries.length) return;
+
+  let pages = [entries];
   let page = 0;
 
-  function renderPage(nextPage) {
-    page = ((nextPage % totalPages) + totalPages) % totalPages;
-    const slice = entries.slice(page * pageSize, (page + 1) * pageSize);
+  function renderRowsHtml(slice, forceAllSecTags) {
     let prevSec = '';
-    listEl.innerHTML = slice.map(item => {
+    return slice.map(item => {
       const sec = item.sector || '';
-      const secTag = sec !== prevSec ? '<span class="feed-sec">' + escHtml(sec) + '</span>' : '';
+      const showSec = forceAllSecTags || (sec && sec !== prevSec);
+      const secTag = showSec && sec ? '<span class="feed-sec">' + escHtml(sec) + '</span>' : '';
       prevSec = sec;
       return '<li class="feed-row">'
         + '<div class="feed-content">'
@@ -430,10 +539,118 @@ RWCommon.initLivingCharts({
         + '</div>'
         + '</li>';
     }).join('');
+  }
+
+  function computeAvailableBudgetPx() {
+    if (!railFeedEl || !sectorsEl) return 540;
+    const frontEl = sectorsEl.parentElement;
+    if (frontEl) {
+      const cols = (window.getComputedStyle(frontEl).gridTemplateColumns || '').trim().split(/\s+/);
+      if (cols.length < 2) {
+        return 640;
+      }
+    }
+    const sectorsRect = sectorsEl.getBoundingClientRect();
+    const feedRect = railFeedEl.getBoundingClientRect();
+    if (sectorsRect.height <= 0 || listEl.clientWidth <= 0) return 540;
+    const headEl = railFeedEl.querySelector('.rail-head');
+    const actionsEl = railFeedEl.querySelector('.rail-actions');
+    const headH = headEl ? headEl.getBoundingClientRect().height + 8 : 28;
+    const actionsH = actionsEl ? Math.max(36, actionsEl.getBoundingClientRect().height) : 40;
+    const targetRailH = Math.max(300, sectorsRect.bottom - feedRect.top);
+    return Math.max(180, targetRailH - headH - actionsH - 12);
+  }
+
+  function packPagesByHeight() {
+    if (railFeedEl && railFeedEl.hidden) return;
+    if (listEl.clientWidth <= 0) return;
+
+    const anchorItem = (pages[page] && pages[page][0]) || entries[0];
+    const budgetPx = computeAvailableBudgetPx();
+
+    listEl.innerHTML = renderRowsHtml(entries, true);
+    const rowNodes = Array.from(listEl.children);
+    if (rowNodes.length !== entries.length) {
+      pages = [entries];
+      renderPage(0);
+      return;
+    }
+
+    const metrics = rowNodes.map(li => {
+      const fullH = li.getBoundingClientRect().height || 46;
+      const secNode = li.querySelector('.feed-sec');
+      let secH = 0;
+      if (secNode) {
+        const st = window.getComputedStyle(secNode);
+        secH = secNode.getBoundingClientRect().height + (parseFloat(st.marginBottom) || 0);
+      }
+      return { fullH, bareH: Math.max(24, fullH - secH) };
+    });
+
+    const packed = [];
+    let curSlice = [];
+    let usedH = 0;
+    let prevSec = '';
+
+    for (let i = 0; i < entries.length; i += 1) {
+      const ent = entries[i];
+      const sec = ent.sector || '';
+      const m = metrics[i];
+      const needsSec = curSlice.length === 0 || (sec && sec !== prevSec);
+      const cost = needsSec ? m.fullH : m.bareH;
+
+      if (curSlice.length > 0 && (usedH + cost) > budgetPx) {
+        packed.push(curSlice);
+        curSlice = [ent];
+        usedH = m.fullH;
+        prevSec = sec;
+      } else {
+        curSlice.push(ent);
+        usedH += cost;
+        prevSec = sec;
+      }
+    }
+    if (curSlice.length > 0) packed.push(curSlice);
+    pages = packed.length ? packed : [entries];
+
+    let targetPage = 0;
+    if (anchorItem) {
+      const foundIdx = pages.findIndex(sl => sl.includes(anchorItem));
+      if (foundIdx >= 0) targetPage = foundIdx;
+    }
+    renderPage(targetPage);
+  }
+
+  function renderPage(nextPage) {
+    const totalPages = Math.max(1, pages.length);
+    page = ((nextPage % totalPages) + totalPages) % totalPages;
+    listEl.innerHTML = renderRowsHtml(pages[page] || [], false);
+    const multi = totalPages > 1;
+    if (pagerEl) pagerEl.hidden = !multi;
+    if (archiveLinkEl) archiveLinkEl.hidden = multi;
     if (idxEl) idxEl.textContent = (page + 1) + '/' + totalPages;
   }
+
   prevBtn?.addEventListener('click', () => renderPage(page - 1));
   nextBtn?.addEventListener('click', () => renderPage(page + 1));
+
+  packPagesByHeight();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(() => packPagesByHeight()).catch(() => {});
+  }
+
+  let resizeTimer = 0;
+  function scheduleRepack() {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(packPagesByHeight, 120);
+  }
+  if (typeof ResizeObserver === 'function' && sectorsEl) {
+    const ro = new ResizeObserver(scheduleRepack);
+    ro.observe(sectorsEl);
+    if (railFeedEl) ro.observe(railFeedEl);
+  } else {
+    window.addEventListener('resize', scheduleRepack, { passive: true });
+  }
 })();
 
 RWCommon.initScrollSpy({ offset: 140 });

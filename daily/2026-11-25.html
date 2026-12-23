@@ -8,6 +8,7 @@
   <meta name="description" content="ResearchWorkbench 研究日报 2026-11-25：具身智能 · AI训练与数据 · AI产业与商业 · 分布式计算 · AI应用与开发工具（2 篇主动收录 · 7 篇信源推荐：Embo 官方公告 · a16z、Baseten / Base Labs (Charlie O&#x27;Neill)、The a16z Show (a16z Podcast)、Mercor (OWE-Bench · arXiv:2611.30017v1)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)）" />
   <meta property="og:title" content="研究日报 · 2026-11-25 | ResearchWorkbench" />
   <meta property="og:description" content="具身智能 · AI训练与数据 · AI产业与商业 · 分布式计算 · AI应用与开发工具（2 篇主动收录 · 7 篇信源推荐：Embo 官方公告 · a16z、Baseten / Base Labs (Charlie O&#x27;Neill)、The a16z Show (a16z Podcast)、Mercor (OWE-Bench · arXiv:2611.30017v1)、中国农业大学 / MBZUAI / UC Berkeley · arXiv:2611.30171v1 (Ruohao Guo, Dantong Niu 等)）" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
   <title>研究日报 · 2026-11-25 | ResearchWorkbench</title>
   <script>
   (function(){
@@ -21,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261215b" />
-  <script defer src="../assets/workbench-common.js?v=20261214e"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223g" />
+  <script defer src="../assets/workbench-common.js?v=20261223g"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -77,11 +78,12 @@
       padding: 6px 0 8px;
       border-bottom: 1.5px solid var(--rule-strong);
     }
+    .signal-group-head h2,
     .signal-group-head h3 {
       margin: 0;
       font-family: var(--font-sans);
       font-size: 13.5px;
-      font-weight: 600;
+      font-weight: 400;
       color: var(--accent);
       letter-spacing: 0.02em;
     }
@@ -261,9 +263,20 @@
     .bw-table { table-layout: auto; width: 100%; }
     .daily-pager {
       display: inline-flex;
-      gap: 14px;
+      gap: 12px;
       font-family: var(--font-sans);
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .folio-datum-right {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .folio-datum-right .topbar-meta {
+      font-family: var(--font-sans);
+      font-size: 12.5px;
       color: var(--muted);
     }
     .daily-pager a { color: var(--muted); }
@@ -329,10 +342,61 @@
     @media (max-width: 760px) {
       .signal-item { padding: 14px 0; }
       .signal-hub { margin-left: 0; width: 100%; }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a {
-        min-height: 44px;
+      h1 { text-wrap: balance; }
+      .sig-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        max-width: 100%;
+        padding-right: 20px;
+        -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+        mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%);
+      }
+      .sig-filter-bar::-webkit-scrollbar { display: none; }
+      .sig-pill { flex: 0 0 auto; white-space: nowrap; }
+      .daily-pager a {
+        min-height: 40px;
+        padding: 4px 8px;
         display: inline-flex;
         align-items: center;
+      }
+      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-title a, .signal-rail-src a, .site-topbar .topbar-left a {
+        min-height: 36px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .site-topbar .topbar-left {
+        flex-wrap: nowrap;
+        gap: 6px;
+        overflow: visible;
+      }
+      .site-topbar .topbar-left .topbar-meta {
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .site-topbar .topbar-left .daily-pager {
+        gap: 8px;
+        font-size: 12px;
+        white-space: nowrap;
+      }
+      .rec-table td[data-label]::before,
+      .bw-table td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 44px;
+        margin-right: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        color: var(--muted);
+        vertical-align: baseline;
       }
       .signal-media .living-frame { height: 210px; }
       .rec-table, .rec-table tbody, .rec-table tr, .rec-table td,
@@ -356,6 +420,10 @@
         padding: 3px 0;
       }
     }
+    @media (max-width: 480px) {
+      .signal-media .living-frame { height: 184px; }
+      .signal-item { padding: 12px 0; }
+    }
   </style>
 </head>
 <body>
@@ -363,13 +431,15 @@
   <main class="notebook-sheet" id="main-content">
     <header class="site-topbar">
       <div class="topbar-left">
-        <a class="topbar-brand" href="../index.html">← 首页</a>
-        <span class="topbar-sep" aria-hidden="true">/</span>
-        <a class="topbar-meta" href="index.html">日报归档</a>
-        
+        <a href="index.html" class="topbar-back-link" title="返回日报归档">← 日报归档</a>
+        <span class="topbar-sep" aria-hidden="true">·</span>
+        <span class="topbar-datum"><span class="topbar-datum-val">2026-11-25</span></span>
       </div>
       <div class="topbar-right">
-        <span class="daily-pager"><a href="2026-11-24.html">‹ 上一期</a><a href="2026-11-26.html">下一期 ›</a></span>
+        <nav class="topbar-nav" aria-label="主导航">
+          <a href="../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+          <a href="../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+        </nav>
       </div>
     </header>
 
@@ -377,6 +447,10 @@
       <div class="folio-mast-left">
         <h1>2026-11-25（周三） 研究日报</h1>
         <span class="folio-stats">9 篇</span>
+      </div>
+      <div class="folio-datum-right">
+        
+        <span class="daily-pager"><a href="2026-11-24.html">‹ 上一期</a><a href="2026-11-26.html">下一期 ›</a></span>
       </div>
     </div>
 
@@ -392,7 +466,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md">英伟达投了！华人科学家造具身大脑，融资8亿元</a></h3>
+                      <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8A%95%E4%BA%86%EF%BC%81%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%E9%80%A0%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%EF%BC%8C%E8%9E%8D%E8%B5%848%E4%BA%BF%E5%85%83.md">英伟达投了！华人科学家造具身大脑，融资8亿元</a></h2>
                       <p class="signal-takeaway">本工作台推断，Embo 本轮 \$110M 种子轮的核心看点在于将 Dreamer 4 在纯离线虚拟长序列任务中验证过的「无标注视频预训练 + 少量动作对齐 + 想象空间 RL」范式迁移至人形机器人物理世界；决定其工程成败的关键变量聚焦于世界模型在真机高频闭环控制中对刚体接触、力反馈与形变摩擦的建模精度（目前尚无真机视频或基准成功率分母可供验证，70,000 GPUs 系团队过往大厂履历），后续应重点追踪其首批真机长程任务实测分母与传感器配置披露</p>
                     </div>
                     <div class="signal-media">
@@ -410,7 +484,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/" target="_blank" rel="noopener">Baseten / Base Labs (Charlie O&#x27;Neill) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Michael%20Scott%20Paper%20Company%20of%20AI.md">The Michael Scott Paper Company of AI</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Michael%20Scott%20Paper%20Company%20of%20AI.md">The Michael Scott Paper Company of AI</a></h2>
                   <p class="signal-takeaway">O&#x27;Neill 提出开源生态无需在通用预训练基准上追平闭源前沿实验室，只需沿着「企业专精化后训练 × 推理硬件降本」两条独立坐标等待智能天花板（Intelligence Ceiling）逐步覆盖约 90% 具经济价值的工作流；一旦基座越过特定任务的经济可行线（例如达到人类专家 80% 质量、成本低 200 倍且数秒内交付），价值重心的 70 分到 95 分来自客户私有分布数据与强化学习（RL）反馈循环，而非通用参数规模</p>
                 </div>
               </div>
@@ -424,7 +498,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md">REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)</a></h3>
+                      <h2 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=REPLAY_%20The%20Story%20of%20Apple%20Pay%20_%20Jennifer%20Bailey%20%282024%29.md">REPLAY: The Story of Apple Pay | Jennifer Bailey (2024)</a></h2>
                       <p class="signal-takeaway">When Apple Pay launched in the U.S., only about 3% of merchants accepted contactless payments. A decade later, Jennifer Bailey has helped expand it to 75 markets and more than 11,000 bank and network partners. Jennifer joins a16z …</p>
                     </div>
                     <div class="signal-media">
@@ -441,7 +515,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md">OWE-Bench: A long-horizon benchmark for measuring real-world engineering</a></h3>
+                      <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=OWE-Bench_%20A%20long-horizon%20benchmark%20for%20measuring%20real-world%20engineering.md">OWE-Bench: A long-horizon benchmark for measuring real-world engineering</a></h2>
                       <p class="signal-takeaway">We present OWE-Bench (OpenWorldEngineer-Bench), a benchmark of 26 long-horizon engineering tasks written by domain experts in software engineering, physical engineering, machine learning, and scientific computing. Tasks range from…</p>
                     </div>
                     <div class="signal-media">
@@ -458,7 +532,7 @@
                   </div>
                   <div class="signal-spread">
                     <div class="signal-copy">
-                      <h3 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Audio-Visual%20Rearrangement.md">Audio-Visual Rearrangement</a></h3>
+                      <h2 class="signal-title"><a href="../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Audio-Visual%20Rearrangement.md">Audio-Visual Rearrangement</a></h2>
                       <p class="signal-takeaway">We introduce Audio-Visual Rearrangement (AVR), a novel task in which an agent hears a spoken request, retrieves a suitable object, and delivers it to the requesting user or an instruction-specified destination. AVR requires the ag…</p>
                     </div>
                     <div class="signal-media">
@@ -476,7 +550,7 @@
                   <div class="signal-rail-src">信源：<a href="https://x.com/ID_AA_Carmack/status/2122478083319992513" target="_blank" rel="noopener">John Carmack (@ID_AA_Carmack) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=John%20Carmack%20on%20NeXT%20and%203DFX%20linear%20color%20spaces%20and%20gamma%20perception.md">John Carmack on NeXT and 3DFX linear color spaces and gamma perception</a></h3>
+                  <h2 class="signal-title"><a href="../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=John%20Carmack%20on%20NeXT%20and%203DFX%20linear%20color%20spaces%20and%20gamma%20perception.md">John Carmack on NeXT and 3DFX linear color spaces and gamma perception</a></h2>
                   <p class="signal-takeaway">John Carmack 在 X 复盘 NeXT（每通道 4-bit）与 3DFX（每通道 5–6-bit）早期显示硬件采用线性色彩空间的工程教训：由于低位深条件下线性编码与人眼对光强的对数感知不匹配，导致暗部亮度出现明显断层，且在常规非线性显示器上制作的纹理显现发灰效果</p>
                 </div>
               </div>
@@ -491,7 +565,7 @@
                   <div class="signal-rail-src">信源：<a href="https://sources.news/p/howie-liu-airtable-hyperagent-bending-spoons" target="_blank" rel="noopener">Sources (Alex Heath) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md">Why Airtable’s founder is betting on teams of AI agents</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Why%20Airtable%E2%80%99s%20founder%20is%20betting%20on%20teams%20of%20AI%20agents.md">Why Airtable’s founder is betting on teams of AI agents</a></h2>
                   <p class="signal-takeaway">Alex Heath《Sources》播客专访Airtable创始人Howie Liu——这是Airtable出售给Bending Spoons后Liu的首次深度访谈，披露并购交易细节、未将新项目留在Airtable内部孵化的原因，以及转向创办面向SMB的多人协同AI Agent团队平台Hyperagent的产品判断</p>
                 </div>
               </div>
@@ -506,7 +580,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.dwarkesh.com/p/rsiobjections" target="_blank" rel="noopener">Dwarkesh Podcast (Dwarkesh Patel · Max Farrens) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Responding%20to%20objections%20to%20recursive%20self-improvement.md">Responding to objections to recursive self-improvement</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Responding%20to%20objections%20to%20recursive%20self-improvement.md">Responding to objections to recursive self-improvement</a></h2>
                   <p class="signal-takeaway">Dwarkesh Patel 与 Max Farrens（64 分钟播客对话与文字实录）系统回应外界对其 2030 年超级智能及递归自我改进（RSI）判断的主要反对意见，逐项拆解 AI 研发是否属于可验证领域、在线学习瓶颈、METR 基准外推争议、数学进展向 AI 研发的迁移效率、算力约束及 Paul Christiano 失控风险评估</p>
                 </div>
               </div>
@@ -521,7 +595,7 @@
                   <div class="signal-rail-src">信源：<a href="https://www.founderspodcast.com/episodes/440-the-most-inspiring-autobiography-ive-ever-read-born-of-this-land-chung-ju-yung" target="_blank" rel="noopener">Founders Podcast (David Senra) ↗</a></div>
                 </div>
                 <div class="signal-copy">
-                  <h3 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md">#440 The Most Inspiring Autobiography I&#x27;ve Ever Read: Born of This Land: Chung Ju-yung</a></h3>
+                  <h2 class="signal-title"><a href="../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=%23440%20The%20Most%20Inspiring%20Autobiography%20I%27ve%20Ever%20Read_%20Born%20of%20This%20Land_%20Chung%20Ju-yung.md">#440 The Most Inspiring Autobiography I&#x27;ve Ever Read: Born of This Land: Chung Ju-yung</a></h2>
                   <p class="signal-takeaway">Founders Podcast 第 440 期（2026-11-17 发布）：David Senra 重读现代集团（Hyundai）创始人郑周永自传《Born of This Land》，系统梳理其从农村赤贫起步构建现代重工帝国的极度韧性、反脆弱决策与工业化执行力</p>
                 </div>
               </div>
@@ -539,44 +613,44 @@
             <tbody>
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Linxi Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 个人</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Li Fei-Fei</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Linxi Fan ─引用→ Li Fei-Fei</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.79</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener" class="rec-name">Jim Fan ↗</a><div class="rec-sub">试用转正 · 具身智能 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Jim Fan ─引用→ Yuke Zhu</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/DrJimFan" target="_blank" rel="noopener">X @DrJimFan ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Jim Fan ─引用→ Yuke Zhu</div><div><span class="muted">代表作：</span><a href="https://research.nvidia.com/labs/lpr/vflash/" target="_blank" rel="noopener">VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.78</div><div class="rec-sub">先验 0.85 · 品味 0.67 (n=8) · 关系网 3 边</div><div class="rec-act">建议转正接入</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://x.com/eidon_ai" target="_blank" rel="noopener" class="rec-name">Eidon AI (Solidic Labs Inc.) ↗</a><div class="rec-sub">血缘拓荒 · 具身智能 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://x.com/eidon_ai" target="_blank" rel="noopener">X @eidon_ai ↗</a><br><a href="https://huggingface.co/eidon-ai" target="_blank" rel="noopener">官网 (huggingface.co) ↗</a><br><a href="https://eidon.ai/" target="_blank" rel="noopener">官网 (eidon.ai) ↗</a><div class="rec-sub">主动巡检</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Eidon AI (Solidic Labs Inc.) ─引用→ Sam Padilla (theSamPadilla)</div><div><span class="muted">代表作：</span><a href="https://x.com/theSamPadilla/status/2119497107446878510" target="_blank" rel="noopener">The State of Robotics Data In 2027 ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.72</div><div class="rec-sub">先验 0.83 · 品味 0.60 (n=3) · 关系网 6 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://x.com/eidon_ai" target="_blank" rel="noopener">X @eidon_ai ↗</a><br><a href="https://huggingface.co/eidon-ai" target="_blank" rel="noopener">官网 (huggingface.co) ↗</a><br><a href="https://eidon.ai/" target="_blank" rel="noopener">官网 (eidon.ai) ↗</a><div class="rec-sub">主动巡检</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Eidon AI (Solidic Labs Inc.) ─引用→ Sam Padilla (theSamPadilla)</div><div><span class="muted">代表作：</span><a href="https://x.com/theSamPadilla/status/2119497107446878510" target="_blank" rel="noopener">The State of Robotics Data In 2027 ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.72</div><div class="rec-sub">先验 0.83 · 品味 0.60 (n=3) · 关系网 6 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener" class="rec-name">Amazon.com, Inc. (NASDAQ: AMZN) ↗</a><div class="rec-sub">试用转正 · 分布式计算 · 公司 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener">SEC CIK:0001018724 ↗</a><br><a href="https://ir.aboutamazon.com/" target="_blank" rel="noopener">官网 (ir.aboutamazon.com) ↗</a><br><a href="https://www.aboutamazon.com/" target="_blank" rel="noopener">官网 (aboutamazon.com) ↗</a><div class="rec-sub">自动Feed</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─引用→ The a16z Show (a16z Podcast) ─合著/同一主体/引用→ The a16z Show (a16z Podcast)</div><div><span class="muted">代表作：</span><a href="https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results" target="_blank" rel="noopener">Amazon.com Announces Third Quarter Results (Q3 2026 Earnings Release ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.45 · 品味 0.53 (n=4) · 关系网 5 边</div><div class="rec-act">建议继续验证/转正</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.sec.gov/edgar/browse/?CIK=0001018724" target="_blank" rel="noopener">SEC CIK:0001018724 ↗</a><br><a href="https://ir.aboutamazon.com/" target="_blank" rel="noopener">官网 (ir.aboutamazon.com) ↗</a><br><a href="https://www.aboutamazon.com/" target="_blank" rel="noopener">官网 (aboutamazon.com) ↗</a><div class="rec-sub">自动Feed</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Amazon.com, Inc. (NASDAQ: AMZN) ─投资→ OpenAI ─引用→ The a16z Show (a16z Podcast) ─合著/同一主体/引用→ The a16z Show (a16z Podcast)</div><div><span class="muted">代表作：</span><a href="https://press.aboutamazon.com/2026/10/amazon-com-announces-third-quarter-results" target="_blank" rel="noopener">Amazon.com Announces Third Quarter Results (Q3 2026 Earnings Release ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.53</div><div class="rec-sub">先验 0.45 · 品味 0.53 (n=4) · 关系网 5 边</div><div class="rec-act">建议继续验证/转正</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://www.ucsc.edu/" target="_blank" rel="noopener" class="rec-name">UC Santa Cruz ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号</div></td>
-              <td class="col-rec-chan"><a href="https://www.ucsc.edu/" target="_blank" rel="noopener">官网 (ucsc.edu) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>UC Santa Cruz ─同一主体→ UC Santa Cruz ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://www.ucsc.edu/" target="_blank" rel="noopener">官网 (ucsc.edu) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>UC Santa Cruz ─同一主体→ UC Santa Cruz ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.49 (n=1) · 关系网 3 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             
             <tr>
               <td class="col-rec-subj"><a href="https://elorian.ai/" target="_blank" rel="noopener" class="rec-name">Elorian ↗</a><div class="rec-sub">血缘拓荒 · AI训练与数据 · 专栏/账号 · 利益标注：厂商</div></td>
-              <td class="col-rec-chan"><a href="https://elorian.ai/" target="_blank" rel="noopener">官网 (elorian.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
-              <td class="col-rec-ev"><div><span class="muted">血缘：</span>Elorian ─同一主体→ Elorian ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
-              <td class="col-rec-score"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.48 (n=1) · 关系网 4 边</div><div class="rec-act">建议接入试用</div></td>
+              <td class="col-rec-chan" data-label="渠道"><a href="https://elorian.ai/" target="_blank" rel="noopener">官网 (elorian.ai) ↗</a><div class="rec-sub">官网跟踪</div></td>
+              <td class="col-rec-ev" data-label="血缘"><div><span class="muted">血缘：</span>Elorian ─同一主体→ Elorian ─合著→ Scale AI Labs ─同一主体→ Scale AI Labs</div><div><span class="muted">代表作：</span><a href="https://arxiv.org/abs/2610.08966" target="_blank" rel="noopener">Humanity&#x27;s Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp ↗</a></div></td>
+              <td class="col-rec-score" data-label="评分"><div class="rec-score">0.46</div><div class="rec-sub">先验 0.45 · 品味 0.48 (n=1) · 关系网 4 边</div><div class="rec-act">建议接入试用</div></td>
             </tr>
             </tbody>
           </table>

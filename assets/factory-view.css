@@ -1132,6 +1132,14 @@ a:hover {
   .wb-cal-head {
     gap: 8px;
   }
+  .wb-cv-link {
+    min-height: 36px;
+    min-width: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+  }
 }
 @media (max-width: 480px) {
   .wb-onto-toolbar {
