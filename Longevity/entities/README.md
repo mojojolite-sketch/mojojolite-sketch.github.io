@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 23 | 13 | 12 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 64 | 91 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 94 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -31,7 +31,9 @@
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
 | JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [查看档案](companies/JMIR%20Publications.md) |
 | MDPI | [Publisher](https://www.mdpi.com/) | [查看档案](companies/MDPI.md) |
+| Nature Neuroscience | [Journal](https://www.nature.com/neuro/) | [查看档案](labs/Nature%20Neuroscience.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
+| Science Translational Medicine | [Journal](https://www.science.org/journal/stm) | [查看档案](labs/Science%20Translational%20Medicine.md) |
 | The Journal of Urology | [web](https://www.auajournals.org/journal/juro) | [查看档案](labs/The%20Journal%20of%20Urology.md) |
 | The New England Journal of Medicine | [Academic Journal](https://www.nejm.org/) | [查看档案](labs/The%20New%20England%20Journal%20of%20Medicine.md) |
 | Translational Andrology and Urology | [web](https://tau.amegroups.org/) | [查看档案](labs/Translational%20Andrology%20and%20Urology.md) |
@@ -85,7 +87,7 @@
 | Huberman Lab YouTube Channel | [YouTube](https://www.youtube.com/@hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 单集视频发布渠道（本集视频 ID: 7mEK5wZHpto） | [查看档案](companies/Huberman%20Lab%20YouTube%20Channel.md) |
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 基于 Benjamin Bikman 研究建立的商业课程与教练社区 | [查看档案](companies/Insulin%20IQ.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [Effects of aspartame-, monk fruit-, stevia- a…](https://pubmed.ncbi.nlm.nih.gov/27956737/) | 1 | 1 | 2 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
-| JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | 发表 FDA 警告信剖析与大规模心理健康穿戴队列 | [查看档案](companies/JMIR%20Publications.md) |
+| JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | — | [查看档案](companies/JMIR%20Publications.md) |
 | MDPI | [Publisher](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +18 | 5 | 19 | 17 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
 | PubMed / NCBI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/PubMed%20_%20NCBI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
@@ -152,11 +154,14 @@
 | Lund University | [Research Portal](https://portal.research.lu.se/) | [Sedentary behavior, physical activity, and ca…](https://bmcprimcare.biomedcentral.com/articles/10.1186/s12875-026-03652-4) | 1 | 1 | 2 | Scania Targeted Health Dialogues 研究主力机构仓储 | [查看档案](labs/Lund%20University.md) |
 | Maastricht University CRIS | [maastrichtuniversity.nl](https://cris.maastrichtuniversity.nl/) | [Sedentary behaviour and cardiometabolic healt…](https://pubmed.ncbi.nlm.nih.gov/40483777/) +1 | 1 | 2 | 3 | — | [查看档案](labs/Maastricht%20University%20CRIS.md) |
 | Metabolic Syndrome and Related Disorders | [期刊官网](https://home.liebertpub.com/publications/metabolic-syndrome-and-related-disorders/167) | [Prevalence of Optimal Metabolic Health in Ame…](https://pubmed.ncbi.nlm.nih.gov/30484738/) | 1 | 1 | 3 | Mary Ann Liebert 旗下代谢综合征研究期刊 | [查看档案](labs/Metabolic%20Syndrome%20and%20Related%20Disorders.md) |
+| MIT News | [Official Website](https://news.mit.edu/) | [The aging human brain exhibits reduced hemody…](https://pubmed.ncbi.nlm.nih.gov/43026299/) | 1 | 1 | 2 | Massachusetts Institute of Technology research press office covering L… | [查看档案](labs/MIT%20News.md) |
+| Nature Neuroscience | [Journal](https://www.nature.com/neuro/) | [Attentional failures after sleep deprivation …](https://pubmed.ncbi.nlm.nih.gov/41162627/) | 1 | 1 | 2 | Peer-reviewed neuroscience journal publishing Lewis lab sleep deprivat… | [查看档案](labs/Nature%20Neuroscience.md) |
 | Nutrition Reviews | [Oxford Academic](https://academic.oup.com/nutritionreviews) | [Dietary Patterns Associated With Anti-inflamm…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13161761/) | 1 | 1 | 4 | Peer-reviewed nutrition review journal published by Oxford University … | [查看档案](labs/Nutrition%20Reviews.md) |
 | Peking University | [Peking University](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) +1 | 2 | 2 | 6 | 北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构 | [查看档案](labs/Peking%20University.md) |
 | PLOS Medicine | [web](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 2 | — | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 4 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |
 | Queen Mary University of London | [qmul.ac.uk](https://www.qmul.ac.uk/) | [Vitamin D supplementation to prevent acute re…](https://pubmed.ncbi.nlm.nih.gov/39993397/) +1 | 1 | 2 | 3 | BMJ 2017 个体数据汇总主导机构 | [查看档案](labs/Queen%20Mary%20University%20of%20London.md) |
+| Science Translational Medicine | [Journal](https://www.science.org/journal/stm) | [Closed-loop auditory stimulation in phase wit…](https://pubmed.ncbi.nlm.nih.gov/42715349/) | 1 | 1 | 2 | AAAS translational medicine journal publishing closed-loop auditory CS… | [查看档案](labs/Science%20Translational%20Medicine.md) |
 | The American Journal of Clinical Nutrition | [Official Site](https://ajcn.nutrition.org/)、[journal](https://www.sciencedirect.com/journal/the-american-journal-of-clinical-nutrition) | [Sucrose-sweetened beverages increase fat stor…](https://pubmed.ncbi.nlm.nih.gov/22205311/) +4 | 4 | 5 | 9 | PMID 43103468 原始发表期刊官网 Peer-reviewed nutrition journal | [查看档案](labs/The%20American%20Journal%20of%20Clinical%20Nutrition.md) |
 | The Diary Of A CEO | [podcast\_rss](https://rss2.flightcast.com/xmsftuzjjykcmqwolaqn6mdn)、[Apple Podcasts](https://podcasts.apple.com/us/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644)、[YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Independent Research & Further Reading: Dr. B…](https://stevenbartlett.com/wp-content/uploads/2025/02/DOAC-Benjamin-Bikman-independent-research.pdf) +1 | 1 | 2 | 3 | Steven Bartlett 创办的《The Diary Of A CEO》旗舰长对话播客官方 RSS The Diary Of A CE… | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Journal of Clinical Investigation | [期刊官网](https://www.jci.org/) | [Elevated insulin receptor content in human br…](https://pubmed.ncbi.nlm.nih.gov/2243127/) | 1 | 1 | 3 | American Society for Clinical Investigation 旗下期刊 | [查看档案](labs/The%20Journal%20of%20Clinical%20Investigation.md) |

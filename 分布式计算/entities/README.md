@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 127 | 125 | 78 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 128 | 127 | 79 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 12 | 17 | 14 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 23 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -166,6 +166,7 @@
 | GE Aerospace | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/GE%20Aerospace.md) |
 | GE Vernova | [website](https://www.gevernova.com/) | [GE Vernova LM6000 Aeroderivative Gas Turbine …](https://www.gevernova.com/gas-power/products/gas-turbines/lm6000) +1 | 2 | 2 | 4 | GE Vernova 官网入口 | [查看档案](companies/GE%20Vernova.md) |
 | GEOST | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/GEOST.md) |
+| Heraeus Covantics | [Official Website](https://www.heraeus-covantics.com/) | [Next Generation Fiber Technologies for AI DC …](https://www.ecocexhibition.com/wp-content/uploads/Mon-1500-Jan-Vydra-202609-ECOC-Presentation.pdf) +1 | 1 | 2 | 1 | Specialty optical fiber and quartz manufacturer partnering with Micros… | [查看档案](companies/Heraeus%20Covantics.md) |
 | Heron Power | [website](https://www.heronpower.com/) | [Intersect Reserves 1.5 GW of Heron Link Manuf…](https://www.heronpower.com/news/intersect-reserves-1-5-gw-of-heron-link-manufacturing-capacity-for-solar) | 1 | 1 | 2 | Heron Power Electronics 官网主页（前 Tesla 高管 Drew Baglino 创立） | [查看档案](companies/Heron%20Power.md) |
 | Hua Hong Semiconductor | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Hua%20Hong%20Semiconductor.md) |
 | Huawei | [昇腾官网](https://www.hiascend.com/)、[机构官网](https://www.huawei.com/) | [Atlas 950 SuperPoD Product Specifications (As…](https://www.hiascend.com/en-sg/hardware/cluster) +1 | 1 | 2 | 4 | — | [查看档案](companies/Huawei.md) |
