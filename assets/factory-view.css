@@ -1065,11 +1065,22 @@ a:hover {
   .wb-st-pills {
     flex-direction: column;
     align-items: stretch;
-    gap: 6px;
+    gap: 4px;
   }
+  .wb-st-bloom-grid {
+    gap: 4px;
+  }
+  .wb-st-bloom,
   .wb-st-node {
     width: 100%;
     box-sizing: border-box;
+    border-left: 0;
+    border-bottom: 1px dashed rgba(28, 33, 30, 0.12);
+    padding: 7px 4px 8px 2px;
+  }
+  .wb-st-bloom.is-lit,
+  .wb-st-node.is-lit {
+    border-bottom-color: transparent;
   }
   .wb-woody-meme {
     width: 132px;
@@ -1283,6 +1294,7 @@ a:hover {
   left: -2px;
   bottom: -2px;
   width: calc(100% + 5px);
+  max-width: none;
   height: 8px;
   opacity: 0;
   mix-blend-mode: multiply;
@@ -1355,7 +1367,7 @@ a:hover {
   .pbS-spine::before { display: none; }
   .pbS-item { flex: 0 0 auto; min-height: 40px; justify-content: center; padding: 4px 0 4px 14px; }
   .pbS-dot { top: 10px; transform: none; }
-  .pbS-svg { min-width: 580px; }
+  .pbS-svg { min-width: 0; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   .pbS-wisp, .pbS-dot, .pbS-series, .pbS-halo, .pbS-node-val { transition: none !important; }

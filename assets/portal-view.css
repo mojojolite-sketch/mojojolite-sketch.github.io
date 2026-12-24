@@ -775,7 +775,7 @@ table.res-table tr:last-child td { border-bottom: 0; }
 @media (max-width: 980px) {
   .broadsheet-front {
     grid-template-columns: minmax(0, 1fr);
-    gap: 28px;
+    gap: 18px;
   }
   #sectors { display: block; }
   .cos-frame { display: block; }
@@ -789,15 +789,15 @@ table.res-table tr:last-child td { border-bottom: 0; }
     right: 0;
     bottom: 0;
     border-left: 0;
-    border-top: 1px solid var(--rule);
-    padding: 12px 12px 18px 0;
+    border-top: 0;
+    padding: 6px 12px 18px 0;
     max-height: none;
     scrollbar-gutter: stable;
   }
   .rail {
     padding-left: 0;
     border-left: 0;
-    padding-top: 22px;
+    padding-top: 16px;
     border-top: 1px solid rgba(28, 33, 30, 0.10);
     margin-top: 0;
   }
@@ -932,7 +932,7 @@ svg.has-focus .cs-hub-g:not(.is-lit):not(.is-active) { opacity: 0.14; }
 
 .cs-hub-lbl {
   fill: #202522;
-  font-family: var(--font-serif);
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, var(--font-sans);
   font-size: 10.2px;
   font-weight: 400;
   letter-spacing: 0.012em;
@@ -1635,7 +1635,7 @@ html[data-theme="leuchtturm"] { --mast-gouache: #e54d34; }
     height: min(310px, 54dvh);
   }
   .broadsheet-front {
-    gap: 20px;
+    gap: 14px;
   }
   #archive-q {
     font-size: 16px;

@@ -2064,40 +2064,50 @@
       return sr.name + '：' + sr.fmtVals.join(' → ') + ' · 全约束净变化 ' + sign + absStr + ' · ' + cue;
     }
 
-    function renderSlopeSvg(s) {
+    function renderSlopeSvg(s, isCompact) {
       const yTop = 28;
       const yBot = s.axisBreak ? 152 : 186;
       const dMin = s.yDomain[0];
       const dMax = s.yDomain[1];
       const mapY = v => yBot - Math.max(0, Math.min(1, (v - dMin) / (dMax - dMin))) * (yBot - yTop);
-      const xs = [118, 418, 718];
-      const armNames = ['Default 裸跑', 'Slim 轻约束', 'Full 全约束'];
+      const xs = isCompact ? [55, 138, 221] : [118, 418, 718];
+      const armNames = isCompact
+        ? ['裸跑 Def', '轻约束 Slim', '全约束 Full']
+        : ['Default 裸跑', 'Slim 轻约束', 'Full 全约束'];
+      const xGrid0 = isCompact ? 38 : 52;
+      const xTick = isCompact ? 33 : 42;
+      const tickFs = isCompact ? '10' : '10.5';
       const out = [];
 
       xs.forEach((x, idx) => {
         out.push('<line x1="' + x + '" y1="' + (yTop - 4) + '" x2="' + x + '" y2="' + (yBot + 6) + '" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 4"/>');
-        out.push('<text x="' + x + '" y="13" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + armNames[idx] + '</text>');
+        out.push('<text x="' + x + '" y="13" text-anchor="middle" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">' + armNames[idx] + '</text>');
       });
 
       s.yTicks.forEach(tk => {
         const y = mapY(tk[0]);
-        out.push('<line x1="52" y1="' + y.toFixed(1) + '" x2="' + (xs[2] + 4) + '" y2="' + y.toFixed(1) + '" stroke="#141916" stroke-opacity="0.06" stroke-width="1"/>');
-        out.push('<text x="42" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(tk[1]) + '</text>');
+        out.push('<line x1="' + xGrid0 + '" y1="' + y.toFixed(1) + '" x2="' + (xs[2] + 4) + '" y2="' + y.toFixed(1) + '" stroke="#141916" stroke-opacity="0.06" stroke-width="1"/>');
+        out.push('<text x="' + xTick + '" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_MONO + '">' + esc(tk[1]) + '</text>');
       });
 
       const gy = mapY(s.gold);
-      out.push('<line x1="52" y1="' + gy.toFixed(1) + '" x2="' + (xs[2] + 8) + '" y2="' + gy.toFixed(1) + '" stroke="#141916" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>');
+      out.push('<line x1="' + xGrid0 + '" y1="' + gy.toFixed(1) + '" x2="' + (xs[2] + (isCompact ? 5 : 8)) + '" y2="' + gy.toFixed(1) + '" stroke="#141916" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>');
 
       if (s.axisBreak && s.histAnchor) {
+        const bx0 = isCompact ? 24 : 40;
+        const bx1 = isCompact ? 34 : 50;
         out.push(
-          '<line x1="40" y1="165" x2="50" y2="161" stroke="#141916" stroke-opacity="0.34" stroke-width="1"/>' +
-          '<line x1="40" y1="170" x2="50" y2="166" stroke="#141916" stroke-opacity="0.34" stroke-width="1"/>'
+          '<line x1="' + bx0 + '" y1="165" x2="' + bx1 + '" y2="161" stroke="#141916" stroke-opacity="0.34" stroke-width="1"/>' +
+          '<line x1="' + bx0 + '" y1="170" x2="' + bx1 + '" y2="166" stroke="#141916" stroke-opacity="0.34" stroke-width="1"/>'
         );
         const hy = 194;
+        const hx = isCompact ? 34 : (xs[0] + 10);
+        const hty = isCompact ? 214 : (hy - 7);
+        const hfs = isCompact ? '9.8' : '10.5';
         out.push(
           '<line x1="' + xs[0] + '" y1="' + hy + '" x2="' + xs[2] + '" y2="' + hy + '" stroke="#141916" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 3"/>' +
           '<circle cx="' + xs[0] + '" cy="' + hy + '" r="3.2" fill="#f8f7f2" stroke="#4b544f" stroke-width="1.2"/>' +
-          '<text x="' + (xs[0] + 10) + '" y="' + (hy - 7) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.histAnchor.label) + '</text>'
+          '<text x="' + hx + '" y="' + hty + '" fill="#4b544f" font-size="' + hfs + '" font-family="' + SVG_ZH + '">' + esc(s.histAnchor.label) + '</text>'
         );
       }
 
@@ -2106,6 +2116,7 @@
       if (s.refLine) {
         const ry0 = mapY(s.refLine.startVal);
         const ry1 = mapY(s.refLine.endVal);
+        const rfs = isCompact ? '9.8' : '10.5';
         out.push(
           '<g class="pbS-series" data-pb-series="v23_ref">' +
             '<line class="pbS-line-main" x1="' + xs[0] + '" y1="' + ry0.toFixed(1) + '" x2="' + xs[2] + '" y2="' + ry1.toFixed(1) + '"' +
@@ -2114,7 +2125,7 @@
             '<circle class="pbS-line-main" cx="' + xs[2] + '" cy="' + ry1.toFixed(1) + '" r="5.5" fill="' + s.refLine.color + '" fill-opacity="0.32"/>' +
             '<circle cx="' + xs[2] + '" cy="' + ry1.toFixed(1) + '" r="2.3" fill="' + s.refLine.color + '"/>' +
             '<line x1="' + xs[0] + '" y1="' + (ry0 + 4).toFixed(1) + '" x2="' + xs[0] + '" y2="178" stroke="' + s.refLine.color + '" stroke-opacity="0.30" stroke-width="0.9" stroke-dasharray="2 2"/>' +
-            '<text x="' + (xs[0] + 8) + '" y="182" fill="' + s.refLine.color + '" font-size="10.5"' +
+            '<text x="' + (xs[0] + (isCompact ? 6 : 8)) + '" y="182" fill="' + s.refLine.color + '" font-size="' + rfs + '"' +
             ' style="paint-order:stroke;stroke:#f8f7f2;stroke-width:4px;stroke-linejoin:round;" font-family="' + SVG_ZH + '">' + esc(s.refLine.startLabel) + '</text>' +
           '</g>'
         );
@@ -2134,42 +2145,56 @@
         pts.forEach((pt, idx) => {
           seg.push('<circle cx="' + pt[0] + '" cy="' + pt[1].toFixed(1) + '" r="' + (idx === 2 ? '3.7' : '3.0') + '" fill="' + (idx === 0 ? '#f8f7f2' : sr.color) + '" stroke="' + sr.color + '" stroke-width="1.25"/>');
           seg.push('<circle cx="' + pt[0] + '" cy="' + pt[1].toFixed(1) + '" r="6.5" fill="transparent" stroke="none" pointer-events="all"/>');
-          seg.push('<text class="pbS-node-val" x="' + pt[0] + '" y="' + (pt[1] - 9).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(sr.fmtVals[idx]) + '</text>');
+          seg.push('<text class="pbS-node-val" x="' + pt[0] + '" y="' + (pt[1] - 9).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="' + tickFs + '" font-family="' + SVG_MONO + '">' + esc(sr.fmtVals[idx]) + '</text>');
         });
         seg.push('</g>');
         out.push(seg.join(''));
         labelItems.push({ id: sr.id, rawY: pts[2][1], name: sr.name, score: sr.fmtVals[2], color: sr.color });
       });
 
-      resolveLabelYs(labelItems, 26, yBot + 10, 17);
+      resolveLabelYs(labelItems, 26, yBot + 10, isCompact ? 16 : 17);
+      const cStart = xs[2] + (isCompact ? 6 : 7);
+      const cMid = xs[2] + (isCompact ? 11 : 15);
+      const cEnd = xs[2] + (isCompact ? 16 : 22);
+      const lxName = xs[2] + (isCompact ? 20 : 28);
+      const nameFs = isCompact ? '10.8' : '11.5';
+      const scoreFs = isCompact ? '10.2' : '10.5';
       labelItems.forEach(it => {
         const ly = it.labelY;
         const dy = Math.abs(ly - it.rawY);
         if (it.isGold) {
-          if (dy > 1.5) out.push('<line x1="' + (xs[2] + 8) + '" y1="' + it.rawY.toFixed(1) + '" x2="' + (xs[2] + 22) + '" y2="' + ly.toFixed(1) + '" stroke="#4b544f" stroke-opacity="0.32" stroke-width="0.9"/>');
-          out.push('<text x="' + (xs[2] + 28) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(it.name) + '</text>');
+          if (dy > 1.5) out.push('<line x1="' + (xs[2] + (isCompact ? 5 : 8)) + '" y1="' + it.rawY.toFixed(1) + '" x2="' + cEnd + '" y2="' + ly.toFixed(1) + '" stroke="#4b544f" stroke-opacity="0.32" stroke-width="0.9"/>');
+          out.push('<text x="' + lxName + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">' + esc(it.name) + '</text>');
           return;
         }
         out.push('<g class="pbS-series" data-pb-series="' + esc(it.id) + '">');
         if (dy > 1.5) {
-          out.push('<path d="M' + (xs[2] + 7) + ',' + it.rawY.toFixed(1) + ' L' + (xs[2] + 15) + ',' + it.rawY.toFixed(1) + ' L' + (xs[2] + 23) + ',' + ly.toFixed(1) + '" fill="none" stroke="' + it.color + '" stroke-opacity="0.38" stroke-width="0.9"/>');
+          out.push('<path d="M' + cStart + ',' + it.rawY.toFixed(1) + ' L' + cMid + ',' + it.rawY.toFixed(1) + ' L' + (cEnd + 1) + ',' + ly.toFixed(1) + '" fill="none" stroke="' + it.color + '" stroke-opacity="0.38" stroke-width="0.9"/>');
         } else {
-          out.push('<line x1="' + (xs[2] + 7) + '" y1="' + it.rawY.toFixed(1) + '" x2="' + (xs[2] + 22) + '" y2="' + ly.toFixed(1) + '" stroke="' + it.color + '" stroke-opacity="0.38" stroke-width="0.9"/>');
+          out.push('<line x1="' + cStart + '" y1="' + it.rawY.toFixed(1) + '" x2="' + cEnd + '" y2="' + ly.toFixed(1) + '" stroke="' + it.color + '" stroke-opacity="0.38" stroke-width="0.9"/>');
         }
-        out.push('<text x="' + (xs[2] + 28) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#141916" font-size="11.5" font-family="' + SVG_SERIF + '">' + esc(it.name) + '</text>');
-        out.push('<text x="' + (xs[2] + 104) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(it.score) + '</text>');
+        out.push('<text x="' + lxName + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#141916" font-size="' + nameFs + '" font-family="' + SVG_SERIF + '">' + esc(it.name) + '</text>');
+        if (isCompact) {
+          out.push('<text x="354" y="' + (ly + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="' + scoreFs + '" font-family="' + SVG_MONO + '">' + esc(it.score) + '</text>');
+        } else {
+          out.push('<text x="' + (xs[2] + 104) + '" y="' + (ly + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(it.score) + '</text>');
+        }
         out.push('</g>');
       });
 
       return out.join('');
     }
 
-    function renderTwoStageSvg(s) {
-      const yTop = 28;
-      const yBot = 184;
+    function renderTwoStageSvg(s, isCompact) {
+      const yTop = isCompact ? 26 : 28;
+      const yBot = isCompact ? 136 : 184;
       const mapY = v => yBot - Math.max(0, Math.min(1, v)) * (yBot - yTop);
-      const x0 = 122;
-      const x1 = 412;
+      const x0 = isCompact ? 76 : 122;
+      const x1 = isCompact ? 220 : 412;
+      const xGrid0 = isCompact ? 34 : 52;
+      const xGrid1 = isCompact ? 252 : 458;
+      const xTick = isCompact ? 28 : 42;
+      const tickFs = isCompact ? '10' : '10.5';
       const by = mapY(s.baseVal);
       const hy = mapY(s.harnessVal);
       const gy = mapY(s.gold);
@@ -2179,16 +2204,16 @@
 
       s.yTicks.forEach(tk => {
         const y = mapY(tk[0]);
-        out.push('<line x1="52" y1="' + y.toFixed(1) + '" x2="458" y2="' + y.toFixed(1) + '" stroke="#141916" stroke-opacity="0.06" stroke-width="1"/>');
-        out.push('<text x="42" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="10.5" font-family="' + SVG_MONO + '">' + esc(tk[1]) + '</text>');
+        out.push('<line x1="' + xGrid0 + '" y1="' + y.toFixed(1) + '" x2="' + xGrid1 + '" y2="' + y.toFixed(1) + '" stroke="#141916" stroke-opacity="0.06" stroke-width="1"/>');
+        out.push('<text x="' + xTick + '" y="' + (y + 3.5).toFixed(1) + '" text-anchor="end" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_MONO + '">' + esc(tk[1]) + '</text>');
       });
 
-      out.push('<line x1="52" y1="' + gy.toFixed(1) + '" x2="458" y2="' + gy.toFixed(1) + '" stroke="#141916" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>');
-      out.push('<text x="466" y="' + (gy + 3.5).toFixed(1) + '" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.goldLabel) + '</text>');
+      out.push('<line x1="' + xGrid0 + '" y1="' + gy.toFixed(1) + '" x2="' + xGrid1 + '" y2="' + gy.toFixed(1) + '" stroke="#141916" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>');
+      out.push('<text x="' + (xGrid1 + 6) + '" y="' + (gy + 3.5).toFixed(1) + '" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">' + esc(s.goldLabel) + '</text>');
       out.push('<line x1="' + x0 + '" y1="22" x2="' + x0 + '" y2="' + (yBot + 6) + '" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 4"/>');
       out.push('<line x1="' + x1 + '" y1="22" x2="' + x1 + '" y2="' + (yBot + 6) + '" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 4"/>');
-      out.push('<text x="' + x0 + '" y="13" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">改造前基线</text>');
-      out.push('<text x="' + x1 + '" y="13" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">当前约束版</text>');
+      out.push('<text x="' + x0 + '" y="13" text-anchor="middle" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">改造前基线</text>');
+      out.push('<text x="' + x1 + '" y="13" text-anchor="middle" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">当前约束版</text>');
 
       const d = 'M' + x0 + ',' + by.toFixed(1) + ' L' + x1 + ',' + hy.toFixed(1);
       out.push('<path d="' + d + '" fill="none" stroke="' + s.color + '" stroke-opacity="0.20" stroke-width="8" stroke-linecap="round" style="mix-blend-mode:multiply" filter="url(#pbSDry)"/>');
@@ -2196,23 +2221,35 @@
       out.push('<circle cx="' + x0 + '" cy="' + by.toFixed(1) + '" r="4.0" fill="#f8f7f2" stroke="#141916" stroke-width="1.25"/>');
       out.push('<circle class="pbS-line-main" cx="' + x1 + '" cy="' + hy.toFixed(1) + '" r="6.8" fill="' + s.color + '" fill-opacity="0.30"/>');
       out.push('<circle cx="' + x1 + '" cy="' + hy.toFixed(1) + '" r="3.0" fill="#141916"/>');
-      out.push('<text x="' + x0 + '" y="' + (by + 16).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="11" font-family="' + SVG_MONO + '">' + s.baseVal.toFixed(3) + '</text>');
-      out.push('<text x="' + x0 + '" y="' + (by + 30).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.baseLabel) + '</text>');
-      out.push('<text x="' + x1 + '" y="' + (hy - 14).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="11.5" font-family="' + SVG_MONO + '">' + s.harnessVal.toFixed(3) + '</text>');
-      out.push('<text x="' + x1 + '" y="' + (hy + 19).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="10.5" font-family="' + SVG_ZH + '">' + esc(s.harnessLabel) + '</text>');
-      out.push('<text x="' + ((x0 + x1) / 2).toFixed(0) + '" y="' + (((by + hy) / 2) - 14).toFixed(1) + '" text-anchor="middle" fill="' + s.color + '" font-size="10.5" font-family="' + SVG_ZH + '">+' + delta.toFixed(3) + ' · 补齐 ' + gapPct + '% 差距</text>');
+      out.push('<text x="' + x0 + '" y="' + (by + 16).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="' + (isCompact ? '10.5' : '11') + '" font-family="' + SVG_MONO + '">' + s.baseVal.toFixed(3) + '</text>');
+      out.push('<text x="' + x0 + '" y="' + (by + 29).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">' + esc(s.baseLabel) + '</text>');
+      out.push('<text x="' + x1 + '" y="' + (hy - (isCompact ? 15 : 13)).toFixed(1) + '" text-anchor="middle" fill="#141916" font-size="' + (isCompact ? '11' : '11.5') + '" font-family="' + SVG_MONO + '">' + s.harnessVal.toFixed(3) + '</text>');
+      out.push('<text x="' + x1 + '" y="' + (hy + 18).toFixed(1) + '" text-anchor="middle" fill="#4b544f" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">' + esc(s.harnessLabel) + '</text>');
+      const midX = isCompact ? ((x0 + x1) / 2 - 14) : ((x0 + x1) / 2);
+      const midY = isCompact ? (((by + hy) / 2) - 17) : (((by + hy) / 2) - 13);
+      out.push('<text x="' + midX.toFixed(0) + '" y="' + midY.toFixed(1) + '" text-anchor="middle" fill="' + s.color + '" font-size="' + tickFs + '" font-family="' + SVG_ZH + '">+' + delta.toFixed(3) + ' · 补齐 ' + gapPct + '% 差距</text>');
       const hlList = s.highlights || [];
-      const denseHl = hlList.length >= 4;
-      const hlHeadY = denseHl ? 48 : 72;
-      const hlStartY = denseHl ? 74 : 100;
-      const hlStep = denseHl ? 27 : 28;
-      const hlSize = denseHl ? '10.5' : '11';
-      out.push('<text x="556" y="' + hlHeadY + '" fill="#4b544f" font-size="10.5" letter-spacing="0.06em" font-family="' + SVG_ZH + '">实测变化</text>');
-      hlList.forEach((h, i) => {
-        const ry = hlStartY + i * hlStep;
-        out.push('<circle cx="560" cy="' + (ry - 3.5) + '" r="2.5" fill="' + s.color + '" fill-opacity="0.72"/>');
-        out.push('<text x="572" y="' + ry + '" fill="#141916" font-size="' + hlSize + '" font-family="' + SVG_ZH + '">' + esc(h) + '</text>');
-      });
+      if (isCompact) {
+        out.push('<line x1="8" y1="176" x2="352" y2="176" stroke="#141916" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 3"/>');
+        out.push('<text x="8" y="193" fill="#4b544f" font-size="10.2" letter-spacing="0.06em" font-family="' + SVG_ZH + '">实测变化</text>');
+        hlList.forEach((h, i) => {
+          const ry = 212 + i * 20;
+          out.push('<circle cx="13" cy="' + (ry - 3.5).toFixed(1) + '" r="2.3" fill="' + s.color + '" fill-opacity="0.72"/>');
+          out.push('<text x="21" y="' + ry + '" fill="#141916" font-size="10.2" font-family="' + SVG_ZH + '">' + esc(h) + '</text>');
+        });
+      } else {
+        const denseHl = hlList.length >= 4;
+        const hlHeadY = denseHl ? 48 : 72;
+        const hlStartY = denseHl ? 74 : 100;
+        const hlStep = denseHl ? 27 : 28;
+        const hlSize = denseHl ? '10.5' : '11';
+        out.push('<text x="556" y="' + hlHeadY + '" fill="#4b544f" font-size="10.5" letter-spacing="0.06em" font-family="' + SVG_ZH + '">实测变化</text>');
+        hlList.forEach((h, i) => {
+          const ry = hlStartY + i * hlStep;
+          out.push('<circle cx="560" cy="' + (ry - 3.5) + '" r="2.5" fill="' + s.color + '" fill-opacity="0.72"/>');
+          out.push('<text x="572" y="' + ry + '" fill="#141916" font-size="' + hlSize + '" font-family="' + SVG_ZH + '">' + esc(h) + '</text>');
+        });
+      }
       return out.join('');
     }
 
@@ -2238,9 +2275,18 @@
 
     function renderChart() {
       const s = getSuite(selectedId);
+      const isCompact = window.innerWidth <= 700;
       lockedSeriesId = null;
       ctxEl.textContent = s.context;
-      svgEl.innerHTML = s.mode === 'slope' ? renderSlopeSvg(s) : renderTwoStageSvg(s);
+      if (!isCompact) {
+        svgEl.setAttribute('viewBox', '0 0 940 212');
+      } else if (s.mode === 'slope') {
+        svgEl.setAttribute('viewBox', '0 0 360 ' + (s.axisBreak && s.histAnchor ? 224 : 216));
+      } else {
+        const hlCount = (s.highlights || []).length;
+        svgEl.setAttribute('viewBox', '0 0 360 ' + Math.max(216, 202 + hlCount * 20));
+      }
+      svgEl.innerHTML = s.mode === 'slope' ? renderSlopeSvg(s, isCompact) : renderTwoStageSvg(s, isCompact);
       whEl.textContent = s.whisper;
       if (s.mode === 'slope') {
         svgEl.querySelectorAll('[data-pb-series]').forEach(el => {
@@ -2330,6 +2376,11 @@
       renderChart();
       bindPbBoil(spineEl);
     });
+    if (window.matchMedia) {
+      const pbMq = window.matchMedia('(max-width: 700px)');
+      const onPbMq = () => renderChart();
+      if (typeof pbMq.addEventListener === 'function') pbMq.addEventListener('change', onPbMq);
+    }
     window.addEventListener('blur', pbStopBoil);
   }
 

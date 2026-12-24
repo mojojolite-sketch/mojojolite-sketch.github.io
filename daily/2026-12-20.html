@@ -22,8 +22,8 @@
     }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
   })();
   </script>
-  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223p" />
-  <script defer src="../assets/workbench-common.js?v=20261223q"></script>
+  <link rel="stylesheet" href="../assets/leuchtturm-base.css?v=20261223s" />
+  <script defer src="../assets/workbench-common.js?v=20261223s"></script>
   <style>
     a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
     a:hover { color: var(--accent); text-decoration: underline; }
@@ -240,11 +240,12 @@
       display: flex;
       flex-wrap: wrap;
       gap: 12px 28px;
-      padding: 12px 16px;
+      padding: 8px 0 10px;
       margin: -4px 0 14px;
-      background: var(--paper-alt);
-      border: 1px solid var(--rule);
-      border-radius: 3px;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--rule);
+      border-radius: 0;
     }
     .bw-stat {
       display: flex;
@@ -361,10 +362,15 @@
         display: inline-flex;
         align-items: center;
       }
-      .sig-pill, .sig-act-primary, .sig-act-ext, .signal-src a, .rec-table a,
+      .sig-pill, .sig-act-primary, .sig-act-ext, .rec-table a,
       [data-lp-prev], [data-lp-next], [data-lp-zoom], #lb-close, #lb-prev, #lb-next {
         min-height: 44px;
         min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+      }
+      .signal-src a {
+        min-height: 32px;
         display: inline-flex;
         align-items: center;
       }
@@ -373,6 +379,10 @@
         display: inline-flex;
         align-items: center;
       }
+    }
+    @media (max-width: 520px) {
+      .signal-meta .signal-sep { display: none; }
+      .signal-meta .signal-src { width: 100%; }
       .site-topbar .topbar-left {
         flex-wrap: nowrap;
         gap: 6px;

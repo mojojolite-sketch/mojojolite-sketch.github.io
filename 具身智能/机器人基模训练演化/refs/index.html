@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
 <meta name="theme-color" content="#f8f7f2">
-<title>机器人基模训练演化 · 因果演进脉络树</title>
+<title>2021-2026，机器人(数据)变富了吗</title>
 <script>
 (function(){
   var valid={pine:'#f8f7f2',cobalt:'#fafaf8',slate:'#f8fafb',leuchtturm:'#faf7f0'};
@@ -19,297 +19,334 @@
   }catch(_e){document.documentElement.setAttribute('data-theme','pine');}
 })();
 </script>
-<link rel="stylesheet" href="../../../assets/leuchtturm-base.css?v=20261223g">
-<script defer src="../../../assets/lineage-tree.js"></script>
+<link rel="stylesheet" href="../../../assets/leuchtturm-base.css?v=20261223s">
+<script defer src="../../../assets/workbench-common.js?v=20261223s"></script>
+<script src="../../../assets/tearsheet-shell.js?v=20261223s" defer></script>
 <style>
-  .notebook-sheet {
-    padding-bottom: 56px;
+  .notion-hl {
+    background: rgba(34, 134, 86, 0.14);
+    color: inherit;
+    padding: 1px 4px;
+    border-radius: 3px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
   }
-  .page-header-links {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-  }
-  .page-header-links a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid rgba(38, 35, 30, 0.28);
-    text-transform: none;
-    letter-spacing: 0.01em;
-    font-size: 12px;
-  }
-  .page-header-links a:hover {
-    color: var(--accent);
-    border-bottom-color: var(--accent);
-  }
-  .appendix-drawer {
-    margin-top: 22px;
-    padding-top: 16px;
-    border-top: 1px solid var(--rule);
-  }
-  .appendix-drawer summary {
-    cursor: pointer;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    color: var(--ink);
-    list-style-position: outside;
-  }
-  .appendix-drawer summary:hover {
-    color: var(--accent);
-  }
-  .appendix-list {
-    margin-top: 12px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 14px;
-  }
-  .appendix-card {
-    padding: 12px 14px;
+  .math-block {
+    margin: 16px 0;
+    padding: 14px 18px;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15.5px;
+    background: var(--paper-alt, rgba(250, 247, 239, 0.72));
     border: 1px solid var(--rule);
     border-radius: 4px;
-    background: rgba(250, 247, 239, 0.72);
+    overflow-x: auto;
   }
-  .appendix-card h3 {
-    margin: 0 0 8px;
-    font-size: 13.5px;
-    font-weight: 700;
-    color: var(--ink);
-  }
-  .appendix-card ul {
-    margin: 0;
-    padding-left: 18px;
-    font-size: 12.5px;
-    line-height: 1.6;
-    color: var(--ink);
-  }
-  .appendix-card li + li {
-    margin-top: 6px;
-  }
-  .appendix-card a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid rgba(38, 35, 30, 0.28);
-  }
-  .appendix-card a:hover {
-    color: var(--accent);
-    border-bottom-color: var(--accent);
+  .math-inline {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.98em;
   }
   .table-wrap {
     overflow-x: auto;
-    margin-top: 12px;
+    margin: 14px 0 20px;
     border: 1px solid var(--rule);
     border-radius: 4px;
     background: rgba(250, 247, 239, 0.72);
   }
-  .appendix-table {
+  .data-table {
     width: 100%;
     border-collapse: collapse;
     font-size: 13px;
-    line-height: 1.55;
+    line-height: 1.58;
   }
-  .appendix-table th,
-  .appendix-table td {
-    padding: 10px 12px;
+  .data-table th,
+  .data-table td {
+    padding: 9px 12px;
     border-bottom: 1px solid var(--rule);
     text-align: left;
     vertical-align: top;
   }
-  .appendix-table th {
-    background: var(--paper-alt);
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 11.5px;
-    font-weight: 700;
-    color: var(--ink);
-    white-space: nowrap;
-  }
-  .appendix-table tr:last-child td {
-    border-bottom: none;
-  }
-  .thesis-pill {
-    display: inline-block;
-    padding: 2px 6px;
-    border-radius: 3px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 11px;
+  .data-table th {
+    background: rgba(38, 35, 30, 0.045);
     font-weight: 600;
     white-space: nowrap;
-    color: var(--accent);
-    background: rgba(139, 58, 43, 0.08);
-    border: 1px solid rgba(139, 58, 43, 0.25);
   }
-  @media (max-width: 720px) {
-    .notebook-sheet {
-      padding-bottom: 44px;
-    }
+  .data-table tr:last-child td {
+    border-bottom: none;
   }
-
-  .ts-submeta-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 8px 16px;
-    font-family: var(--font-mono);
-    font-size: 11.5px;
+  .data-table tr.row-hl td {
+    background: rgba(34, 134, 86, 0.11);
+  }
+  .ts-figure {
+    margin: 20px 0 22px;
+    padding: 12px;
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.65);
+  }
+  .ts-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 3px;
+  }
+  .ts-figure-narrow img {
+    max-width: 560px;
+  }
+  .ts-figure figcaption {
+    margin-top: 9px;
+    font-size: 12px;
     color: var(--muted);
-    margin: -6px 0 18px;
+    text-align: center;
+    line-height: 1.5;
   }
-  .ts-submeta-bar a {
-    color: var(--ink-blue);
-    text-decoration: none;
-  }
-  .ts-submeta-bar a:hover {
-    color: var(--accent);
-  }
-
 </style>
-<script defer src="../../../assets/workbench-common.js?v=20261223g"></script>
 </head>
-<body>
-<main class="notebook-sheet">
-  <header class="site-topbar">
-    <div class="topbar-left">
-      <a href="../../index.html" class="topbar-back-link" title="返回 具身智能">← 具身智能</a>
-      <span class="topbar-sep" aria-hidden="true">·</span>
-      <span class="topbar-datum"><span class="topbar-datum-val">2026-12-01</span></span>
-    </div>
-    <div class="topbar-right">
-      <nav class="topbar-nav" aria-label="主导航"><a href="../../../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a><a href="../../../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a></nav>
-    </div>
-  </header>
-  <div class="ts-submeta-bar"><span>CAUSAL LINEAGE TREE · 同步 Notion 2026-11-26 · <a href="https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5" target="_blank" rel="noopener noreferrer">Notion 原稿 ↗</a></span></div>
+<body class="reader-page">
+<main class="notebook-sheet reader-sheet" id="main-content">
+<div class="reader-topbar">
+  <div class="reader-topbar-left">
+    <a href="../../index.html" class="topbar-back-link" title="返回 具身智能">&larr; 具身智能</a>
+    <span class="topbar-sep" aria-hidden="true">&middot;</span>
+    <span class="topbar-datum"><span class="topbar-datum-val">2026-12-22</span></span>
+  </div>
+  <div class="reader-topbar-right">
+    <nav class="topbar-nav" aria-label="主导航">
+      <a href="../../../index.html" class="topbar-home-link" aria-label="返回首页" title="返回首页"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.2L8 2.5l5.5 4.7"/><path d="M4 6.4v6.6h3v-3.5h2V13h3V6.4"/></svg></a>
+      <a href="../../../workbench/index.html" aria-label="Cooking" title="Cooking"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.4V8.5C2.7 8.1 2.2 5.9 3.6 4.6c.7-.7 1.6-.8 2.2-.6.5-1.3 1.3-1.8 2.2-1.8s1.7.5 2.2 1.8c.6-.2 1.5-.1 2.2.6 1.4 1.3.9 3.5-.9 3.9v1.9"/><rect x="4.5" y="10.4" width="7" height="3.2" rx="0.6"/><path d="M6.8 10.4V8.2M9.2 10.4V8.2"/></svg></a>
+    </nav>
+  </div>
+</div>
 
-  <section id="notion-lineage-host"></section>
-
-  <details class="appendix-drawer">
-    <summary>附录 A · 后续专家访谈待追问清单（3 组 9 问）</summary>
-    <div class="appendix-list">
-      <section class="appendix-card">
-        <h3>1. 数据配比、OOD 与 10% 边际预算</h3>
-        <ul>
-          <li>如果只能追加 10% 额外数据预算，一线的真实排序会优先砸向 Ego 视频、仿真合成、真机遥控、力/触觉传感器数据，还是部署失败恢复日志（Error Coverage）？</li>
-          <li>哪类长尾工位当前最缺有效数据：超长时程多步骤、接触密集刚性装配、柔性布料/线束，还是动态人机混行环境？</li>
-          <li>在实际训练混合配比中，失败/人工接管/恢复数据（OOD）与成功示范（Happy Path）各占多少比例？是否存在明确拐点？</li>
-        </ul>
-      </section>
-      <section class="appendix-card">
-        <h3>2. 商业部署验收与 50% Horizon 拆解</h3>
-        <ul>
-          <li>一个具身项目从实验室 demo 跑通到客户签字验收、稳定多班次运行，最常死在最后哪 10% 的坑？哪些场景看似适合机器人，但因节拍、良率、错误恢复或安全护栏算不过经济账？</li>
-          <li>50% Task-Completion Time Horizon 指标在内部评测中如何定义与落地？跨越 30–60 分钟无干预视界的核心阻点在哪？</li>
-          <li>在已交付产线中，最终达标究竟几成归功于基模能力泛化，几成归功于部署闭环、夹具工装与 Code-as-Policy 工程改写？</li>
-        </ul>
-      </section>
-      <section class="appendix-card">
-        <h3>3. 集群工程与灵巧硬件寿命墙</h3>
-        <ul>
-          <li>千万小时规模下，分布式 Manifest（Parquet/Lance 替代 mmap）、AV1 按帧直读 vs 离线预提 VAE Latent 对真实 MFU 与数据准备周期的净收益如何？</li>
-          <li>Code-as-Policy 编排层调用 S1/S0 神经物理原语在产线换型、换 SKU 时的真实代码返工率与工程人天开销是多少？</li>
-          <li>高自由度灵巧手（20–22 DoF）在真实产线高频抓取下，微减速器磨损周期、热降额与指尖触觉表皮更换频次的实测数据处于什么水位？</li>
-        </ul>
-      </section>
+<div class="reader-page-grid">
+  <aside class="reader-sidebar" aria-label="文章目录与关联">
+    <div class="reader-side-section">
+      <div class="reader-side-title">章节目录</div>
+      <ul class="reader-toc-list" id="ts-toc-list"></ul>
     </div>
-  </details>
-
-  <details class="appendix-drawer">
-    <summary>附录 B · 核心研究观点四大推翻条件（Red-Team 追踪表）</summary>
-    <div class="table-wrap">
-      <table class="appendix-table">
-        <thead>
-          <tr>
-            <th>推翻条件</th>
-            <th>Notion 原文预设触发门槛</th>
-            <th>对应主线判断</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>01 · 否定“S1 手部真机数据门槛”</td>
-            <td>12–18 个月内出现纯仿真/纯无标签人类视频（无触觉/无手部真机遥操）训练出可稳定通过高自由度精密力控装配验收的通用策略。</td>
-            <td><span class="thesis-pill">T2 &amp; T3 · 数据与仿真</span></td>
-          </tr>
-          <tr>
-            <td>02 · 否定“代码无法穿透连续接触层”</td>
-            <td>纯 VLM 生成确定性脚本 + 仿真验证（完全不依赖底层神经网络/RL 物理原语）在柔软织物折叠、缠绕取衣或亚毫米插接上稳定跑出 ≥99% 产线良率。</td>
-            <td><span class="thesis-pill">T4 · 分层架构与 OOD</span></td>
-          </tr>
-          <tr>
-            <td>03 · 否定“数据与 I/O 远重于 B300 GPU 算力”</td>
-            <td>VAE 高倍压缩失效迫使行业退回全像素多视角稠密长序列 + 百 B 模型 + 大规模在线 RL，或仿真合成将可用数据成本打穿至 $1/h 以下。</td>
-            <td><span class="thesis-pill">T3 · 标注仿真与基建</span></td>
-          </tr>
-          <tr>
-            <td>04 · 否定“结构化工位 + RaaS 优先”</td>
-            <td>开放式家庭全通用机器人无需专门触觉与本地工程微调即可零样本过关，且全周期 TCO 低于当地家政/保姆小时薪资。</td>
-            <td><span class="thesis-pill">T4 · 工业落地与 OOD</span></td>
-          </tr>
-        </tbody>
-      </table>
+    <div class="reader-side-section">
+      <div class="reader-side-title">来源与关联</div>
+      <ul class="ts-side-list">
+        <li><a class="ts-side-link" href="https://tfifund.notion.site/Robotics-431575b170228083a519e53b02ea0829" target="_blank" rel="noopener noreferrer">Notion 原稿 · 2026-12-22</a></li>
+        <li><a class="ts-side-link" href="../../index.html">返回具身智能赛道总览</a></li>
+        <li><a class="ts-side-link" href="../../物理仿真器横评/refs/index.html">关联专题 · 具身仿真与世界模型路线图谱</a></li>
+        <li><a class="ts-side-link" href="../../nature-will/refs/index.html">关联公司 · Nature Will (自然意志)</a></li>
+      </ul>
     </div>
-  </details>
+  </aside>
 
-  <details class="appendix-drawer">
-    <summary>附录 C · Notion 推荐阅读与关联图谱</summary>
-    <div class="appendix-list">
-      <section class="appendix-card">
-        <h3>Recommend watching / readings</h3>
-        <ul>
-          <li><a href="https://www.youtube.com/watch?v=v5IJwVnTxzg&amp;t=1518s" target="_blank" rel="noopener noreferrer">What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord &amp; Team ↗</a> — “纯合成数据无用、90% 外采被淘汰、只有靠全职专家建拟真环境才能做出高阶数据”。</li>
-          <li><a href="https://weixin.qq.com/sph/ABdfaUAusy" target="_blank" rel="noopener noreferrer">《世界模型是真趋势还是大泡沫》视频号 ↗</a> — “数据采集现状：狼多肉少，本体公司自采数据，质量验收难”。</li>
-          <li><a href="https://www.maxinsights.ai/beyond-1m-hours.html" target="_blank" rel="noopener noreferrer">Beyond 1M Hours: The Data Scaling Laws of Physical AI ↗</a> — “物理智能沿 Axis I（Experience Scale = 广度）与 Axis II（Experience Density = 深度）演进，Effective experience ≈ hours × information per hour”。</li>
-        </ul>
-      </section>
-      <section class="appendix-card">
-        <h3>关联横评与全谱图谱</h3>
-        <ul>
-          <li><a href="../../物理仿真器横评/refs/index.html">具身仿真与世界模型商业路线图谱（站内横评）</a> — 完整 L1/L2/L3 仿真器公司财务与商业阵营对账。</li>
-          <li><a href="https://roboticsmap.org/" target="_blank" rel="noopener noreferrer">RoboticsMap 行业全谱图谱 ↗</a> — Notion 附录 C 外链行业全景地图。</li>
-        </ul>
-      </section>
+  <article class="reader-main">
+    <header class="reader-article-header">
+      <div class="reader-kicker">专题深度 &middot; 具身智能 &middot; 2026-12-22 同步 Notion 原稿</div>
+      <h1 class="reader-title">2021-2026，机器人(数据)变富了吗</h1>
+      <div style="margin-top:8px;font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center;">
+        <span>数据广度与深度 &middot; VLA / WAM 合流 &middot; AI 定价方程 &middot; 三层控制架构 &middot; 部署回流管线</span>
+        <a href="https://tfifund.notion.site/Robotics-431575b170228083a519e53b02ea0829" target="_blank" rel="noopener noreferrer" style="color:var(--ink-blue);">Notion 原稿</a>
+      </div>
+    </header>
+
+    <div class="md-render">
+<h2 id="sec-1">一、2021 OpenAI 机器人团队解散：机器人是 data-poor 领域</h2>
+
+<p>2019 年，OpenAI 用灵巧手完成了单手还原魔方（<a href="https://openai.com/index/solving-rubiks-cube/" target="_blank" rel="noopener noreferrer">博客</a>、<a href="https://arxiv.org/abs/1910.07113" target="_blank" rel="noopener noreferrer">论文</a>、<a href="https://www.youtube.com/watch?v=x4O8pojMF0w" target="_blank" rel="noopener noreferrer">演示视频</a>），一年多后机器人团队却解散，联合创始人 Wojciech Zaremba 在 2021 年的播客（Weights &amp; Biases / <a href="https://www.youtube.com/watch?v=U5OD8MjYnOM" target="_blank" rel="noopener noreferrer">Lex Fridman #215</a>）中解释原因：<mark class="notion-hl">很多领域拥有极丰富的数据（data-rich），机器人是一个数据匮乏的领域（data-poor field），拖慢了向通用智能推进的节奏。</mark></p>
+
+<p>数据匮乏的含义从魔方手就能看清楚：这只手学会的只有“3×3 魔方状态变化”这一类知识，换一个动作，就要重新采集数据、重新训练。Rich Sutton 在 <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html" target="_blank" rel="noopener noreferrer">The Bitter Lesson</a>（2019）中总结了 70 年 AI 研究的规律：把人工设计的结构化先验写进模型，短期有增益，长期会输给随算力扩展的通用搜索与学习方法 → 魔方手的能力被锁在任务专用的数据里，算力加上去也迁移不到别的动作。</p>
+
+<p>后续 Scaling Law 给出了 Bitter Lesson 的佐证。Tim Dettmers 等人在 <a href="https://arxiv.org/abs/2208.07339" target="_blank" rel="noopener noreferrer">LLM.int8()</a>（2022）中观察到，模型参数跨过约 6.7B 后内部出现系统性的离群特征（emergent outlier features）。Anthropic 的 <a href="https://arxiv.org/abs/2209.11895" target="_blank" rel="noopener noreferrer">In-context Learning and Induction Heads</a>（Olsson et al., 2022）也发现，模型在训练相变期会自发形成 induction head，获得未经预设的上下文学习能力。</p>
+
+<p>两项研究指向同一个事实：参数和数据足够大时，模型会长出人类没有设计的能力 → 数据侧的约束由 <a href="https://arxiv.org/abs/2203.15556" target="_blank" rel="noopener noreferrer">Chinchilla</a>（Hoffmann et al., 2022）给出：稠密模型的算力最优配比约为每个参数 20 个 token（<span class="math-inline"><i>C</i> &approx; 6<i>ND</i></span>，<span class="math-inline"><i>D</i> &approx; 20<i>N</i></span>）。</p>
+
+<p>算法 x 算力 x 数据决定 Scaling Law 能不能跑起来。互联网文本、图片、视频天然数字化，可低成本爬取，机器人交互数据却要靠真机采集。2021 年 OpenAI 的算账逻辑很清楚：<mark class="notion-hl">在 data-poor 领域，有（算）力没处使。同样的算力投到语料丰富的语言与多模态领域，Scaling Law 兑现得更快。</mark></p>
+
+<h3>越贴近真实接触，数据越贵、越难验</h3>
+
+<p>“数据丰富度”可以拆成四个可比较的维度：从上到下，数据量递减，单条成本与状态完整度递增</p>
+
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>数据类型</th><th>获取方式</th><th>边际获取成本</th><th>能否自动验证</th><th>物理状态完整度</th></tr></thead><tbody>
+<tr><td>互联网文本</td><td>爬取存量</td><td>接近零</td><td>部分可以（代码、数学可用测试与标准答案判定）</td><td>不涉及</td></tr>
+<tr><td>图像</td><td>爬取存量 + 人工标注</td><td>低</td><td>部分可以（分类、检测标签）</td><td>二维投影，缺深度与接触</td></tr>
+<tr><td>人类第一视角视频</td><td>穿戴设备采集</td><td>中</td><td>弱</td><td>有手部与环境，缺接触力</td></tr>
+<tr><td>机器人交互数据</td><td>真机遥操、UMI、部署回流</td><td>高（受真机实时速率限制）</td><td>难（成功判定与环境重置都要人工）</td><td>取决于传感器配置</td></tr>
+</tbody></table></div>
+
+<p>在具身领域也用“数据金字塔”组织训练数据。</p>
+
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>层</th><th>监督强度</th><th>核心代价</th><th>代表数据集（论文表格）</th></tr></thead><tbody>
+<tr><td>① 真机</td><td>动作直接可执行，物理保真最高</td><td>硬件+操作员+复位；小时级成本</td><td>RT-1、DROID、<a href="https://imchong.github.io/Robotics_Notebooks/detail.html?id=wiki-concepts-open-x-embodiment" target="_blank" rel="noopener noreferrer">OXE</a>、AgiBot World、RoboMIND 2.0</td></tr>
+<tr><td>② UMI</td><td>末端 6-DoF + 夹爪状态（相对轨迹表示）</td><td>视觉跟踪脆弱、无关节本体感知、需 IK 重定向</td><td>UMI、FastUMI(-100K)、LEGATO、DexUMI、FreeTacMan、<a href="https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-paper-hifi-umi" target="_blank" rel="noopener noreferrer">HiFi-UMI-2K</a>（2000 h；主张 UMI-only 后训练可部署）</td></tr>
+<tr class="row-hl"><td>③ Ego/Exo</td><td>语义/几何/多模态/机器人导向四类监督（需后处理）</td><td>人–机形态鸿沟；手部遮挡；无本体感知</td><td>EPIC-KITCHENS、Ego4D、Ego-Exo4D、HOT3D、EgoDex、<a href="https://imchong.github.io/Robotics_Notebooks/detail.html?id=entity-rekadaily-10k-dataset" target="_blank" rel="noopener noreferrer">RekaDaily-10k</a></td></tr>
+<tr><td>④ 仿真</td><td>可执行动作 + 特权标签（位姿/接触/成功信号）</td><td>物理近似；观测+交互双重 sim2real 差距</td><td>RLBench、ManiSkill3、MimicGen、RoboTwin 2.0、InternData-A1</td></tr>
+<tr><td>⑤ 通用</td><td>语义/空间/时序/规划/物理推理（无动作）</td><td>弱动作接地；自动标注幻觉需过滤</td><td>LLaVA 系、SA-1B、ScanNet、RoboVQA、GraspNet-1B</td></tr>
+</tbody></table></div>
+
+<p>NVIDIA 在 <a href="https://arxiv.org/abs/2503.14734" target="_blank" rel="noopener noreferrer">GR00T N1</a> 中给出的三层训练数据结构是：底座为互联网与人类第一视角视频（Ego4D、Epic-Kitchens 等，没有动作标签，用逆动力学模型提取潜动作），中层为仿真轨迹与神经网络生成的视频，塔尖为真机遥操作数据（Open X-Embodiment、AgiBot 与 NVIDIA 自采约 82 小时 GR-1 轨迹）。</p>
+
+<p>只给 10% 真机数据时，从零训练的 Diffusion Policy 平均成功率为 10.2%，经过金字塔预训练的 GR00T N1 为 42.6%，接近 Diffusion Policy 用全量真机数据的 46.4% → 底座提供语义与运动先验，塔尖把先验锚定到具体硬件的动力学上 → Amazon FAR 的 Haozhi Qi 在 <a href="https://www.youtube.com/watch?v=YRm4UuK-_tY" target="_blank" rel="noopener noreferrer">硅谷101 年度圆桌</a> 上把这个思路延伸到触觉：先用大规模多样数据学通用物理规律，再用少量触觉等多模态交互数据完成精调。</p>
+
+<h2 id="sec-2">二、2021 → 2026：机器人数据变富了吗？</h2>
+
+<p><mark class="notion-hl">机器人数据</mark>围绕人的交互行为展开，无论大空间动作还是精细操作，目标都是把有价值的物理模态完整数字化，相当于蒸馏 Physical World 与人类能力本身。</p>
+
+<div class="math-block"><span class="math-inline">Effective Experience &approx; Hours &times; Information per Hour</span></div>
+
+<p>五年间，机器人数据补了三块：</p>
+
+<ul>
+<li>语义先验外溢：VLM 把互联网上的物体、场景与语言常识带进机器人模型。<a href="https://arxiv.org/abs/2410.24164" target="_blank" rel="noopener noreferrer">π0</a> 直接以 PaliGemma（SigLIP + Gemma 2B）为基座，机器人不必像魔方手那样从零学“什么是杯子”。</li>
+<li>公共数据集与基准：机器人领域一直缺一个 ImageNet。Google 的 <a href="https://arxiv.org/abs/2212.06817" target="_blank" rel="noopener noreferrer">RT-1</a>（2022）与 <a href="https://arxiv.org/abs/2307.15818" target="_blank" rel="noopener noreferrer">RT-2</a>（2023）先证明了大规模真机数据与 VLM 迁移的价值，随后 <a href="https://arxiv.org/abs/2310.08864" target="_blank" rel="noopener noreferrer">Open X-Embodiment</a>（2023）汇集多家机构的跨本体数据，<a href="https://arxiv.org/abs/2403.12945" target="_blank" rel="noopener noreferrer">DROID</a>（2024）补上野外场景的真机轨迹。李飞飞团队延续 ImageNet 的思路做了家务仿真基准 <a href="https://behavior.stanford.edu/" target="_blank" rel="noopener noreferrer">BEHAVIOR</a>，后来又以 <a href="https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds" target="_blank" rel="noopener noreferrer">World Labs</a> 做空间智能底座。</li>
+<li>采集方式脱离真机：<a href="https://arxiv.org/abs/2402.10329" target="_blank" rel="noopener noreferrer">UMI</a>（2024）先用手持夹爪替代昂贵的真机遥操。到 2026 年，穿戴式人类第一视角视频跨过百万小时门槛，把预训练数据的扩张从机器人硬件产能里解耦出来。</li>
+</ul>
+
+<p>真机采集在 <span class="math-inline">Hours</span> 端受硬件保有量与采集良率双重约束：按量级推算，即便全行业年出货 1 万台、每天跑满 12 小时，分摊到单家百台级 fleet 并扣除管线良率后，年产有效遥操也仅在几万小时量级（对照 NVIDIA <a href="https://research.nvidia.com/labs/gear/gr00t-2/" target="_blank" rel="noopener noreferrer">GR00T 2</a> 的真机遥操实际为 23,500 小时）。</p>
+
+<p>把时长拉到百万小时的是 EGO（人类第一视角视频）。2021 年 <a href="https://arxiv.org/abs/2110.07058" target="_blank" rel="noopener noreferrer">Ego4D</a> 已有约 3,670 小时开源视频，受限于缺少动作标签，当年难以直接用于控制。2025–2026 年两条路径打通了这类数据：VLA 通过逆动力学潜动作（GR00T N1）或手部追踪重定向（<a href="https://arxiv.org/abs/2602.16710" target="_blank" rel="noopener noreferrer">EgoScale</a>）补齐动作标签，WAM 则用未来帧预测直接吸收无标签视频。</p>
+
+<p>采集端从机器人本体解耦后，单家数据商 <a href="https://www.maxinsights.ai/beyond-1m-hours.html" target="_blank" rel="noopener noreferrer">Maxinsights</a> 通过自研无本体采集设备，峰值月产能达 45 万小时（累计超 200 万小时）。模型数据配比同步改写：GR00T 2 预训练含 402,730 小时人类视频，真机遥操（23,500 小时）仅占约 5.4%，<a href="https://www.dyna.co/dyna-2" target="_blank" rel="noopener noreferrer">Dyna-2</a> 预训练用了超过 100 万小时人类视频，零真机数据。</p>
+
+<p>但深度端（<span class="math-inline">Information per Hour</span>）的变化依旧受限。数据供应商 Maxinsights 在 <a href="https://www.maxinsights.ai/beyond-1m-hours.html" target="_blank" rel="noopener noreferrer">Beyond 1M Hours</a> 中将数据深度结构化：</p>
+
+<p><span class="math-inline"><i>S</i><sub>t</sub> = (<i>H</i><sub>t</sub>, <i>B</i><sub>t</sub>, <i>O</i><sub>t</sub>, <i>C</i><sub>t</sub>, <i>E</i><sub>t</sub>)</span>，分别是手部位姿、身体构型、物体位姿与几何、接触状态、环境三维几何。物理 AI 的最小数据单元是一次交互引起的状态转移 <span class="math-inline">(<i>S</i><sub>t</sub>, <i>a</i><sub>t</sub>) &rarr; <i>S</i><sub>t+1</sub></span>，没被记录的分量，模型只能从二维像素里猜。</p>
+
+<p>目前的百万小时视频主要覆盖手部位姿与环境几何（<span class="math-inline"><i>H</i><sub>t</sub></span>、<span class="math-inline"><i>E</i><sub>t</sub></span>），而接触力 <span class="math-inline"><i>C</i><sub>t</sub></span>、柔性物体形变与现场失败恢复仍然稀缺，作为参考，从最近的数采商访谈中，单目（mono）第一视角视频已商品化（$5/h 过剩），双目（stereo）成为新基线但现货几近售罄，触觉数据还未解决采集设备寿命问题。</p>
+
+<figure class="ts-figure"><img src="assets/robotics-data-pricing-crux.png" alt="What an hour of robotics data sells for (By Crux): Tactile $90-120, Teleop $70-100, Full motion tracking $45-80, UMI $25-50, Wrist cams $20-40, Stereo ego $12-30, Mono ego $2-10" loading="lazy"><figcaption>不同模态机器人数据的小时级市场报价区间（来源：Crux）——单目 EGO 已商品化，触觉与真机遥操仍居高成本顶端。</figcaption></figure>
+
+<p>目前数据<mark class="notion-hl">在广度上变富，在深度上仍然贫瘠</mark>，这是 2026 年行业重新争论的背景。预训练越来越轻资产，真机数据在预训练中的占比下降，在后训练与部署验收中的单位价值反而上升（Dyna-2 每个任务仍需不超过 10 小时真机后训练）。</p>
+
+<h3>VLA 与 WAM 的合流：预训练收敛后，分水岭移到后训练</h3>
+
+<p>端侧动作模型内部有两条主流路线：VLA / WAM</p>
+
+<ul>
+<li>架构：<ul><li>VLA（如 π0、<a href="https://arxiv.org/abs/2504.16054" target="_blank" rel="noopener noreferrer">π0.5</a>）由“观测 + 指令”直接输出动作。WAM（World Action Model，如 GR00T 2、DreamZero、Dyna-2）在输出动作的同时预测未来视频帧，用“物理世界下一刻会变成什么样”来约束动作。</li></ul></li>
+<li>数据与监督：<ul><li>两条路线都能用人类第一视角数据，差别在“能不能绕开动作标签”与“监督信号密度”。VLA 只在低维动作上做监督，吃人类视频需先经逆动力学提潜动作或手部重定向（如 <a href="https://arxiv.org/abs/2602.16710" target="_blank" rel="noopener noreferrer">EgoScale</a>），受形态差异与重建误差约束，也容易记死“画面→动作”的窄映射。WAM 在无标签视频上直接屏蔽动作损失（如 GR00T 2），靠预测未来视频帧提供稠密视觉监督（模型要画对下一刻的物体移动与形变，必须把空间与物理因果学进表征里）。<a href="https://www.dyna.co/dyna-2" target="_blank" rel="noopener noreferrer">Dyna-2</a> 消融显示，仅靠三维手部伪动作训练不出现跨本体规模效应，加入未来帧预测后才明显提升。<a href="https://arxiv.org/abs/2602.15922" target="_blank" rel="noopener noreferrer">DreamZero</a> 跨任务泛化超过同期 VLA 两倍以上。</li></ul></li>
+<li>工程：<ul><li>VLA 推理轻、延迟可控，但面对“拿起水杯”这类欠指定指令（有 10 到 20 种抓法）容易过拟合。</li><li>WAM 推理时要生成像素，成本与延迟更高，DreamZero 14B 在服务器多卡上的控制频率为 7 Hz，GR00T 2 Turbo 把空间视频 token 压到四分之一后，在 Jetson Thor 上做到 124 ms。行业的分流方向是用世界模型做预训练学习物理规律，把像素生成移出端侧推理。</li></ul></li>
+</ul>
+
+<p>两条路线都是针对“没有互联网级机器人动作语料”长出来的不同解法，只是切入顺序不同：</p>
+
+<ul>
+<li>WAM 一侧（从 VLA 转向 WAM）：NVIDIA GEAR 早期同样做 VLA（GR00T N1），但目标机器人的 1:1 真机遥操扩不动，于是在 <a href="https://research.nvidia.com/labs/gear/gr00t-2/" target="_blank" rel="noopener noreferrer">GR00T 2</a> 切向 WAM，用未来帧预测直接吃进 40 万小时级人类视频，先补齐机器人的物理理解与跨任务泛化，再保留少量真机数据锚定本体（<a href="https://www.dyna.co/dyna-2" target="_blank" rel="noopener noreferrer">Dyna-2</a> 走了同一条路，用百万小时人类视频预训练加单任务不超过 10 小时真机后训练）。</li>
+<li>PI 一侧（从纯 VLA 转向 VLA + WAM）：PI 创始人 Chelsea Finn（<a href="https://podcasts.apple.com/us/podcast/the-robotics-revolution-with-physical/id1668002688?i=1000700093570" target="_blank" rel="noopener noreferrer">No Priors</a>，2025）与 Sergey Levine（<a href="https://sergeylevine.substack.com/p/sporks-of-agi" target="_blank" rel="noopener noreferrer">Sporks of AGI</a>）早期的判断刚好反过来：仿真与纯人类视频缺少动作标签和动力学对应，必须先把跨本体真机底座补齐才能控稳真机（π0、π0.5）。底座铺开后，PI 也开始往里补视频与世界模型监督：<a href="https://arxiv.org/abs/2604.15483" target="_blank" rel="noopener noreferrer">π0.7</a> 混入 EGO 人类视频与子目标世界模型，2026 年 12 月的 <a href="https://www.pi.website/blog/pi1" target="_blank" rel="noopener noreferrer">π1</a> 直接从纯文本 Qwen3-8B 从头联合预训练，把图文、EGO 视频与机器人动作并列输入并在训练期加入未来帧生成（推理期用掩码跳过视频以保延迟，将 50% 任务视界拉至近 7 分钟）。</li>
+</ul>
+
+<p>走到 2026 年底，两条路线在预训练端已经收敛成同一套混合配方：用 VLM、EGO 视频与未来帧预测学广度，用真机动作锚定本体，推理期再把像素生成摘掉。预训练配比拉平之后，真正的分水岭移到了后训练：单场景被动遥操超过约 50 条后边际收益骤降，离线验证损失与真机成功率几乎零相关（<a href="https://arxiv.org/abs/2606.27375" target="_blank" rel="noopener noreferrer">ABC</a> 实测 <span class="math-inline"><i>r</i> = &minus;0.04</span>）。无论是 GR00T 2 的真机 GRPO，还是 PI 从 <a href="https://www.pi.website/blog/pistar06" target="_blank" rel="noopener noreferrer">π*0.6（RECAP）</a>、<a href="https://arxiv.org/pdf/2610.39054" target="_blank" rel="noopener noreferrer">Data Inoculation</a> 到 π1 的价值专家（Advantage Conditioning），最后拼的都是真机失败恢复与在线强化学习。</p>
+
+<h2 id="sec-3">三、2026，OpenAI 再次解散团队：Frontier Labs 跨界后，市场只给交互与专有数据溢价</h2>
+
+<p>2026 年 11 月 OpenAI 第二次解散独立机器人团队，背景和 2021 年刚好反过来：上次是数据太少做不动，这次是 9 月发布的 GPT-6 Astra 顺手就能看懂空间、指挥机械臂，研究人员直接并回主线，连独立团队都不必留。对 OpenAI 来说，机器人操作只是主模型路过时顺带长出来的能力。专用具身模型必须正面回答一个问题：这顺手的一拳会不会直接把自己打穿。</p>
+
+<figure class="ts-figure ts-figure-narrow"><img src="assets/openai-excuse-me-meme.png" alt="OpenAI 顺手路过 π 与 WAM 的梗图：抱歉啊，借过一下！" loading="lazy"><figcaption>Frontier Labs 主模型空间理解与机械臂规划能力外溢后，专用具身路线面临的直面冲击。</figcaption></figure>
+
+<p>类似的问题在 SaaS 与游戏行业已经被二级市场投过一轮票，可以作为参照。复盘 2025–2026 年 DUOL、RBLX、CRM 从“AI 替代恐慌”到深跌再到分化修复的走势：</p>
+
+<ul>
+<li>CRM：营收维持 11%–13% 增长、GAAP 营业利润率 20% 以上，仍因按席位收费的模式受 Anthropic Cowork 冲击，较峰值回撤 58%。2026-08-27 凭 Agentforce ARR 突破 $1.5B 单日上涨 22.58%，12 月停止单独披露 Agentforce ARR、Q4 cRPO 指引放缓后，涨幅基本回吐。</li>
+<li>DUOL：较峰值回撤 83% 后反弹 83%，拐点在 Q3&#x27;26：DAU 增速回升到 29%，AI 推理单次成本降至 $0.01 以下，毛利率创 73% 新高。</li>
+<li>RBLX：Google Project Genie 开放体验当日下跌 13.17%，底部来自 Q2&#x27;26 变现不及预期。之后机构押注平台内 AI 创作工具带来内容供给增长，股价从底部翻倍。<ul><li>RBLX 的修复也可能只是走在 CRM 的半路，反弹还没经过下一次财报检验。</li></ul></li>
+</ul>
+
+<p>市场的定价方程可以写成：估值重估 = f(通用模型能否绕过你的分发与数据链路, AI 边际成本是否放大你的单位经济性, AI 增量指标是否可见)。<mark class="notion-hl">通用模型进入垂直行业时，薄的功能层和工作流层持续被杀估值，守住溢价的是通用模型绕不开的交互环境与专有数据。</mark></p>
+
+<p>把这条定价方程套到具身技术栈，核心要验两件事：通用模型（System 2）能不能绕过专用动作模型（System 1），以及能不能放大它的能力。</p>
+
+<h2 id="sec-4">四、拆开机器人控制三层架构：Astra + Skydive 为什么绕不过端侧动作模型</h2>
+
+<p>人动手干活大致分三层反应：大脑先想好步骤和顺序（慢，秒级），手眼配合把杯子捏稳不捏碎（中速，十分之一秒级），小脑和肌肉管着站稳不摔倒（极快，毫秒级）。机器人按这套反应速度切成三层：云端负责想的 System 2（GPT-6 Astra、Gemini 4 Argon）、端侧负责手的 System 1（VLA、WAM），以及管关节和平衡的 System 0（PLC 与 50 Hz 运行的 SONIC）：</p>
+
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>层级</th><th>核心职责</th><th>代表方案</th><th>真实控制/推理频率</th><th>当前成熟度与瓶颈</th></tr></thead><tbody>
+<tr><td>System 0<br>（全身运控小脑 - Locomotion）</td><td>平衡、步态、抗扰、地形适应</td><td>SONIC、SuperMimic、桥介数物、TeleAI×伽马 NEXUS</td><td>底层 PD 1000 Hz（1 ms）<br>S0 策略 50–100 Hz（10–20 ms）</td><td>已过蒸馏数据门槛，小模型可冻结复用，且正向上吸收轻量视觉感知地形</td></tr>
+<tr><td>System 1<br>（任务执行层 Manipulation）</td><td>双臂/灵巧手操作、接触闭环</td><td>VLA（<span class="math-inline">&pi;<sub>0.7</sub></span> / <span class="math-inline">&pi;<sub>1</sub></span>）、WAM（Dyna-2.1、GR00T 2 Turbo、Motubrain 2.0）</td><td>端侧推理 5–15 Hz（70–125 ms）<br>靠 Action Chunking 补齐中频</td><td>核心卡点：卡在 S0 速度与 S2 智能之间，手部接触与 OOD 失败恢复数据仍极度稀缺</td></tr>
+<tr><td>System 2<br>（全局规划编排 Planning）</td><td>视频输入理解、长程规划、异常反思</td><td>GPT-6 Astra、Gemini、VFlash + MEM、Skydive</td><td>云端 0.1–2 Hz（0.5–数秒）；VFlash 约 0.7 s<br>Skydive 桌面 ~5 Hz（180 ms），接连续时钟机器人 ~0.8 Hz（1,272 ms）</td><td>智能够用，延迟正逼近 S1.5，但无力控/触觉反馈，进不了高频接触环</td></tr>
+</tbody></table></div>
+
+<p>按这套三层分工，System 2 代表 GPT-6 Astra 是不生成未来帧、直接看图输出末端位姿并按视觉回传纠错的视觉规划 agent。Astra 大幅拉高对机器人的空间理解与规划能力、Skydive 再把控制延时压下来之后，行业分化出两种预期：直接替代 System 1（“基模已死”），或者给 System 1 批量产数据（“无限示教”）。</p>
+
+<h3>“基模已死” → 延迟降了，节拍和接触仍卡死</h3>
+
+<p>单看成功率，“基模已死”的论据很明显：</p>
+
+<p>2026-12-11 发布的 GPT-6.3 Astra 在 Artificial Analysis <a href="https://artificialanalysis.ai/robotics" target="_blank" rel="noopener noreferrer">AA-Robotics v0.1</a> 拿到 96 分（GPT-6.2 Astra 为 79，满分 100，属于机械臂 harness 综合分，不等同于真机成功率）。Astra 发布一个月后，NVIDIA 在 2026 年 10 月推出专项实测 <a href="https://research.nvidia.com/labs/srl/projects/astranomy/" target="_blank" rel="noopener noreferrer">Astranomy</a>（基于 RoboLab-120 仿真基准），其中 GPT-6 Astra Agentic 模式成功率 74.8%，同表 π0.5 与 Cosmos3-Nano-Policy 分别为 28.0% 与 36.8%。</p>
+
+<p>但高分隐藏着“模型推理时仿真暂停”的前提：Astranomy 中 Astra 单次调用耗时 13–19 秒（占总耗时约 97%），Agentic 模式每成功回合平均消耗约 3,092 万 token（约 36 美元） v.s. π0.5 中位延迟 47 毫秒。高接触灵巧操作差距更明显：<a href="https://github.com/TsinghuaC3I/HandsOn/blob/main/docs/gpt62-astra-results.md" target="_blank" rel="noopener noreferrer">HandsOn</a> 66 项五指任务上，GPT-6.2 Astra 零样本成功率 7.73%，低于微调后的 π0.5（18.9%）。不过在 16 项未见迁移任务上，Astra 为 3.13%，高于微调 VLA 与 WAM（均不到 1%）。</p>
+
+<p>真实生产环境下，模型部署面临生产节拍与串联良率两个瓶颈。工业上料节拍常在几秒级，而 Astranomy 里物理动作只需 5.2 秒的酸奶任务，算上 Astra 推理等待跑了 3 分 57 秒。<a href="https://www.sudo.ai/blog/sudo-skill-foundation-model" target="_blank" rel="noopener noreferrer">sudo robotics</a> 拣 3 粒 1–2 cm 药粒，LLM 直控耗时 6 分 11 秒，交回高频视觉-力觉 S1 只需 48 秒。</p>
+
+<p>在连续接触的动作任务下，Astra 的物理失效同样顽固导致良率低下：Astranomy 记录夹爪围绕物体反复微调却抓不住、抓取自锁或搬运掉物。以 <a href="https://www.dyna.co/dyna-2.1" target="_blank" rel="noopener noreferrer">Dyna-2.1</a> 酒店洗衣端到端 79 步完整循环为例，哪怕单步动作达到看似不错的 95.0% 成功率，在无自主恢复兜底时，整轮免干预通过率仅有 <span class="math-inline">0.95<sup>79</sup> &approx; 1.74%</span>（80% 单步对应 <span class="math-inline">2.2 &times; 10<sup>&minus;8</sup></span>，单步做到 99.0% 也仅 45.2%，必须逼近 99.9% 才达 92.4%）。</p>
+
+<p>即便把外围执行框架（Harness）从截屏轮询升级成实时视频流，这条物理红线也没松动。2026 年 12 月 OpenAI 发布 <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener noreferrer">Skydive</a>（GPT-6.1 Terra + WebRTC 连续视频流与客户端 Harness），把视觉反应延迟从 4,561 ms 压到 180 ms（桌面约 5 Hz），但把同一个 Skydive 放到四套机器人底座上横排，任务上限依然由底层决定：</p>
+
+<div class="table-wrap"><table class="data-table">
+<thead><tr><th>团队 / 实验</th><th>底层底座（本体 + 控制栈）</th><th>实际任务与公开表现</th><th>决定任务上限的变量</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/Roboparty/skydive-RUA/blob/f1ba39bf0450c818750c8118e1d8295a16eca7c6/docs/robodojo/README.md" target="_blank" rel="noopener noreferrer">RoboParty skydive-RUA</a></td><td>裸仿真机械臂（持续时钟，无接触层）</td><td>决策中位 688 ms、帧到动作 1,272 ms（~0.8 Hz）；6 组抓取仅 2/6 达 100 mm 门槛</td><td>缺外部物理验收与底层接触闭环</td></tr>
+<tr><td>Tutor Intelligence</td><td>裸双臂 + 网页 40 mm 离散步进按钮</td><td>零样本把积木放进纸箱，首次耗时约 66 秒，仅限慢速粗抓放</td><td>离散粗步进 + 零力控</td></tr>
+<tr><td>DexSkydive（NUS 等，纯仿真）</td><td>Wuji Hand 2 / Allegro + 专用 Curve Dynamics Model</td><td>MuJoCo 转笔与多指手势（裸拖几十个关节滑条直接失效）</td><td>先靠专用动力学模型压缩高维关节</td></tr>
+<tr><td>Sharpa（仿真 + 真机 Demo）</td><td>SharpaWave 视触觉灵巧手 + CraftNet（~100 Hz 触觉反射层）</td><td>抓起小螺栓并一次立直，仿真与真机表现接近（单任务 Demo，尚无批量审计）</td><td>高密度触觉阵列 + 100 Hz 接触反射扛住最后一毫米</td></tr>
+</tbody></table></div>
+
+<p>不管是模型变聪明（Astra）还是视频流框架提速（Skydive），省掉的都只是纯视觉的“靠近和粗对准”，真正碰到物体后的最后一毫米依然要靠力控与触觉（哪怕 Sharpa 把这层叫 System 0，它也绑着具体任务与传感器，写不成廉价的通用电机固件） → 云端大脑和 Harness 越强，反倒越放大手握高接触本体、触觉数据和现场 verifier 厂商的 leverage。</p>
+
+<p>“平均 85% 成功率的单个叠衣动作”加上分钟级推理耗时，进了真实产线就会卡死在实时性、算力账单和接触控制上，System 2 眼下还替代不了 System 1。</p>
+
+<p>退一步，既然 System 2 太慢、底层又有 1,000 Hz 的快速响应模块（System 0），那 <code>System 2 + System 0</code> 能不能替代 System 1？基于这个想法，高校和实验室演化出两个方向：</p>
+
+<ul>
+<li>策略路由（<code>Code as Policies → System 1.5</code>）：传统流水线本就是写死的确定性代码，NVIDIA <a href="https://arxiv.org/abs/2612.13193" target="_blank" rel="noopener noreferrer">Robota-RSI</a> 把高频感知与避障编译成固定工具库，单集成本从 Astranomy 的 $36.40 压到 $0.69。另一条路径是用 <a href="https://typesafe.ai/blog/introducing-system-one-models-and-jev" target="_blank" rel="noopener noreferrer">Jev</a>（70–500 ms 离散判断原语）或 <a href="https://logicorigin.com/" target="_blank" rel="noopener noreferrer">LogicOrigin</a> 这类 <code>System 1.5</code> 轻量编排层只在既有策略间快速选路。</li>
+<li>关键节点纠错：Astranomy 协同模式下，Astra 只在 14.5% 的仿真步介入（其中 64.4% 用于救抓取失败、20.2% 纠偏目标规划），就把 Cosmos3-Nano-Policy 的成功率从 36.8% 拉到 66.5%（但“何时下放、何时接管”的交接协议还不成熟，66.5% 仍未超过 Astra 单控）。真机端 NVIDIA GEAR Lab（<a href="https://research.nvidia.com/labs/gear/gr00t-2/" target="_blank" rel="noopener noreferrer">GR00T 2</a>）用 WAM API 画面标点、WAM Edit 纠偏加 ASPIRE 异常恢复，将 YAM 玩具装配推至 97–98/100（纯监督微调 23–69/100）。</li>
+</ul>
+
+<p>这套组合在刚性、规则可写死的环节立竿见影，但 bench-climbing 的极限在哪里呢？</p>
+
+<h3>“无限示教” → 卡在柔体仿真和物理验证</h3>
+
+<p>蒸馏分两种：白盒蒸馏对齐教师权重或输出分布（直接压缩权重参数）和黑盒轨迹蒸馏（大模型示范，把成功轨迹录下来喂给小模型）。放到机器人领域，Astra 仿佛打开了“无限示教员”的黑盒（批量刷合成操作数据）。</p>
+
+<p><a href="https://mp.weixin.qq.com/s/fD4uYivyvjH3BJKCKUj_KQ" target="_blank" rel="noopener noreferrer">大晓机器人</a>披露，调用云端 Astra 首次在线探索单个新原子操作耗时 30 分 15 秒，固化为本地技能后降至 18.6 秒。叠加 2026 年 Anthropic 与 GLM 的蒸馏对战，“蒸馏”的效果深入人心，但黑盒轨迹蒸馏的成功有隐藏前提：代码与数学自带低成本 verifier 和环境（完备的测试、丰富的 toolbox 和成熟的场地，类似 Lean4 强逻辑编译器）。</p>
+
+<p>物理世界里对应的是仿真器（环境）和验证器（如何判断任务质量）。在刚体全身运控（System 0）上，无论仿真大规模 RL（如 <a href="https://arxiv.org/abs/2511.07820" target="_blank" rel="noopener noreferrer">SONIC</a> 在 Orin 上做到 1–2 ms / 50 Hz、<a href="https://arxiv.org/abs/2610.28480" target="_blank" rel="noopener noreferrer">SuperMimic</a> 单张 H100 训 3 小时超越 128 卡集群）还是多模式 DAgger 蒸馏（如 <a href="https://arxiv.org/abs/2410.21229" target="_blank" rel="noopener noreferrer">HOVER</a>），刚体物理自带完备仿真器与确定性验证器（跌没跌倒、关节误差多少毫米一目了然），下肢平衡与跑步已经打穿。</p>
+
+<p>验证器的限制也正随着多模态突破逐步解开。传统开源数据常把整段操作只标为一句“拆箱”，底层策略在多步依赖任务中漏步即崩。Scale AI 与 Hugging Face 的 <a href="https://arxiv.org/html/2609.36416v1" target="_blank" rel="noopener noreferrer">FineART</a> 实测把标注细化到“子任务级起止时间戳”可换来 10 倍样本效率（Mobile YAM 125 条达 26.4%，超基线 1,250 条的 18.4%），而多模态基模让细粒度任务切分与成败判定越来越容易自动化：</p>
+
+<ul>
+<li>2026 年 10 月 NVIDIA Seattle Robotics Lab（SRL）发布 <a href="https://research.nvidia.com/labs/srl/projects/astranomy/" target="_blank" rel="noopener noreferrer">Astranomy</a> 后，测出把 Astra 串进动作环当监工仍受延迟和交接协议拖累。一月后的 CoRL 2026，Jim Fan 团队（NVIDIA GEAR）顺势把“在线规划”与“离线示教”拆开，离线端直接用本地模型 <a href="https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf" target="_blank" rel="noopener noreferrer">Flora</a> 替代 Astra 给视频打奖励标签（时序分割 F1 50.3 反超 Astra 的 46.0，成本仅 1/125）。</li>
+</ul>
+
+<p>仿真器的供给门槛也在被基模拉低：<a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra</a> 可凭图片直出 Blender 脚本（复杂场景约半天至一天），把 Real2Sim 视觉与资产重建从手工资产库里解放出来。<a href="https://arxiv.org/abs/2611.18562" target="_blank" rel="noopener noreferrer">PEAR</a> 等工作也用基模感知先验吸收了部分浅层视觉 Sim2Real 差异。视觉逼真和物理准确仍是两回事，穿模、碰撞与肌无力等动力学参数差异尚未解开，按物理复杂度拆开看，硬瓶颈集中在第三层的柔性/高动量仿真：</p>
+
+<ul>
+<li>L1 刚性避碰（Tesla FSD v15、<a href="https://www.worldlabs.ai/blog/atlas-generate-and-interact-with-worlds" target="_blank" rel="noopener noreferrer">World Labs</a>）：只解“不碰即赢”，进桌面抓握容易“臂像物崩”。</li>
+<li>L2 刚体并行（Isaac Lab / Newton / Genesis）：吞吐已通，主要当评测筛子。</li>
+<li>L3 柔体与触觉（<a href="https://zhoujingyu.com/nedo/" target="_blank" rel="noopener noreferrer">NeDO</a>、<a href="https://lightwheel.ai/" target="_blank" rel="noopener noreferrer">光轮智能</a>、<a href="https://tensorworld.com/" target="_blank" rel="noopener noreferrer">TensorWorld</a>）：仿真速度比刚体慢 30 倍以上，且布料、线缆的弹性与摩擦参数仍需逐一实测，靠砸算力刷不出真机通用的能力。</li>
+</ul>
+
+<p>那极限在哪里呢？是越来越 niche 的 data-poor field。<mark class="notion-hl">连续接触任务，比如螺丝拧到位没有，Astra 无法判断。</mark>柔性交互/高动量连续轨迹，仿真无法提供。转到真机现场，跳绳、抛接、甩衣服这类高动量连续动作等不到推理回传就已经失败，大晓单个动作探索也要 30 分钟，无法批量、低成本从 Astra 蒸馏出连贯高质量的示教轨迹。</p>
+
+<p>套进前面的经验公式（<span class="math-inline">Effective Experience &approx; Hours &times; Information per Hour</span>），爬榜分出两条路：仿真拼 <span class="math-inline">Hours</span>，上限锁死在“仿真器 × 验证器”。真机现场拼 <span class="math-inline">Information per Hour</span>，物理保真度 100%，只是必须按真实时间一小时一小时跑，难 scale，先到先得。</p>
+
+<p>绕了一大圈，2026 年的争论还是没跳出 2021 年 OpenAI 解散机器人团队时的起点：data-poor。海量 Ego 视频把成功率拉到 90%，跨不过最后的 9.99%，依然进不了产线节拍与串联良率。剩下 9.99% 的“接触”数据（or 越来越 niche 的多模态数据），权重和前面的 90% 一样大。这也解释了灵巧手赛道为何喧嚣尘上。</p>
+
+<p>在柔体仿真跨过门槛前，前沿模型厂的算力不部署进真实任务就转不出训练 loop。谁能先拿到符合工厂节拍与良率的真机回流（或率先做出可用的柔体仿真器），谁就跑得更快。从这个角度看，目前大家（大模型与专用模型）都在同一起跑线，真机深度数据难 scale、先到先得，终点都是真实场景的部署回流。</p>
+
+<h2 id="sec-5">五、终局：部署与可验证 niche data pipeline</h2>
+
+<p>语义理解和视觉常识上，OpenAI 这类大模型厂天然领先。但进到真实产线、要求持续稳定完成接触操作时，大模型和专用模型面对的是同一道缺口：带对错结果的现场交互与异常数据。Frontier Labs 缺少把大批工程师派驻碎片化工业现场的动力和能力（Skild AI 研究员 Jiachen Zhu，<a href="https://www.youtube.com/watch?v=YRm4UuK-_tY" target="_blank" rel="noopener noreferrer">硅谷101 年度圆桌</a>），现场部署和异常数据筛选更可能留在机器人公司手里。</p>
+
+<p>落地顺序上，ToB 工厂应该会比 ToC 家庭更早跑通数据回流（类似 LLM 先在 Coding 这类边界清、测试确定的场景里跑出极快迭代）。ToC 的家庭场景对单次失败容忍度更高，但环境长尾、柔性织物与隐私阻力重（<a href="https://www.sunday.ai/blog/beta" target="_blank" rel="noopener noreferrer">Sunday Robotics</a> 单次叠衣 2 分 13 秒，仍需雇千名采数员并在 Beta 前跑 4,400+ 小时真机评测） v.s. 工厂与垂直重工容错低，场景却更固化、容易嵌入产线质检与回流管线。</p>
+
+<p>两条已跑出商业化节奏的 ToB 路径都在验证这一点：<a href="https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian" target="_blank" rel="noopener noreferrer">Path Robotics</a> 靠 8 年机队积累的数千万英寸真实焊缝训出垂直物理模型 Weld World Model，端侧 RL 实时控寻缝与热变形补偿，首次合格率 97%+（人工 70%–85%），18 个月 ARR 涨 17 倍；半结构化场景里，<a href="https://www.dyna.co/dyna-2.1" target="_blank" rel="noopener noreferrer">Dyna-2.1</a> 用 100 万小时人类视频预训练加单任务不超过 10 小时真机后训练，公开了一小时无剪辑酒店布草作业，79 步长流程逼近 99.99% 的单步可靠性只能在部署中逐步磨出来。</p>
+
+<p>但部署数据也有局限：同一工位反复作业，分布窄、重复度高，单纯堆部署小时很快遇到边际递减。部署的价值在于持续捕获带对错标签的异常分布，衡量标准应当是每部署小时带来的可验证新增信息 → niche and nicher</p>
+
+<p><mark class="notion-hl">所以我们判断，具身智能的竞争最终落在“部署 → 异常捕获 → 数据清洗回流 → 策略迭代”这条 pipeline 的效率上：谁能用最低成本给物理交互打上可靠的对错标签，谁的 Scaling Law 曲线就能继续往上走。</mark>放在二级市场那条定价方程里，带 verifier 的部署回流，就是机器人行业里通用模型绕不开的专有资产。</p>
+
+<p><mark class="notion-hl">主要风险变量在柔体与触觉仿真突破</mark>：前沿进展已在逼近，如 <a href="https://zhoujingyu.com/nedo/" target="_blank" rel="noopener noreferrer">NeDO</a> 在 4.54 万面双层衣物做到 64.98 FPS 零穿模、<a href="https://x.com/LightwheelAI/status/2130973793128718648" target="_blank" rel="noopener noreferrer">光轮智能 Real2Sim</a> 将线缆动力学标定至 8.1 mm RMSE、<a href="https://arxiv.org/abs/2504.12908" target="_blank" rel="noopener noreferrer">Taccel</a> 在 H100 上跑出 915 FPS IPC 触觉仿真。在它们真正跨过门槛之前（观察指标：柔体/触觉仿真提速一个量级 + 非结构化线束/布料无真机微调零样本迁移 ≥90%），行业还得靠真实产线攒高良率种子数据，再拿仿真器当筛子和放大器。</p>
     </div>
-  </details>
+  </article>
+</div>
 </main>
-
-<script type="application/json" id="notion-lineage-data">{"version":"1.0","mode":"sector_lineage","title":"机器人基模训练演化 · 因果演进脉络树","subtitle":"同步 Notion 2026-11-26 新 Main Takes · 4 Core Theses ← 19 Notion Anchors ← 5 Revised Priors","theses":[{"id":"T1","code":"MT 01 · 数采战略卡位","title":"Tier2 追赶最快路径是并购 Tier1 数据商，数采终局分化","sub":"数据商深度参与模型迭代并掌握短板（如 Meta 收购 Scale AI 后速推 Muse）；买方极窄（约 20 家）下分化为窗口期并购退出（中立性归零）与重传感硬件/评测持续复购（TSMC 模式）","primary":true,"verdict":null},{"id":"T2","code":"MT 02 · 定价权与模态","title":"定价权 = 管线良率 × 边际信息增益，瓶颈迁向品控与 Evals","sub":"有效经验 ≈ 时长 × 信息密度；单目第一视角 $5/h 过剩，双目成新基线但现货几近售罄，触觉 $100–$120/h 仍卡硬件寿命；核心瓶颈迁至管线控制（硬件品控与信息结构）× 模型 Evals（benchmark rubrics）","primary":true,"verdict":null},{"id":"T3","code":"MT 03 · 标注与仿真变量","title":"LLM 标注降本与刚体仿真放大头部壁垒，柔体仿真未破前实采仍是刚需","sub":"LLM 将打标降本 100×，迫使预算集中流向硬件良率与稀缺模态并加速低良率作坊出清；Tesla FSD v15 基本打穿刚性世界建模（挤压 World Labs），但 L3 柔体/触觉仿真慢 30×+ 且卡 SysID，10M h 仍以采买/内存/I/O 为主瓶颈","primary":false,"verdict":null},{"id":"T4","code":"MT 04 · 分层架构与 OOD","title":"按频率分层解耦，工业以 CaP + 垂类 S1 先落地换真实 OOD 回流","sub":"拒绝大 LLM 硬输出关节角：底层高频硬控 + 中层 Action Chunking/帧回传 + 高层 0.1–4 Hz 规划（《网球内心游戏》S1/S2 直觉结构化，anti-bitter-lesson）；工业零容错走 Code as Policy ≈ Code as Memory × 垂类 S1，率先落地收割产线与交易流真实 OOD Diff","primary":false,"verdict":null}],"stages":[{"id":"stage-01","pill":"系统架构","label":"01 · 系统架构：频率墙、三层分工与端云分叉","meta":"5 NOTION ANCHORS","style":"default","nodes":[{"id":"ev-freq-wall","title":"Deepu Talla 四层 & 0.1–1,000 Hz 全频谱","sub":"S0/S1/S2 延迟墙 · 《网球内心游戏》anti-bitter-lesson","kind":"evidence","route":"url:https://www.youtube.com/watch?v=rarKwkLN-Bg"},{"id":"ev-pi07","title":"Pi API Beta & π0.7 (RTC + MEM)","sub":"Action Chunking T→T/k · 公网 >300 ms · 低刚度边界","kind":"evidence","route":"blog:Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Hori.md"},{"id":"ev-groot2-vflash","title":"GR00T 2 Harness/MCP & VFlash / Motubrain","sub":"Astra 事件触发 · Thor 124 ms · VFlash 0.70 s · 端侧 11 Hz","kind":"evidence","route":"blog:GR00T 2_ World-Action Model for Physical AI and Agentic Robotics.md"},{"id":"ev-force-taku","title":"毫秒级视触力闭环 vs Dyna Taku 过阻尼","sub":"500–1,000 Hz 力控盲操 vs 低减速比行星反驱软体","kind":"evidence","route":"blog:把工业精密工序交给机器人：瞬恒智能SynDexy C1 完成首次小批量交付.md"},{"id":"ev-path-edge","title":"Path Robotics 固定焊房 & 端云商业分叉","sub":"Obsidian 落地机柜 · 300 ms 公有云 vs 断网工业端侧","kind":"evidence","route":"blog:估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍.md"}]},{"id":"stage-02","pill":"数据与仿真","label":"02 · 数据瓶颈、定价权终局与仿真三层变量","meta":"7 NOTION ANCHORS","style":"default","nodes":[{"id":"ev-ego-pyramid","title":"百万→千万小时底座、Ego4WAM & S0/S1 分轨","sub":"S0 冻结 (SONIC/SuperMimic/NEXUS) vs S1 80% Ego + 20% 真机","kind":"evidence","route":"blog:Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度.md"},{"id":"ev-padilla-2027","title":"2027 数采 47 家实盘 & 模态定价分层","sub":"单目 $5/h 过剩 · 双目售罄 · 触觉 $100–$120/h · Eidon 停摆","kind":"evidence","route":"blog:The State of Robotics Data In 2027.md"},{"id":"ev-maxinsights","title":"Maxinsights 99%⁴ 良率 & TSMC vs Scale AI","sub":"五维定价 S_t · MaxSLAM 4.24mm · Meta 购 Scale AI 速推 Muse","kind":"evidence","route":"entity:companies/Maxinsights.md"},{"id":"ev-noitom-channels","title":"Noitom 数据编译器 & Polyshares / Amelia 渠道","sub":"Learnability Scarcity · Ego-OSCAR 热漂 · 现场买断/分账壁垒","kind":"evidence","route":"blog:Generalist：百万小时数据的infra.md"},{"id":"ev-flora-perceptron","title":"GR00T 2 FLORA (1/125) & Perceptron ($29/h)","sub":"500 卡日标 20 万 h · 打标降本 100× 倒逼硬件品控集中","kind":"evidence","route":"blog:每小时29美元，egocentric video转为机器人训练数据.md"},{"id":"ev-sim-l1-l2","title":"L1/L2 仿真内卷：FSD v15 / Isaac Lab 3.0 / Genesis","sub":"FSD v15 36fps 挤压 World Labs ($8.2B 售 AMD) · Newton 13×","kind":"evidence","route":"href:物理仿真器横评/refs/index.html"},{"id":"ev-sim-l3-wall","title":"L3 柔体/触觉硬墙：Taccel / WorldOracle / micro1","sub":"Taccel 慢 30×+ · micro1 213/800 误报 · 光轮 ~20% 仿真","kind":"evidence","route":"blog:micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报.md"}]},{"id":"stage-03","pill":"部署与回流","label":"03 · 50% 视界、工业 CaP × 垂类 S1 与产线 OOD 回流","meta":"5 NOTION ANCHORS","style":"default","nodes":[{"id":"ev-dyna-york","title":"Dyna-2.1 79 步悬崖 & York OOD Error Coverage","sub":"0.95^79=1.74% · 50% 时间视界 · Post-train 重在 OOD","kind":"evidence","route":"blog:对谈｜Dyna 联合创始人 York：为什么一定要面向部署做预训练.md"},{"id":"ev-daxiao-dex5s","title":"大晓 32% 柔体反证 & Dex5-S 30 万次寿命红线","sub":"57h/80 版脚本仍 32% · 322.6 W/kg 散热 · 短期走降维本体","kind":"evidence","route":"blog:机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了.md"},{"id":"ev-cap-memory","title":"工业三象限 & Code-as-Policy ≈ Code-as-Memory","sub":"Ⅰ/Ⅱ/Ⅲ 象限 · Tutor $14–$18/h · 代码锁 80% × S1 攻 20%","kind":"evidence","route":"blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md"},{"id":"ev-industry-loop","title":"§3.3 产线/交易流回流：Siemens / Path / Skild / Zipline","sub":"Siemens×Xometry $50M · HII $900M · Foxconn 16 螺钉 · Walmart","kind":"evidence","route":"blog:Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video.md"},{"id":"ev-process-diff","title":"过程纠偏 Diff & 国内车厂样本（Trajectory / 柏川 / 清研）","sub":"Trajectory $300M · CliniCARE · 柏川 5,000 万+ · 清研 RIL","kind":"evidence","route":"blog:把具身数采带进真实工厂！清研精准发布车规级Tsing-Ego PRO.md"}]},{"id":"stage-sq","pill":"SQ 基建账本","label":"Side Quest · 千万小时 B300 账本与工程实证","meta":"2 NOTION ANCHORS","style":"default","nodes":[{"id":"ev-b300-ledger","title":"10M h × B300 六大瓶颈倒挂（648–4,167 卡）","sub":"采买 $50–200M > Manifest 2.18TB > 出网 $5–9M > GPU 第 5","kind":"evidence","route":"blog:2026-11-20-B300千万小时具身预训练算力与Manifest账本.md"},{"id":"ev-infra-live","title":"百万小时实证（Dyna-2 / Generalist）& 双直播对照","sub":"Airflow 4 / AV1 直读 · Motubrain ~120 B300 vs MiMo $350 万","kind":"evidence","route":"blog:Generalist：百万小时数据的infra.md"}]},{"id":"stage-falsified","pill":"已修正旧错","label":"FALSIFIED · Notion 原文证伪/纠偏的早期观点","meta":"5 REVISED PRIORS","style":"falsified","nodes":[{"id":"err-cloud-alpha","title":"路径 α：大 LLM 提速 10× 全云端硬吐关节角","sub":"已证伪 · 公网 P99 80–300+ ms 与 1–10 ms 力控过载墙","kind":"falsified","route":"url:https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5"},{"id":"err-teleop-crossed","title":"“行业已全面跨过遥操数据门槛 / 时长越长越好”","sub":"已纠偏 · 仅 S0 成立，S1 仍缺 20% 真机与密度对齐","kind":"falsified","route":"blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md"},{"id":"err-llm-label","title":"“LLM 自动标注与仿真 RL 将迅速消灭数采商”","sub":"已反转 · 打标降本 100× 反将预算推向硬件品控与稀缺模态","kind":"falsified","route":"blog:The State of Robotics Data In 2027.md"},{"id":"err-lightwheel-monopoly","title":"“光轮凭 RoboFinals 标准垄断上游数采渠道”","sub":"已证伪 · 纯仿真仅 ~20% · 大客直购 Raw · SysID 墙","kind":"falsified","route":"entity:companies/光轮智能（Lightwheel）.md"},{"id":"err-binary-code","title":"“黑盒端到端 VLA vs 写死工业代码二元对立”","sub":"已修正 · 收敛为 CaP/Memory 管 80% 护栏 × S1 攻 20% 接触","kind":"falsified","route":"blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md"}]}],"edges":[{"thesis":"T1","target":"ev-maxinsights","rel":"support"},{"thesis":"T1","target":"ev-padilla-2027","rel":"support"},{"thesis":"T1","target":"ev-noitom-channels","rel":"support"},{"thesis":"T1","target":"ev-industry-loop","rel":"support"},{"thesis":"T1","target":"ev-process-diff","rel":"support"},{"thesis":"T1","target":"ev-sim-l1-l2","rel":"refute"},{"thesis":"T1","target":"ev-infra-live","rel":"refute"},{"thesis":"T1","target":"err-lightwheel-monopoly","rel":"revised"},{"thesis":"T1","target":"err-llm-label","rel":"revised"},{"thesis":"T2","target":"ev-ego-pyramid","rel":"support"},{"thesis":"T2","target":"ev-padilla-2027","rel":"support"},{"thesis":"T2","target":"ev-maxinsights","rel":"support"},{"thesis":"T2","target":"ev-noitom-channels","rel":"support"},{"thesis":"T2","target":"ev-dyna-york","rel":"support"},{"thesis":"T2","target":"ev-process-diff","rel":"support"},{"thesis":"T2","target":"ev-sim-l3-wall","rel":"refute"},{"thesis":"T2","target":"ev-daxiao-dex5s","rel":"refute"},{"thesis":"T2","target":"err-teleop-crossed","rel":"revised"},{"thesis":"T2","target":"err-llm-label","rel":"revised"},{"thesis":"T3","target":"ev-flora-perceptron","rel":"support"},{"thesis":"T3","target":"ev-sim-l3-wall","rel":"support"},{"thesis":"T3","target":"ev-b300-ledger","rel":"support"},{"thesis":"T3","target":"ev-infra-live","rel":"support"},{"thesis":"T3","target":"ev-daxiao-dex5s","rel":"support"},{"thesis":"T3","target":"ev-maxinsights","rel":"support"},{"thesis":"T3","target":"ev-sim-l1-l2","rel":"refute"},{"thesis":"T3","target":"err-llm-label","rel":"revised"},{"thesis":"T3","target":"err-lightwheel-monopoly","rel":"revised"},{"thesis":"T4","target":"ev-freq-wall","rel":"support"},{"thesis":"T4","target":"ev-groot2-vflash","rel":"support"},{"thesis":"T4","target":"ev-force-taku","rel":"support"},{"thesis":"T4","target":"ev-path-edge","rel":"support"},{"thesis":"T4","target":"ev-dyna-york","rel":"support"},{"thesis":"T4","target":"ev-cap-memory","rel":"support"},{"thesis":"T4","target":"ev-industry-loop","rel":"support"},{"thesis":"T4","target":"ev-process-diff","rel":"support"},{"thesis":"T4","target":"ev-pi07","rel":"refute"},{"thesis":"T4","target":"ev-daxiao-dex5s","rel":"refute"},{"thesis":"T4","target":"ev-sim-l3-wall","rel":"refute"},{"thesis":"T4","target":"err-cloud-alpha","rel":"revised"},{"thesis":"T4","target":"err-binary-code","rel":"revised"}],"docs":{"ev-freq-wall":{"stage":"01 · 系统架构 · §1.1 & Main Takes","title":"频率墙三层分工、Deepu Talla 四层切分与《网球内心游戏》anti-bitter-lesson","sourceLabel":"Notion Main Takes & §1.1 · NVIDIA Deepu Talla TITV / Figure Helix / TeleAI×伽马 NEXUS","sourceUrl":"https://www.youtube.com/watch?v=rarKwkLN-Bg","caliber":"S0 底层 PD 1,000 Hz（1 ms）、策略 50–100 Hz（10–20 ms）；S1 端侧 5–15 Hz（70–125 ms）+ Action Chunking；S2 云端 0.1–2 Hz（本地并行 VFlash 约 0.7 s）；Deepu Talla 另分 S0/S1（30–100 Hz）/本地 S2/云端求助 S3 四层。","delta":"《The Inner Game of Tennis》揭示「思考太多反而让动作变形」：具身大脑更可能走向直觉式、频率分层结构化架构，而不是用更大 LLM 硬输出关节角（anti-bitter-lesson）。","route":"url:https://www.youtube.com/watch?v=rarKwkLN-Bg","bullets":["S0 已过蒸馏门槛并正向上吸收轻量视觉适应台阶与地形（中国电信 TeleAI × 伽马智能 NEXUS，SONIC/SuperMimic BPTT 单卡 3h 降算力超 1,000×）；S2 智能够用但太慢，S1 才是速度与智能 tradeoff 的核心卡点。","全频谱实测对照：Google Gemini Robotics 云端骨干 + 本地解码 ~250 ms（~4 Hz）配 50 Hz Chunking；Figure Helix 全机载放弃云端（S2 7–9 Hz → S1 200 Hz → S0 1,000 Hz）；大晓 + GPT-6 Astra 首探单步 30 分 15 秒（固化本地技能后 18.6 s）。"]},"ev-pi07":{"stage":"01 · 系统架构 · §1.1–1.2 过渡对照","title":"Physical Intelligence Pi API Beta & π0.7（Action Chunking / RTC + MEM）","sourceLabel":"Notion §1.1–1.2 · Pi API Beta / RTC (arXiv:2506.07339) / MEM (arXiv:2603.03596)","sourceUrl":"https://www.pi.website/blog/pi-api-beta","caliber":"公网托管 π0.7 每隔 240–300 ms（3–4 Hz）返回未来约 1 s（50 Hz 对应 50 步）Action Chunk；官方演示涵盖咖啡冲煮、15 分钟厨房、跨本体叠衣、>300 ms 划火柴及 ZEALS D1 / Almond Axol。","delta":"Action Chunking 将开环决策步数由 T 压至 T/k 降低误差累积并配合「预测 16 步仅执行前 4 步再重观测」；RTC 注入 0–240 ms 延迟并在 >300 ms 扛住高成功率（比同步阻塞快约 20%）；MEM 将分钟级历史压为百 Token 级 Mental Journals。","route":"blog:Physical Intelligence Releases Pi API Beta & π0.7 with Multi-Scale Embodied Memory (MEM) for 10+ Min Long-Hori.md","bullets":["构成端侧收敛的 2026–2027 商业过渡边界：公有云 API 托管可为低刚度容错任务（叠衣、餐饮、保洁、轻仓储）省去自建 GPU 集群与 MLOps。","明确边界：已公开演示均为低刚度容错任务，官方未披露托管端 P99 延迟与计费标准，无法替代断网工业或 1–10 ms 刚性盲操的端侧力控闭环。"]},"ev-groot2-vflash":{"stage":"01 · 系统架构 · §1.1–1.2","title":"GR00T 2 Harness/MCP 四层解耦、VFlash 0.70 s 与 Motubrain 2.0 11 Hz","sourceLabel":"Notion §1.1–1.2 · NVIDIA GR00T 2 / VFlash / 生数 Motubrain 2.0 (arXiv:2604.27792)","sourceUrl":"https://research.nvidia.com/labs/gear/gr00t-2/","caliber":"GR00T 2 四层：S2（GPT-6 Astra/规则/人工按事件低频触发，45 s 超时才问）→ 中间编排层（Harness + 本地 MCP Server 暴露 wam_act/stop_wam/get_image/CaP 恢复）→ 机载 Thor S1（2B WAM 124 ms / RTX 5090 38 ms，吐 1.6 s 80 SONIC latent token 块）→ Orin NX S0（50 Hz SONIC → 1,000 Hz PD）。","delta":"Jetson AGX Thor（273 GB/s）带宽比 H100（3,350 GB/s）/ B200（8,000 GB/s）低 12×–30×，读一遍 2B–3B FP8 权重约 10–15 ms，叠加去噪端到端正好 70–130 ms；VFlash 将视觉规划从 3.55 s 提速 12× 至 0.70 s（降 42.6% 3D 误差）；Motubrain 2.0 借 V2A 推至 11 Hz（~91 ms）。","route":"blog:GR00T 2_ World-Action Model for Physical AI and Agentic Robotics.md","bullets":["Jim Fan 指出「让 20 亿参数模型自己写汉诺塔递归代码毫无必要」：小模型负责快速响应与肌肉记忆，S2 负责理解与异常接管（出错时调用 stop_wam 切确定性 CaP 拆解复位，再交还 wam_act）。","对照大型地面 WAM：DreamZero (14B) 跑在地面多卡约 7 Hz（~143 ms），2B 量级压缩 WAM 已在机载 Thor 上实跑 124 ms 闭环。"]},"ev-force-taku":{"stage":"01 · 系统架构 · §1.1–1.2","title":"毫秒级视触力闭环（ForceVLA2 / SynDexy C1）vs Dyna Taku 软体过阻尼","sourceLabel":"Notion §1.1–1.2 · ForceVLA2 (arXiv:2603.15169) / 瞬恒 SynDexy C1 / Dyna-2.1 Taku","sourceUrl":"https://arxiv.org/abs/2603.15169","caliber":"ForceVLA2 与瞬恒 SynDexy C1 在本体端侧通过腕部 6 轴 F/T + 指尖视触觉实现 500–1,000 Hz（1–2 ms）闭环；Dyna Taku 采用低减速比可反驱行星电机 + 100 Hz S0 过阻尼软阻抗策略。","delta":"在软排线插接与轴孔紧配合等高刚度作业中，指尖接触误差 1–10 ms 即引发力矩过载且手指遮挡视觉，使公网低频大脑失效。","route":"blog:把工业精密工序交给机器人：瞬恒智能SynDexy C1 完成首次小批量交付.md","bullets":["云端控制对本体的刚性约束：要么像 Dyna Taku 从机械/伺服把身体做“软”并局限在慢速柔顺物体，要么在端侧配 500–1,000 Hz 局部阻抗/力控环。"]},"ev-path-edge":{"stage":"01 · 系统架构 · §1.2 商业分叉","title":"Path Robotics 固定焊房 Obsidian 机柜 & 云端 vs 端侧两种买单逻辑","sourceLabel":"Notion §1.2 · Path Robotics ($2.45B) / 端云商业分化","sourceUrl":"https://www.path-robotics.com/","caliber":"Path Robotics E 轮 $300M、估值 $2.45B，外采 Yaskawa Motoman 工业六轴臂，Obsidian RL 代理部署在焊房旁落地边缘控制柜。","delta":"形成两种截然不同的商业买单逻辑与数据归属场景：Pi 跑 300 ms 公有云 RTC 切长尾低刚度市场；Path（焊接）与瞬恒（3C 装配）切低容错、断网/涉密产线，走向端侧/场端闭环。","route":"blog:估值超170亿！兄弟俩把“世界模型”塞进焊枪，年营收暴涨17倍.md","bullets":["本质是「部署/算力成本」与「频率容忍度 × 数据出厂红线」的商业 tradeoff。"]},"ev-ego-pyramid":{"stage":"02 · 数据瓶颈 · §2.1","title":"百万→千万小时底座、RynnBrain 1.1、Ego4WAM 与 S0/S1 数据分轨","sourceLabel":"Notion §2.1 · Generalist / Dyna-2.1 / RynnBrain 1.1 / Ego4WAM / 罗正宜 SONIC","sourceUrl":"https://arxiv.org/html/2607.17977v1","caliber":"Generalist Gen-0 (270k h) → Gen-1 (500k h) → ~1M h；Dyna-2.1 ≥1M h 纯人类 Ego 测出人→机零样本幂律缩放；Isaac 0.5 210× 等高线把 teleop 从 5.9k h 压至 28 h（但在仅 1 h teleop 时 10× 视频几乎不降损失）。","delta":"RynnBrain 1.1 证实缺物理监督时更大 VLM 只会更自信犯错；Ego4WAM 验证 1.5 万 h + 1.2 万 h 将叠衣真机降至 20 条（15×），但 6,000 类（12,000 h）泛化 7.0% 反输 500 类 4,000 h（7.8%），12 万 h 野外视频打不过 4 h 同视角对齐。","route":"blog:Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度.md","bullets":["五层金字塔（①真机 / ②UMI / ③Ego-Exo / ④仿真 / ⑤通用）：π0→π0.5→π0.7 逐层加层，LingbotVA 2.0 覆盖全五层，但纯机器人数据的 LingbotVLA / DreamZero 仍强，“越多越好”非绝对。","S0/S1 分轨：S0（SONIC/SuperMimic/NEXUS）已跨过蒸馏底座门槛；S1 手部（SuperMimic 无指、SONIC 仅三指）收敛至 80% 人类 Ego + 20% 真机，瓶颈从 Pre-train 总时长切向 Mid/Post-train 有效信息密度与 Error Coverage。"]},"ev-padilla-2027":{"stage":"02 · 数采实盘 · §2.2","title":"Sam Padilla 47 家实盘、单/双目/触觉定价分层 & Eidon AI 停摆三死结","sourceLabel":"Notion Main Takes & §2.2 · @theSamPadilla 2026-11-09 (180 场访谈 / 47 家规格)","sourceUrl":"https://x.com/theSamPadilla/status/2119497107446878510","caliber":"Eidon AI 联创 Sam Padilla 关停后历时 46 天访谈 180 场并审查 47 家数采供应商，开源 1,270+ h 后总结纯外包数采三重死结。","delta":"单目第一视角视频已商品化（$5/h 过剩）；双目（stereo）成为新基线但现货几近售罄（47 家仅约 1/4 提供、仅 2 家有共计约 1,750 h 现货）；触觉报价 $100–$120/h 却仍未解决硬件耐久与跨传感器迁移。","route":"blog:The State of Robotics Data In 2027.md","bullets":["纯外包小作坊三重结构性死结：① 全球年框买家仅约 20 家；② 穿戴多目/7 点 IMU 与 URDF 规格碎片化吞噬毛利，无法一份数据卖百家；③ 客户万台车队上量回流触发内置消亡倒计时（Built-in Expiration Date）。"]},"ev-maxinsights":{"stage":"02 · 数采终局 · §2.2","title":"Maxinsights 99%⁴ 良率定律、五维定价 S_t & TSMC vs Scale AI 终局分化","sourceLabel":"Notion Main Takes & §2.2 · Maxinsights Beyond 1M Hours / Scale AI × Meta Muse","sourceUrl":"https://www.maxinsights.ai/beyond-1m-hours.html","caliber":"一阶五维定价（Modality / Geos / Environment / Exclusivity / Annotations，同构 S_t=(H_t,B_t,O_t,C_t,E_t)）；四道串联质检门 95%→99% 使总可用良率由 81% 跳至 96%（Effective experience ≈ hours × info/h）；MaxSLAM ATE 4.24 mm / 99.90%（vs ORB-SLAM3 >25% 丢帧）。","delta":"买方高度集中（~20 家）下终局裂为两条路径：Scale AI 模式凭跨客户分布/短板情报窗口期高价卖给 Tier2 巨头（如 Meta 收购 Scale AI 后速推 Muse，但交易瞬间中立性归零）；TSMC 模式迁向重传感硬件产线（MaxGlove $4,500–$8,000/副）+ 持续标定评测换永续复购。","route":"entity:companies/Maxinsights.md","bullets":["定价权沿 Cost per Recorded Hour → Cost per Usable Training Hour → Cost per Unit of New Physical Information 演进。","核心瓶颈已从“录了多少小时”迁移至「管线控制（硬件品控 & 信息结构）× 模型 Evals（benchmark rubrics）」。"]},"ev-noitom-channels":{"stage":"02 · 管线与渠道 · §2.2","title":"Noitom 数据编译器、Ego-OSCAR 热漂 8 债 & Polyshares / Amelia 现场渠道","sourceLabel":"Notion §2.2 · Noitom Robotics / Ego-OSCAR (arXiv:2608.08285) / Polyshares / Amelia","sourceUrl":"https://arxiv.org/html/2608.08285v1","caliber":"Noitom 放弃实验室绝对精度而死磕量程/分辨率/鲁棒性/连续写入，提出 Learnability Scarcity；Ego-OSCAR 揭示头戴多目发热膨胀导致双目外参偏移与 8 项采集前控技术债。","delta":"Generalist 用极简注塑 1-DoF 无源 UMI 刷视觉大盘，而向多指装配延伸时仍可能外采 MaxGlove 触觉（除非 1-DoF + 腕力 + 部署回流即吃掉 80% 仓储工单）；Polyshares（$100K–$2M+ 买断企业非公开 CAD/.dwg/Slack）与 Amelia Robotics（一线水电/木匠/汽修工人作业合规分账）构成非技术劳务渠道壁垒。","route":"blog:Generalist：百万小时数据的infra.md","bullets":["后期软件编译无法救回前端未硬件硬触发同步、热漂移失准与缺 6D 接触力矩的错配帧（Garbage In, Garbage Out）。"]},"ev-flora-perceptron":{"stage":"02 · 自动标注 · §2.3","title":"NVIDIA GR00T 2 FLORA（降本 125×）& Perceptron（$29/h）放大头部壁垒","sourceLabel":"Notion Main Takes & §2.3 · NVIDIA GR00T 2 FLORA / Perceptron Egocentric 1.0","sourceUrl":"https://research.nvidia.com/labs/gear/gr00t-2/","caliber":"本地开放引擎 FLORA（TempSeg + Captioner + Rewarder-27B）500 GPU 日标 20 万 h 视频，将 402,730 h 清洗成本压至云 API 的 1/125（0.8%）；Perceptron 自助 API 定价 $29/h（HOT3D 重建 5.21 mm）。","delta":"LLM 下游打标降本 100× 并未消灭数采，反而迫使大客户将预算集中到源头硬件品控、管线良率与稀缺模态，加速低良率作坊出清。","route":"blog:每小时29美元，egocentric video转为机器人训练数据.md","bullets":["标注工具只解决下游切分与语义打标，无法修复源头外参热漂与时间异步。"]},"ev-sim-l1-l2":{"stage":"02 · 仿真 L1 & L2 · §2.3","title":"L1/L2 仿真内卷：Tesla FSD v15 挤压 World Labs & Isaac Lab 3.0 / Genesis","sourceLabel":"Notion Main Takes & §2.3 · Tesla FSD v15 / World Labs / Isaac Lab 3.0 / Newton / Genesis","sourceUrl":"https://research.nvidia.com/labs/gear/newton/","caliber":"L1：Tesla FSD v15 Reality View（2026-11-21，半颗 AI4 1B 参数实时 36 fps / 离线 GGS 220 ms）vs World Labs Frameboy（云端 15 FPS）；L2：Isaac Lab 3.0（2026-10-20）Kit-less 三轴解耦 + Newton v1.8（MuJoCo-Warp + Skild SolverSteel 混批 13.0×、显存 -62%）。","delta":"L1 挤压已兑现：World Labs 官宣 2027-01-08 停服 Marble、2026-07-21 购 SceniX、2026-09-28 以 ~$8.2B 卖身 AMD；L2 把并行 RL 锁在 CUDA（反将瓶颈拉回云算力），而 Genesis AI（$500M A 轮 / $3.5B，Quadrants + Nyx >400× 评测加速 r=0.8996）与 SimFoundry（r=0.92）试图对冲纯 CUDA 绑定。","route":"href:物理仿真器横评/refs/index.html","bullets":["传感器锚定（FSD 8 路摄像头实采重渲染）vs 开放 3D 生成（Atlas 1469 Elo），以及「不碰即赢」车端避碰 vs 桌面抓握富接触构成两道必须划清的物理边界。"]},"ev-sim-l3-wall":{"stage":"02 · 仿真 L3 硬墙 · §2.3","title":"L3 柔体/触觉硬墙：WorldOracle / Taccel / TensorWorld / micro1 & 光轮 ~20%","sourceLabel":"Notion §2.3 · WorldOracle (arXiv:2610.18826) / Taccel / TensorWorld / micro1 / 光轮","sourceUrl":"https://www.micro1.ai/benchmark/dual-arm-sim","caliber":"WorldOracle 测 Cosmos 3 臂对齐 89.4 但物体物理因果仅 45.4（IRASim 29.1，解释 Musk AI4 留车端 / AI5 留 Optimus）；Taccel（H100 跑 4,096 环境仅 915 FPS）比 ManiSkill3 刚体慢 30×+；micro1 手术室 10 模型 800 次仅成 11 次却有 213 次误报「已完成」。","delta":"TensorWorld（Transolver-3/GeoPT）停留在汽车连续介质 PDE 尚无公司级真机评测；光轮智能（>$2B 估值 / RoboFinals）纯仿真仅占 ~20%，约 80% 营收仍靠实采 Ego，且大客直购 Raw 自建评测，证伪「以评测垄断数采渠道」。","route":"blog:micro1 双臂仿真评测：800 次试验仅完成 11 次，213 次“完成”全是误报.md","bullets":["在 IPC/VBD 触觉提速一个量级且非结构化布料/线束零样本迁移 ≥90% 之前，行业分工仍停留在「高良率实采供物理种子 × 仿真充当 400× 评测筛子与 Error Coverage 放大器」。"]},"ev-dyna-york":{"stage":"03 · 部署与落地 · §3.1","title":"Dyna-2.1 79 步悬崖、50% 时间视界与 York OOD Error Coverage 飞轮","sourceLabel":"Notion §3.1 · DYNA-1 / Dyna-2.1 / CEO York 访谈","sourceUrl":"https://www.dyna.co/","caliber":"DYNA-1 固定工位 24h 叠 850+ 餐巾 99.4%（人工 60% 速）；Dyna-2.1 1 小时 79 步一镜到底（3 天驻场达产），大样本 50% 视界与 MTBF 仍未公开。","delta":"79 步串联单步 95% 仅 1.74% 通关（单步 99% 也仅 45.2%），迫使工业验收切换至 METR 50% 任务完成时间视界（Whole Employee）；York 指出模型 zero-shot 已达 80%–90%，happy path 回流价值递减，post-train 最稀缺的是 OOD Error Coverage。","route":"blog:对谈｜Dyna 联合创始人 York：为什么一定要面向部署做预训练.md","bullets":["in-distribution 加再多仍是 in-distribution，只有通过部署找出 OOD 错误并加回训练集，基模能力圈才真正拓宽。"]},"ev-daxiao-dex5s":{"stage":"03 · 部署与硬件红线 · §3.1","title":"大晓洗衣 57h/80 版脚本 32% 残留 & Unitree Dex5-S 30 万次抓握红线","sourceLabel":"Notion §2.3 & §3.1 · 大晓 × GPT-6 Astra / 宇树科技 Unitree Dex5-S","sourceUrl":"https://www.unitree.com/","caliber":"大晓绕开叠衣改提硬塑料筐，“掏干牛仔裤”退回真机试错 57 h / 165 轮 / 80 版技能，烘干机残留仍 32%（最好 19%，距 \u003c0.1% SLA 差逾两个数量级）；Dex5-S ¥39,900（$6,500），22 主动自由度、620 g、持续负载 1 kg。","delta":"Dex5-S 掌内直驱撞上 322.6 W/kg 被动散热上限（满载 5–8 分钟降额）与微模数齿轮约 30 万次疲劳红线（日均 9,600 次月抛，双手年折旧 ¥56 万–¥96 万）；短期商业化先跑通降维成熟本体（Path 六轴臂 / Tutor 轮式 / Dyna 软臂）+ 垂类 S1。","route":"blog:机器人接管酒店洗衣！双脑协同+RSI，顶级Astra驾驶员来了.md","bullets":["五指掌内直驱手短期主要充当算法研发与遥操数采耗材，24/7 重载产线仍由工业臂、标准二指夹爪与外置肌腱方案主导。"]},"ev-cap-memory":{"stage":"03 · 工业策略 · §3.2","title":"工业三象限矩阵 & Code as Policy ≈ Code as Memory × 垂类 S1","sourceLabel":"Notion Main Takes & §3.2 · 刘冲访谈 × Lauren Tan / Path / Tutor / AutoStore","sourceUrl":"https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5","caliber":"三象限：Ⅰ 低非标×零容错（CaP + 仿真固化 / SynDexy C1）；Ⅱ 高非标×低容错（Path $300M E 轮 / $2.45B 估值，外采 Yaskawa）；Ⅲ 中高非标×可重试（Tutor $14–$18/h RaaS、8h 部署、~4× 厂区、1/3 复购，2027 目标 1,000+ 台；AutoStore 71.3%–73.4% 毛利，2026 指引 ~$750M）。","delta":"刘冲 CaP × SpaceXSI (xAI) Lauren Tan「Code as Memory」（播客转述 PR 返工率压至 0.42%，待原片直核）：外层确定性状态机管住 80% 流程与边界（0 幻觉），垂类 S1 只需把 20% 连续接触原子工步卷到 99%+，即可砍平 79 步悬崖率先落地收钱并拿回真机 OOD。","route":"blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md","bullets":["先发优势飞轮：更快落地 = 更多真机 OOD 数据回流 = 更强的垂类与基模能力闭环。"]},"ev-industry-loop":{"stage":"03 · 产线/交易流回流 · §3.3","title":"§3.3 传统制造、造船与零售物流数据回流（Siemens / Path / Skild / Zipline）","sourceLabel":"Notion Main Takes & §3.3 · Siemens×Xometry / Path×HII / Skild×Foxconn / Zipline","sourceUrl":"https://www.path-robotics.com/","caliber":"Siemens $50M 入股 Xometry（9.38 万买家 + 4,200+ 机加工厂）2027Q1 嵌入 Designcenter；Path × HII 7 年最高 $900M（Path 上限 $600M）+ Saronic Rove；Skild × NVIDIA × Foxconn 双臂装配 Blackwell 16 颗螺钉并回哺通用大模型；Zipline（$21.5B、~1.5 亿英里）扩至 Walmart 300+ 站与 Uber Eats。","delta":"商业部署现场与 CAD/工单交易流正在沉淀纯科技实验室无法自建的高价值真实分布数据与工业接口。","route":"blog:Skild AI Taps NVIDIA Physical AI to Teach Robots New Tasks From a Single Video.md","bullets":["NVIDIA 同步联合 Siemens 与 UC Berkeley 共建工业基准 VABAR 并在制造产线验证仿真排练。"]},"ev-process-diff":{"stage":"03 · 过程纠偏信号 · §3.3","title":"稀缺资产转向过程纠偏 Diff（Trajectory / CliniCARE）& 国内车厂外协样本","sourceLabel":"Notion §3.3 · Trajectory $45M / Scale AI CliniCARE-Bench / 柏川数据 / 清研精准","sourceUrl":"https://www.scalearc.ai/","caliber":"Trajectory（红杉/NVIDIA $45M A 轮、$300M 估值）切入领域专家修改痕迹（Diff）作为持续后训练信号；Scale AI 联合 Stanford/Emory/Vanderbilt 推 CliniCARE-Bench；国内柏川数据 ByteTree.AI（5,000 万+ 现金流、星海图战略入股）与清研精准（车规级 Tsing-Ego PRO + 工厂 RIL 中试）。","delta":"行业稀缺资产正从静态文档/视频堆叠转向记录专家或部署现场纠偏过程的 Diff 信号。","route":"blog:把具身数采带进真实工厂！清研精准发布车规级Tsing-Ego PRO.md","bullets":["国内智驾 4D 标注现金流（服务上汽/广汽/吉利/Momenta/地平线）正横向外溢为具身工厂实采基础设施。"]},"ev-b300-ledger":{"stage":"Side Quest · SQ.1","title":"10M h × B300/GB300 六大瓶颈倒挂（S2 648 卡 / S3 1,389 卡，GPU 仅排第 5）","sourceLabel":"Notion SQ.1 · Dyna-2 口径 × 10 / NVIDIA GB300 NVL72 (40% MFU)","sourceUrl":"https://www.dyna.co/dyna-2","caliber":"10M h = 3.60×10^10 s ≈ 4.3 亿 episodes（单视角 ~25 PB / UMI ~100 PB AV1）；B300 FP8 按 40% MFU 折算 1.80 PFLOPS、288 GB HBM3e（$4.5–$6.0/卡·h）；GB300 NVL72 整柜 72 卡 / 17 TB CPU RAM（4-GPU 托盘 ~944 GB）。","delta":"30 天跑完 10M h 1 Epoch（6NT 基线）：S1 7B 97 卡 ($0.32M–$0.42M)、S2 14B 648 卡 / 9.0 柜 ($2.10M–$2.80M)、S3 30B 1,389 卡 / 19.3 柜 ($4.50M–$6.00M)、S4 稠密 30B 4,167 卡 / 57.9 柜 ($13.50M–$18.00M)；叠 3–5× 消融常备 2,000–5,000 卡（$10M–$30M）。","route":"blog:2026-11-20-B300千万小时具身预训练算力与Manifest账本.md","bullets":["六大瓶颈排序：#1 采买与入湖 $50M–$200M（按 440k h/周需 5.2 月）> #2 Manifest 2.18 TB 击穿托盘 944 GB 触发 OOM > #3 随机解码 5–10× 放大与 $5M–$9M 跨洲出网费 > #4 $4.5M–$25.2M/yr 热存储 > #5 B300 GPU 算力 > #6 FLORA 标注 $1.5M–$3.0M。","直接解释 §2.3：实采路径下支出流向采集、物流与存储；NVIDIA 开源 Isaac Lab 3.0 与 Newton 旨在将未来具身瓶颈拉回云端 GPU 算力。"]},"ev-infra-live":{"stage":"Side Quest · SQ.2 & SQ.3","title":"Dyna-2 vs Generalist 百万小时工程实证 & Motubrain / MiMo 双直播核对","sourceLabel":"Notion SQ.2–SQ.3 · Dyna-2 Infra / Generalist Modal 2026 / Motubrain 2.0 & MiMo-V2.6","sourceUrl":"https://www.dyna.co/dyna-2","caliber":"Dyna-2（>1M h / 4,300 万 episodes，440k h/周入湖、2.15 TB→218 GB mmap、GPU 利用率 98%）；Generalist（~1M h、100 PB→10 PB AV1 关键帧字节偏移直读、20 GB SD 卡快递 + 300 槽 Mega Uploader + 魔改 Airflow 4 + 俄亥俄→悉尼专线省 $50–$90 万出网费）。","delta":"公开训练直播口径纠偏：生数 Motubrain 2.0（15 天直播，按 8B Motus 反推 10 天 1M h 约 275–490 H100 / ~120 B300 / $16–$26 万）远低于小米 MiMo-V2.6 直播 6 天 $350 万（后者为 1.02T 通用文本 LLM RL，非 Xiaomi-Robotics-1）。","route":"blog:Generalist：百万小时数据的infra.md","bullets":["实证百万小时预训练的工程深水区在于 SD 物流、分布式列式 Manifest（Parquet/Lance）与关键帧直读。"]},"err-cloud-alpha":{"stage":"FALSIFIED · Notion §1.2 & Main Takes","title":"路径 α 幻想：大 LLM 提速 10× 即可全云端直接输出关节角控机","sourceLabel":"Notion Main Takes & §1.2 · 广域网 P99 延迟 + 1–10 ms 力学过载墙","sourceUrl":"https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5","caliber":"广域网常态时延 20–100 ms（P99 80–300+ ms）且存断网风险；精密装配 1–10 ms 即产生力矩过载并被手指遮挡视觉。","delta":"《网球内心游戏》S1/S2 分工与频率墙证明：不能靠更大语言模型硬吐关节角，必须按频率分层解耦（底层硬控 + 中层 Action Chunking + 高层 0.1–4 Hz 规划），云端 API 仅适合低刚度容错过渡。","route":"url:https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5","bullets":["缺失显式力学监督时，云端 LLM 算得越快只会更快抓碎工件，除非本体从机械层面做软（Dyna Taku）。"]},"err-teleop-crossed":{"stage":"FALSIFIED · Notion §2.1 分轨纠偏","title":"早期批注：笼统断言“行业已全面跨过遥操数据门槛 / 时长越多越好”","sourceLabel":"Notion §2.1 · 2026-11-18 刘冲访谈 + Ego4WAM + RynnBrain 1.1","sourceUrl":"https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5","caliber":"原 Notion §2.1 讨论“行业大概率已跨过遥操数据门槛”，经 2026-11-18 批注与访谈拆分为 S0 与 S1。","delta":"“跨过门槛”仅对 S0 全身运控（SONIC/SuperMimic）成立；S1 手部精细操作收敛至 80% 人类 Ego + 20% 真机（遥操员难控叠衣且缺触觉与失败恢复），且 Ego4WAM 证实盲扩 6,000 类泛化反降（7.0% \u003c 7.8%）。","route":"blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md","bullets":["瓶颈已从单纯录小时数切向同视角对齐、有效信息密度与 OOD Error Coverage。"]},"err-llm-label":{"stage":"FALSIFIED · Notion Main Takes & §2.2–2.3","title":"早期焦虑：LLM 自动标注（FLORA）与仿真 RL 将迅速消灭数采商","sourceLabel":"Notion Main Takes & §2.3 · FLORA 1/125 / Perceptron $29/h / L3 柔体墙","sourceUrl":"https://www.maxinsights.ai/beyond-1m-hours.html","caliber":"FLORA 将清洗降本 125×、Perceptron $29/h、Isaac Lab 3.0 / Newton 打穿刚体并行。","delta":"逻辑反转：下游打标降本 100× 后，预算集中流向源头硬件品控、双目/触觉等稀缺模态与状态空间覆盖度，加速低良率作坊出清而放大头部合规管线壁垒；L3 柔体触觉仿真在突破前无法替代实采。","route":"blog:The State of Robotics Data In 2027.md","bullets":["定价权随之收口为「端到端管线良率 × 每交付小时边际信息增益」，瓶颈在管线控制 × 模型 Evals。"]},"err-lightwheel-monopoly":{"stage":"FALSIFIED · Notion §2.3 实盘证伪","title":"早期推演：光轮智能（Lightwheel）凭 RoboFinals 评测标准垄断上游数采渠道","sourceLabel":"Notion §2.3 · 光轮 ~20% 仿真实盘 × 刘冲 SysID 对账","sourceUrl":"https://lightwheel.ai/robofinals","caliber":"光轮联手 NVIDIA 推出 RoboFinals，原推演预期其卡位上游数采分销网关。","delta":"交叉核验证伪：光轮纯仿真业务仅占 ~20%，约 80% 营收仍靠实采 Ego；头部大模型厂直接向上游采购高良率原始视频并自建评测（SimFoundry/Genesis World），加上同批次磨损 SysID 墙，无法形成渠道抽水垄断。","route":"entity:companies/光轮智能（Lightwheel）.md","bullets":["同时进一步印证数采终局分化为 TSMC 重传感/评测复购 vs Scale AI 窗口期被 Tier2 巨头并购兑现。"]},"err-binary-code":{"stage":"FALSIFIED · Notion Main Takes & §3.2","title":"早期误判：“黑盒端到端 VLA vs 写死工业代码”二元对立","sourceLabel":"Notion Main Takes & §3.2 · 工业三象限 × Code as Policy ≈ Code as Memory","sourceUrl":"https://app.notion.com/p/41a575b1702280fc9a29dcb421e262a5","caliber":"对比刘冲「工业零容错须靠确定性代码」与大晓「纯启发式脚本 80 版在柔体布料卡死 32% 残留」。","delta":"分层后二元对立消解：用 Code as Policy ≈ Code as Memory 锁住 80% 确定性流程护栏与异常回退（0 幻觉），用垂类 S1 攻克 20% 连续接触与柔顺泛化，率先落地拿回真实产线 OOD Diff。","route":"blog:2026-11-18-桥介数物刘冲访谈纪要与工业三象限.md","bullets":["单层走极端均撞墙，分层组合可在通用基模成熟前直接砍平 79 步串联悬崖签约交付。"]}}}</script>
-<script>
-(() => {
-  function bootLineageTree() {
-    const host = document.getElementById('notion-lineage-host');
-    const dataEl = document.getElementById('notion-lineage-data');
-    if (!host || !dataEl || !window.LineageTree) return;
-    let treeData = null;
-    try { treeData = JSON.parse(dataEl.textContent); } catch (_) { return; }
-    window.LineageTree.mount(host, treeData, {
-      mode: 'sector_lineage',
-      onOpenRoute: route => {
-        if (!route) return;
-        const hashKey = route.startsWith('blog:')
-          ? ['blog', route.slice(5)]
-          : route.startsWith('entity:')
-            ? ['entity', route.slice(7)]
-            : route.startsWith('node:')
-              ? ['node', route.slice(5)]
-              : null;
-        if (hashKey) {
-          const targetUrl = '../../index.html#' + hashKey[0] + '=' + encodeURIComponent(hashKey[1]);
-          window.open(targetUrl, '_blank', 'noopener,noreferrer');
-        } else if (route.startsWith('href:')) {
-          window.open('../../' + route.slice(5), '_blank', 'noopener,noreferrer');
-        } else if (route.startsWith('url:')) {
-          window.open(route.slice(4), '_blank', 'noopener,noreferrer');
-        }
-      }
-    });
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', bootLineageTree);
-  } else {
-    bootLineageTree();
-  }
-})();
-</script>
 </body>
 </html>

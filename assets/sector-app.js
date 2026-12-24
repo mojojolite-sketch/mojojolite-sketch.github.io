@@ -405,7 +405,7 @@ function buildSidebarOntologyOrbitHtml(blog, entities, networkEdges, focusEntity
     `<circle cx="${cx0}" cy="${cy0}" r="${(fR + 5.5).toFixed(1)}" fill="none" stroke="var(--accent)" stroke-opacity="0.16" stroke-width="1" />` +
     `<circle cx="${cx0}" cy="${cy0}" r="${(fR + 2.6).toFixed(1)}" fill="none" stroke="var(--accent)" stroke-opacity="0.32" stroke-width="1" />` +
     `<circle cx="${cx0}" cy="${cy0}" r="${fR}" fill="var(--accent)" stroke="var(--paper)" stroke-width="1.5" />` +
-    `<text x="${cx0}" y="${(cy0 + fR + 12).toFixed(1)}" text-anchor="middle" font-family="var(--font-serif)" font-size="10.8" font-weight="600" fill="var(--ink)" paint-order="stroke" stroke="var(--paper)" stroke-width="4" stroke-linejoin="round">${escHtml(fLabel)} <tspan font-family="var(--font-mono)" font-size="9" font-weight="400" fill="var(--muted)">${fCnt}</tspan></text>` +
+    `<text x="${cx0}" y="${(cy0 + fR + 12).toFixed(1)}" text-anchor="middle" font-family="var(--font-sans)" font-size="10.8" font-weight="400" fill="var(--ink)" paint-order="stroke" stroke="var(--paper)" stroke-width="4" stroke-linejoin="round">${escHtml(fLabel)} <tspan font-family="var(--font-mono)" font-size="9" font-weight="400" fill="var(--muted)">${fCnt}</tspan></text>` +
     `</g>`
   );
 
@@ -446,7 +446,7 @@ function buildSidebarOntologyOrbitHtml(blog, entities, networkEdges, focusEntity
       `<title>${escHtml(ent.name)}（${cnt} 篇关联导读 · 点击切换）</title>` +
       `<circle cx="${p.ox.toFixed(1)}" cy="${p.oy.toFixed(1)}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" />` +
       `<circle cx="${p.ox.toFixed(1)}" cy="${p.oy.toFixed(1)}" r="${Math.max(13, r + 5).toFixed(1)}" fill="transparent" />` +
-      `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${anchor}" font-family="var(--font-sans)" font-size="10" font-weight="500" fill="${txtCol}" paint-order="stroke" stroke="var(--paper)" stroke-width="3.5" stroke-linejoin="round">${escHtml(shortLbl)} <tspan font-family="var(--font-mono)" font-size="8.8" fill="var(--faint, var(--muted))">${cnt}</tspan></text>` +
+      `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${anchor}" font-family="var(--font-sans)" font-size="10" font-weight="400" fill="${txtCol}" paint-order="stroke" stroke="var(--paper)" stroke-width="3.5" stroke-linejoin="round">${escHtml(shortLbl)} <tspan font-family="var(--font-mono)" font-size="8.8" fill="var(--faint, var(--muted))">${cnt}</tspan></text>` +
       `</g>`
     );
   });
@@ -1003,7 +1003,7 @@ function openEntityModal(entityRef, updateHash = true) {
     const centerSvg =
       `<g>` +
       `<rect x="${pillLeft.toFixed(1)}" y="${(cy - 15).toFixed(1)}" width="${pillW.toFixed(1)}" height="30" rx="15" fill="var(--accent)" stroke="var(--paper)" stroke-width="1.5" />` +
-      `<text x="${cx}" y="${(cy + 4.5).toFixed(1)}" text-anchor="middle" font-family="var(--font-serif)" font-size="12.5" fill="var(--paper)">${escHtml(truncViz(ent.name, 16))}</text>` +
+      `<text x="${cx}" y="${(cy + 4.5).toFixed(1)}" text-anchor="middle" font-family="var(--font-sans)" font-size="12.5" fill="var(--paper)">${escHtml(truncViz(ent.name, 16))}</text>` +
       `</g>`;
 
     const presentGroups = ['partner', 'lineage', 'supply', 'invest', 'compete'].filter(g => parsed.some(p => p.group === g));
