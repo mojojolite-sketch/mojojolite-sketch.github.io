@@ -30,6 +30,10 @@ research_lens: "tech_arch"
 - 定义：Enterprise Atlas: Agentic Co. 是 Scale Labs 构建的真实企业级 AI Agent 评测环境，完整复原一家公司 5 个关键经营快照下的多应用工作区。
 - 背景与归属：由 Scale Labs 研究团队 Christina Ba、Tu Trinh、Minglai Yang、Yuan (Emily) Xue 于 2026-12-22 发布于 labs.scale.com。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_d3388c71_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 环境构造：真实企业噪声与跨应用工具规模
 现有 Agent 基准多基于合成数据与干净文档，难以反映真实组织中的文档漂移、人员变动与跨工具碎片信息。Scale Labs 获得一家美国初创公司 Quillfern Systems（化名）授权，将其 5 年脱敏运营数据还原为可交互沙箱：
 - 业务演进背景：该公司历经三次转型（建筑行业交易市场 → 承包商企业信用卡 → AI 财务 Agent），期间 CTO 离职、团队收缩至 3 人，留下大量历史冲突文档与私信变更。

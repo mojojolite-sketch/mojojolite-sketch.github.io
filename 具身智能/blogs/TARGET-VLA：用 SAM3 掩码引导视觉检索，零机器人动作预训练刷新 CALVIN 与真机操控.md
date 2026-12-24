@@ -30,6 +30,10 @@ research_lens: "tech_arch"
 - 定义：TARGET-VLA（Mask-Guided Visual Retrieval for Robotic Manipulation）是面向机器人操控的视觉-语言-动作架构，核心组件为 Mask-Guided Query Transformer（MGQT）。
 - 背景与归属：由 Zhiying Du、Junke Wang、Yaobo Liang、Zhihao Sun、Jiaqi Leng、Haidong Cao、Chengtang Yao、Bei Liu、Ziyi Ye、Jiaolong Yang、Zuxuan Wu 于 2026-12-20 提交至 arXiv（cs.CV，arXiv:2612.32937v1）。
 
+<!-- primary-visual-gallery:begin -->
+![原论文 p.1 · Figure 1. Task-guided visual retrieval. (a) Masks guide SAM3 and DA3 query-to-feature…](assets/auto_pdf_c968695c_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 架构拆解：显式掩码检索替代纯隐式视觉对齐
 现有 VLA 模型将全局图像编码送入 VLM 主干，依赖大规模机器人轨迹预训练建立语言指令与细粒度空间区域的隐式对应。面对杂乱场景与新物体组合时，全局视觉表征容易受到背景干扰。
 - 前置几何与语义提取：使用 SAM3 根据文本提示生成目标物体与末端执行器（end-effector）的分割掩码，同时引入 DA3 提取场景深度特征。

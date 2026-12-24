@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 23 | 13 | 12 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 94 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 95 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -156,7 +156,7 @@
 | Metabolic Syndrome and Related Disorders | [期刊官网](https://home.liebertpub.com/publications/metabolic-syndrome-and-related-disorders/167) | [Prevalence of Optimal Metabolic Health in Ame…](https://pubmed.ncbi.nlm.nih.gov/30484738/) | 1 | 1 | 3 | Mary Ann Liebert 旗下代谢综合征研究期刊 | [查看档案](labs/Metabolic%20Syndrome%20and%20Related%20Disorders.md) |
 | MIT News | [Official Website](https://news.mit.edu/) | [The aging human brain exhibits reduced hemody…](https://pubmed.ncbi.nlm.nih.gov/43026299/) | 1 | 1 | 2 | Massachusetts Institute of Technology research press office covering L… | [查看档案](labs/MIT%20News.md) |
 | Nature Neuroscience | [Journal](https://www.nature.com/neuro/) | [Attentional failures after sleep deprivation …](https://pubmed.ncbi.nlm.nih.gov/41162627/) | 1 | 1 | 2 | Peer-reviewed neuroscience journal publishing Lewis lab sleep deprivat… | [查看档案](labs/Nature%20Neuroscience.md) |
-| Nutrition Reviews | [Oxford Academic](https://academic.oup.com/nutritionreviews) | [Dietary Patterns Associated With Anti-inflamm…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13161761/) | 1 | 1 | 4 | Peer-reviewed nutrition review journal published by Oxford University … | [查看档案](labs/Nutrition%20Reviews.md) |
+| Nutrition Reviews | [Journal](https://academic.oup.com/nutritionreviews) | [Dietary Patterns Associated With Anti-inflamm…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13161761/) +1 | 2 | 2 | 5 | Peer-reviewed nutrition review journal publishing USP & Yale UPF infla… | [查看档案](labs/Nutrition%20Reviews.md) |
 | Peking University | [Peking University](https://www.pku.edu.cn/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) +1 | 2 | 2 | 6 | 北京大学公共卫生学院，第一作者 Jingsong Luo 与合作者 Wangnan Cao 所在机构 | [查看档案](labs/Peking%20University.md) |
 | PLOS Medicine | [web](https://journals.plos.org/plosmedicine/) | [Accelerometer-derived real-world sleep stages…](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1005213) | 1 | 1 | 2 | — | [查看档案](labs/PLOS%20Medicine.md) |
 | PLOS ONE | [Journal Publisher](https://journals.plos.org/plosone/) | [Wearable-derived maternal heart rate variabil…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10829979/) +3 | 2 | 4 | 4 | 发表 WHOOP COVID-19 呼吸率预测与压力研究 | [查看档案](labs/PLOS%20ONE.md) |

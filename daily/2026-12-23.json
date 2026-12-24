@@ -15,7 +15,8 @@
     "recommended_sources": 6,
     "open_questions": 249,
     "casualties_30d": 1,
-    "casualties_total": 7
+    "casualties_total": 7,
+    "radar_updates": 9
   },
   "direct_signals": [
     {
@@ -105,11 +106,11 @@
       "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
       "source": "Y Combinator",
       "origin_url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
-      "blog_rel_url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "Xendit (S15) works on the payments infrastructure for Southeast Asia, processing about $70 billion across seven countries. At Startup School Taipei, co-founder and CEO Moses Lo sat down with YC General Partner Ankit Gupta to share…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.8072
     },
     {
@@ -123,11 +124,11 @@
       "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
       "source": "The a16z Show (a16z Podcast)",
       "origin_url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
-      "blog_rel_url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+      "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on…",
-      "action_label": "W 主体/信源档案更新",
+      "action_label": "W 档案沉淀",
       "triage_score": 0.8
     },
     {
@@ -231,7 +232,7 @@
     },
     {
       "sector": "AI应用与开发工具",
-      "source": "Anthropic, PBC",
+      "source": "Anthropic（GitHub Releases）",
       "metric_text": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $…",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
     },
@@ -311,11 +312,11 @@
         "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
         "source": "The a16z Show (a16z Podcast)",
         "origin_url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
-        "blog_rel_url": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Google DeepMind’s Logan Kilpatrick and Melvin Johnson join a16z’s Anish Acharya and Alex Immerman to discuss faster model iteration, the gap between model and product velocity, and what makes AI agents trustworthy enough to act on…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.8
       }
     ],
@@ -349,11 +350,11 @@
         "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
         "source": "Y Combinator",
         "origin_url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
-        "blog_rel_url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+        "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "Xendit (S15) works on the payments infrastructure for Southeast Asia, processing about $70 billion across seven countries. At Startup School Taipei, co-founder and CEO Moses Lo sat down with YC General Partner Ankit Gupta to share…",
-        "action_label": "W 主体/信源档案更新",
+        "action_label": "W 档案沉淀",
         "triage_score": 0.8072
       },
       {

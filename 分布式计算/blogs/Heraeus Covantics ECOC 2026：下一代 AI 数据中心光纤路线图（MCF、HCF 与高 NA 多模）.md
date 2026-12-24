@@ -14,6 +14,8 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9685
+doc_kind: "engineering"
+research_lens: "tech_arch"
 ---
 
 <a id="digest-aae930dfb320b17f"></a>
@@ -27,6 +29,17 @@ topic_confidence: 0.9685
 - 观点：AI 算力集群将光互连推至机架与芯片边缘，==单一标准光纤无法兼顾密度、衰减与时延三项物理约束==，2028 年后多芯（MCF）、空芯（HCF）与高 NA 多模光纤将按距离层级并存。
 - 定义：Heraeus Covantics（贺利氏）于 ECOC 2026 披露覆盖 0.1 米至 1,000 公里以上的 AI 数据中心光纤路线图，重点以材料与预制棒工艺匹配 CPO、Scale-up 与 Scale-across。
 - 背景与归属：Jan Vydra（Heraeus Covantics 光纤业务执行副总裁）于 ECOC 2026 Market Focus 演讲，属上游高纯石英与特种光纤供应商视角，立场偏重自有预制棒与拉丝工艺路线。
+
+<!-- primary-visual-gallery:begin -->
+![触发稿配图](assets/auto_web_aae930df_fig1.webp)
+![触发稿配图](assets/auto_web_aae930df_fig2.webp)
+![触发稿配图](assets/auto_web_aae930df_fig3.webp)
+![触发稿配图](assets/auto_web_aae930df_fig4.webp)
+![触发稿配图](assets/auto_web_aae930df_fig5.webp)
+![触发稿配图](assets/auto_web_aae930df_fig6.webp)
+![触发稿配图](assets/auto_web_aae930df_fig7.webp)
+![触发稿配图](assets/auto_web_aae930df_fig8.webp)
+<!-- primary-visual-gallery:end -->
 
 ## 命题界定、主旨定义与操作框架
 CRU（2026 年 8 月）预测 2024—2028 年北美数据中心光缆光纤需求年复合增长约 55%，2031 年数据中心将占北美光纤总需求约 41%。集群规模扩大、带宽逼近芯片与新型网络拓扑共同拉动需求；2028 年后增速分歧主要取决于 Scale-up 光互连渗透节奏。

@@ -31,6 +31,10 @@ research_lens: "tech_arch"
 - 定义：GSMD（Generalized Sparse Mamba Decoder，论文《A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction》）是一种与具体纠错码拓扑解耦的流式 AI 神经网络解码器，基于电路检测器错误模型（detector error model）训练，直接处理稀疏检测事件流。
 - 背景与归属：由 Samira Sayedsalehi（UC Irvine）、Fabian Finger（NVIDIA）、Krysta Svore（NVIDIA）、Nader Bagherzadeh（UC Irvine）、Taylor L. Patti（NVIDIA）于 2026-12-21 发布于 NVIDIA Research（Quantum Computing / AI 研究方向）。
 
+<!-- primary-visual-gallery:begin -->
+![原站原图](assets/auto_web_81d599c8_fig1.webp)
+<!-- primary-visual-gallery:end -->
+
 ## 架构机制：线性状态空间突破实时解码延迟墙
 容错量子计算要求解码器在微秒级症状提取周期内持续吞吐事件流，避免积压导致逻辑比特退相干。传统基于自注意力的神经解码器复杂度随序列长度呈二次方增长，难以满足长程流式实时约束。
 - 选择性状态空间（Mamba）：GSMD 仅对稀疏触发的检测事件进行线性时间流式更新，跳过零事件开销，同时保留跨轮次的关联噪声建模能力。
