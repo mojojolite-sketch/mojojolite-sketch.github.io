@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 77 | 36 | 37 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 78 | 37 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 45 | 67 | 37 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -127,6 +127,7 @@
 | Rui Yang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Rui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Rui%20Yang.md) |
 | Sanjay Ghemawat | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Sanjay%20Ghemawat.md) |
 | Sarah Guo | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Sarah%20Guo.md) |
+| Shani Singh (@iykshani) | [x](https://x.com/iykshani) | [LLM post training and RL from the ground up, …](https://x.com/iykshani/status/2132494929977065958) | 1 | 1 | 0 | 个体研究员/实验室成员账号，发布 LLM 后训练与 RLVR 消融实验。 | [查看档案](people/Shani%20Singh%20%28%40iykshani%29.md) |
 | Shuang Wu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Shuang%20Wu.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [Simple and Effective Masked Diffusion Languag…](https://arxiv.org/abs/2406.07524) | 1 | 1 | 2 | Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。 | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Tim Roughgarden | [website](https://timroughgarden.org/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/Tim%20Roughgarden.md) |
