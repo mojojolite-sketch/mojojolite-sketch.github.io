@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：CMU 教授
+- 定位与说明：—
 - 关联账号与官方入口：
-  - arXiv Author Index（Deva Ramanan）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) · 登记对象 `digest-publisher-04afe4586f4dd574bf47d13d` — CMU 教授
+  - arXiv Author Index（Deva Ramanan）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Ramanan%2C+Deva) · 登记对象 `digest-publisher-04afe4586f4dd574bf47d13d`
 
 <!-- curated-profile:begin -->
 ## 背景与研究方向

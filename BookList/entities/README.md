@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 4 | 3 | 4 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 2 | 7 | 6 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 2 | 8 | 7 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 3 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 4 | 3 | 2 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 5 | 4 | 3 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -42,7 +42,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Berkshire Hathaway | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Berkshire%20Hathaway.md) |
-| Founders Podcast | [web\_search\_only](https://www.founderspodcast.com/)、[rss](https://feeds.megaphone.fm/DSLLC6297708582) | [Reinventing American Banking with Palmer Luck…](https://www.davidsenra.com/episode/jacob-hirshman) +6 | 6 | 7 | 3 | Founders Podcast Megaphone RSS feed | [查看档案](companies/Founders%20Podcast.md) |
+| Founders Podcast | [Official Site](https://www.founderspodcast.com/)、[rss](https://feeds.megaphone.fm/DSLLC6297708582) | [Reinventing American Banking with Palmer Luck…](https://www.davidsenra.com/episode/jacob-hirshman) +7 | 7 | 8 | 4 | David Senra 主持的传记阅读播客 Founders Podcast Megaphone RSS feed | [查看档案](companies/Founders%20Podcast.md) |
 
 <a id="funds"></a>
 ## 💰 基金与投资机构 (Funds)
@@ -60,6 +60,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| MacRumors | [web](https://www.macrumors.com/) | [Best Buy Offers Same-Day Pickup on Last-Minut…](https://www.macrumors.com/2026/12/24/best-buy-last-minute-apple-deals/) | 1 | 1 | 0 | 苹果生态资讯站点 | [查看档案](labs/MacRumors.md) |
 | Santa Fe Institute | [official\_site](https://www.santafe.edu/) | [Bill Miller inaugurates namesake campus (Sant…](https://santafe.edu/news-center/news/bill-miller-inaugurates-namesake-campus) | 1 | 1 | 2 | 跨学科复杂适应系统与复杂经济学非营利研究机构，Bill Miller 任终身理事兼名誉主席 | [查看档案](labs/Santa%20Fe%20Institute.md) |
 | Skeptical Inquirer (CSI) | [Journal](https://skepticalinquirer.org/) | [The Luck Factor (Skeptical Inquirer, Vol. 27,…](https://uhra.herts.ac.uk/id/eprint/2319/1/902384.pdf) | 1 | 1 | 1 | 2003 年 Vol. 27 No. 3 首发 Richard Wiseman《The Luck Factor》一文 | [查看档案](labs/Skeptical%20Inquirer%20%28CSI%29.md) |
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Psychologist gets a lucky break](https://www.theguardian.com/education/2003/jan/03/highereducation.uk) | 1 | 1 | 1 | 2003-01-03 首发《The Luck Factor》出版日专访 | [查看档案](labs/The%20Guardian.md) |

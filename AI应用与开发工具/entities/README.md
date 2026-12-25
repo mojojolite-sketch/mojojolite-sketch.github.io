@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 92 | 69 | 57 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 93 | 70 | 58 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 127 | 254 | 102 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 46 | 29 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -205,6 +205,7 @@
 | Yoko Li | [X](https://x.com/stuffyokodraws)、[Substack](https://substack.com/@stuffyokodraws) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) +1 | 2 | 2 | 3 | a16z Partner，聚焦开发者与创意工具 | [查看档案](people/Yoko%20Li.md) |
 | Yuede Ji | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ji%2C+Yuede) | [Detecting and Mitigating Query-Based System P…](https://arxiv.org/abs/2610.36295v1) | 1 | 1 | 0 | — | [查看档案](people/Yuede%20Ji.md) |
 | Zixuan Wu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Zixuan Wu, Northeastern University | [查看档案](people/Zixuan%20Wu.md) |
+| 海伦子Hellen (@peng\_hellen) | [X](https://x.com/peng_hellen) | [商业太空只买 SpaceX 就够了吗？SpaceX/RKLB/PL 2026总结](https://www.youtube.com/watch?v=KBxOYF-Vc9c) | 1 | 1 | 1 | 商业太空与美股标的评论博主入口 | [查看档案](people/%E6%B5%B7%E4%BC%A6%E5%AD%90Hellen%20%28%40peng_hellen%29.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)

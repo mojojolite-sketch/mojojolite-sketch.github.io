@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 23 | 13 | 12 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 23 | 14 | 13 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 95 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 96 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -50,13 +50,13 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshhix (X) | [X](https://x.com/joshhix) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40joshhix%20%28X%29.md) |
-| Andrew Huberman | [机构官网](https://www.hubermanlab.com/) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | Scicomm Media LLC 运营，Andrew Huberman 官方播客与 Show Notes 归档平台 | [查看档案](people/Andrew%20Huberman.md) |
+| Andrew Huberman | [Official](https://www.hubermanlab.com/) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +2 | 3 | 3 | 5 | Andrew Huberman 播客与健康科学工具官方入口 | [查看档案](people/Andrew%20Huberman.md) |
 | Bear Liu (@bearliu) | [X](https://x.com/bearliu) | [@bearliu：体检微弱缺钙与生物电检查原帖](https://x.com/bearliu/status/2015571895362433348) | 1 | 1 | 2 | X 账号 @bearliu | [查看档案](people/Bear%20Liu%20%28%40bearliu%29.md) |
 | Benjamin Bikman | [个人官网](https://benbikman.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 杨百翰大学细胞生物学与生理学教授、代谢科学家 | [查看档案](people/Benjamin%20Bikman.md) |
 | Bruce Qin (@qzhxjhj) | [X](https://x.com/qzhxjhj) | [@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立](https://x.com/qzhxjhj/status/2124441238908878981) | 1 | 1 | 2 | AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308） | [查看档案](people/Bruce%20Qin%20%28%40qzhxjhj%29.md) |
 | Bryan Johnson | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Bryan%20Johnson.md) |
 | David Feldman | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/David%20Feldman.md) |
-| Huberman Lab Podcast RSS | [播客 RSS](https://feeds.megaphone.fm/hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 播客音频与单集元数据官方分发源 | [查看档案](people/Huberman%20Lab%20Podcast%20RSS.md) |
+| Huberman Lab Podcast RSS | [播客 RSS](https://feeds.megaphone.fm/hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | — | [查看档案](people/Huberman%20Lab%20Podcast%20RSS.md) |
 | Jingsong Luo | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Jingsong%20Luo.md) |
 | Matthew Budoff | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Matthew%20Budoff.md) |
 | Nick Norwitz | [YouTube](https://www.youtube.com/@nicknorwitzMDPhD) | [The Lipid Energy Model: Reimagining Lipoprote…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9147253/) | 1 | 1 | 4 | Harvard Medical School 医学博士生 / Oxford 神经代谢博士 Nick Norwitz 官方频道 | [查看档案](people/Nick%20Norwitz.md) |
@@ -87,7 +87,7 @@
 | Huberman Lab YouTube Channel | [YouTube](https://www.youtube.com/@hubermanlab) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +1 | 2 | 2 | 4 | 单集视频发布渠道（本集视频 ID: 7mEK5wZHpto） | [查看档案](companies/Huberman%20Lab%20YouTube%20Channel.md) |
 | Insulin IQ | [机构官网](https://insuliniq.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 基于 Benjamin Bikman 研究建立的商业课程与教练社区 | [查看档案](companies/Insulin%20IQ.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [Effects of aspartame-, monk fruit-, stevia- a…](https://pubmed.ncbi.nlm.nih.gov/27956737/) | 1 | 1 | 2 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
-| JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | — | [查看档案](companies/JMIR%20Publications.md) |
+| JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [WHOOP, There It Is: Lessons From WHOOP's FDA …](https://pmc.ncbi.nlm.nih.gov/articles/PMC12822547/) +2 | 2 | 3 | 4 | Journal of Medical Internet Research 出版主体 | [查看档案](companies/JMIR%20Publications.md) |
 | MDPI | [Publisher](https://www.mdpi.com/) | [A Validation of Six Wearable Devices for Esti…](https://pmc.ncbi.nlm.nih.gov/articles/PMC9412437/) +18 | 5 | 19 | 17 | MDPI 开放获取期刊出版平台 | [查看档案](companies/MDPI.md) |
 | PubMed / NCBI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/PubMed%20_%20NCBI.md) |
 | Robert Lustig UCSF Academic Profile | [university](https://profiles.ucsf.edu/robert.lustig) | [The Metabolic Matrix: Re-engineering ultrapro…](https://pubmed.ncbi.nlm.nih.gov/37063330/) | 1 | 1 | 2 | UCSF institutional verification for Dr. Robert Lustig | [查看档案](companies/Robert%20Lustig%20UCSF%20Academic%20Profile.md) |
@@ -137,7 +137,7 @@
 | Cochrane Library | [学术数据库官网](https://www.cochranelibrary.com/) | [Zinc for prevention and treatment of the comm…](https://pubmed.ncbi.nlm.nih.gov/38719213/) +3 | 2 | 4 | 6 | Cochrane 循证医学系统综述平台 | [查看档案](labs/Cochrane%20Library.md) |
 | Deakin University IPAN | [deakin.edu.au](https://www.deakin.edu.au/ipan) | [Ascorbic acid supplementation improves skelet…](https://pubmed.ncbi.nlm.nih.gov/26774673/) +3 | 1 | 4 | 3 | — | [查看档案](labs/Deakin%20University%20IPAN.md) |
 | Endocrine Society | [学会期刊官网](https://academic.oup.com/jcem) | [A single night of partial sleep deprivation i…](https://pubmed.ncbi.nlm.nih.gov/20371664/) | 1 | 1 | 3 | The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口 | [查看档案](labs/Endocrine%20Society.md) |
-| European Journal of Nutrition (Springer) | [Publisher](https://link.springer.com/journal/394) | [Effects of daily consumption of wild blueberr…](https://pmc.ncbi.nlm.nih.gov/articles/PMC8572198/) | 1 | 1 | 4 | 营养学同行评审期刊主页 | [查看档案](labs/European%20Journal%20of%20Nutrition%20%28Springer%29.md) |
+| European Journal of Nutrition (Springer) | [Springer](https://link.springer.com/journal/394) | [Effects of daily consumption of wild blueberr…](https://pmc.ncbi.nlm.nih.gov/articles/PMC8572198/) +1 | 2 | 2 | 5 | 营养学与代谢研究同行评议期刊官方入口 | [查看档案](labs/European%20Journal%20of%20Nutrition%20%28Springer%29.md) |
 | Florida State University | [University Portal](https://www.fsu.edu/) | [Early Detection of COVID-19 in Female Athlete…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333556/) | 1 | 1 | 2 | Renteria et al. 2024 独立女运动员 COVID 研究机构 | [查看档案](labs/Florida%20State%20University.md) |
 | Frontiers | [Journal Publisher](https://www.frontiersin.org/) | [Cardiac autonomic and behavioral signatures o…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793530/) | 1 | 1 | 2 | Frontiers in Digital Health 出版商 | [查看档案](labs/Frontiers.md) |
 | Frontiers in Immunology | [学术期刊](https://www.frontiersin.org/journals/immunology) | [Adaptive resilience: agarikon mycelium modula…](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1946950/full) | 1 | 1 | 2 | 发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究 | [查看档案](labs/Frontiers%20in%20Immunology.md) |

@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：播客音频与单集元数据官方分发源
+- 定位与说明：—
 - 关联账号与官方入口：
-  - 播客 RSS（Huberman Lab Podcast RSS）：[账号主页](https://feeds.megaphone.fm/hubermanlab) · 登记对象 `digest-publisher-9f927302ecdf1b4c7d691b8f` — 播客音频与单集元数据官方分发源
+  - 播客 RSS（Huberman Lab Podcast RSS）：[账号主页](https://feeds.megaphone.fm/hubermanlab) · 登记对象 `digest-publisher-9f927302ecdf1b4c7d691b8f`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

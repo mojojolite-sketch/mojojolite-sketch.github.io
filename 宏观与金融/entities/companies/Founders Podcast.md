@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：David Senra 主持的传记阅读播客
 - 关联账号与官方入口：
-  - web\_search\_only（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0`
+  - Official Site（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — David Senra 主持的传记阅读播客
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

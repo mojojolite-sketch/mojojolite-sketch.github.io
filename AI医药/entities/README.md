@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 17 | 8 | 8 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 46 | 23 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 47 | 24 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 7 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 10 | 12 | 5 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -98,7 +98,7 @@
 | Guardant Health | [Web](https://guardanthealth.com/) | [Guardant Health, Inc. (NASDAQ: GH, CIK 000157…](https://www.sec.gov/edgar/browse/?CIK=0001576280) +2 | 3 | 3 | 5 | — | [查看档案](companies/Guardant%20Health.md) |
 | insitro | [Substack](https://deepphenotype.substack.com/)、[Official Website](https://www.insitro.com/)、[Official Website](https://www.insitro.com/publications-press/) | [Drug Discovery Has No Magic Wands Part 3: Get…](https://deepphenotype.substack.com/p/getting-data-to-grow-in-a-dish) +5 | 1 | 6 | 3 | insitro 科学博客与管理层长文主阵地 公司官方新闻发布主体 收录公司同行评审论文清单 | [查看档案](companies/insitro.md) |
 | International Journal of Obesity | [journal](https://www.nature.com/ijo/) | [A pooled Cell Painting CRISPR screening platf…](https://www.nature.com/articles/s41467-025-66778-6) +1 | 1 | 2 | 3 | Peer-reviewed obesity research journal | [查看档案](companies/International%20Journal%20of%20Obesity.md) |
-| JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [Defining a Core Digital Measure Set for Pedia…](https://www.jmir.org/2026/1/e99599) | 1 | 1 | 0 | — | [查看档案](companies/JMIR%20Publications.md) |
+| JMIR Publications | [Journal Publisher](https://www.jmir.org/) | [Defining a Core Digital Measure Set for Pedia…](https://www.jmir.org/2026/1/e99599) +1 | 2 | 2 | 1 | Journal of Medical Internet Research 出版主体 | [查看档案](companies/JMIR%20Publications.md) |
 | Kaon | [Official Website](https://kaon.bio/)、[X](https://x.com/KaonBrain) | [Kaon Official Site — Deciphering the Neural C…](https://kaon.bio/) | 1 | 1 | 3 | Kaon 官网 Kaon 官方 X 账号 | [查看档案](companies/Kaon.md) |
 | Lila Sciences | [公司官网](https://www.lila.ai/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | Flagship Pioneering于2025年推出的科学超级智能与自主实验室公司，累计完成2亿美元种子轮及3.5亿美元A轮融资（估值超1… | [查看档案](companies/Lila%20Sciences.md) |
 | Medtronic | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Medtronic.md) |

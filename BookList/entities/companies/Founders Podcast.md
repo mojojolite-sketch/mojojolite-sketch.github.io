@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Founders Podcast Megaphone RSS feed
+- 定位与说明：David Senra 主持的传记阅读播客 Founders Podcast Megaphone RSS feed
 - 关联账号与官方入口：
+  - Official Site（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0` — David Senra 主持的传记阅读播客
   - rss（Founders Podcast）：[账号主页](https://feeds.megaphone.fm/DSLLC6297708582) · 登记对象 `digest-publisher-208664517444e126c745b17e` — Founders Podcast Megaphone RSS feed
-  - web\_search\_only（Founders Podcast）：[机构／作者主页](https://www.founderspodcast.com/) · 登记对象 `digest-publisher-98ac113d84bfb8ae6b8271a0`
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -16,6 +16,19 @@
 <!-- curated-profile:end -->
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Founders Podcast：重播《The Life of Jesus》（保罗·约翰逊传记解读）](../../blogs/Founders%20Podcast%EF%BC%9A%E9%87%8D%E6%92%AD%E3%80%8AThe%20Life%20of%20Jesus%E3%80%8B%EF%BC%88%E4%BF%9D%E7%BD%97%C2%B7%E7%BA%A6%E7%BF%B0%E9%80%8A%E4%BC%A0%E8%AE%B0%E8%A7%A3%E8%AF%BB%EF%BC%89.md)
+
+2026-12-24 · 来源：Founders Podcast · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Founders%20Podcast%EF%BC%9A%E9%87%8D%E6%92%AD%E3%80%8AThe%20Life%20of%20Jesus%E3%80%8B%EF%BC%88%E4%BF%9D%E7%BD%97%C2%B7%E7%BA%A6%E7%BF%B0%E9%80%8A%E4%BC%A0%E8%AE%B0%E8%A7%A3%E8%AF%BB%EF%BC%89.md) · [微信原件](../../../../raw/66b99aa8aeaf78cf14ac93f2475e9b5bd10ccca91d0465fc8b33dd1813a8debf) · 固定版本 `digest-material-66b99aa8aeaf78cf14ac93f2475e9b5bd10ccca91d0465fc8b33dd1813a8debf@1`
+
+> 【信源巡检核心摘要】 The Life of Jesus as told in the book Jesus: A Biography of a Believer by Paul Johnson. This episode was originally published on Christmas Eve 2023.
+
+关联一手材料：
+
+- The Life of Jesus（Founders Podcast）· [原站](https://traffic.megaphone.fm/DSLLC8465743687.mp3) · [本地原件](../../../../raw/66b99aa8aeaf78cf14ac93f2475e9b5bd10ccca91d0465fc8b33dd1813a8debf) · 版本 `digest-material-66b99aa8aeaf78cf14ac93f2475e9b5bd10ccca91d0465fc8b33dd1813a8debf@1`
+  > 【信源巡检核心摘要】 The Life of Jesus as told in the book Jesus: A Biography of a Believer by Paul Johnson. This episode was originally published on Christmas Eve 2023. — 原文提取
 
 ### How MrBeast Broke Adobe Premiere With 1,000 Cameras
 
@@ -105,10 +118,12 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：来源为 Megaphone MP3 音频直链，自动抓取受重定向次数过多限制，未获取完整音频或逐字稿；本篇仅记录 RSS 摘要与公开期次元数据，不编造口述细节 [线索](https://traffic.megaphone.fm/DSLLC8465743687.mp3)（关联：[《Founders Podcast：重播《The Life of Jesus》（保罗·约翰逊传记解读）》](../../blogs/Founders%20Podcast%EF%BC%9A%E9%87%8D%E6%92%AD%E3%80%8AThe%20Life%20of%20Jesus%E3%80%8B%EF%BC%88%E4%BF%9D%E7%BD%97%C2%B7%E7%BA%A6%E7%BF%B0%E9%80%8A%E4%BC%A0%E8%AE%B0%E8%A7%A3%E8%AF%BB%EF%BC%89.md)）
 - `unavailable`：Founders Podcast #441（2026-12-10 发布，音频时长 45m30s / 2,730 秒）官网单集页（founderspodcast.com/episodes/441-the-mind-of-warren-buffett）与 Megaphone RSS 仅公开 17 条带时间戳引文清单及赞助商列表（Ramp / AppLovin / OpenAI），未提供免费公开文字逐字稿，深度笔记与 Ask Sage AI 检索受 Founders Notes 付费门禁阻断；正文严格基于公开节目单时间戳与经核验的 Berkshire Hathaway 历年致股东信、Owner's Manual 及 Charlie Munger 公开年会发言一手出处展开，未对音频中未公开的口述评论作任何推测。 [线索](https://www.founderspodcast.com/episodes/441-the-mind-of-warren-buffett)（关联：[《#441 The Mind of Warren Buffett》](../../blogs/%23441%20The%20Mind%20of%20Warren%20Buffett.md)）
 - `unavailable`：YouTube Shorts 原切片（https://www.youtube.com/shorts/bgxdzSGe4\_I）因 YouTube 机器人验证与 IP 频控拦截，未能独立下载其单条短视频剪辑后的字幕轨与精确起止秒数；但其核心内容已由母体正片官方完整逐字稿（https://www.davidsenra.com/episode/jacob-hirshman，29:20 章节）一手覆盖核实。 [线索](https://www.youtube.com/shorts/bgxdzSGe4_I)（关联：[《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)）
 - `not_disclosed`：Erebor 团队约 40% 为前创始人的数据来自联合创始人 Jacob Hirshman 的访谈口述，访谈及 OCC 批文均未披露全行员工总人数分母、「前创始人」统计口径（是否包含未正式注册或未融资的早期项目）、不同部门分布（仅点名工程师团队重点倾斜）及入职后实际离职创业率统计；所援引的 Standard Oil、Ramp 与 PayPal 案例均为历史叙事对照，缺少横向控制变量实证。 [线索](https://www.davidsenra.com/episode/jacob-hirshman)（关联：[《Why Great Companies Hire Former Founders》](../../blogs/Why%20Great%20Companies%20Hire%20Former%20Founders.md)）
 
+- [《Founders Podcast：重播《The Life of Jesus》（保罗·约翰逊传记解读）》](../../blogs/Founders%20Podcast%EF%BC%9A%E9%87%8D%E6%92%AD%E3%80%8AThe%20Life%20of%20Jesus%E3%80%8B%EF%BC%88%E4%BF%9D%E7%BD%97%C2%B7%E7%BA%A6%E7%BF%B0%E9%80%8A%E4%BC%A0%E8%AE%B0%E8%A7%A3%E8%AF%BB%EF%BC%89.md)：Founders Podcast（David Senra 主持，第 332 期，原播于 2023 年平安夜）重播，依据 Paul Johnson 所著传记。音频 MP3 因重定向限制未取回全文逐字稿，已登记 unavailable 缺口。
 - 《What Drives MrBeast》：Follow David Senra X: https://x.com/davidsenra Instagram: https://www.instagram.com/davidsenra LinkedIn: https://www.linkedin.com/in/davidsenra Facebook: https://www.linkedin.com/company/senrashow Threads: https://www.threads.com/@davidsenra Spotify: https://s…
 - 《Bad Boys Move in Silence》：David Senra says bad boys move in silence. Rockefeller showed rivals his books to win them over and told holdouts he had ways of making money they didn't know.
 - 《#442 How Mike Tyson Was Brainwashed Into Greatness》：What I learned from reading Iron Ambition: My Life with Cus D'Amato by Mike Tyson Made possible by: Ramp: ⁠⁠ https://ramp.com⁠⁠ OpenAI https://chatgpt.com/dot AppLovin: ⁠⁠ https://www.applovin.com Some of my favorite quotes: 0:00 — “Find the first guy who real…

@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-25 | AI训练与数据 · AI医药 · 分布式计算 · BookList · Longevity · 具身智能 · AI产业与商业 · AI应用与开发工具（1 篇主动收录 · 13 篇信源推荐：Shani Singh (@iykshani · propabAI)、JMIR Publications、I/O Fund、MacRumors、Meta & CMU · arXiv:2612.38632） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-25.html) · [Markdown](2026-12-25.md) |
 | 2026-12-23 | AI产业与商业 · AI应用与开发工具 · 分布式计算 · 具身智能 · AI训练与数据（2 篇主动收录 · 9 篇信源推荐：SCI医学科研论文助手（微信公众号）、普热喾冷（微信公众号）、Anthropic（GitHub Releases）、Seraphim Space、Y Combinator） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-23.html) · [Markdown](2026-12-23.md) |
 | 2026-12-22 | 分布式计算 · 视频与传感器分析 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · BookList · AI医药 · 具身智能 · 宏观与金融（31 篇一手研究更新：SEC EDGAR（Eco Wave Power 6-K）、SEC EDGAR（Hesai Group 6-K）、SEC EDGAR（Airship AI Holdings 8-K）、Anthropic（GitHub）、DeepSeek（GitHub）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-22.html) · [Markdown](2026-12-22.md) |
 | 2026-12-21 | AI产业与商业 · AI应用与开发工具 · 宏观与金融 · 具身智能 · 分布式计算 · AI医药（2 篇主动收录 · 8 篇信源推荐：@Yusen DAI（本地 PDF 原件）、Elad Gil（具身阿尔法 / Berryxia.AI 译）、The a16z Show (a16z Podcast)、Knowles Corporation (SEC 8-K Exhibit 10.1)、Horizon Robotics World Model Team (arXiv)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-21.html) · [Markdown](2026-12-21.md) |

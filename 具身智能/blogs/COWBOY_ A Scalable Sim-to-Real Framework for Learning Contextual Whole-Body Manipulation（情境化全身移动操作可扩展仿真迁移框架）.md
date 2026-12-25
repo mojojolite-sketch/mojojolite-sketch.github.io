@@ -49,9 +49,9 @@ stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_r
 - 分层 VLM + 传统运动规划（如 ManipGen）：由视觉语言模型指定中间目标并配 AIT* 规划器，但中间目标与下游局部操作脱节，频繁撞上机械臂运动学奇异点，且需为不同物体定制大量独立专家，仿真平均成功率仅 63.8%。
 
 COWBOY 的工程破局在于把「全局无碰撞趋近」与「局部接触抓取」彻底解耦，并统一控制 32 DoF 全向平台（3-DoF TidyBot++ 全向底盘 + 7-DoF Franka 臂 + 16-DoF LEAP Hand 灵巧手 + 6-DoF ARX X5 主动视觉颈部搭载 RealSense D435，底盘另配 Unitree L2 3D LiDAR 输出局部点云，真机以 SAM3 提供初始目标位置）：
-1. 向量化几何织物全身控制器（Geometric Fabrics WBC）：几何织物将末端趋近、底盘吸引子、姿态正则、关节限位排斥、球体避障与主动凝视写成任务空间几何力与度量权重并直接映射至关节空间，避开传统 QP/MPC 逐环境慢速求解。在 Isaac Gym 并行 4,096 个环境时单步等效仅 0.03 ms，自然涌现「远距移底盘、近距伸手臂」的粗到细协同，进入局部专家有效分布的成功率达 98.4%。
-2. 可复用局部 PPO 接触专家：在目标周边数十厘米的末端局部坐标系下，仅训练 3 类通用抓取专家——顶抓（Top Down Grasp）、侧抓（Side Grasp）与受限侧抓（Constrained Side Grasp），因与全局场景无关，可直接跨数千场景复用。
-3. 全场景嵌入与多教师 DAgger 蒸馏：将局部交互嵌入数千个程序化随机障碍场景，由 WBC 拼接局部专家充当特权教师，借 DAgger（数据集聚合模仿学习，在学生策略实际访问的状态分布上查询教师动作）蒸馏为单一点云 Transformer 学生策略；推理期彻底剥离特权状态，直接输出全部 32 DoF 指令。
+1. 向量化环境感知几何织物全身控制器（Environment-Aware Whole-Body Controller / Geometric Fabrics WBC，基线对照 WBC-RL）：几何织物将末端趋近、底盘吸引子、姿态正则、关节限位排斥、球体避障与主动凝视控制（Gaze Control）写成任务空间几何力与度量权重并直接映射至关节空间，避开传统 QP/MPC 逐环境慢速求解。在 Isaac Gym 并行 4,096 个环境时单步等效仅 0.03 ms，自然涌现「远距移底盘、近距伸手臂」的粗到细协同，进入局部专家有效分布的成功率达 98.4%。
+2. 可复用局部 PPO 接触专家（Local RL Policies）：在目标周边数十厘米的末端局部坐标系下，仅训练 3 类通用抓取专家——顶抓（Top Down Grasp）、侧抓（Side Grasp）与受限侧抓（Constrained Side Grasp），因与全局场景无关，可直接跨数千场景复用。
+3. 全场景嵌入与多教师 DAgger 蒸馏（Multi-Teacher Distillation）：将局部交互嵌入数千个程序化随机障碍场景，由 WBC 拼接局部专家充当特权教师，借 DAgger（数据集聚合模仿学习，在学生策略实际访问的状态分布上查询教师动作）蒸馏为单一点云 Transformer 学生策略；推理期彻底剥离特权状态，直接输出全部 32 DoF 指令。
 
 ## 仿真与真机零样本迁移实测对照
 
@@ -67,7 +67,7 @@ COWBOY 的工程破局在于把「全局无碰撞趋近」与「局部接触抓�
 
 ## 工程边界与可复现条件
 
-- 几何驱动与功能语义缺口：本工作台核查论文局限性声明确认，COWBOY 仅凭场景与物体几何上下文决定抓法，面对需要按工具用途抓握的功能性抓取（Functional Grasping，例如按刀柄拿刀或按把手端杯）时，仍缺几何之外的任务条件输入。
+- 几何驱动与功能语义缺口：本工作台核查论文局限性声明确认，COWBOY 仅凭环境几何（Environment Geometry）与物体几何（Object Geometry）上下文决定抓法，面对需要按工具用途抓握的功能性抓取（Functional Grasping，例如按刀柄拿刀或按把手端杯）时，仍缺几何之外的任务条件输入。
 - 长程多步拓展未验证：受限货架侧抓已暴露「碰倒即不可恢复」短板；本工作台推断，相较 UMI/遥操每换场景重采数据的瓶颈，COWBOY 证明了纯仿真端大规模场景缩放的潜力，但从单步抓取向抽屉开关、精准放置等长程接触链拓展时，多阶段局部专家的边界切换与误差累积仍有待真机实证。
 - 硬件复现与研究资助溯源：真机平台基于 TidyBot++ 全向底盘（致谢 Adam Kan 协助搭建），叠加 Unitree L2 3D LiDAR 与主动视角 RGB-D 点云，并将动作空间在 Franka、ARX 与 LEAP 硬件间做归一化映射；仿真在 Isaac Gym 中并行 4,096 环境跑出单步 0.03 ms 几何织物求解，底层同时内置球体近似避障（Collision Avoidance）与物体多样化测试集（涵盖 Apple、Ball 等常规与异形日常物）。该项目由 CMU Deepak Pathak 与 Ruslan Salakhutdinov 共同指导，获 ONR MURI（N00014-25-1-2116、N00014-22-1-2773、N00014-24-1-2748）及 AFOSR（AFOSR FA9550-23-1-0747）资助，并与 Dieter Fox、Arthur Allshire、Arth Shukla 等研究者交流打磨。
 
