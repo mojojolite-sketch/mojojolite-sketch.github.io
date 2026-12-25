@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 23 | 14 | 13 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 96 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 67 | 95 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -137,7 +137,7 @@
 | Cochrane Library | [学术数据库官网](https://www.cochranelibrary.com/) | [Zinc for prevention and treatment of the comm…](https://pubmed.ncbi.nlm.nih.gov/38719213/) +3 | 2 | 4 | 6 | Cochrane 循证医学系统综述平台 | [查看档案](labs/Cochrane%20Library.md) |
 | Deakin University IPAN | [deakin.edu.au](https://www.deakin.edu.au/ipan) | [Ascorbic acid supplementation improves skelet…](https://pubmed.ncbi.nlm.nih.gov/26774673/) +3 | 1 | 4 | 3 | — | [查看档案](labs/Deakin%20University%20IPAN.md) |
 | Endocrine Society | [学会期刊官网](https://academic.oup.com/jcem) | [A single night of partial sleep deprivation i…](https://pubmed.ncbi.nlm.nih.gov/20371664/) | 1 | 1 | 3 | The Journal of Clinical Endocrinology & Metabolism 所属学会出版入口 | [查看档案](labs/Endocrine%20Society.md) |
-| European Journal of Nutrition (Springer) | [Springer](https://link.springer.com/journal/394) | [Effects of daily consumption of wild blueberr…](https://pmc.ncbi.nlm.nih.gov/articles/PMC8572198/) +1 | 2 | 2 | 5 | 营养学与代谢研究同行评议期刊官方入口 | [查看档案](labs/European%20Journal%20of%20Nutrition%20%28Springer%29.md) |
+| European Journal of Nutrition (Springer) | [Springer](https://link.springer.com/journal/394) | [Effects of daily consumption of wild blueberr…](https://pmc.ncbi.nlm.nih.gov/articles/PMC8572198/) | 1 | 1 | 4 | 营养学与代谢研究同行评议期刊官方入口 | [查看档案](labs/European%20Journal%20of%20Nutrition%20%28Springer%29.md) |
 | Florida State University | [University Portal](https://www.fsu.edu/) | [Early Detection of COVID-19 in Female Athlete…](https://pmc.ncbi.nlm.nih.gov/articles/PMC10333556/) | 1 | 1 | 2 | Renteria et al. 2024 独立女运动员 COVID 研究机构 | [查看档案](labs/Florida%20State%20University.md) |
 | Frontiers | [Journal Publisher](https://www.frontiersin.org/) | [Cardiac autonomic and behavioral signatures o…](https://pmc.ncbi.nlm.nih.gov/articles/PMC13793530/) | 1 | 1 | 2 | Frontiers in Digital Health 出版商 | [查看档案](labs/Frontiers.md) |
 | Frontiers in Immunology | [学术期刊](https://www.frontiersin.org/journals/immunology) | [Adaptive resilience: agarikon mycelium modula…](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1946950/full) | 1 | 1 | 2 | 发表 Fungi Perfecti R&D 团队 2026 年 Agarikon 体外研究 | [查看档案](labs/Frontiers%20in%20Immunology.md) |
