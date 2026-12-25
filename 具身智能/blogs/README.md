@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | Litchi World：将 Coding Agent 下沉至物理求解器的多尺度仿真平台 | Litchi AI 白皮书 | 1 | 有来源缺口 | [查看导读](Litchi%20World%EF%BC%9A%E5%B0%86%20Coding%20Agent%20%E4%B8%8B%E6%B2%89%E8%87%B3%E7%89%A9%E7%90%86%E6%B1%82%E8%A7%A3%E5%99%A8%E7%9A%84%E5%A4%9A%E5%B0%BA%E5%BA%A6%E4%BB%BF%E7%9C%9F%E5%B9%B3%E5%8F%B0.md) |
 | 2026-12-22 | Sergey Levine × Dwarkesh：通用机器人 2027 拐点、真实世界经验飞轮与 π… | Dwarkesh Podcast | 1 | 有来源缺口 | [查看导读](Dwarkesh%20Podcast.md) |
 | 2026-12-22 | Body-of-Thought：人形机器人全身物理推理编程基准与真机迭代框架 | CMU · arXiv:2612.37604 | 0 | 有来源缺口 | [查看导读](Body-of-Thought%EF%BC%9A%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%A8%E8%BA%AB%E7%89%A9%E7%90%86%E6%8E%A8%E7%90%86%E7%BC%96%E7%A8%8B%E5%9F%BA%E5%87%86%E4%B8%8E%E7%9C%9F%E6%9C%BA%E8%BF%AD%E4%BB%A3%E6%A1%86%E6%9E%B6.md) |
 | 2026-12-20 | 我想，VLA 这个概念大抵是死了（π1 范式转向与具身竞争推演） | 天南具身公园（交叉核查 Physical Intelligence π1 博客） | 2 | 有来源缺口 | [查看导读](%E6%88%91%E6%83%B3%EF%BC%8CVLA%20%E8%BF%99%E4%B8%AA%E6%A6%82%E5%BF%B5%E5%A4%A7%E6%8A%B5%E6%98%AF%E6%AD%BB%E4%BA%86%EF%BC%88%CF%801%20%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91%E4%B8%8E%E5%85%B7%E8%BA%AB%E7%AB%9E%E4%BA%89%E6%8E%A8%E6%BC%94%EF%BC%89.md) |

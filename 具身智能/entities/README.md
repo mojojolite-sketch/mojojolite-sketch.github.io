@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 301 | 184 | 137 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 205 | 352 | 179 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 206 | 353 | 180 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 111 | 152 | 105 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -98,6 +98,8 @@
 | Light Origins (亮源新创) | [Hugging Face](https://huggingface.co/LightOriginsHQ) | [查看档案](companies/Light%20Origins%20%28%E4%BA%AE%E6%BA%90%E6%96%B0%E5%88%9B%29.md) |
 | Light Origins (亮源新创) | [Official Website](https://www.lightorigins.com/) | [查看档案](companies/Light%20Origins%20%28%E4%BA%AE%E6%BA%90%E6%96%B0%E5%88%9B%29.md) |
 | Lingfeng Sun | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sun%2C+Lingfeng) | [查看档案](people/Lingfeng%20Sun.md) |
+| Litchi AI（厘清智能） | [linkedin](https://www.linkedin.com/company/%E5%8E%98%E6%B8%85%E6%99%BA%E8%83%BD-liqing-intelligence/home/) | [查看档案](companies/Litchi%20AI%EF%BC%88%E5%8E%98%E6%B8%85%E6%99%BA%E8%83%BD%EF%BC%89.md) |
+| Litchi AI（厘清智能） | [x](https://x.com/LitchiAIinfra) | [查看档案](companies/Litchi%20AI%EF%BC%88%E5%8E%98%E6%B8%85%E6%99%BA%E8%83%BD%EF%BC%89.md) |
 | Liu Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Liu) | [查看档案](people/Liu%20Liu.md) |
 | Machenta | [X](https://x.com/Machenta_) | [查看档案](companies/Machenta.md) |
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
@@ -593,6 +595,7 @@
 | LimX Dynamics (X) | [x](https://x.com/LimX_Dynamics) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) | 1 | 1 | 2 | 官方动态发布渠道 | [查看档案](companies/LimX%20Dynamics%20%28X%29.md) |
 | LimX Dynamics 官网 | [official\_site](https://www.limxdynamics.com/en) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) +3 | 1 | 4 | 2 | 2026 年半年累计融资 4 亿美元官方披露 | [查看档案](companies/LimX%20Dynamics%20%E5%AE%98%E7%BD%91.md) |
 | limxdynamics | [github](https://github.com/limxdynamics)、[huggingface](https://huggingface.co/limxdynamics)、[youtube](https://www.youtube.com/@LimXDynamics) | [About Us & Milestones \| LimX Dynamics Officia…](https://www.limxdynamics.com/en/about) | 1 | 1 | 2 | 开源 FluxVLA Engine 与机器人软件栈仓库 开源具身模型与数据集发布入口 真机全自主长时程演示与产品发布频道 | [查看档案](companies/limxdynamics.md) |
+| Litchi AI（厘清智能） | [website](https://www.litchibot.com/)、[x](https://x.com/LitchiAIinfra)、[linkedin](https://www.linkedin.com/company/%E5%8E%98%E6%B8%85%E6%99%BA%E8%83%BD-liqing-intelligence/home/) | [Litchi: A Multiscale Agentic Simulator for Ph…](https://www.litchibot.com/blogs/litchiworld.pdf) | 1 | 1 | 2 | 官方主站入口 官方动态发布入口 公司主体官方主页 | [查看档案](companies/Litchi%20AI%EF%BC%88%E5%8E%98%E6%B8%85%E6%99%BA%E8%83%BD%EF%BC%89.md) |
 | Machenta | [Official Website](https://machenta.com/)、[X](https://x.com/Machenta_) | [Introducing Instant Robot Learning \| Machenta](https://machenta.com/blog/instant-robot-learning) +1 | 4 | 2 | 7 | Vision-Demo-Action (VDA) 模型发布方 Machenta 官方发布账号 | [查看档案](companies/Machenta.md) |
 | MakerMods | [official\_website](https://www.makermods.ai/) | [MakerMods Physical AI Infrastructure](https://www.makermods.ai/) | 1 | 1 | 3 | 由Founders, Inc.支持，Metal Arm文档按MIT开源 | [查看档案](companies/MakerMods.md) |
 | Maniformer (觅蜂科技) | [机构官网](https://www.maniformer.ai/) | [\[2609.16684\] MEgoVista: Multi-view Ego-aware …](https://arxiv.org/abs/2609.16684) +1 | 1 | 2 | 2 | 上海觅蜂具身智能科技有限公司（Maniformer）。 | [查看档案](companies/Maniformer%20%28%E8%A7%85%E8%9C%82%E7%A7%91%E6%8A%80%29.md) |
