@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 128 | 127 | 79 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 130 | 128 | 80 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 13 | 18 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 23 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -22,6 +22,7 @@
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [查看档案](labs/Bernstein.md) |
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [查看档案](people/Clinton%20Staley.md) |
+| ECOC Exhibition | [conference\_site](https://www.ecocexhibition.com/) | [查看档案](companies/ECOC%20Exhibition.md) |
 | Fermi America | [website](https://investor.fermiamerica.com/) | [查看档案](companies/Fermi%20America.md) |
 | Flex | [Corporate IR](https://investors.flex.com/) | [查看档案](companies/Flex.md) |
 | Leah Martin | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Martin%2C+Leah) | [查看档案](people/Leah%20Martin.md) |
@@ -137,6 +138,7 @@
 | Arm | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Arm.md) |
 | Ayar Labs | [机构官网](https://ayarlabs.com/) | [Wiwynn, Ayar Labs, and GUC Advance Co-Package…](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026) | 1 | 1 | 2 | • 硅光子与光学I/O芯片企业，主研TeraPHY与SuperNova。 • 专注AI算力集群Scale-up域超低功耗高密度光互连。 • … | [查看档案](companies/Ayar%20Labs.md) |
 | Bloom Energy | [机构官网](https://www.bloomenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW… | [查看档案](companies/Bloom%20Energy.md) |
+| Broadcom | [official\_site](https://www.broadcom.com/) | [Scaling Optical Interconnects for AI: Manufac…](https://www.ecocexhibition.com/wp-content/uploads/ECOC26-Market-Focus-R.Pancholy.pdf) | 1 | 1 | 1 | AI 交换芯片（Tomahawk 系列）、定制 XPU、DSP 与硅光 CPO/OCI 原厂 | [查看档案](companies/Broadcom.md) |
 | Cadence Design Systems | [web](https://www.cadence.com/)、[Official Site](https://community.cadence.com/) | [Scale-Up Ethernet Ecosystem Ramps Up: Cadence…](https://community.cadence.com/cadence_blogs_8/b/ip/posts/scale-up-ethernet-ecosystem-ramps-up-cadence-esun-controller-ip-available) | 1 | 1 | 3 | 硅 IP 与 EDA 厂商官方域名根目录 | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Cadence SoC and IP Blogs | [web](https://community.cadence.com/cadence_blogs_8/b/ip) | [Scale-Up Ethernet Ecosystem Ramps Up: Cadence…](https://community.cadence.com/cadence_blogs_8/b/ip/posts/scale-up-ethernet-ecosystem-ramps-up-cadence-esun-controller-ip-available) | 1 | 1 | 3 | 接口 IP 与高速互连技术文章官方发布索引页 | [查看档案](companies/Cadence%20SoC%20and%20IP%20Blogs.md) |
 | Cambricon | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Cambricon.md) |
@@ -155,6 +157,7 @@
 | DuPont | [Official IR / SEC Filings](https://www.investors.dupont.com/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 DuPont Water Solutions 供应 FilmTec 抗污染反渗透膜 (RO)、IntegraFlux 超滤膜 (UF)… | [查看档案](companies/DuPont.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Eco Wave Power | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Eco%20Wave%20Power.md) |
+| ECOC Exhibition | [conference\_site](https://www.ecocexhibition.com/) | [Scaling Optical Interconnects for AI: Manufac…](https://www.ecocexhibition.com/wp-content/uploads/ECOC26-Market-Focus-R.Pancholy.pdf) | 1 | 1 | 1 | ECOC 2026 Special Symposium 与 Market Focus 官方演讲文档发布平台 | [查看档案](companies/ECOC%20Exhibition.md) |
 | Ecolab | [Official IR / SEC Filings](https://www.ecolab.com/investors) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 旗下 Nalco Water 垄断北美 AIDC 冷却塔 3D TRASAR 药剂，并斥资 \$6.55B 收购 Ovivo Electro… | [查看档案](companies/Ecolab.md) |
 | EdgeConneX | [Web](https://www.edgeconnex.com/) | [PowerConneX Ashville Energy Center Project In…](https://www.edgeconnex.com/ashville-oh-energy-center/) | 2 | 1 | 7 | PowerConneX 关联母公司及 Ashville 数据中心园区开发商官网 | [查看档案](companies/EdgeConneX.md) |
 | Fermi America | [website](https://investor.fermiamerica.com/) | [Fermi Inc. Q3 2026 Form 10-Q (Project Matador…](https://www.sec.gov/Archives/edgar/data/2071778/000207177826000058/frmi-20260930.htm) | 1 | 1 | 2 | Fermi America 投资者关系入口 | [查看档案](companies/Fermi%20America.md) |

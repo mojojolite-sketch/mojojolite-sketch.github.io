@@ -44,10 +44,10 @@
 - ← Alphabet · 投资 / 领投 · 100 亿美元 Class N 战略私募（rule_verified/verified）
 - ← Micron Technology · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
 - ← Boris Cherney · 任职 / 隶属 · Claude Code（rule_verified/verified）
-- ← Broadcom · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
-- ← Broadcom · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
+- ← [Broadcom](../companies/Broadcom.md) · 投资 / 领投 · \$1B Class N private placement（rule_verified/verified）
+- ← [Broadcom](../companies/Broadcom.md) · 供应 / 服务 · 约 1612 亿美元定制芯片与主机设备直租（rule_verified/verified）
 - ← [OnePWR Solutions](../companies/OnePWR%20Solutions.md) · \$3.4B 转让 1.7GW 燃机槽位 (\$2,000/kW)（human_certified/verified）
-- ← Broadcom · 投资 / 领投 · \$1.0B（rule_verified/verified）
+- ← [Broadcom](../companies/Broadcom.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Altimeter Capital](../../../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/entities/funds/Altimeter%20Capital.md) · 投资 / 领投 · Anthropic IPO order · \$5B（rule_verified/verified）
 - ← [Microsoft](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Microsoft.md) · 投资 / 领投 · \$1.0B（rule_verified/verified）
 - ← [Akamai Technologies, Inc.](../companies/Akamai.md) · 7 年 \$11.6B 专用 CPU 集群 + Agent 沙盒（human_certified/verified）

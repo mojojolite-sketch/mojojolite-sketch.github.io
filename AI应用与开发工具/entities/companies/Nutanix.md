@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Broadcom · AHV (KVM) 抢占 VMware 企业涨价流失客户（human_certified/pending）
+- → [Broadcom](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Broadcom.md) · AHV (KVM) 抢占 VMware 企业涨价流失客户（human_certified/pending）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
