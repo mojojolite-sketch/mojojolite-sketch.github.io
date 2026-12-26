@@ -40,6 +40,7 @@
 - ← [Tony Z. Zhao](../people/Tony%20Z.%20Zhao.md) · 任职 / 隶属 · Ph.D. student (IRIS Lab)（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Andrew Huberman](../../../Longevity/entities/people/Andrew%20Huberman.md) · 任职 / 隶属 · Associate Professor of Neurobiology and Ophthalmology（rule_verified/verified）
 - → [Carnegie Mellon University (CMU)](../labs/Carnegie%20Mellon%20University%20%28CMU%29.md) · 合作 / 联合研发 · Beyond Validation Loss (arXiv:2611.01565) · joint\_research（rule_verified/verified）
+- ← [Stanford CS329Z](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/labs/Stanford%20CS329Z.md) · 任职 / 隶属（rule_verified/verified）
 - ← [Ruohan Gao](../people/Ruohan%20Gao.md) · 任职 / 隶属（曾任） [已离任/曾任]（rule_verified/verified）
 - ← [Google Research](../labs/Google%20Research.md) · 合作 / 联合研发（rule_verified/verified）
 - ← [Joao Pedro Araujo](../people/Joao%20Pedro%20Araujo.md) · 任职 / 隶属 · PhD, The Movement Lab（曾任） [已离任/曾任]（rule_verified/verified）

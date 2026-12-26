@@ -73,19 +73,6 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### [claude-code-base-action 镜像仓库：GitHub Actions 薄封装与 CI 信任模型边界](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md)
-
-2026-12-21 · 来源：Anthropic（GitHub） · 状态：有来源缺口
-
-[单篇导读（blogs/）](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md) · [微信原件](../../../../raw/7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b) · 固定版本 `digest-material-7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b@1`
-
-> anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.
-
-关联一手材料：
-
-- anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.（Anthropic（GitHub））· [原站](https://github.com/anthropics/claude-code-base-action) · [本地原件](../../../../raw/92dc49233b62282ccf5934ca60e1c3e45ba828ed06defce5ccd987cdb214de5b) · 版本 `digest-material-92dc49233b62282ccf5934ca60e1c3e45ba828ed06defce5ccd987cdb214de5b@1`
-  > GitHub Repository: anthropics/claude-code-base-action Description: This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action. — 原文提取
-
 ### [claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md)
 
 2026-12-21 · 来源：Anthropic（GitHub） · 状态：有来源缺口
@@ -308,7 +295,6 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `not_disclosed`：该仓库仅为自动同步镜像，未在首页完整复述主仓的版本变更历史及所有可选输入参数默认值。（关联：[《claude-code-base-action 镜像仓库：GitHub Actions 薄封装与 CI 信任模型边界》](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md)）
 - `not_disclosed`：本次仓库更新快照仅包含首页 README，未收录逐版本 commit/CHANGELOG 变更明细与 PR 审查延迟或成功率基准数据。（关联：[《claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构》](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md)）
 - `not_disclosed`：仓库许可证（License）字段为空，README 主要包含安装指引、社区与数据政策摘要，未披露完整客户端源码与详细留存天数。（关联：[《Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明》](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md)）
 - `not_disclosed`：Release 说明未提供 Opus 5.6 与 Sonnet 5.6 相对 5.5 版本在 SWE-bench 或 Terminal-Bench 上的定量跑分与速度对比数据。（关联：[《Claude Code v2.1.354：默认切至 Opus/Sonnet 5.6（1M 上下文）与企业留存门控》](../../blogs/Claude%20Code%20v2.1.354%EF%BC%9A%E9%BB%98%E8%AE%A4%E5%88%87%E8%87%B3%20Opus_Sonnet%205.6%EF%BC%881M%20%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%89%E4%B8%8E%E4%BC%81%E4%B8%9A%E7%95%99%E5%AD%98%E9%97%A8%E6%8E%A7.md)）
@@ -330,7 +316,6 @@
 - `unavailable`：文中引用的 Anthropic 245 页《Claude Mythos Preview System Card》（2026-04-07）因 PDF 体积较大未做全篇逐页解析，文中涉及 Mythos 级模型成本上升趋势的论述按两家公司官方公告摘要核对。 [线索](https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf)（关联：[《Multi-Agents: What's Actually Working（多智能体实践复盘：哪些模式真正有效）》](../../blogs/Multi-Agents_%20What%27s%20Actually%20Working.md)）
 - `not_disclosed`：Cognition 未披露文中内部微调上下文压缩小模型的参数规模、训练语料配比与压缩延迟，亦未提供并行多代理对比单线程代理在生产任务上的定量失败率统计（文中 Flappy Bird 克隆与 Edit Apply Models 案例均为架构推演说明）。 [线索](https://cognition.com/blog/dont-build-multi-agents)（关联：[《Don’t Build Multi-Agents》](../../blogs/Don%E2%80%99t%20Build%20Multi-Agents.md)）
 
-- [《claude-code-base-action 镜像仓库：GitHub Actions 薄封装与 CI 信任模型边界》](../../blogs/claude-code-base-action%20%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%EF%BC%9AGitHub%20Actions%20%E8%96%84%E5%B0%81%E8%A3%85%E4%B8%8E%20CI%20%E4%BF%A1%E4%BB%BB%E6%A8%A1%E5%9E%8B%E8%BE%B9%E7%95%8C.md)：已离线读取本地 GitHub README 快照（23,480 bytes / 23,453 字），核对镜像仓库警示、信任模型与 MIT 协议说明。
 - [《claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构》](../../blogs/claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md)：已离线读取本地 GitHub README 快照（16,948 bytes / 16,867 字），核对 10,406 Stars、MIT 协议及四类认证通道；首页未附完整 CHANGELOG 版本差异。
 - [《Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明》](../../blogs/Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md)：已离线读取本地 GitHub README 快照（9,813 bytes），核对 160,032 Stars、NPM 弃用通知、四类推荐安装方式及不用于模型训练的数据政策。
 - [《Claude Code v2.1.354：默认切至 Opus/Sonnet 5.6（1M 上下文）与企业留存门控》](../../blogs/Claude%20Code%20v2.1.354%EF%BC%9A%E9%BB%98%E8%AE%A4%E5%88%87%E8%87%B3%20Opus_Sonnet%205.6%EF%BC%881M%20%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%89%E4%B8%8E%E4%BC%81%E4%B8%9A%E7%95%99%E5%AD%98%E9%97%A8%E6%8E%A7.md)：已离线读取本地 GitHub Release 页面快照（188,104 bytes / 25,438 字），核对 Opus/Sonnet 5.6 定价、effort 重置为 medium、bedrock-mantle 暂未支持及 ZDR 回退变量。

@@ -953,6 +953,56 @@
     function saveLedger(doc) {
       lsSet(STORAGE_KEY, JSON.stringify(doc));
     }
+    function mergeCommentsList(aList, bList, tombstones) {
+      const dead = {};
+      (tombstones || []).forEach(function (id) { if (id) dead[id] = true; });
+      const byId = {};
+      [aList || [], bList || []].forEach(function (arr) {
+        if (!Array.isArray(arr)) return;
+        arr.forEach(function (cm) {
+          if (!cm || typeof cm !== 'object' || !cm.id || dead[cm.id]) return;
+          const prev = byId[cm.id];
+          if (!prev || String(cm.updated_at || cm.created_at || '') >= String(prev.updated_at || prev.created_at || '')) {
+            byId[cm.id] = cm;
+          }
+        });
+      });
+      return Object.keys(byId).map(function (id) { return byId[id]; }).sort(function (x, y) {
+        return String(y.created_at || '').localeCompare(String(x.created_at || ''));
+      });
+    }
+    function mergeTimestampMap(aMap, bMap) {
+      const out = {};
+      [aMap || {}, bMap || {}].forEach(function (m) {
+        if (!m || typeof m !== 'object') return;
+        Object.keys(m).forEach(function (k) {
+          const ts = String(m[k] || '');
+          if (!out[k] || ts >= out[k]) out[k] = ts;
+        });
+      });
+      return out;
+    }
+    function mergeSingleEntry(prev, entry) {
+      if (!prev) return Object.assign({}, entry);
+      const newerFirst = String(entry.updated_at || '') >= String(prev.updated_at || '');
+      const base = Object.assign({}, newerFirst ? prev : entry, newerFirst ? entry : prev);
+      if (base.kind === 'mobile_prefs' || entry.kind === 'mobile_prefs' || prev.kind === 'mobile_prefs') {
+        base.kind = 'mobile_prefs';
+        base.followed = mergeTimestampMap(prev.followed, entry.followed);
+        base.unfollowed = mergeTimestampMap(prev.unfollowed, entry.unfollowed);
+        return base;
+      }
+      const tombMap = {};
+      [prev.deleted_comment_ids || [], entry.deleted_comment_ids || []].forEach(function (arr) {
+        if (Array.isArray(arr)) arr.forEach(function (id) { if (id) tombMap[id] = true; });
+      });
+      const tombs = Object.keys(tombMap);
+      const mergedComments = mergeCommentsList(prev.comments, entry.comments, tombs);
+      if (mergedComments.length > 0) base.comments = mergedComments;
+      else delete base.comments;
+      if (tombs.length > 0) base.deleted_comment_ids = tombs;
+      return base;
+    }
     function mergeLedgers(localDoc, remoteDoc) {
       const merged = { schema: 1, items: {} };
       const allDocs = [remoteDoc, localDoc];
@@ -962,10 +1012,7 @@
         Object.keys(items).forEach(function (k) {
           const entry = items[k];
           if (!entry || typeof entry !== 'object') return;
-          const prev = merged.items[k];
-          if (!prev || String(entry.updated_at || '') >= String(prev.updated_at || '')) {
-            merged.items[k] = entry;
-          }
+          merged.items[k] = mergeSingleEntry(merged.items[k], entry);
         });
       }
       return merged;
@@ -1064,24 +1111,54 @@
       }).catch(function () { return 'error'; });
       return syncQueue;
     }
+    function nowIsoSec() {
+      return new Date().toISOString().slice(0, 19) + 'Z';
+    }
+    function setToken(tk) {
+      const clean = String(tk || '').trim();
+      lsSet(TOKEN_KEY, clean || null);
+      if (clean) {
+        pullPromise = null;
+        return pushToRemote();
+      }
+      return Promise.resolve('local');
+    }
+    function getEntry(targetKey) {
+      if (!targetKey) return null;
+      const doc = loadLedger();
+      return (doc.items && doc.items[targetKey]) || null;
+    }
+    function buildBaseEntry(prev, meta, key) {
+      const base = Object.assign({}, prev || {});
+      base.target_key = key;
+      base.kind = (meta && meta.kind) || base.kind || 'blog';
+      if (meta && meta.item_id) base.item_id = meta.item_id;
+      else if (base.item_id === undefined) base.item_id = '';
+      if (meta && meta.card_id) base.card_id = meta.card_id;
+      else if (base.card_id === undefined) base.card_id = '';
+      if (meta && meta.entity_ref) base.entity_ref = meta.entity_ref;
+      else if (base.entity_ref === undefined) base.entity_ref = '';
+      if (meta && meta.sector) base.sector = meta.sector;
+      else if (base.sector === undefined) base.sector = '';
+      if (meta && meta.blog_file) base.blog_file = meta.blog_file;
+      else if (base.blog_file === undefined) base.blog_file = '';
+      if (meta && meta.title) base.title = meta.title;
+      else if (base.title === undefined) base.title = '';
+      if (meta && meta.source_name) base.source_name = meta.source_name;
+      else if (base.source_name === undefined) base.source_name = '';
+      if (meta && meta.origin_url) base.origin_url = meta.origin_url;
+      else if (base.origin_url === undefined) base.origin_url = '';
+      if (!base.verdict) base.verdict = '';
+      base.updated_at = nowIsoSec();
+      return base;
+    }
     function setVerdict(meta, nextVerdict) {
       const key = String((meta && meta.target_key) || '');
       if (!key) return { verdict: '' };
       const doc = loadLedger();
-      const entry = {
-        target_key: key,
-        kind: (meta && meta.kind) || 'blog',
-        verdict: (nextVerdict === 'recommend' || nextVerdict === 'skip') ? nextVerdict : 'clear',
-        item_id: (meta && meta.item_id) || '',
-        card_id: (meta && meta.card_id) || '',
-        entity_ref: (meta && meta.entity_ref) || '',
-        sector: (meta && meta.sector) || '',
-        blog_file: (meta && meta.blog_file) || '',
-        title: (meta && meta.title) || '',
-        source_name: (meta && meta.source_name) || '',
-        origin_url: (meta && meta.origin_url) || '',
-        updated_at: new Date().toISOString().slice(0, 19) + 'Z',
-      };
+      const prev = doc.items[key];
+      const entry = buildBaseEntry(prev, meta, key);
+      entry.verdict = (nextVerdict === 'recommend' || nextVerdict === 'skip') ? nextVerdict : 'clear';
       doc.items[key] = entry;
       saveLedger(doc);
       if (typeof global.dispatchEvent === 'function') {
@@ -1089,6 +1166,134 @@
       }
       const syncPromise = pushToRemote();
       return { verdict: entry.verdict === 'clear' ? '' : entry.verdict, entry: entry, syncPromise: syncPromise };
+    }
+    function isStarred(targetKey) {
+      const it = getEntry(targetKey);
+      return Boolean(it && it.starred);
+    }
+    function setStarred(meta, flag) {
+      const key = String((meta && meta.target_key) || '');
+      if (!key) return { starred: false };
+      const doc = loadLedger();
+      const entry = buildBaseEntry(doc.items[key], meta, key);
+      entry.starred = Boolean(flag);
+      doc.items[key] = entry;
+      saveLedger(doc);
+      if (typeof global.dispatchEvent === 'function') {
+        global.dispatchEvent(new CustomEvent('rw-feedback-change', { detail: entry }));
+      }
+      const syncPromise = pushToRemote();
+      return { starred: entry.starred, entry: entry, syncPromise: syncPromise };
+    }
+    function getComments(targetKey) {
+      const it = getEntry(targetKey);
+      return (it && Array.isArray(it.comments)) ? it.comments.slice() : [];
+    }
+    function getAllComments() {
+      const doc = loadLedger();
+      const out = [];
+      Object.keys(doc.items || {}).forEach(function (k) {
+        const it = doc.items[k];
+        if (!it || !Array.isArray(it.comments) || !it.comments.length) return;
+        it.comments.forEach(function (cm) {
+          out.push({ target_key: k, entry: it, comment: cm });
+        });
+      });
+      out.sort(function (a, b) {
+        return String((b.comment && b.comment.created_at) || '').localeCompare(String((a.comment && a.comment.created_at) || ''));
+      });
+      return out;
+    }
+    function addComment(meta, text) {
+      const key = String((meta && meta.target_key) || '');
+      const clean = String(text || '').trim();
+      if (!key || !clean) return null;
+      const doc = loadLedger();
+      const entry = buildBaseEntry(doc.items[key], meta, key);
+      const ts = nowIsoSec();
+      const cm = {
+        id: 'cm_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 6),
+        author: '我的投研笔记',
+        text: clean,
+        created_at: ts,
+        updated_at: ts,
+      };
+      const prevList = Array.isArray(entry.comments) ? entry.comments.slice() : [];
+      prevList.unshift(cm);
+      entry.comments = prevList;
+      doc.items[key] = entry;
+      saveLedger(doc);
+      if (typeof global.dispatchEvent === 'function') {
+        global.dispatchEvent(new CustomEvent('rw-feedback-change', { detail: entry }));
+      }
+      const syncPromise = pushToRemote();
+      return { comment: cm, entry: entry, syncPromise: syncPromise };
+    }
+    function deleteComment(targetKey, commentId) {
+      const key = String(targetKey || '');
+      const cid = String(commentId || '');
+      if (!key || !cid) return null;
+      const doc = loadLedger();
+      const prev = doc.items[key];
+      if (!prev) return null;
+      const entry = Object.assign({}, prev);
+      entry.comments = (Array.isArray(entry.comments) ? entry.comments : []).filter(function (c) { return c && c.id !== cid; });
+      if (!entry.comments.length) delete entry.comments;
+      const tombs = Array.isArray(entry.deleted_comment_ids) ? entry.deleted_comment_ids.slice() : [];
+      if (tombs.indexOf(cid) === -1) tombs.push(cid);
+      entry.deleted_comment_ids = tombs;
+      entry.updated_at = nowIsoSec();
+      doc.items[key] = entry;
+      saveLedger(doc);
+      if (typeof global.dispatchEvent === 'function') {
+        global.dispatchEvent(new CustomEvent('rw-feedback-change', { detail: entry }));
+      }
+      const syncPromise = pushToRemote();
+      return { entry: entry, syncPromise: syncPromise };
+    }
+    const MOBILE_FOLLOWS_KEY = 'prefs:mobile_follows';
+    function getMobileFollowMap(defaultKeys) {
+      const out = {};
+      (defaultKeys || []).forEach(function (k) { if (k) out[k] = true; });
+      const pref = getEntry(MOBILE_FOLLOWS_KEY);
+      if (!pref) return out;
+      const fMap = (pref.followed && typeof pref.followed === 'object') ? pref.followed : {};
+      const uMap = (pref.unfollowed && typeof pref.unfollowed === 'object') ? pref.unfollowed : {};
+      const allK = {};
+      Object.keys(fMap).forEach(function (k) { allK[k] = true; });
+      Object.keys(uMap).forEach(function (k) { allK[k] = true; });
+      Object.keys(allK).forEach(function (k) {
+        const fTs = String(fMap[k] || '');
+        const uTs = String(uMap[k] || '');
+        if (fTs && (!uTs || fTs >= uTs)) out[k] = true;
+        else if (uTs && uTs > fTs) delete out[k];
+      });
+      return out;
+    }
+    function setEntityFollowed(entityKey, followFlag) {
+      const ek = String(entityKey || '').trim();
+      if (!ek) return null;
+      const doc = loadLedger();
+      const prev = doc.items[MOBILE_FOLLOWS_KEY] || {};
+      const ts = nowIsoSec();
+      const followed = Object.assign({}, prev.followed || {});
+      const unfollowed = Object.assign({}, prev.unfollowed || {});
+      if (followFlag) followed[ek] = ts;
+      else unfollowed[ek] = ts;
+      const entry = {
+        target_key: MOBILE_FOLLOWS_KEY,
+        kind: 'mobile_prefs',
+        followed: followed,
+        unfollowed: unfollowed,
+        updated_at: ts,
+      };
+      doc.items[MOBILE_FOLLOWS_KEY] = entry;
+      saveLedger(doc);
+      if (typeof global.dispatchEvent === 'function') {
+        global.dispatchEvent(new CustomEvent('rw-feedback-change', { detail: entry }));
+      }
+      const syncPromise = pushToRemote();
+      return { followed: Boolean(followFlag), entry: entry, syncPromise: syncPromise };
     }
     function isLocalOrigin() {
       try {
@@ -1244,8 +1449,21 @@
     return {
       STORAGE_KEY: STORAGE_KEY,
       loadLedger: loadLedger,
+      getToken: getToken,
+      setToken: setToken,
+      getRepo: getRepo,
+      getEntry: getEntry,
       getVerdict: getVerdict,
       setVerdict: setVerdict,
+      isStarred: isStarred,
+      setStarred: setStarred,
+      getComments: getComments,
+      getAllComments: getAllComments,
+      addComment: addComment,
+      deleteComment: deleteComment,
+      getMobileFollowMap: getMobileFollowMap,
+      setEntityFollowed: setEntityFollowed,
+      pushToRemote: pushToRemote,
       syncFromRemote: syncFromRemote,
       mount: mount,
       autoMountHosts: autoMountHosts,
@@ -1262,7 +1480,7 @@
     const ACTIVE_PILL_SELECTOR = '.cat-pills button.active, .ent-role-btn.is-active, .sig-pill.is-active, .landscape-tab.active, .pill-btn.active, .wk-range-btn.is-active, .ab-pill.is-active, .rw-scope-pill.is-active';
     const TARGET_SELECTOR = 'a[href], .pnp-edge-chip, .pnp-row-btn, .pnp-jump, .wb-cv-copy, [data-open-blog], [data-open-entity], ' + PILL_SELECTOR;
     const BOX_SELECTOR = '.ent-hub-card, .ent-idx-item, .pnp-edge-chip';
-    const SKIP_SELECTOR = '.skip-link, .pnp-sector-cta, .sec-chip, .btn-primary, .wb-st-bloom, .wb-st-node, .wb-st-era-btn, .theme-swatch, .living-stage, .rw-search-item';
+    const SKIP_SELECTOR = '.skip-link, .pnp-sector-cta, .sec-chip, .btn-primary, .wb-st-bloom, .wb-st-node, .wb-st-era-btn, .theme-swatch, .living-stage, .rw-search-item, #xhs-mobile-app, #xhs-mobile-app *';
 
     const THEME_YUASA = {
       pine: { main: '#1d6b56', ink: '#175242', ext: '#a84a3c', extInk: '#87382c' },

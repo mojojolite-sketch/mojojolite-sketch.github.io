@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 54 | 45 | 41 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 78 | 117 | 93 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 78 | 115 | 91 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 21 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -183,7 +183,7 @@
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
-| mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [斯坦福 Agent 工程课 CS329Z：把 Agent 从可运行演示推进到可验证系统](https://mp.weixin.qq.com/s/9763F8s3Pt0Ze3oWzLgIWQ) +3 | 4 | 4 | 6 | — | [查看档案](companies/mp.weixin.qq.com.md) |
+| mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [冷却芯片防翘曲不妨学习Cerebras多打孔](https://mp.weixin.qq.com/s/jZfsSvMumN_gOdLz8ZCpOw) +1 | 2 | 2 | 2 | — | [查看档案](companies/mp.weixin.qq.com.md) |
 | Nature | [Academic Journal](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Nature 主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 2 | — | [查看档案](companies/Navan.md) |
 | NeXT | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/NeXT.md) |
