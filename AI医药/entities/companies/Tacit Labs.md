@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：官方公司门户
 - 关联账号与官方入口：
-  - web（Tacit Labs）：[机构／作者主页](https://www.tacitlabs.co/) · 登记对象 `digest-publisher-752c75ec31e676a3fa91328b`
+  - web（Tacit Labs）：[机构／作者主页](https://www.tacitlabs.co/) · 登记对象 `digest-publisher-752c75ec31e676a3fa91328b` — 官方公司门户
   - x（Tacit Labs）：[账号主页](https://x.com/tacitlabsco) · 登记对象 `digest-publisher-956e2e922567fc39d380cfea`
 
 <!-- curated-profile:begin -->
@@ -13,6 +13,21 @@ Tacit Labs 是一家创立于 2025 年的 AI 生命科学数据与评测研究�
 <!-- curated-profile:end -->
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Announcing our \$48M Series A December 10, 2026](../../blogs/Announcing%20our%20%2448M%20Series%20A%20December%2010%2C%202026.md)
+
+2026-12-25 · 来源：Tacit Labs · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/Announcing%20our%20%2448M%20Series%20A%20December%2010%2C%202026.md) · [微信原件](../../../../raw/c350d14709c47828e0eda0dd6d047d5056c14ad170f369adea59468f5a1ae8db) · 固定版本 `digest-material-c350d14709c47828e0eda0dd6d047d5056c14ad170f369adea59468f5a1ae8db@1`
+
+> A year ago, we founded Tacit Labs on the belief that the next decade of AI progress will be measured by the number of new, useful scientific discoveries it produces.
+
+> Today, we’re announcing our \$48M Series A, led by Sequoia and a16z, to drive scientific capabilities across the AI ecosystem at large. Andrew Reed, Partner at Sequoia, will join our board.
+
+关联一手材料：
+
+- Announcing our \$48M Series A December 10, 2026（Tacit Labs）· [原站](https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a) · [本地原件](../../../../raw/c350d14709c47828e0eda0dd6d047d5056c14ad170f369adea59468f5a1ae8db) · 版本 `digest-material-c350d14709c47828e0eda0dd6d047d5056c14ad170f369adea59468f5a1ae8db@1`
+  > A year ago, we founded Tacit Labs on the belief that the next decade of AI progress will be measured by the number of new, useful scientific discoveries it produces. — 原文提取
 
 ### [Why AI Labs Could Become Drug Companies（a16z 专访 Tacit Labs）](../../blogs/Why%20AI%20Labs%20Could%20Become%20Drug%20Companies%EF%BC%88a16z%20%E4%B8%93%E8%AE%BF%20Tacit%20Labs%EF%BC%89.md)
 
@@ -41,4 +56,5 @@ Tacit Labs 是一家创立于 2025 年的 AI 生命科学数据与评测研究�
 - `unavailable`：bioRxiv 网页端（doi.org / www.biorxiv.org）受 Cloudflare 403 阻断，已改用可 HTTP 200 直采的 api.biorxiv.org 元数据端点与 OpenAI 官方发布页交叉核验。 [线索](https://doi.org/10.64898/2026.08.13.744657)（关联：[《Why AI Labs Could Become Drug Companies（a16z 专访 Tacit Labs）》](../../blogs/Why%20AI%20Labs%20Could%20Become%20Drug%20Companies%EF%BC%88a16z%20%E4%B8%93%E8%AE%BF%20Tacit%20Labs%EF%BC%89.md)）
 - `pending_verification`：实体关系入库跳过 (Nicole Fitzgerald --founded--\> Tacit Labs)：valid\_from 非法日期（需完整 YYYY-MM-DD）（关联：[《Why AI Labs Could Become Drug Companies（a16z 专访 Tacit Labs）》](../../blogs/Why%20AI%20Labs%20Could%20Become%20Drug%20Companies%EF%BC%88a16z%20%E4%B8%93%E8%AE%BF%20Tacit%20Labs%EF%BC%89.md)）
 
+- [《Announcing our \$48M Series A December 10, 2026》](../../blogs/Announcing%20our%20%2448M%20Series%20A%20December%2010%2C%202026.md)：抓取 Tacit Labs 官网 2026-12-10 发布的 A 轮融资公告全文（7,307 字符），整理融资方与董事会席位、LifeSciBench 合作、长程药物研发环境设计及 96% PhD/MD 专家网络构成。
 - [《Why AI Labs Could Become Drug Companies（a16z 专访 Tacit Labs）》](../../blogs/Why%20AI%20Labs%20Could%20Become%20Drug%20Companies%EF%BC%88a16z%20%E4%B8%93%E8%AE%BF%20Tacit%20Labs%EF%BC%89.md)：已修复 YouTube 与 DOI 抓取失败问题：The a16z Show 本期访谈因 YouTube 反爬校验（yt-dlp 需登录验证）与 Simplecast SPA 壳限制，已提取 Simplecast 官方 RSS 节目文本、Apple Podcasts 单期页及 a16z.com 官方投资备忘录合并生成本地快照 a16z\_tacit.txt 并挂载 snapshot\_path；同时新增 HTTP 200 可直采的 a16z.com 投资备忘录、Sequoia Capital 投资文章与 OpenAI LifeSciBench 发布页；bioRxiv DOI 已替换为 HTTP 200 可直采的 api.biorxiv.org 元数据接口。

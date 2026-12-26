@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 定位与说明：官方开源组织
 - 关联账号与官方入口：
   - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
+  - github（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — 官方开源组织
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -45,6 +46,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [google-deepmind/formal-conjectures — A collection of formalized statements of conjectures in Lean.](../../blogs/google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md)
+
+2026-12-24 · 来源：Google DeepMind · GitHub · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md) · [微信原件](../../../../raw/60d90c51ce431dc04c089a0ecd5aaf8154fb9bf8ebb400716d738cef06348f1d) · 固定版本 `digest-material-60d90c51ce431dc04c089a0ecd5aaf8154fb9bf8ebb400716d738cef06348f1d@1`
+
+> Help clarify the precise meaning of conjectures through formalisation.
+
+> Formalizing mathematical statements without proofs is inherently challenging.
+
+关联一手材料：
+
+- google-deepmind/formal-conjectures — A collection of formalized statements of conjectures in Lean.（Google DeepMind）· [原站](https://github.com/google-deepmind/formal-conjectures) · [本地原件](../../../../raw/60d90c51ce431dc04c089a0ecd5aaf8154fb9bf8ebb400716d738cef06348f1d) · 版本 `digest-material-60d90c51ce431dc04c089a0ecd5aaf8154fb9bf8ebb400716d738cef06348f1d@1`
+  > Help clarify the precise meaning of conjectures through formalisation. — 原文提取
 
 ### [Google DeepMind 论文：多智能体自治治理机制、串通失守与独立陪审团设计](../../blogs/AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md)
 
@@ -113,6 +129,7 @@
 - `not_disclosed`：Ineffable Intelligence 官网、Sequoia Capital 投资公告（2026-04-27）与英国 DSIT Sovereign AI 公告（2026-04-27）均未披露 \$1.1B 融资金额与 \$5.1B 投后估值数字；GOV.UK 注明 Sovereign AI 典型股权投资约 £1M–£10M 且具体出资额属商业机密；\$1.1B / \$5.1B 口径来自 Wired 与 TechCrunch 等二级科技媒体报道。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 - `not_disclosed`：Ineffable Intelligence 截至目前未公开任何模型权重、技术论文基准分数、Simulated Universes 仿真器架构规范，以及 Grace Blackwell / Vera Rubin 算力采购卡数与交付时间表。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 
+- [《google-deepmind/formal-conjectures — A collection of formalized statements of conjectures in Lean.》](../../blogs/google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md)：抓取 google-deepmind/formal-conjectures 仓库主页与 README 全文（7,501 字符），梳理目录设计、不可变基准快照版本规则、AlphaProof 辅助勘误机制与许可边界。
 - [《Google DeepMind 论文：多智能体自治治理机制、串通失守与独立陪审团设计》](../../blogs/AI%20Agents%20Can%20Self-Govern%EF%BC%88Google%20DeepMind%20%E6%99%BA%E8%83%BD%E4%BD%93%E9%9B%86%E7%BE%A4%E8%87%AA%E4%B8%BB%E6%B2%BB%E7%90%86%E5%AE%9E%E8%AF%81%EF%BC%89.md)：已穿透定位至 Google DeepMind 官方原始论文《AI Agents Can Self-Govern》（arXiv:2612.07908v1，2026-12-04 提交，共 43 页含 12 张附表及完整 Prompt/审计附录），基于 PDF 原文逐节核验 37 组设定 213 场 4 小时 Lean 4 百智体实验数据并补齐作者与模型本体关系及档案；同时显式标注仅自测 Gemini 4 Hydrogen/Argon、API 限流样本剔除规则与 Lean 封闭沙箱的外部泛化边界。
 - [《OpenAI’s Mark Chen: The Future Is Models Aligning Models（OpenAI 首席研究官 Mark Chen：未来是模型对齐模型）》](../../blogs/OpenAI%E2%80%99s%20Mark%20Chen_%20The%20Future%20Is%20Models%20Aligning%20Models.md)：已核实一手发布链路：68 秒 YouTube Short 由 a16z 官方频道于 2026-11-18 发布（timedtext 字幕接口返回 HTTP 404），系 a16z 新栏目 Working Theory 首期完整播客（The a16z Show EP1262，2026-11-17 发布，时长 17 分 43 秒，由 Simplecast 托管分发）的切片；同步整合视频简介显式引用的跨机构立场论文 Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety（arXiv:2507.11473v2，2025-12-07 更新），并补齐未覆盖主体 Simplecast 的背景档案。
 - [《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)：已从二次触发线索 @wallstengine (Wall St Engine) 推文穿透至六项上游一手/权威信源：Ineffable Intelligence 官网宣言与 David Silver 2026-01-15 创始人备忘录、Sequoia Capital 领投官宣（2026-04-27）、英国科学创新与技术部（DSIT）Sovereign AI 与 British Business Bank 联合投资公告（2026-04-27）、Ineffable 与 NVIDIA 联合工程合作公告（2026-05-13）、David Silver 与 Richard S. Sutton《Welcome to the Era of Experience》PDF 全文，以及 TechCrunch 转引 Wired 的交易金额报道。Goodwin 律所稿（403）与英国 Companies House（502）不可直读，已在 gaps 如实记录。

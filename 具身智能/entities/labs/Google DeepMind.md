@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：RT-2 发布主体
+- 定位与说明：官方开源组织
 - 关联账号与官方入口：
-  - GitHub（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — RT-2 发布主体
   - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
+  - github（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — 官方开源组织
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -46,6 +46,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [google-deepmind/mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator.](../../blogs/google-deepmind_mujoco%20%E2%80%94%20Multi-Joint%20dynamics%20with%20Contact.%20A%20general%20purpose%20physics%20simulator..md)
+
+2026-12-23 · 来源：Google DeepMind · GitHub · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/google-deepmind_mujoco%20%E2%80%94%20Multi-Joint%20dynamics%20with%20Contact.%20A%20general%20purpose%20physics%20simulator..md) · [微信原件](../../../../raw/07b96527368648889f74eab73015c9d18d2a3dd16487f56093e97d9de8eac07e) · 固定版本 `digest-material-07b96527368648889f74eab73015c9d18d2a3dd16487f56093e97d9de8eac07e@1`
+
+> This repository is maintained by Google DeepMind.
+
+> includes interactive visualization in native desktop windows and web browsers.
+
+关联一手材料：
+
+- google-deepmind/mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator.（Google DeepMind）· [原站](https://github.com/google-deepmind/mujoco) · [本地原件](../../../../raw/07b96527368648889f74eab73015c9d18d2a3dd16487f56093e97d9de8eac07e) · 版本 `digest-material-07b96527368648889f74eab73015c9d18d2a3dd16487f56093e97d9de8eac07e@1`
+  > This repository is maintained by Google DeepMind. — 原文提取
 
 ### [Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)
 
@@ -128,6 +143,7 @@
 - `not_disclosed`：Google DeepMind 与 Stanford University 未在 arXiv:2403.01823v2 或项目主页 rt-hierarchy.github.io 开源 RT-H（PaLI-X 55B）模型权重、30K Diverse 扩充示范数据集及 9 维本体动作自动标签脚本。 [线索](https://rt-hierarchy.github.io/)（关联：[《RT-H: Action Hierarchies Using Language》](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)）
 - `pending_verification`：RT-H 的 Diverse+Kitchen 真机评测仅在单一移动机械臂本体上对 8 项任务各测 10 局（每方法共 80 局），且动作仍为 256 桶离散末端增量、无触力觉闭环或长程记忆状态；其在高频接触装配与跨本体迁移上的上限相比当代 2026 WAM（GR00T 2）与 MEM（π0.7）已显落伍。 [线索](https://arxiv.org/html/2403.01823v2)（关联：[《RT-H: Action Hierarchies Using Language》](../../blogs/RT-H_%20Action%20Hierarchies%20Using%20Language.md)）
 
+- [《google-deepmind/mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator.》](../../blogs/google-deepmind_mujoco%20%E2%80%94%20Multi-Joint%20dynamics%20with%20Contact.%20A%20general%20purpose%20physics%20simulator..md)：抓取 google-deepmind/mujoco 仓库主页与 README 全文（8,217 字符），整理 C 运行时架构、MJX/Playground/reaf-sim GPU 强化学习工具链、多语言绑定及发版协议。
 - [《Robot Policies 八篇里程碑论文谱系拆解：从 DAgger/ACT 模仿学习到 RT-2/FAST/OpenVLA-OFT/MolmoAct》](../../blogs/Robot%20Policies%EF%BC%9A%E4%BB%8E%20Imitation%20Learning%20%E5%88%B0%20Token%20VLA.md)：触发线索为微信公众号 human five 于 2026-11-24 发布的《Robot Policies：从 Imitation Learning 到 Token VLA》（未披露原英文课程编号、讲师及原始 PPT/录音链接，且因微信 HTML 转写丢失行内 LaTeX 数学符号）。本工作台穿透核查并归档讲授脉络中 8 篇一手核心论文（ACT arXiv:2304.13705、DAgger arXiv:1011.0686、HG-DAgger arXiv:1810.02890、AMP arXiv:2104.02180、RT-2 arXiv:2307.15818、FAST arXiv:2501.09747、OpenVLA-OFT arXiv:2502.19645、MolmoAct arXiv:2508.07917），为各发布机构与代码仓补齐主页级 publisher\_accounts，补全缺失数学公式并联动站内 VLA 简史、RT-H、π0.5、MDP 五步闭环与 VLA 内部物理表征等已有导读；未公开的原始课堂录音/PPT 及定性省略的超参实验表保留规范缺口。
 - [《VLA 技术演进全谱系（RT-1 至 MolmoAct2）：从离散词元映射转向流匹配动作专家与增量深度推理》](../../blogs/VLA%E7%AE%80%E5%8F%B2%EF%BC%9A%E4%BB%8ERT1%E5%88%B0MolMoAct2.md)：逐项核验 RT-1 至 MolmoAct2 八篇 arXiv 原始论文 PDF（64K–178K 字符），精准校准参数规模、LIBERO / SO100 / 跨本体指标及 MolmoAct2 55.79 Hz 开环均摊吞吐限制；保留博主 843 条 LIBERO 离散化实验（5.5 倍 RMSE 差异）并补足离线/真机边界。
 - [《RT-Affordance: Affordances are Versatile Intermediate Representations for Robot Manipulation》](../../blogs/RT-Affordance_%20Affordances%20are%20Versatile%20Intermediate%20Representations%20for%20Robot%20Manipulation.md)：已穿透核验 arXiv:2411.02704v1（2024 年 11 月 5 日提交，DataCite DOI: 10.48550/arXiv.2411.02704） HTML 全文及作者官方项目页（https://snasiriany.me/rt-affordance），并交叉确认该论文后续于 2025 年 5 月发表于 IEEE ICRA 2025（页码 8249-8257，DOI: 10.1109/ICRA55743.2025.11127525）。同时补充核查通讯与共同作者 Dorsa Sadigh 在 Stanford University 与 Google DeepMind 的履历及研究脉络。

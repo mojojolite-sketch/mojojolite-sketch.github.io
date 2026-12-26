@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 定位与说明：原巡检来源入口
 - 关联账号与官方入口：
-  - web（CMU Pathak Research Group）：[机构／作者主页](https://www.ri.cmu.edu/robotics-groups/pathak-research-group/) · 登记对象 `digest-publisher-c9ad2daab66bdff1c5821547`
+  - web（CMU Pathak Research Group）：[机构／作者主页](https://www.ri.cmu.edu/robotics-groups/pathak-research-group/) · 登记对象 `digest-publisher-c9ad2daab66bdff1c5821547` — 原巡检来源入口
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

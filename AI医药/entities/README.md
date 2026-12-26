@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 17 | 8 | 8 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 47 | 24 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 44 | 48 | 25 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 7 | 5 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 10 | 12 | 5 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -114,7 +114,7 @@
 | Recursion Pharmaceuticals | [公司官网](https://www.recursion.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) +1 | 2 | 2 | 3 | — | [查看档案](companies/Recursion%20Pharmaceuticals.md) |
 | Sarepta Therapeutics | [公司官网](https://www.sarepta.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 美国基因治疗与反义寡核苷酸（PMO，如杜氏肌营养不良症药物Eteplirsen）龙头药企，与MIT Pentelute实验室及李承喜合作在N… | [查看档案](companies/Sarepta%20Therapeutics.md) |
 | Scale AI Labs | [Official Site](https://labs.scale.com/) | [CliniCARE-Bench: Clinical Calibrated Audit of…](https://arxiv.org/abs/2608.07796) | 1 | 1 | 1 | — | [查看档案](companies/Scale%20AI%20Labs.md) |
-| Tacit Labs | [web](https://www.tacitlabs.co/)、[x](https://x.com/tacitlabsco) | [Announcing Tacit Labs' Series A & Company Blo…](https://www.tacitlabs.co/) +1 | 1 | 2 | 4 | — | [查看档案](companies/Tacit%20Labs.md) |
+| Tacit Labs | [web](https://www.tacitlabs.co/)、[x](https://x.com/tacitlabsco) | [Announcing Tacit Labs' Series A & Company Blo…](https://www.tacitlabs.co/) +2 | 2 | 3 | 4 | 官方公司门户 | [查看档案](companies/Tacit%20Labs.md) |
 | Tempus AI | [website](https://www.tempus.com/)、[website](https://investors.tempus.com/) | [Tempus AI, Inc. (NASDAQ: TEM) Q3 2026 Form 10…](https://www.sec.gov/edgar/browse/?CIK=0001717115) +1 | 2 | 2 | 5 | SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI | [查看档案](companies/Tempus%20AI.md) |
 | Valkai | [web](https://www.valkai.com/) | [Introducing Valkai & How It Works - Agent Sys…](https://www.valkai.com/how-it-works) | 1 | 1 | 0 | 官方产品说明、新闻稿与安全合规中心唯一一手站点 | [查看档案](companies/Valkai.md) |
 | Verily | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Verily.md) |
@@ -132,7 +132,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +4 | 4 | 5 | 10 | — | [查看档案](funds/a16z.md) |
+| a16z | [web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Why OpenAI Acquired a Biotech Startup](https://www.youtube.com/watch?v=RwYz8XhZiu0) +4 | 4 | 5 | 10 | 发行机构官网 | [查看档案](funds/a16z.md) |
 | Sequoia Capital | [web](https://sequoiacap.com/) | [Partnering with Tacit Labs: Advancing the Sci…](https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier) | 1 | 1 | 4 | — | [查看档案](funds/Sequoia%20Capital.md) |
 | 上海天使会 | [机构官网](https://www.angelcoinvest.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 长三角早期科技成果转化与联合天使投资平台，参与肽为生物2026年11月数千万元天使轮联合投资。 | [查看档案](funds/%E4%B8%8A%E6%B5%B7%E5%A4%A9%E4%BD%BF%E4%BC%9A.md) |
 | 道生资本 (Daocin Capital) | [机构官网](http://www.daocin.com/) | [Peptway (杭州肽为生物) & Prof. Chengxi Li Primary V…](https://doi.org/10.1021/jacs.5c16902) | 1 | 1 | 2 | 由唯品会联合创始人吴彬于2015年创立的早期风险投资机构（杭州道生灵境等主体），独家投资肽为生物数百万元种子轮。 | [查看档案](funds/%E9%81%93%E7%94%9F%E8%B5%84%E6%9C%AC%20%28Daocin%20Capital%29.md) |

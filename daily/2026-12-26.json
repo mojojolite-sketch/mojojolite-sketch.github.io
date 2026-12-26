@@ -1,0 +1,2262 @@
+{
+  "date": "2026-12-26",
+  "weekday": "周六",
+  "generated_at": "2026-12-26T01:03:19+00:00",
+  "headline": "Longevity · 视频与传感器分析 · AI产业与商业 · 具身智能 · AI训练与数据 · AI医药（12 篇一手研究更新：Frontiers in Science、UAntwerpen IDLab、The a16z Show (a16z Podcast)、Maxinsights、Horizon Robotics · arXiv:2511.17097）",
+  "counts": {
+    "discovered_total": 12,
+    "approved_updates": 12,
+    "direct_updates": 0,
+    "total_updates": 12,
+    "pending_tg": 0,
+    "skipped_tg": 0,
+    "approved_sources": 408,
+    "probation_sources": 204,
+    "recommended_sources": 6,
+    "open_questions": 250,
+    "casualties_30d": 1,
+    "casualties_total": 7,
+    "radar_updates": 12
+  },
+  "direct_signals": [],
+  "top_signals": [
+    {
+      "id": "d0595",
+      "item_id": "30216c5f3684583b7df564cd8bad9a0b8592a20ad34bce465e2b9386e14d8519",
+      "card_id": "d0595",
+      "entity_ref": "digest-publisher-b1e433edc56e74107c39ea84",
+      "blog_file": "Frontiers in Science 综述：辅助生殖技术单独难以逆转全球生育率下滑.md",
+      "origin_group": "radar",
+      "sector": "Longevity",
+      "title": "SCIENCE NEWS Published on 24 Nov 2026 Frontiers in Science: Fertility technology alone won’t reverse global fertility decline, experts warn International review",
+      "source": "Frontiers in Science",
+      "origin_url": "https://www.frontiersin.org/news/2026/11/24/frontiers-in-science-fertility-technology-alone-wont-reverse-global-fertility-decline-experts-warn",
+      "blog_rel_url": "../Longevity/index.html#blog=Frontiers%20in%20Science%20%E7%BB%BC%E8%BF%B0%EF%BC%9A%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E5%8D%95%E7%8B%AC%E9%9A%BE%E4%BB%A5%E9%80%86%E8%BD%AC%E5%85%A8%E7%90%83%E7%94%9F%E8%82%B2%E7%8E%87%E4%B8%8B%E6%BB%91.md",
+      "has_blog": true,
+      "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.65
+    },
+    {
+      "id": "d0596",
+      "item_id": "d2890ba1db5be8c720dd0e9fb6bc74aa4916e2a2f2a0182a6da5ed3d32f14a71",
+      "card_id": "d0596",
+      "entity_ref": "digest-source-8c65880be7f63ece0bd11266",
+      "blog_file": "UAntwerpen IDLab：借蜂窝基站下行射频信号估算人群密度.md",
+      "origin_group": "radar",
+      "sector": "视频与传感器分析",
+      "title": "Radiogolven van smartphones geven omvang menigtes prijs Ingenieur ontwikkelt privacyvriendelijke technologie om mensenmassa’s in kaart te brengen Publicatiedatu",
+      "source": "UAntwerpen IDLab",
+      "origin_url": "https://www.uantwerpen.be/en/research-groups/idlab/news/smartphones-mensenmassa/",
+      "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=UAntwerpen%20IDLab%EF%BC%9A%E5%80%9F%E8%9C%82%E7%AA%9D%E5%9F%BA%E7%AB%99%E4%B8%8B%E8%A1%8C%E5%B0%84%E9%A2%91%E4%BF%A1%E5%8F%B7%E4%BC%B0%E7%AE%97%E4%BA%BA%E7%BE%A4%E5%AF%86%E5%BA%A6.md",
+      "has_blog": true,
+      "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.62
+    },
+    {
+      "id": "d0597",
+      "item_id": "d46d0d8729d444b05657d7474fae1d966a683aea7a9b06d81d79d9c22137e434",
+      "card_id": "d0597",
+      "entity_ref": "account-podcast-a16z-show",
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "REPLAY: Inside Apple Software Design [2019]",
+      "source": "The a16z Show (a16z Podcast)",
+      "origin_url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs. Ken take…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.59
+    },
+    {
+      "id": "d0604",
+      "item_id": "674a6158a766807d12faf60f183c0605662ae1620e2baaba3713cee23ede4a67",
+      "card_id": "d0604",
+      "entity_ref": "digest-publisher-0119e3c0582045cad3b4a0e1",
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "Maxinsights Ai This Christmas Were Raising A Glass To Activity 7541621291443900416 Ms08",
+      "source": "Maxinsights",
+      "origin_url": "https://www.linkedin.com/posts/maxinsights-ai_this-christmas-were-raising-a-glass-to-activity-7541621291443900416-Ms08",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.52
+    },
+    {
+      "id": "d0598",
+      "item_id": "48db28275f17a74234a08d5ff7640348253db844888713f22030c332275d0eaa",
+      "card_id": "d0598",
+      "entity_ref": "digest-publisher-ad86cbface49518db1ad9013",
+      "blog_file": "Progress-Think：面向视觉-语言导航的语义进度推理框架.md",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "Progress Think.Gif",
+      "source": "Horizon Robotics · arXiv:2511.17097",
+      "origin_url": "https://arxiv.org/abs/2511.17097",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Progress-Think%EF%BC%9A%E9%9D%A2%E5%90%91%E8%A7%86%E8%A7%89-%E8%AF%AD%E8%A8%80%E5%AF%BC%E8%88%AA%E7%9A%84%E8%AF%AD%E4%B9%89%E8%BF%9B%E5%BA%A6%E6%8E%A8%E7%90%86%E6%A1%86%E6%9E%B6.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.46
+    },
+    {
+      "id": "d0599",
+      "item_id": "07b96527368648889f74eab73015c9d18d2a3dd16487f56093e97d9de8eac07e",
+      "card_id": "d0599",
+      "entity_ref": "digest-publisher-0ef9b0fe0f3c92b4cf35b492",
+      "blog_file": "google-deepmind_mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator..md",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "google-deepmind/mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+      "source": "Google DeepMind · GitHub",
+      "origin_url": "https://github.com/google-deepmind/mujoco",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=google-deepmind_mujoco%20%E2%80%94%20Multi-Joint%20dynamics%20with%20Contact.%20A%20general%20purpose%20physics%20simulator..md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "GitHub 仓库更新：Multi-Joint dynamics with Contact. A general purpose physics simulator. (Stars: 19246, Language: C++)",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.42
+    },
+    {
+      "id": "d0600",
+      "item_id": "60d90c51ce431dc04c089a0ecd5aaf8154fb9bf8ebb400716d738cef06348f1d",
+      "card_id": "d0600",
+      "entity_ref": "digest-publisher-0ef9b0fe0f3c92b4cf35b492",
+      "blog_file": "google-deepmind_formal-conjectures — A collection of formalized statements of conjectures in Lean..md",
+      "origin_group": "radar",
+      "sector": "AI训练与数据",
+      "title": "google-deepmind/formal-conjectures — A collection of formalized statements of conjectures in Lean.",
+      "source": "Google DeepMind · GitHub",
+      "origin_url": "https://github.com/google-deepmind/formal-conjectures",
+      "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "GitHub 仓库更新：A collection of formalized statements of conjectures in Lean. (Stars: 1572, Language: Lean)",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.42
+    },
+    {
+      "id": "d0601",
+      "item_id": "c350d14709c47828e0eda0dd6d047d5056c14ad170f369adea59468f5a1ae8db",
+      "card_id": "d0601",
+      "entity_ref": "digest-publisher-752c75ec31e676a3fa91328b",
+      "blog_file": "Announcing our $48M Series A December 10, 2026.md",
+      "origin_group": "radar",
+      "sector": "AI医药",
+      "title": "Announcing our $48M Series A December 10, 2026",
+      "source": "Tacit Labs",
+      "origin_url": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a",
+      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Announcing%20our%20%2448M%20Series%20A%20December%2010%2C%202026.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.41
+    },
+    {
+      "id": "d0602",
+      "item_id": "37b082e6927cf80fd25a34ac8121a4f60313165dd9abc885c0868967cebac8b7",
+      "card_id": "d0602",
+      "entity_ref": "digest-publisher-c9ad2daab66bdff1c5821547",
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "Research: Research Overview",
+      "source": "CMU Pathak Research Group",
+      "origin_url": "https://www.ri.cmu.edu/research/index",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.41
+    },
+    {
+      "id": "d0603",
+      "item_id": "ee96d314168909ba9f28f0b53078c3348c94f3c95ffbee2ca6b6952b7cd52df8",
+      "card_id": "d0603",
+      "entity_ref": "digest-publisher-c9ad2daab66bdff1c5821547",
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "Research: Computer Vision",
+      "source": "CMU Pathak Research Group",
+      "origin_url": "https://www.ri.cmu.edu/research/computer-vision",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.41
+    },
+    {
+      "id": "d0605",
+      "item_id": "30bdf858be18acff841b3ffc633b53078219cc6a8fa1649d6c8535b6fd7aecd5",
+      "card_id": "d0605",
+      "entity_ref": "digest-publisher-5c6580f93de2e24355dda12f",
+      "blog_file": "Workhorse（arXiv_2610.09117）：无重定向人类五连杆接口的全身人形操作.md",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "2610.09117",
+      "source": "arXiv:2610.09117 (UC Berkeley Hybrid Robotics)",
+      "origin_url": "https://arxiv.org/abs/2610.09117",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Workhorse%EF%BC%88arXiv_2610.09117%EF%BC%89%EF%BC%9A%E6%97%A0%E9%87%8D%E5%AE%9A%E5%90%91%E4%BA%BA%E7%B1%BB%E4%BA%94%E8%BF%9E%E6%9D%86%E6%8E%A5%E5%8F%A3%E7%9A%84%E5%85%A8%E8%BA%AB%E4%BA%BA%E5%BD%A2%E6%93%8D%E4%BD%9C.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.41
+    },
+    {
+      "id": "d0606",
+      "item_id": "9837b437b2097c1f52f2cb916f701e77e5baf585d671a012258afef233f0312c",
+      "card_id": "d0606",
+      "entity_ref": "digest-publisher-5c6580f93de2e24355dda12f",
+      "blog_file": "Berkeley Humanoid（arXiv_2407.21781）：面向学习型控制的 _$9,955 中型双足平台.md",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "2407.21781",
+      "source": "arXiv:2407.21781 (UC Berkeley Hybrid Robotics)",
+      "origin_url": "https://arxiv.org/abs/2407.21781/",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Berkeley%20Humanoid%EF%BC%88arXiv_2407.21781%EF%BC%89%EF%BC%9A%E9%9D%A2%E5%90%91%E5%AD%A6%E4%B9%A0%E5%9E%8B%E6%8E%A7%E5%88%B6%E7%9A%84%20_%249%2C955%20%E4%B8%AD%E5%9E%8B%E5%8F%8C%E8%B6%B3%E5%B9%B3%E5%8F%B0.md",
+      "has_blog": true,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "站点增量发现链接（来源入口：",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.41
+    }
+  ],
+  "pending_cards": [],
+  "quant_observations": [],
+  "sector_increments": {
+    "具身智能": [
+      {
+        "id": "d0598",
+        "item_id": "48db28275f17a74234a08d5ff7640348253db844888713f22030c332275d0eaa",
+        "card_id": "d0598",
+        "entity_ref": "digest-publisher-ad86cbface49518db1ad9013",
+        "blog_file": "Progress-Think：面向视觉-语言导航的语义进度推理框架.md",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "Progress Think.Gif",
+        "source": "Horizon Robotics · arXiv:2511.17097",
+        "origin_url": "https://arxiv.org/abs/2511.17097",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Progress-Think%EF%BC%9A%E9%9D%A2%E5%90%91%E8%A7%86%E8%A7%89-%E8%AF%AD%E8%A8%80%E5%AF%BC%E8%88%AA%E7%9A%84%E8%AF%AD%E4%B9%89%E8%BF%9B%E5%BA%A6%E6%8E%A8%E7%90%86%E6%A1%86%E6%9E%B6.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.46
+      },
+      {
+        "id": "d0599",
+        "item_id": "07b96527368648889f74eab73015c9d18d2a3dd16487f56093e97d9de8eac07e",
+        "card_id": "d0599",
+        "entity_ref": "digest-publisher-0ef9b0fe0f3c92b4cf35b492",
+        "blog_file": "google-deepmind_mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator..md",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "google-deepmind/mujoco — Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+        "source": "Google DeepMind · GitHub",
+        "origin_url": "https://github.com/google-deepmind/mujoco",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=google-deepmind_mujoco%20%E2%80%94%20Multi-Joint%20dynamics%20with%20Contact.%20A%20general%20purpose%20physics%20simulator..md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "GitHub 仓库更新：Multi-Joint dynamics with Contact. A general purpose physics simulator. (Stars: 19246, Language: C++)",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.42
+      },
+      {
+        "id": "d0602",
+        "item_id": "37b082e6927cf80fd25a34ac8121a4f60313165dd9abc885c0868967cebac8b7",
+        "card_id": "d0602",
+        "entity_ref": "digest-publisher-c9ad2daab66bdff1c5821547",
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "Research: Research Overview",
+        "source": "CMU Pathak Research Group",
+        "origin_url": "https://www.ri.cmu.edu/research/index",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.41
+      },
+      {
+        "id": "d0603",
+        "item_id": "ee96d314168909ba9f28f0b53078c3348c94f3c95ffbee2ca6b6952b7cd52df8",
+        "card_id": "d0603",
+        "entity_ref": "digest-publisher-c9ad2daab66bdff1c5821547",
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "Research: Computer Vision",
+        "source": "CMU Pathak Research Group",
+        "origin_url": "https://www.ri.cmu.edu/research/computer-vision",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.41
+      },
+      {
+        "id": "d0605",
+        "item_id": "30bdf858be18acff841b3ffc633b53078219cc6a8fa1649d6c8535b6fd7aecd5",
+        "card_id": "d0605",
+        "entity_ref": "digest-publisher-5c6580f93de2e24355dda12f",
+        "blog_file": "Workhorse（arXiv_2610.09117）：无重定向人类五连杆接口的全身人形操作.md",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "2610.09117",
+        "source": "arXiv:2610.09117 (UC Berkeley Hybrid Robotics)",
+        "origin_url": "https://arxiv.org/abs/2610.09117",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Workhorse%EF%BC%88arXiv_2610.09117%EF%BC%89%EF%BC%9A%E6%97%A0%E9%87%8D%E5%AE%9A%E5%90%91%E4%BA%BA%E7%B1%BB%E4%BA%94%E8%BF%9E%E6%9D%86%E6%8E%A5%E5%8F%A3%E7%9A%84%E5%85%A8%E8%BA%AB%E4%BA%BA%E5%BD%A2%E6%93%8D%E4%BD%9C.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.41
+      },
+      {
+        "id": "d0606",
+        "item_id": "9837b437b2097c1f52f2cb916f701e77e5baf585d671a012258afef233f0312c",
+        "card_id": "d0606",
+        "entity_ref": "digest-publisher-5c6580f93de2e24355dda12f",
+        "blog_file": "Berkeley Humanoid（arXiv_2407.21781）：面向学习型控制的 _$9,955 中型双足平台.md",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "2407.21781",
+        "source": "arXiv:2407.21781 (UC Berkeley Hybrid Robotics)",
+        "origin_url": "https://arxiv.org/abs/2407.21781/",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Berkeley%20Humanoid%EF%BC%88arXiv_2407.21781%EF%BC%89%EF%BC%9A%E9%9D%A2%E5%90%91%E5%AD%A6%E4%B9%A0%E5%9E%8B%E6%8E%A7%E5%88%B6%E7%9A%84%20_%249%2C955%20%E4%B8%AD%E5%9E%8B%E5%8F%8C%E8%B6%B3%E5%B9%B3%E5%8F%B0.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.41
+      }
+    ],
+    "AI训练与数据": [
+      {
+        "id": "d0600",
+        "item_id": "60d90c51ce431dc04c089a0ecd5aaf8154fb9bf8ebb400716d738cef06348f1d",
+        "card_id": "d0600",
+        "entity_ref": "digest-publisher-0ef9b0fe0f3c92b4cf35b492",
+        "blog_file": "google-deepmind_formal-conjectures — A collection of formalized statements of conjectures in Lean..md",
+        "origin_group": "radar",
+        "sector": "AI训练与数据",
+        "title": "google-deepmind/formal-conjectures — A collection of formalized statements of conjectures in Lean.",
+        "source": "Google DeepMind · GitHub",
+        "origin_url": "https://github.com/google-deepmind/formal-conjectures",
+        "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "GitHub 仓库更新：A collection of formalized statements of conjectures in Lean. (Stars: 1572, Language: Lean)",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.42
+      }
+    ],
+    "AI产业与商业": [
+      {
+        "id": "d0597",
+        "item_id": "d46d0d8729d444b05657d7474fae1d966a683aea7a9b06d81d79d9c22137e434",
+        "card_id": "d0597",
+        "entity_ref": "account-podcast-a16z-show",
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "REPLAY: Inside Apple Software Design [2019]",
+        "source": "The a16z Show (a16z Podcast)",
+        "origin_url": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "How do you make typing on glass feel natural? Former Apple software engineer Ken Kocienda joins Frank Chen to explain how the iPhone team tackled the touchscreen keyboard and how Apple developed software under Steve Jobs. Ken take…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.59
+      },
+      {
+        "id": "d0604",
+        "item_id": "674a6158a766807d12faf60f183c0605662ae1620e2baaba3713cee23ede4a67",
+        "card_id": "d0604",
+        "entity_ref": "digest-publisher-0119e3c0582045cad3b4a0e1",
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "Maxinsights Ai This Christmas Were Raising A Glass To Activity 7541621291443900416 Ms08",
+        "source": "Maxinsights",
+        "origin_url": "https://www.linkedin.com/posts/maxinsights-ai_this-christmas-were-raising-a-glass-to-activity-7541621291443900416-Ms08",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.52
+      }
+    ],
+    "视频与传感器分析": [
+      {
+        "id": "d0596",
+        "item_id": "d2890ba1db5be8c720dd0e9fb6bc74aa4916e2a2f2a0182a6da5ed3d32f14a71",
+        "card_id": "d0596",
+        "entity_ref": "digest-source-8c65880be7f63ece0bd11266",
+        "blog_file": "UAntwerpen IDLab：借蜂窝基站下行射频信号估算人群密度.md",
+        "origin_group": "radar",
+        "sector": "视频与传感器分析",
+        "title": "Radiogolven van smartphones geven omvang menigtes prijs Ingenieur ontwikkelt privacyvriendelijke technologie om mensenmassa’s in kaart te brengen Publicatiedatu",
+        "source": "UAntwerpen IDLab",
+        "origin_url": "https://www.uantwerpen.be/en/research-groups/idlab/news/smartphones-mensenmassa/",
+        "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=UAntwerpen%20IDLab%EF%BC%9A%E5%80%9F%E8%9C%82%E7%AA%9D%E5%9F%BA%E7%AB%99%E4%B8%8B%E8%A1%8C%E5%B0%84%E9%A2%91%E4%BF%A1%E5%8F%B7%E4%BC%B0%E7%AE%97%E4%BA%BA%E7%BE%A4%E5%AF%86%E5%BA%A6.md",
+        "has_blog": true,
+        "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.62
+      }
+    ],
+    "AI医药": [
+      {
+        "id": "d0601",
+        "item_id": "c350d14709c47828e0eda0dd6d047d5056c14ad170f369adea59468f5a1ae8db",
+        "card_id": "d0601",
+        "entity_ref": "digest-publisher-752c75ec31e676a3fa91328b",
+        "blog_file": "Announcing our $48M Series A December 10, 2026.md",
+        "origin_group": "radar",
+        "sector": "AI医药",
+        "title": "Announcing our $48M Series A December 10, 2026",
+        "source": "Tacit Labs",
+        "origin_url": "https://www.tacitlabs.co/blog/announcing-tacit-labs-series-a",
+        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=Announcing%20our%20%2448M%20Series%20A%20December%2010%2C%202026.md",
+        "has_blog": true,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.41
+      }
+    ],
+    "Longevity": [
+      {
+        "id": "d0595",
+        "item_id": "30216c5f3684583b7df564cd8bad9a0b8592a20ad34bce465e2b9386e14d8519",
+        "card_id": "d0595",
+        "entity_ref": "digest-publisher-b1e433edc56e74107c39ea84",
+        "blog_file": "Frontiers in Science 综述：辅助生殖技术单独难以逆转全球生育率下滑.md",
+        "origin_group": "radar",
+        "sector": "Longevity",
+        "title": "SCIENCE NEWS Published on 24 Nov 2026 Frontiers in Science: Fertility technology alone won’t reverse global fertility decline, experts warn International review",
+        "source": "Frontiers in Science",
+        "origin_url": "https://www.frontiersin.org/news/2026/11/24/frontiers-in-science-fertility-technology-alone-wont-reverse-global-fertility-decline-experts-warn",
+        "blog_rel_url": "../Longevity/index.html#blog=Frontiers%20in%20Science%20%E7%BB%BC%E8%BF%B0%EF%BC%9A%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E5%8D%95%E7%8B%AC%E9%9A%BE%E4%BB%A5%E9%80%86%E8%BD%AC%E5%85%A8%E7%90%83%E7%94%9F%E8%82%B2%E7%8E%87%E4%B8%8B%E6%BB%91.md",
+        "has_blog": true,
+        "hub_impact": "S1: 炎症与免疫稳态的第一性原理（急性防御免疫 vs ROS/脂毒性驱动的 NF-κB / IL-6 / TNF-α 慢性低度炎症）",
+        "takeaway": "站点增量发现链接（来源入口：",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.65
+      }
+    ]
+  },
+  "source_recommendations": [
+    {
+      "entity_ref": "digest-publisher-5470c003340360337051f841",
+      "source_id": "src-digest-publisher-5470c003340360337051f841",
+      "name": "@eriktorenberg (X)",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "X @eriktorenberg",
+          "url": "https://x.com/eriktorenberg",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/eriktorenberg",
+      "provenance_path": "@eriktorenberg (X) ─引用→ OpenAI",
+      "hub_hit": "",
+      "fresh_exposed": true,
+      "top_work": {
+        "title": "The Missing Layer Between AI Models and Real Work | Benedict Evans &",
+        "url": "https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ",
+        "principles_str": "1.3/1.0/0.5"
+      },
+      "rec_score": 0.8911,
+      "graph_prior": 0.85,
+      "best_posterior": 0.8,
+      "n_items": 17,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.80",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 5,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-99de8f7225e0e6bd78831fc7",
+      "source_id": "src-digest-publisher-99de8f7225e0e6bd78831fc7",
+      "name": "Pulkit Agrawal",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "YouTube RSS",
+          "url": "https://www.youtube.com/watch?v=42TLt69ajes",
+          "type": "youtube_rss"
+        },
+        {
+          "label": "官网 (people.csail.mit.edu)",
+          "url": "https://people.csail.mit.edu/pulkitag/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.youtube.com/watch?v=42TLt69ajes",
+      "provenance_path": "Pulkit Agrawal ─合著→ Eka Robotics",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Actuate 26 | Force Intelligence: A Path to General Dexterity by Pulk",
+        "url": "https://www.youtube.com/watch?v=42TLt69ajes",
+        "principles_str": "1.7/1.0/0.0"
+      },
+      "rec_score": 0.8383,
+      "graph_prior": 0.85,
+      "best_posterior": 0.78,
+      "n_items": 1,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.78",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 4,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-d4d07700eb2d869306643fab",
+      "source_id": "src-digest-publisher-d4d07700eb2d869306643fab",
+      "name": "Xingang Guo",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "AI训练与数据",
+      "channels": [
+        {
+          "label": "GitHub @xingang2",
+          "url": "https://github.com/xingang2",
+          "type": "github_release"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/xingang2",
+      "provenance_path": "Xingang Guo ─引用→ Scale AI Labs",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp",
+        "url": "https://arxiv.org/abs/2610.08966",
+        "principles_str": "1.3/1.5/0.0"
+      },
+      "rec_score": 0.838,
+      "graph_prior": 0.85,
+      "best_posterior": 0.78,
+      "n_items": 2,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.78",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-fd399d4ada84e0009c695ed4",
+      "source_id": "src-digest-publisher-fd399d4ada84e0009c695ed4",
+      "name": "Navan",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI产业与商业",
+      "channels": [
+        {
+          "label": "官网 (navan.com)",
+          "url": "https://navan.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "官网跟踪",
+      "channel_score": 0.7,
+      "primary_url": "https://navan.com/",
+      "provenance_path": "Navan ─合著/引用→ a16z News ─同一主体→ a16z · YouTube频道",
+      "hub_hit": "AI产业与商业 · T2 长期超额收益向独占工作流、结果交付与并购运营控制点收敛",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Charts of the Week: There is No Gen Z",
+        "url": "https://www.a16z.news/p/charts-of-the-week-there-is-no-gen",
+        "principles_str": "1.3/0.8/0.5"
+      },
+      "rec_score": 0.7856,
+      "graph_prior": 0.85,
+      "best_posterior": 0.76,
+      "n_items": 1,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "有利益标注，默认试用期由结果说话",
+      "entity_edge_count": 4,
+      "entity_edge_neighbors": 4,
+      "entity_edge_predicates": [
+        "founded",
+        "invested_in",
+        "produces"
+      ]
+    },
+    {
+      "entity_ref": "org-situational-awareness-lp",
+      "source_id": "src-org-situational-awareness-lp",
+      "name": "Situational Awareness LP",
+      "entity_kind": "机构",
+      "role": "data",
+      "role_label": "原料型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI产业与商业",
+      "channels": [
+        {
+          "label": "SEC CIK:0002045724",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (situationalawarenesslp.com)",
+          "url": "https://situationalawarenesslp.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (situational-awareness.ai)",
+          "url": "https://situational-awareness.ai/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0002045724",
+      "provenance_path": "Situational Awareness LP ─投资→ Physical Intelligence",
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Situational Awareness LP · Letter 5 (Q3 2026, Nov 24, 2026)",
+        "url": "https://situational-awareness.ai/",
+        "principles_str": "1.3/1.5/1.0"
+      },
+      "rec_score": 0.7803,
+      "graph_prior": 0.8,
+      "best_posterior": 0.77,
+      "n_items": 4,
+      "incentive_flags": [],
+      "suggested_action": "建议直接接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.77",
+      "entity_edge_count": 16,
+      "entity_edge_neighbors": 15,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded",
+        "invested_in",
+        "other_relation",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "entity-company-trajectory",
+      "source_id": "src-entity-company-trajectory",
+      "name": "Trajectory",
+      "entity_kind": "公司",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI训练与数据",
+      "channels": [
+        {
+          "label": "官网 (trajectory.ai)",
+          "url": "https://trajectory.ai/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "官网跟踪",
+      "channel_score": 0.7,
+      "primary_url": "https://trajectory.ai/",
+      "provenance_path": "Trajectory ─投资/被投→ NVIDIA ─任职→ NVIDIA Seattle Robotics Lab (SRL)",
+      "hub_hit": "AI训练与数据 · T2 数据生意脱离静态标工时，分化为交互世界与在线专家闭环",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bessemer 参投 $4,500 万 Series",
+        "url": "https://www.sequoiacap.com/companies/trajectory/",
+        "principles_str": "1.7/0.8/0.0"
+      },
+      "rec_score": 0.7732,
+      "graph_prior": 0.83,
+      "best_posterior": 0.74,
+      "n_items": 1,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "身份待核验，收缩品味 0.74，试用由结果说话",
+      "entity_edge_count": 15,
+      "entity_edge_neighbors": 13,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded",
+        "invested_in",
+        "produces",
+        "supplies"
+      ]
+    }
+  ],
+  "source_rec_formula": "0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge >= 3 · 同主体去重 + 赛道均衡）",
+  "low_snr_alerts": [
+    {
+      "entity_ref": "account-youtube-hailunzihellen",
+      "source_id": "src-account-youtube-hailunzihellen",
+      "name": "海伦子Hellen · YouTube频道",
+      "status": "approved",
+      "hits_30d": 0,
+      "skips_30d": 54,
+      "empirical_snr": 0.018
+    }
+  ],
+  "bubble_watch": {
+    "total_cases": 7,
+    "cases_last_30d": 1,
+    "cases_last_90d": 2,
+    "total_funding_burned_usd": 3195200000.0,
+    "total_funding_burned_label": "$3.2B",
+    "recent_30d_funding_usd": 25200000.0,
+    "recent_30d_funding_label": "$25.2M",
+    "cases": [
+      {
+        "id": "rocket_2026_11",
+        "company": "Rocket (Rocket.new / DhiWise)",
+        "sector": "AI应用与开发工具",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2026-11-29",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "约 $60M 实收估值（曾按 $500M 洽谈 B 轮）",
+        "total_funding_usd": 25200000.0,
+        "total_funding_label": "$25.2M",
+        "lead_investors": [
+          "Salesforce Ventures",
+          "Accel",
+          "Together Fund"
+        ],
+        "exit_outcome": "2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服",
+        "failure_mechanism": "冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）",
+        "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "blog_id": "055e1c2aaa4c0f9e9694374d6a3ea9557041b6d431a9852e1d1d2cb410669f93",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md"
+      },
+      {
+        "id": "character_ai_2026_10",
+        "company": "Character.AI",
+        "sector": "AI产业与商业",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2026-10-13",
+        "peak_valuation_usd": 2700000000.0,
+        "peak_valuation_label": "$2.7B（2024 Google 交易口径；2022 独角兽）",
+        "total_funding_usd": 150000000.0,
+        "total_funding_label": "$150M+ 股权融资",
+        "lead_investors": [],
+        "exit_outcome": "2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney",
+        "failure_mechanism": "核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压",
+        "primary_url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "builder_ai_2025_05",
+        "company": "Builder.ai (Engineer.ai)",
+        "sector": "AI应用与开发工具",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2025-05-20",
+        "peak_valuation_usd": 1500000000.0,
+        "peak_valuation_label": "逾 $1B（约 $1.5B）",
+        "total_funding_usd": 450000000.0,
+        "total_funding_label": "逾 $450M",
+        "lead_investors": [
+          "Qatar Investment Authority",
+          "Microsoft",
+          "Insight Partners"
+        ],
+        "exit_outcome": "2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零",
+        "failure_mechanism": "多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付",
+        "primary_url": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "humane_2025_02",
+        "company": "Humane",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2025-02-18",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "未公开披露",
+        "total_funding_usd": 230000000.0,
+        "total_funding_label": "逾 $230M",
+        "lead_investors": [
+          "Sam Altman",
+          "Tiger Global",
+          "SoftBank"
+        ],
+        "exit_outcome": "2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服",
+        "failure_mechanism": "无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半",
+        "primary_url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "forward_health_2024_11",
+        "company": "Forward (Forward Health)",
+        "sector": "AI医药",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2024-11-13",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "$1B",
+        "total_funding_usd": 400000000.0,
+        "total_funding_label": "逾 $400M（报道口径约 $657M）",
+        "lead_investors": [
+          "Khosla Ventures",
+          "Founders Fund",
+          "SoftBank"
+        ],
+        "exit_outcome": "2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人",
+        "failure_mechanism": "脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本",
+        "primary_url": "https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "adept_ai_2024_06",
+        "company": "Adept AI",
+        "sector": "AI应用与开发工具",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-06-28",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "约 $1B",
+        "total_funding_usd": 415000000.0,
+        "total_funding_label": "逾 $415M",
+        "lead_investors": [
+          "NVIDIA",
+          "Microsoft",
+          "Atlassian",
+          "Workday"
+        ],
+        "exit_outcome": "2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型",
+        "failure_mechanism": "同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛",
+        "primary_url": "https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "inflection_ai_2024_03",
+        "company": "Inflection AI",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-03-21",
+        "peak_valuation_usd": 4000000000.0,
+        "peak_valuation_label": "约 $4B",
+        "total_funding_usd": 1525000000.0,
+        "total_funding_label": "约 $1.525B",
+        "lead_investors": [
+          "Microsoft",
+          "Reid Hoffman",
+          "Greylock"
+        ],
+        "exit_outcome": "2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室",
+        "failure_mechanism": "面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金",
+        "primary_url": "https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      }
+    ]
+  },
+  "health": {
+    "active_sources": 612,
+    "healthy": 424,
+    "failing": 131,
+    "unchecked": 57,
+    "failing_list": [
+      {
+        "source_id": "src-digest-publisher-350bf020b3671ac159d15bdb",
+        "name": "Siemens",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-18T05:59:43+00:00",
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-691ec8cd04cf53a08a13eb2c",
+        "name": "Jim Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-99dc431c9db69ad1a374119c",
+        "name": "Ruijie Zheng",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 14
+      },
+      {
+        "source_id": "src-digest-publisher-c6c29db02bfae93628d2d6ec",
+        "name": "Yu-Cheng Chou",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-ccefce2a9b95eebedaf6b0bc",
+        "name": "Joao Pedro Araujo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T00:59:25+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-d8194bae8af2e06e777d4230",
+        "name": "Tong Zhang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:40:47+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": 26
+      },
+      {
+        "source_id": "src-digest-publisher-f1179d2ba56d960557974221",
+        "name": "Lawrence Berkeley National Laboratory",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 31,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4157a09baf5cc55ea9a8684",
+        "name": "Yoko Li",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 31,
+        "hits_30d": 2
+      },
+      {
+        "source_id": "src-entity-company-siemens",
+        "name": "Siemens AG",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-18T06:01:54+00:00",
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-x-sssjeffpu",
+        "name": "Jeff Pu 蒲得宇 (@sssjeffpu) · X账号",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-18T06:03:15+00:00",
+        "consecutive_failures": 9,
+        "hits_30d": 7
+      },
+      {
+        "source_id": "src-digest-publisher-3ad87811a4d86a2ab0357f32",
+        "name": "Linxi Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 18
+      },
+      {
+        "source_id": "src-veolia",
+        "name": "Veolia Environnement S.A. (EPA: VIE)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-17T05:28:42+00:00",
+        "consecutive_failures": 28,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-5b56bd4a1fb2eb8311cbf607",
+        "name": "Dantong Niu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-6b1354e1d40079a47ee664e3",
+        "name": "Yuvan Sharma",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-digest-publisher-7529dc0d95d403ca7ad95e03",
+        "name": "Chelsea Finn",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-913103314c0416d45a3785d7",
+        "name": "Zuxuan Wu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9ca56c021fb1350fa8a9898f",
+        "name": "OnePWR Solutions",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:31:51+00:00",
+        "consecutive_failures": 4,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-aea538a5072419423e99fc06",
+        "name": "Yuke Zhu",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 7
+      },
+      {
+        "source_id": "src-digest-publisher-af43bbad1597cb609db15ac8",
+        "name": "Roei Herzig",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-cf2eb9a47bb9def636e9fe47",
+        "name": "Yichen Lin",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T00:59:43+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cfc6f0de62a38e7255f1c21a",
+        "name": "Sergey Levine",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T00:59:53+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-58a2ce1b50d12822cd129c5a",
+        "name": "SEC 10-Q Filings (Vertiv / Modine / nVent)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 33,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-peter-toth",
+        "name": "Peter Toth",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:42:38+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-585d192b75f0ee95ccf4b7f2",
+        "name": "Bertie Vidgen",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-digest-publisher-aebe53b69ae9932a310e8d35",
+        "name": "UC Santa Cruz",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 15,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-ca0ecfad66f3582cfcba348b",
+        "name": "Seonghyeon Ye",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-digest-publisher-ee0aabf292f7d59a043d60f4",
+        "name": "Yunhao Ge",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:40:51+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": 13
+      },
+      {
+        "source_id": "src-digest-publisher-f634486a2e6cadc48bebc363",
+        "name": "Brendan Foody",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:40:59+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-cfacb57643f589f8d29f8085",
+        "name": "Tola Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-09T00:48:15+00:00",
+        "consecutive_failures": 22,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-7a8fe156fc1407c2910e69e4",
+        "name": "Deepak Pathak",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-7aa1e856b7cbdffff912f205",
+        "name": "Deepu Talla",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 31,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-b0dcc20744db44cb4a834e78",
+        "name": "Yunfan Jiang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": 6
+      },
+      {
+        "source_id": "src-entity-person-ankur-handa",
+        "name": "Ankur Handa",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 28,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-dieter-fox",
+        "name": "Dieter Fox",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 28,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 31,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-sec-us-equipment-contracts",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-23T00:34:48+00:00",
+        "consecutive_failures": 4,
+        "hits_30d": 17
+      },
+      {
+        "source_id": "src-digest-publisher-010c7650e60569c274056df2",
+        "name": "Journal of the Academy of Nutrition and Dietetics",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-05ba904aeec745be2054276f",
+        "name": "Journal of the American College of Cardiology (JACC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-065719a2c8a377a02d542382",
+        "name": "Citizen Science Foundation",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-0f4ae8afab14afbe14526939",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-117f004e2a897e1206b378af",
+        "name": "Gastroenterology",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-278be0e6017298224d8cfe2e",
+        "name": "The Journal of Urology",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-28a45ad2234d9ba6f8324062",
+        "name": "The Washington Post",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-300986f8af6dfeb2c9729348",
+        "name": "Endocrine Society",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-30bbbcb3bbb6d85a94c19213",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-3e65b9bca3c846e450288f82",
+        "name": "Yipeng Gao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-3f089d08e6f7b3d86128f7bd",
+        "name": "Yuzhang Shang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-42d8aff0abfd9ef4d3c96f4e",
+        "name": "Chaoyang Wang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-47882f42e6f4195100801255",
+        "name": "John Galeotti",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-52e17ddbafc3e47b3971762b",
+        "name": "Feng Luo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-5723052bd717ce757111167f",
+        "name": "Jianyi Liu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-577548986eb4b231170b300e",
+        "name": "Wenrui Bao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-58938ce3a0430e419405c871",
+        "name": "Moo Jin Kim",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-5dff33579a28f850466d6793",
+        "name": "FTC Solar, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6007817ed8cee6369b3e4562",
+        "name": "Hao Bai",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-604c9f0deb90aa182161cbf4",
+        "name": "Gautam Rajendrakumar Gare",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-663ce1448d8fc66f5aa3a982",
+        "name": "Zhiqiu Lin",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-66747e4eda7a4490e67bb823",
+        "name": "Aviral Kumar",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6a8a7644caf3b46439516188",
+        "name": "American Heart Association (AHA)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6af0196ad710c1406b40677b",
+        "name": "Justine Moore",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6ee904356e45c3178615c11a",
+        "name": "Alec Flowers",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7364a9cfbe7e5d3fe54adf54",
+        "name": "Cochrane Library",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-752d08051e48fb1f2b62fb96",
+        "name": "Shuang Wu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7635867063c51f40d026e854",
+        "name": "Chenlu Ye",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7f6030d89c1ddd5908c90746",
+        "name": "Ziyao Zeng",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-8350957b8a2262a2ada17bcb",
+        "name": "The Journal of Sexual Medicine",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-871d18eeb19c2810b1d6d6ec",
+        "name": "Yitao Xu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-88fdb71341114b2f6406049c",
+        "name": "Suneel Belkhale",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-902cfab85ab28de347e47190",
+        "name": "Jia Shi",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-93268088a49a05d53aa53e0f",
+        "name": "Jiahui Yang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-940ec5d542c30ebd7c3d6cf1",
+        "name": "Sam Altman",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-944843dee8dd2e56d603a2f5",
+        "name": "Jing Wang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-972be63720c9c440c0a85632",
+        "name": "Xiatao Sun",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-99ddc7c075acd3430ca74af2",
+        "name": "Yu Tian",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9ba530a0fd32cebfa645e1e9",
+        "name": "Science",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9c00b2596b2d6ba1621caab2",
+        "name": "Bingxin Xu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9c2debc4f963ad69ea4eedf4",
+        "name": "Jaehyeong Jo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9cf8f5eddf227d5e97e36e6b",
+        "name": "Metabolic Syndrome and Related Disorders",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9e188a2e959ff53af931317c",
+        "name": "出入国在留管理庁 (Immigration Services Agency of Japan)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9fc56f3cf3f2b9153668fb16",
+        "name": "Deakin University IPAN",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-a5031a7504964f47970ac054",
+        "name": "American Journal of Psychiatry",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-aa46665b58f7a886848759b1",
+        "name": "Qiuyang Mang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-af734c5f12b82c90d3464e40",
+        "name": "Laurent Itti",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-bbdb84ac44cc83ab04a32338",
+        "name": "Ru Zhang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-c12718f1c7ed69e789d0cc18",
+        "name": "Sicheng Gao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-c3ca7888d3d4125c3f24e7a5",
+        "name": "Rui Yang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cd4517abae7ad3e3e6f3d494",
+        "name": "Deming Li",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cd6bf3d051686a2291576b31",
+        "name": "Quon Vuong",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-d25af8d8a4b73113e53d08c8",
+        "name": "American Physiological Society",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-d2d1b0ac0f280cf36b839f48",
+        "name": "University of Otago",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-d810e9b5910f11483238f443",
+        "name": "The New England Journal of Medicine",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-d9113f39a9fd746f72f2f0ac",
+        "name": "BMC Immunology",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-db4b5c41b4c5995203856117",
+        "name": "Mark Zhao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-db8ca8aea54fd2c4774c8108",
+        "name": "U.S. Energy Information Administration (EIA)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e30233a3999f194ce47d6376",
+        "name": "Huan Zhang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e3c1bc527a28eb4e6f37ce84",
+        "name": "Hongyuan Yuan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e802ec6aee40fd9d0caa7db2",
+        "name": "Robinhood Markets, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e86da6e4c6758d02f5b3d0e2",
+        "name": "Cell",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-eaeb385d7554d34778c396bf",
+        "name": "Jiarui Yao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-eb5bd2bdd40a187319fa7ac0",
+        "name": "Xinlei Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f0208bc343641928d2cc7c57",
+        "name": "American College of Sports Medicine (ACSM)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4da1d1e76a6c43d702cc78f",
+        "name": "Xianzhe Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f5b4f5039f267beccbb369f3",
+        "name": "Sasa Docca",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f5ec6ad151e63ef00b1f2e3c",
+        "name": "Fu-En Yang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-fa46cf84fa36220b7d885abe",
+        "name": "Pierre Sermanet",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-fca45a2d5a26b080bfbb0a26",
+        "name": "Yilun Du",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-1d42a02327dea2e872f6cfea",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-1dd9b72ae989802f3b9c2e86",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-23823ac103558615ecc5c40d",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-446cdf291a32c2feaaddd548",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-45d7da9f883b1a1f420b24d9",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-5157849864f117bd72705dab",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-5e20cd266d09ede63fe46c59",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-640498528394538b04dae7cc",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-6f1ceca80fb221c6581e3adc",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-7212230d752fbe47e33c6eae",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-7553cf07f106dd3a0c86e6da",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-7efe0394705c933b5df4cf28",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-9c9aade3623a0ed2f587cbdc",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-9e0aaece3fe2332cabb4c076",
+        "name": "U.S. Energy Information Administration (EIA)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-ac51c4402c180711f60e1a97",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-d37bd4edbb8e62cc280b1682",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-df1a20e66bb812c0aa991bff",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-e2c5076c1ce98f685918b1f0",
+        "name": "Robinhood Markets, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-e547eb6d3b1ca031d7a4ea27",
+        "name": "出入国在留管理庁 (Immigration Services Agency of Japan)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-f463af0bcfe1f4b1a0c355da",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-f76e0b7893c585a15eeaae8d",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-f793ef1a1b45ac3c64b555db",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-f7bd9d17098f1961456bba74",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-fc50fb86cf335126004e0433",
+        "name": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      }
+    ],
+    "healthy_sample": [
+      {
+        "source_id": "src-account-youtube-a16z",
+        "name": "a16z · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 2
+      },
+      {
+        "source_id": "src-account-youtube-hailunzihellen",
+        "name": "海伦子Hellen · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-airship-ai",
+        "name": "Airship AI Holdings, Inc. (NASDAQ: AISP)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-akamai",
+        "name": "Akamai Technologies, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-anthropic",
+        "name": "Anthropic, PBC",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 36
+      },
+      {
+        "source_id": "src-digest-publisher-0119e3c0582045cad3b4a0e1",
+        "name": "Maxinsights",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 15
+      },
+      {
+        "source_id": "src-digest-publisher-04d39e8bd5d50dd5367f9de9",
+        "name": "OpenAI",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 41
+      },
+      {
+        "source_id": "src-digest-publisher-0e331aeed9369ce29fe2c231",
+        "name": "Yuefan Wang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-11ab626d68d50461e40c8045",
+        "name": "Scale AI Labs",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 24
+      },
+      {
+        "source_id": "src-digest-publisher-2117f23fb1458a432298746f",
+        "name": "Railway",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2adea3662600b0664f737c5f",
+        "name": "General Intuition",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-2b3bfddb6ab82a83142c031d",
+        "name": "Zhiding Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-3cf11b73405ca65371f6f47c",
+        "name": "中科星图",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-3ebb2f29af869bcb006daec0",
+        "name": "Modular",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 26
+      },
+      {
+        "source_id": "src-digest-publisher-41a4277f72420d8601ffbc0b",
+        "name": "Spark Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      }
+    ]
+  }
+}

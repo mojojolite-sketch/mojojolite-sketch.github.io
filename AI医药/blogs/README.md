@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | Announcing our \$48M Series A December 10, 2026 | Tacit Labs | 1 | 已整理 | [查看导读](Announcing%20our%20%2448M%20Series%20A%20December%2010%2C%202026.md) |
 | 2026-12-24 | AI 参与目标试验模拟（TTE）范畴综述：72% 用于因果估计，73% 缺独立或 RCT 验证 | JMIR Publications | 1 | 有来源缺口 | [查看导读](AI%20%E5%8F%82%E4%B8%8E%E7%9B%AE%E6%A0%87%E8%AF%95%E9%AA%8C%E6%A8%A1%E6%8B%9F%EF%BC%88TTE%EF%BC%89%E8%8C%83%E7%95%B4%E7%BB%BC%E8%BF%B0%EF%BC%9A72%25%20%E7%94%A8%E4%BA%8E%E5%9B%A0%E6%9E%9C%E4%BC%B0%E8%AE%A1%EF%BC%8C73%25%20%E7%BC%BA%E7%8B%AC%E7%AB%8B%E6%88%96%20RCT%20%E9%AA%8C%E8%AF%81.md) |
 | 2026-12-18 | GRAIL (GRAL) 完成公开发行募资：预计净筹资约 3.286 亿美元 | GRAIL, Inc. (SEC Form 8-K) | 1 | 有来源缺口 | [查看导读](GRAIL%20%28GRAL%29%20%E5%AE%8C%E6%88%90%E5%85%AC%E5%BC%80%E5%8F%91%E8%A1%8C%E5%8B%9F%E8%B5%84%EF%BC%9A%E9%A2%84%E8%AE%A1%E5%87%80%E7%AD%B9%E8%B5%84%E7%BA%A6%203.286%20%E4%BA%BF%E7%BE%8E%E5%85%83.md) |
 | 2026-12-17 | Anew Labs 湿实验 RL 闭环：近 1T 参数 AnewMind 从头设计环肽与 HTRF … | Anew Labs 官方技术博客 | 2 | 有来源缺口 | [查看导读](Anew%20Labs%20%E6%B9%BF%E5%AE%9E%E9%AA%8C%20RL%20%E9%97%AD%E7%8E%AF%EF%BC%9A%E8%BF%91%201T%20%E5%8F%82%E6%95%B0%20AnewMind%20%E4%BB%8E%E5%A4%B4%E8%AE%BE%E8%AE%A1%E7%8E%AF%E8%82%BD%E4%B8%8E%20HTRF%20%E5%AE%9E%E6%B5%8B%E9%AA%8C%E8%AF%81.md) |

@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 78 | 37 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 45 | 67 | 37 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 46 | 68 | 38 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 29 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 30 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -34,6 +34,7 @@
 | Discovery Loop | [X](https://x.com/DiscoLoopAI) | [查看档案](companies/Discovery%20Loop.md) |
 | Ezra Erives | [arXiv](https://arxiv.org/search/?searchtype=author&query=Erives%2C+Ezra) | [查看档案](people/Ezra%20Erives.md) |
 | facebook (AI at Meta) | [Hugging Face](https://huggingface.co/facebook) | [查看档案](companies/facebook%20%28AI%20at%20Meta%29.md) |
+| Formal Conjectures | [web](https://google-deepmind.github.io/formal-conjectures/) | [查看档案](companies/Formal%20Conjectures.md) |
 | FrontierCS | [website](https://frontier-cs.org/) | [查看档案](companies/FrontierCS.md) |
 | FrontierCS | [github](https://github.com/FrontierCS) | [查看档案](companies/FrontierCS.md) |
 | Game2Player | [GitHub Pages](https://game2player.github.io/) | [查看档案](companies/Game2Player.md) |
@@ -169,6 +170,7 @@
 | Elorian | [机构官网](https://elorian.ai/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | — | [查看档案](companies/Elorian.md) |
 | facebook (AI at Meta) | [Hugging Face](https://huggingface.co/facebook) | [facebook/universal-brain-base](https://huggingface.co/facebook/universal-brain-base) | 1 | 1 | 3 | — | [查看档案](companies/facebook%20%28AI%20at%20Meta%29.md) |
 | facebookresearch | [github](https://github.com/facebookresearch) | [facebookresearch/universal-brain: Universal B…](https://github.com/facebookresearch/universal-brain) | 1 | 1 | 3 | Meta Research 官方 GitHub | [查看档案](companies/facebookresearch.md) |
+| Formal Conjectures | [web](https://google-deepmind.github.io/formal-conjectures/) | [google-deepmind/formal-conjectures — A collec…](https://github.com/google-deepmind/formal-conjectures) | 1 | 1 | 0 | 项目文档与浏览门户 | [查看档案](companies/Formal%20Conjectures.md) |
 | FrontierCS | [website](https://frontier-cs.org/)、[github](https://github.com/FrontierCS) | [Delete the Paper, Beat the Authors: Introduci…](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) +2 | 1 | 3 | 1 | 实时更新模型 FCI、通过率与单次运行成本 托管 FrontierCS 与 FrontierCS-2 基准仓库 | [查看档案](companies/FrontierCS.md) |
 | G2i | [Website](https://www.g2i.ai/) | [AI Skills Augmentation: Data Sample Dataset a…](https://www.g2i.ai/research/ai-skills-augmentation) +1 | 1 | 2 | 3 | — | [查看档案](companies/G2i.md) |
 | Game2Player | [GitHub Pages](https://game2player.github.io/) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) | 1 | 1 | 2 | 项目官网（关联 GitHub 代码仓库与 Hugging Face 模型集合） | [查看档案](companies/Game2Player.md) |
@@ -208,7 +210,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [official\_site](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) +2 | 2 | 3 | 3 | — | [查看档案](funds/a16z.md) |
+| a16z | [web](https://a16z.com/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) +2 | 2 | 3 | 3 | 发行机构官网 | [查看档案](funds/a16z.md) |
 | Conviction | [website](https://www.conviction.com/) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 5 | — | [查看档案](funds/Conviction.md) |
 | Fifth Down Capital | [Official Website](https://fifthdown.com/) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | 由 Andrew Spellman 创立的投资机构，Pre-revenue 阶段即投资 Databento 并领投其 2026 年 11 月… | [查看档案](funds/Fifth%20Down%20Capital.md) |
 | Radical Ventures | [Official Site](https://radical.vc/) | [Our Investment in Discovery Loop](https://radical.vc/articles/our-investment-in-discovery-loop/) | 1 | 1 | 2 | AI 专项风险投资基金，由 Layer 6 两位联合创始人创办 | [查看档案](funds/Radical%20Ventures.md) |
@@ -228,7 +230,7 @@
 | Carnegie Mellon University (CMU) | [official](https://www.cmu.edu/) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | Cléo 联合发布高校之一 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
 | Forbes Australia | [web](https://www.forbes.com.au/) | [Mercor and Micro1 billionaire CEOs clash over…](https://www.forbes.com.au/news/innovation/mercor-and-micro1-billionaire-ceos-clash-over-selling-ai-training-data-to-china/) | 1 | 1 | 4 | — | [查看档案](labs/Forbes%20Australia.md) |
 | GalilAI Group | [GitHub](https://github.com/galilai-group) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 布朗大学Randall Balestriero团队官方GitHub开源组织。 • 托管prh-proof（柏拉图表征定理证明与345组实… | [查看档案](labs/GalilAI%20Group.md) |
-| Google DeepMind | [Web](https://deepmind.google/) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) +3 | 4 | 4 | 7 | — | [查看档案](labs/Google%20DeepMind.md) |
+| Google DeepMind | [Web](https://deepmind.google/)、[github](https://github.com/google-deepmind) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) +4 | 5 | 5 | 7 | 官方开源组织 | [查看档案](labs/Google%20DeepMind.md) |
 | Griffith University | [机构官网](https://www.griffith.edu.au/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBen… | [查看档案](labs/Griffith%20University.md) |
 | Handshake-AI-Research | [GitHub](https://github.com/Handshake-AI-Research) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +1 | 1 | 2 | 2 | 含 VIALS 开源仓库。 | [查看档案](labs/Handshake-AI-Research.md) |
 | Hazy Research | [Web](https://hazyresearch.stanford.edu/) | [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 1 | 1 | 2 | 一手研究博文发布机构官网 | [查看档案](labs/Hazy%20Research.md) |

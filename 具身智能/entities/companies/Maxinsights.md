@@ -3,11 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Maxinsights 官方社交媒体发布通道
+- 定位与说明：Maxinsights 公司官方网站。 Maxinsights 官方 LinkedIn 主页。
 - 关联账号与官方入口：
   - X / Twitter (@MaxinsightsAI)（Maxinsights）：[账号主页](https://x.com/MaxinsightsAI) · 登记对象 `digest-publisher-861590d67bba620e17e4051d` — Maxinsights 官方社交媒体发布通道
-  - linkedin（Maxinsights）：[账号主页](https://www.linkedin.com/company/maxinsights-ai/) · 登记对象 `digest-publisher-539fbfafe05d60808873f77e`
-  - web（Maxinsights）：[机构／作者主页](https://www.maxinsights.ai/) · 登记对象 `digest-publisher-0119e3c0582045cad3b4a0e1`
+  - linkedin（Maxinsights）：[账号主页](https://www.linkedin.com/company/maxinsights-ai/) · 登记对象 `digest-publisher-539fbfafe05d60808873f77e` — Maxinsights 官方 LinkedIn 主页。
+  - web（Maxinsights）：[机构／作者主页](https://www.maxinsights.ai/) · 登记对象 `digest-publisher-0119e3c0582045cad3b4a0e1` — Maxinsights 公司官方网站。
 
 <!-- curated-profile:begin -->
 ## 0. 核心商业模式、经营账本与官方文献目录（Curated Dossier）

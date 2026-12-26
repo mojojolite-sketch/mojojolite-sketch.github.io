@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：官方代码与项目入口
+- 定位与说明：开源代码与机器人项目组织入口
 - 关联账号与官方入口：
-  - github（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1` — 官方代码与项目入口
+  - github（HorizonRobotics (GitHub)）：[账号主页](https://github.com/HorizonRobotics) · 登记对象 `digest-publisher-f6ce2ee6ea72265c97e862b1` — 开源代码与机器人项目组织入口
   - web（Horizon Robotics）：[机构／作者主页](https://www.horizon.auto/) · 登记对象 `digest-publisher-e83ce7bc5a68294c63f220d5`
 
 <!-- curated-profile:begin -->
@@ -115,6 +115,17 @@
 - HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)（Horizon Robotics）· [原站](https://arxiv.org/abs/2605.15336) · [本地原件](../../../../raw/4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa) · 版本 `digest-material-4ac95b345be2ca6e8b930bb01a855be77c2261baf9d51344f90d54e4cf627baa@2`
   > 【信源巡检核心摘要】 Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。 — 原文提取
 
+### [Progress-Think：面向视觉-语言导航的语义进度推理框架](../../blogs/Progress-Think%EF%BC%9A%E9%9D%A2%E5%90%91%E8%A7%86%E8%A7%89-%E8%AF%AD%E8%A8%80%E5%AF%BC%E8%88%AA%E7%9A%84%E8%AF%AD%E4%B9%89%E8%BF%9B%E5%BA%A6%E6%8E%A8%E7%90%86%E6%A1%86%E6%9E%B6.md)
+
+2026-04-14 · 来源：Horizon Robotics · arXiv:2511.17097 · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/Progress-Think%EF%BC%9A%E9%9D%A2%E5%90%91%E8%A7%86%E8%A7%89-%E8%AF%AD%E8%A8%80%E5%AF%BC%E8%88%AA%E7%9A%84%E8%AF%AD%E4%B9%89%E8%BF%9B%E5%BA%A6%E6%8E%A8%E7%90%86%E6%A1%86%E6%9E%B6.md) · [微信原件](../../../../raw/48db28275f17a74234a08d5ff7640348253db844888713f22030c332275d0eaa) · 固定版本 `digest-material-48db28275f17a74234a08d5ff7640348253db844888713f22030c332275d0eaa@1`
+
+关联一手材料：
+
+- Progress-Think: Semantic Progress Reasoning for Vision-Language Navigation（HorizonRobotics RobotLab）· [原站](https://arxiv.org/abs/2511.17097) · [本地原件](../../../../raw/ffe3c4035d012a22cb95e6b13f56ed974f1ffdfcf4475b874aaf3f9d76a35dfd) · 版本 `digest-material-ffe3c4035d012a22cb95e6b13f56ed974f1ffdfcf4475b874aaf3f9d76a35dfd@1`
+  > Abstract:Vision-Language Navigation requires agents to act coherently over long horizons by understanding not only local visual context but also how far they have advanced within a multi-step instruction. — 原文提取
+
 
 ## 4. 研究问题与待核查争议（Questions & Open Debates）
 
@@ -141,3 +152,4 @@
 - [《HorizonRobotics/RoboOrchardSim（地平线 RoboOrchard 具身仿真套件与 InstructMove 基准开源库）》](../../blogs/HorizonRobotics_RoboOrchardSim%EF%BC%88%E5%9C%B0%E5%B9%B3%E7%BA%BF%20RoboOrchard%20%E5%85%B7%E8%BA%AB%E4%BB%BF%E7%9C%9F%E5%A5%97%E4%BB%B6%E4%B8%8E%20InstructMove%20%E5%9F%BA%E5%87%86%E5%BC%80%E6%BA%90%E5%BA%93%EF%BC%89.md)：已穿透核查 GitHub 上游仓库 HorizonRobotics/RoboOrchardSim、Hugging Face 资产数据集 HorizonRobotics/robo\_orchard\_sim\_assets、上游 arXiv 论文（2608.22990，2026-08-24 提交）及地平线官方技术解读（2026-09-23），确认该仓库以 Apache-2.0 协议开源，采用 Python 3.11 + Isaac Sim 5.1.0 + Isaac Lab + cuRobo v0.7.6 技术栈，承载 InstructMove 指令跟随评测基准与 MCAP 专家轨迹合成管线。
 - [《Ego4WAM：当人类数据迈向百万小时，探索数据时长之外真正值得 scaling 的关键维度》](../../blogs/Ego4WAM%EF%BC%9A%E5%BD%93%E4%BA%BA%E7%B1%BB%E6%95%B0%E6%8D%AE%E8%BF%88%E5%90%91%E7%99%BE%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%8E%A2%E7%B4%A2%E6%95%B0%E6%8D%AE%E6%97%B6%E9%95%BF%E4%B9%8B%E5%A4%96%E7%9C%9F%E6%AD%A3%E5%80%BC%E5%BE%97%20scaling%20%E7%9A%84%E5%85%B3%E9%94%AE%E7%BB%B4%E5%BA%A6.md)：已穿透微信二手编译稿（human five），完整核查并归档复旦大学（吴祖煊、孙志浩）与地平线（苏志忠、王新疆、刘流等）发表的一手论文《Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?》（arXiv:2609.40341）、项目主页（https://sunzhihao18.github.io/Ego4WAM/）与 HuggingFace 模型库（HorizonRobotics/Ego4WAM），提取完整实验表（Table 1、Table 2、Figure 5 及 Piper 双臂真机 6 项任务数据），并结合本工作台具身智能与 AI 训练数据证据链深度回应用户关于「Minimal 真机数据下砸海量人类数据与海量人类仿真数据的泛化边界」追问。
 - [《HoloMotion-1 Technical Report: Humanoid Whole-Body Motion Foundation Model via Hybrid Video & MoCap Corpus (arXiv:2605.15336)》](../../blogs/HoloMotion-1%20Technical%20Report_%20Humanoid%20Whole-Body%20Motion%20Foundation%20Model%20via%20Hybrid%20Video%20%26%20MoCap%20Corpus%20%28ar.md)：Horizon Robotics 发布人形机器人全身运动追踪基础模型 HoloMotion-1 技术报告（https://arxiv.org/abs/2605.15336）并开源训练与仿真套件 https://github.com/HorizonRobotics/HoloMotion 及生成式 3D 物理世界引擎 https://github.com/HorizonRobotics/EmbodiedGen 。采用稀疏混合专家（Sparse MoE Transformer）骨干网络，结合海量野外人类视频三维重建轨迹与…
+- [《Progress-Think：面向视觉-语言导航的语义进度推理框架》](../../blogs/Progress-Think%EF%BC%9A%E9%9D%A2%E5%90%91%E8%A7%86%E8%A7%89-%E8%AF%AD%E8%A8%80%E5%AF%BC%E8%88%AA%E7%9A%84%E8%AF%AD%E4%B9%89%E8%BF%9B%E5%BA%A6%E6%8E%A8%E7%90%86%E6%A1%86%E6%9E%B6.md)：原巡检 URL 为项目静态动图 progress-think.gif，已穿透至对应 arXiv:2511.17097v2 HTML 全文（2025 年 11 月 21 日首次提交，2026 年 4 月 14 日修订）核对架构与 Table 1/2/3 实测指标。

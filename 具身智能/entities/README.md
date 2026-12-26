@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 301 | 184 | 137 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 206 | 353 | 180 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 301 | 186 | 139 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 207 | 355 | 182 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 111 | 152 | 105 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 155 | 108 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -110,6 +110,7 @@
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
 | Mufan Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Mufan) | [查看档案](people/Mufan%20Shi.md) |
+| MuJoCo | [web](https://mujoco.org/) | [查看档案](companies/MuJoCo.md) |
 | Nan Min | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Min%2C+Nan) | [查看档案](people/Nan%20Min.md) |
 | Nature Will (自然意志) | [Official Website](https://www.naturewill.com/) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | Nature Will (自然意志) | [YouTube](https://www.youtube.com/channel/UC862ODFOVARM3ezMXHFDDfw) | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
@@ -124,7 +125,7 @@
 | PrismaX | [X](https://x.com/PrismaXai) | [查看档案](companies/PrismaX.md) |
 | Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [查看档案](people/Pulkit%20Agrawal.md) |
 | Qian Wang (王潜) | [Personal / arXiv Author](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) | [查看档案](people/Qian%20Wang%20%28%E7%8E%8B%E6%BD%9C%29.md) |
-| Qiayuan Liao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) | [查看档案](people/Qiayuan%20Liao.md) |
+| Qiayuan Liao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan) | [查看档案](people/Qiayuan%20Liao.md) |
 | Qiyang Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Qiyang) | [查看档案](people/Qiyang%20Li.md) |
 | Ray Muxin Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Ray) | [查看档案](people/Ray%20Muxin%20Liu.md) |
 | RLinf | [website](https://rlinf.org/en/) | [查看档案](companies/RLinf.md) |
@@ -379,7 +380,7 @@
 | Ping Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Ping) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](people/Ping%20Luo.md) |
 | Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) | 1 | 1 | 2 | MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。 | [查看档案](people/Pulkit%20Agrawal.md) |
 | Qian Wang (王潜) | [Personal / arXiv Author](https://arxiv.org/search/cs?searchtype=author&query=Wang%2C+Qian) | [ManipArena: Comprehensive Real-world Evaluati…](https://arxiv.org/abs/2603.28545) | 1 | 1 | 3 | 清华大学本硕、USC 博士，自变量机器人创始人兼 CEO。 | [查看档案](people/Qian%20Wang%20%28%E7%8E%8B%E6%BD%9C%29.md) |
-| Qiayuan Liao | [github](https://github.com/qiayuanl)、[arXiv](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan)、[Website](https://qiayuanl.github.io/) | [SuperMimic: Scaling Humanoid Whole-Body Contr…](https://arxiv.org/abs/2610.28480) +3 | 4 | 4 | 8 | UC Berkeley BAIR 核心博士研究员（SuperMimic / BeyondMimic 一作） UC Berkeley BAIR… | [查看档案](people/Qiayuan%20Liao.md) |
+| Qiayuan Liao | [github](https://github.com/qiayuanl)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liao%2C+Qiayuan)、[Website](https://qiayuanl.github.io/) | [SuperMimic: Scaling Humanoid Whole-Body Contr…](https://arxiv.org/abs/2610.28480) +5 | 6 | 6 | 10 | 论文一作 Qiayuan Liao 的 GitHub 账号。 UC Berkeley BAIR / HybridRobotics 博士研究员 | [查看档案](people/Qiayuan%20Liao.md) |
 | Qiyang Li | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Li%2C+Qiyang) | [Robotic Data Inoculation (arXiv:2610.39054v1)](https://arxiv.org/pdf/2610.39054) | 1 | 1 | 1 | UC Berkeley RAIL Lab / BAIR 博士生 | [查看档案](people/Qiyang%20Li.md) |
 | Quanting Xie (Daniel Xie) | [Official Website](https://www.origami-robotics.com/) | [Robotics Experts Discuss Real2Sim2Real and th…](https://www.youtube.com/watch?v=MGs3DC7nwNM) +3 | 1 | 4 | 3 | CMU Robotics Institute 博士出身 | [查看档案](people/Quanting%20Xie%20%28Daniel%20Xie%29.md) |
 | Raghu Raghuram | [Substack](https://substack.com/@raghuraghuram1) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +1 | 3 | 2 | 6 | 前 VMware CEO，现 a16z 普通合伙人。 | [查看档案](people/Raghu%20Raghuram.md) |
@@ -578,8 +579,8 @@
 | Goodfire AI | [公司官网](https://www.goodfire.ai/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 旧金山AI机械可解释性（Mechanistic Interpretability）独角兽（2026年2月完成1.5亿美元B轮融资，估值12.… | [查看档案](companies/Goodfire%20AI.md) |
 | Google | [website](https://developers.googleblog.com/) | [Gemini 4 Argon for Robotics](https://developers.googleblog.com/gemini-4-argon-for-robotics/) | 1 | 1 | 2 | 覆盖 Gemini 机器人控制与 Real2Sim 官方工程披露 | [查看档案](companies/Google.md) |
 | HII (Huntington Ingalls Industries) | [公司官网](https://www.hii.com/) | [HII Signs Performance-based Production Agreem…](https://www.hii.com/news/hii-signs-performance-based-production-agreements-with-path-robotics-and-graymatter-robotics) | 1 | 1 | 2 | 美国最大军用造船企业（NYSE: HII），HYPR高产能生产机器人项目主导方。 | [查看档案](companies/HII%20%28Huntington%20Ingalls%20Industries%29.md) |
-| Horizon Robotics | [web](https://www.horizon.auto/)、[github](https://github.com/HorizonRobotics) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +5 | 5 | 6 | 8 | 官方代码与项目入口 | [查看档案](companies/Horizon%20Robotics.md) |
-| HorizonRobotics RobotLab | [web](https://horizonrobotics.github.io/robot_lab/main/index.html) | [InstructMove: A Text-Indispensable Benchmark …](https://arxiv.org/abs/2608.22990) | 1 | 1 | 1 | — | [查看档案](companies/HorizonRobotics%20RobotLab.md) |
+| Horizon Robotics | [web](https://www.horizon.auto/)、[github](https://github.com/HorizonRobotics) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) +6 | 6 | 7 | 8 | 开源代码与机器人项目组织入口 | [查看档案](companies/Horizon%20Robotics.md) |
+| HorizonRobotics RobotLab | [web](https://horizonrobotics.github.io/robot_lab/main/index.html) | [InstructMove: A Text-Indispensable Benchmark …](https://arxiv.org/abs/2608.22990) +1 | 2 | 2 | 1 | 地平线机器人研究团队主页 | [查看档案](companies/HorizonRobotics%20RobotLab.md) |
 | Huawei | [机构官网](https://www.huawei.com/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | — | [查看档案](companies/Huawei.md) |
 | huggingface | [GitHub](https://github.com/huggingface) | [SmolVLA: A vision-language-action model for a…](https://arxiv.org/abs/2506.01844) | 1 | 1 | 1 | 发布 SmolVLA 与 LeRobot 社区数据集生态 | [查看档案](companies/huggingface.md) |
 | HumanoidMegaHub | [Official Website](https://www.humanoidmegahub.com/) | [Physical Intelligence wants a \$20 billion val…](https://www.humanoidmegahub.com/news/physical-intelligence-wants-a-20-billion-valuation-and-has-zero-revenue-heres-th) | 1 | 1 | 2 | 汇总追踪 Bloomberg 融资报道及部署伙伴公开信息 | [查看档案](companies/HumanoidMegaHub.md) |
@@ -599,7 +600,7 @@
 | Machenta | [Official Website](https://machenta.com/)、[X](https://x.com/Machenta_) | [Introducing Instant Robot Learning \| Machenta](https://machenta.com/blog/instant-robot-learning) +1 | 4 | 2 | 7 | Vision-Demo-Action (VDA) 模型发布方 Machenta 官方发布账号 | [查看档案](companies/Machenta.md) |
 | MakerMods | [official\_website](https://www.makermods.ai/) | [MakerMods Physical AI Infrastructure](https://www.makermods.ai/) | 1 | 1 | 3 | 由Founders, Inc.支持，Metal Arm文档按MIT开源 | [查看档案](companies/MakerMods.md) |
 | Maniformer (觅蜂科技) | [机构官网](https://www.maniformer.ai/) | [\[2609.16684\] MEgoVista: Multi-view Ego-aware …](https://arxiv.org/abs/2609.16684) +1 | 1 | 2 | 2 | 上海觅蜂具身智能科技有限公司（Maniformer）。 | [查看档案](companies/Maniformer%20%28%E8%A7%85%E8%9C%82%E7%A7%91%E6%8A%80%29.md) |
-| Maxinsights | [web](https://www.maxinsights.ai/)、[X / Twitter (@MaxinsightsAI)](https://x.com/MaxinsightsAI)、[linkedin](https://www.linkedin.com/company/maxinsights-ai/) | [CORRECTING and REPLACING Waymo, Google and Mi…](https://www.businesswire.com/news/home/20261022672609/en/) +7 | 7 | 8 | 10 | Maxinsights 官方社交媒体发布通道 | [查看档案](companies/Maxinsights.md) |
+| Maxinsights | [web](https://www.maxinsights.ai/)、[X / Twitter (@MaxinsightsAI)](https://x.com/MaxinsightsAI)、[linkedin](https://www.linkedin.com/company/maxinsights-ai/) | [CORRECTING and REPLACING Waymo, Google and Mi…](https://www.businesswire.com/news/home/20261022672609/en/) +7 | 7 | 8 | 10 | Maxinsights 公司官方网站。 Maxinsights 官方 LinkedIn 主页。 | [查看档案](companies/Maxinsights.md) |
 | Mecka | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mecka.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
@@ -611,6 +612,7 @@
 | Modal | [Official Site](https://modal.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | — | [查看档案](companies/Modal.md) |
 | Mohamad Louai Shehab | [Official Website](https://voxel51.com/blog) | [How Much Data Does Your Robot Policy Actually…](https://voxel51.com/blog/robot-policy-training-data) | 1 | 1 | 6 | 密歇根大学机器人系博士后，Voxel51 特邀机器人技术作者 | [查看档案](companies/Mohamad%20Louai%20Shehab.md) |
 | Momenta | [机构官网](https://www.momenta.ai/) | [MOMENTA GLOBAL LIMITED 全球发售招股章程](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0629/2026062900057.pdf) | 1 | 1 | 2 | • 自动驾驶解决方案商，港股主板上市（6880.HK）。 • 提供量产智驾与Robotaxi全栈软件算法及Adaptor工具链。 • 202… | [查看档案](companies/Momenta.md) |
+| MuJoCo | [web](https://mujoco.org/) | [google-deepmind/mujoco — Multi-Joint dynamics…](https://github.com/google-deepmind/mujoco) | 1 | 1 | 0 | 官方门户与 WebAssembly 体验入口 | [查看档案](companies/MuJoCo.md) |
 | Nature Will (自然意志) | [Official Website](https://www.naturewill.com/)、[X](https://x.com/naturewill)、[YouTube](https://www.youtube.com/channel/UC862ODFOVARM3ezMXHFDDfw) | [Natura-1: The Will to Act (Technical Report N…](https://www.naturewill.com/blog/natura-1) +6 | 3 | 7 | 12 | Nature Will 官方门户入口 官方 X 发布账号 (@naturewill) 官方真机实验视频频道 | [查看档案](companies/Nature%20Will%20%28%E8%87%AA%E7%84%B6%E6%84%8F%E5%BF%97%29.md) |
 | NEURA Robotics | [Official Website](https://neura-robotics.com/) | [NEURA Robotics Announces Record Series C of u…](https://neura-robotics.com/record-series-c/) +10 | 2 | 11 | 4 | 总部位于德国 Metzingen，创始人兼 CEO David Reger。 | [查看档案](companies/NEURA%20Robotics.md) |
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
@@ -743,7 +745,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[official\_site](https://a16z.com/) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +4 | 5 | 5 | 10 | — | [查看档案](funds/a16z.md) |
+| a16z | [Podcast](https://feeds.simplecast.com/JGE3yC0V)、[web](https://a16z.com/) | [Investing in Eka Robotics](https://a16z.com/investing-in-eka-robotics/) +4 | 5 | 5 | 10 | 发行机构官网 | [查看档案](funds/a16z.md) |
 | a16z News | [substack](https://www.a16z.news/) | [Investing in Eka Robotics - by Raghu Raghuram…](https://www.a16z.news/p/investing-in-eka-robotics) +3 | 5 | 4 | 10 | — | [查看档案](funds/a16z%20News.md) |
 | Creandum | [Official Website](https://creandum.com/)、[X](https://x.com/creandum) | [Backing Machenta: the era of Instant Robot Le…](https://creandum.com/stories/backing-machenta/) | 2 | 1 | 3 | 联合领投 Machenta \$40M 种子轮的欧洲风险投资机构 欧洲早期风险投资机构 Creandum 官方社交媒体 | [查看档案](funds/Creandum.md) |
 | cyber·Fund | [Official Website](https://cyber.fund/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) | 1 | 1 | 1 | — | [查看档案](funds/cyber%C2%B7Fund.md) |
@@ -783,7 +785,7 @@
 | Carnegie Mellon University (CMU) | [official](https://www.cmu.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +4 | 5 | 5 | 9 | Cléo 联合发布高校之一 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
 | Case Western Reserve University | [高校官网](https://case.edu/) | [Robot Wizards \| Think magazine \| Case Western…](https://case.edu/think/fall2021/robot-wizards.html) | 1 | 1 | 2 | Path Robotics创始团队学术孵化基地（Sears think\[box\]）。 | [查看档案](labs/Case%20Western%20Reserve%20University.md) |
 | CASIA | [Official Site](http://www.ia.cas.cn/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | NLPR 实验室为 DynVLA 第一署名学术机构 | [查看档案](labs/CASIA.md) |
-| CMU Pathak Research Group | [web](https://www.ri.cmu.edu/robotics-groups/pathak-research-group/) | [COWBOY: A Scalable Sim-to-Real Framework for …](https://arxiv.org/abs/2610.28948v1) | 1 | 1 | 2 | — | [查看档案](labs/CMU%20Pathak%20Research%20Group.md) |
+| CMU Pathak Research Group | [web](https://www.ri.cmu.edu/robotics-groups/pathak-research-group/) | [COWBOY: A Scalable Sim-to-Real Framework for …](https://arxiv.org/abs/2610.28948v1) | 1 | 1 | 2 | 原巡检来源入口 | [查看档案](labs/CMU%20Pathak%20Research%20Group.md) |
 | Computer History Museum | [museum\_archive](https://www.computerhistory.org/) | [MH-1 (Handyman)](https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/292/1271) | 1 | 1 | 3 | 保存MH-1等早期计算机控臂史料 | [查看档案](labs/Computer%20History%20Museum.md) |
 | CoRL (Conference on Robot Learning) | [Official Conference Site](https://www.corl.org/) | [CoRL 2026 - Early Career Keynotes (Prof. Nega…](https://www.corl.org/program/early-career-keynotes) | 1 | 1 | 2 | 发布大会 Keynote 与主会日程。 | [查看档案](labs/CoRL%20%28Conference%20on%20Robot%20Learning%29.md) |
 | CoRL Proceedings (Conference on Robot Learning · OpenReview / PMLR) | [机构官网 · 同行评议论文集](https://proceedings.mlr.press/) | [CoRL 2026 Conference Proceedings (10th Annual…](https://openreview.net/group?id=robot-learning.org%2FCoRL%2F2026%2FConference) | 1 | 1 | 0 | — | [查看档案](labs/CoRL%20Proceedings%20%28Conference%20on%20Robot%20Learning%20%C2%B7%20OpenReview%20_%20PMLR%29.md) |
@@ -797,7 +799,7 @@
 | Fudan Vision and Learning Lab | [机构官网](https://fudan-vl.github.io/) | [Ego4WAM: What Matters When Scaling Egocentric…](https://arxiv.org/abs/2609.40341) | 1 | 1 | 1 | • 复旦大学计算机科学技术学院视觉与学习实验室（由姜育刚、吴祖煊等教授领衔），聚焦视频理解、多模态大模型与具身世界—动作模型（WAM）。 •… | [查看档案](labs/Fudan%20Vision%20and%20Learning%20Lab.md) |
 | Gasgoo Auto News | [Official Website](https://autonews.gasgoo.com/) | [Seeds \| PHYMI Closes Nearly \$100 Million Seed…](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) | 1 | 1 | 2 | 刊载 PHYMI 种子轮融资与技术栈披露 | [查看档案](labs/Gasgoo%20Auto%20News.md) |
 | GITEX GLOBAL | [official\_website](https://www.gitex.com/) | [GITEX GLOBAL 2026 官方演讲者名录与主舞台议程（张正涛、詹亮飞）](https://www.gitex.com/speakers-2026) | 1 | 1 | 3 | 迪拜展会主舞台与演讲者信息权威源 | [查看档案](labs/GITEX%20GLOBAL.md) |
-| Google DeepMind | [GitHub](https://github.com/google-deepmind)、[Web](https://deepmind.google/) | [RT-2: Vision-Language-Action Models Transfer …](https://arxiv.org/abs/2307.15818) +4 | 4 | 5 | 11 | RT-2 发布主体 | [查看档案](labs/Google%20DeepMind.md) |
+| Google DeepMind | [github](https://github.com/google-deepmind)、[Web](https://deepmind.google/) | [RT-2: Vision-Language-Action Models Transfer …](https://arxiv.org/abs/2307.15818) +5 | 5 | 6 | 11 | 官方开源组织 | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [Official Website](https://research.google/) | [Hidden Technical Debt in Machine Learning Sys…](https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf) +1 | 2 | 2 | 4 | Google Research 机构官方网站 | [查看档案](labs/Google%20Research.md) |
 | Harvard Kempner Institute | [研究机构官网](https://kempnerinstitute.harvard.edu/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Art… | [查看档案](labs/Harvard%20Kempner%20Institute.md) |
 | HKU MMLab | [Project Website](https://mmlab.hk/egowild2dex) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](labs/HKU%20MMLab.md) |
@@ -857,6 +859,7 @@
 | TsinghuaC3I | [GitHub](https://github.com/TsinghuaC3I) | [HandsOn: A Large-Scale Simulation Benchmark f…](https://arxiv.org/abs/2610.26765) +7 | 3 | 8 | 11 | 联合自然意志维护 HandsOn 基准仓库与统一榜单流水线 | [查看档案](labs/TsinghuaC3I.md) |
 | UC Berkeley AUTOLab | [Web](https://autolab.berkeley.edu/) | [Robo-DM: Data Management For Large Robot Data…](https://arxiv.org/abs/2505.15558v1) | 1 | 1 | 3 | — | [查看档案](labs/UC%20Berkeley%20AUTOLab.md) |
 | UC Berkeley Automation | [Official Website](https://berkeleyautomation.github.io/) | [VABAR: A Variational Automation Benchmark for…](https://arxiv.org/abs/2611.06881) | 1 | 1 | 1 | — | [查看档案](labs/UC%20Berkeley%20Automation.md) |
+| UC Berkeley Hybrid Robotics | [web](https://hybridrobotics.github.io/) | [2610.09117](https://arxiv.org/abs/2610.09117) +1 | 2 | 2 | 2 | UC Berkeley Hybrid Robotics 实验室主页。 | [查看档案](labs/UC%20Berkeley%20Hybrid%20Robotics.md) |
 | UC Berkeley Hybrid Robotics Lab | [web](https://hybrid-robotics.berkeley.edu/) | [SuperMimic Official Project Page & Compute Ac…](https://supermimic.github.io/) | 2 | 1 | 5 | — | [查看档案](labs/UC%20Berkeley%20Hybrid%20Robotics%20Lab.md) |
 | UCSB Geometric Intelligence Lab | [实验室官网](https://geometric-intelligence.github.io/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 加州大学圣塔芭芭拉分校（UCSB）Nina Miolane副教授领导的几何智能实验室，专注微分几何、流形学习与神经网络表征形状分析。 | [查看档案](labs/UCSB%20Geometric%20Intelligence%20Lab.md) |
 | University of Southern California | [Official University Site](https://www.usc.edu/) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) +1 | 2 | 2 | 7 | USC Viterbi / iLab 团队主导该 AISTATS 2026 论文。 | [查看档案](labs/University%20of%20Southern%20California.md) |
