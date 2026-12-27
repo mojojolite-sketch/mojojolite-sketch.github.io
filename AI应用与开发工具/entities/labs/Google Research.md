@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Google Research 官方 GitHub 组织入口 Google Research 机构官方网站
+- 定位与说明：Google Research 官方 GitHub 组织入口 早期论文代表发布主体入口
 - 关联账号与官方入口：
   - GitHub（Google Research (GitHub)）：[账号主页](https://github.com/google-research) · 登记对象 `digest-publisher-a82f47dd4141aa25e3edbe03` — Google Research 官方 GitHub 组织入口
-  - Official Website（Google Research）：[机构／作者主页](https://research.google/) · 登记对象 `digest-publisher-f93f00b36746f670fa74167d` — Google Research 机构官方网站
+  - Official Site（Google Research）：[机构／作者主页](https://research.google/) · 登记对象 `digest-publisher-f93f00b36746f670fa74167d` — 早期论文代表发布主体入口
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 

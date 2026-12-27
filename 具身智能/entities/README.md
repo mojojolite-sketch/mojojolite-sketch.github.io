@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 305 | 185 | 139 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 210 | 356 | 183 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 306 | 186 | 140 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 210 | 357 | 184 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 154 | 107 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 155 | 108 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -106,7 +106,7 @@
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
-| microagi | [web](https://www.microagi.ai/) | [查看档案](companies/microagi.md) |
+| MicroAGI | [web](https://www.microagi.ai/) | [查看档案](companies/MicroAGI.md) |
 | Mohan Kumar Srirama | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Srirama%2C+Mohan) | [查看档案](people/Mohan%20Kumar%20Srirama.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
@@ -380,6 +380,7 @@
 | Pete Florence | [web](https://www.peteflorence.com/) | [The High-Stakes Infrastructure Problems That …](https://generalistai.com/blog/gen-1.5) | 1 | 1 | 2 | MIT CSAIL 博士，前 Google DeepMind 高级研究科学家（IBC、RT-2、PaLM-E 核心作者） | [查看档案](people/Pete%20Florence.md) |
 | Peter Stone | [个人学术主页](https://www.cs.utexas.edu/~pstone/) | [CoRL 2026 (10th Conference on Robot Learning,…](https://www.corl.org/program) | 1 | 1 | 3 | UT Austin 计算机系讲席教授、Texas Robotics 主任、Sony AI 执行董事，CoRL 2026 炉边对谈主持人。 | [查看档案](people/Peter%20Stone.md) |
 | Peter Toth | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Toth%2C+Peter) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) | 1 | 1 | 1 | — | [查看档案](people/Peter%20Toth.md) |
+| Peter Welinder | [X](https://x.com/npew) | [Peter Welinder (@npew): Automating the roboti…](https://x.com/npew/status/2136595923979604240) | 1 | 1 | 3 | 一手观点发布账号 | [查看档案](people/Peter%20Welinder.md) |
 | Pieter Abbeel | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Abbeel%2C+Pieter) | [Flow Policy Gradients for Robot Control (FPO+…](https://arxiv.org/abs/2602.02481) | 1 | 1 | 0 | UC Berkeley EECS 教授（BAIR 联合主任）、Covariant 联合创始人、Amazon FAR 核心领军研究者；深度强化… | [查看档案](people/Pieter%20Abbeel.md) |
 | Ping Luo | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luo%2C+Ping) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](people/Ping%20Luo.md) |
 | Pulkit Agrawal | [Official](https://people.csail.mit.edu/pulkitag/) | [Actuate 26 \| Force Intelligence: A Path to Ge…](https://www.youtube.com/watch?v=42TLt69ajes) | 1 | 1 | 2 | MIT CSAIL Improbable AI Lab 负责人，计算感官运动与力感知操作研究者。 | [查看档案](people/Pulkit%20Agrawal.md) |
@@ -613,7 +614,7 @@
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
-| microagi | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/microagi.md) |
+| MicroAGI | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/MicroAGI.md) |
 | mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |
@@ -631,7 +632,7 @@
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
 | OMRON | [机构官网](https://www.omron.com/global/en/) | [Omron signs agreement to acquire OnLogic](https://industrial.omron.eu/en/news-discover/news/omron-signs-agreement-to-acquire-onlogic) | 1 | 1 | 2 | • 日本工业自动化公司，覆盖工厂与边缘计算。 • 文章披露收购OnLogic补边缘算力。 • 全球入口本机Akamai拒绝，人工入口待复核。 | [查看档案](companies/OMRON.md) |
-| OpenAI | [官网](https://openai.com/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) +2 | 8 | 3 | 20 | Deployment Safety Hub 发行主体 | [查看档案](companies/OpenAI.md) |
+| OpenAI | [Official Site](https://openai.com/) | [Astranomy: An empirical study of GPT-6 Astra …](https://research.nvidia.com/labs/srl/projects/astranomy/) +3 | 9 | 4 | 23 | 复用库内既有 OpenAI 主体 | [查看档案](companies/OpenAI.md) |
 | OpenRoboto | [Web](https://openroboto.ai/) | [Jev robot control: Jev vs GPT-6 Astra vs GPT-…](https://github.com/openroboto-ai/jev-robot-control) | 1 | 1 | 4 | — | [查看档案](companies/OpenRoboto.md) |
 | openroboto-ai | [GitHub](https://github.com/openroboto-ai) | [Jev robot control: Jev vs GPT-6 Astra vs GPT-…](https://github.com/openroboto-ai/jev-robot-control) | 1 | 1 | 4 | — | [查看档案](companies/openroboto-ai.md) |
 | openvla | [GitHub](https://github.com/openvla) | [OpenVLA: An Open-Source Vision-Language-Actio…](https://arxiv.org/abs/2406.09246) +1 | 2 | 2 | 3 | 开源 7B VLA 权重与 OFT 微调仓 | [查看档案](companies/openvla.md) |
@@ -808,7 +809,7 @@
 | Gasgoo Auto News | [Official Website](https://autonews.gasgoo.com/) | [Seeds \| PHYMI Closes Nearly \$100 Million Seed…](https://autonews.gasgoo.com/articles/news/seeds-phymi-closes-nearly-100-million-seed-round-2097905975184146433) | 1 | 1 | 2 | 刊载 PHYMI 种子轮融资与技术栈披露 | [查看档案](labs/Gasgoo%20Auto%20News.md) |
 | GITEX GLOBAL | [official\_website](https://www.gitex.com/) | [GITEX GLOBAL 2026 官方演讲者名录与主舞台议程（张正涛、詹亮飞）](https://www.gitex.com/speakers-2026) | 1 | 1 | 3 | 迪拜展会主舞台与演讲者信息权威源 | [查看档案](labs/GITEX%20GLOBAL.md) |
 | Google DeepMind | [github](https://github.com/google-deepmind)、[website](https://deepmind.google/) | [RT-2: Vision-Language-Action Models Transfer …](https://arxiv.org/abs/2307.15818) +5 | 5 | 6 | 11 | Google DeepMind 官方 GitHub 组织入口 Google DeepMind 官方主站 | [查看档案](labs/Google%20DeepMind.md) |
-| Google Research | [Official Website](https://research.google/) | [Hidden Technical Debt in Machine Learning Sys…](https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf) +1 | 2 | 2 | 4 | Google Research 机构官方网站 | [查看档案](labs/Google%20Research.md) |
+| Google Research | [Official Site](https://research.google/) | [Hidden Technical Debt in Machine Learning Sys…](https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf) +2 | 3 | 3 | 7 | 早期论文代表发布主体入口 | [查看档案](labs/Google%20Research.md) |
 | Harvard Kempner Institute | [研究机构官网](https://kempnerinstitute.harvard.edu/) | [A Phenomenology of Neural Geometry in Vision-…](https://arxiv.org/abs/2610.20840) | 1 | 1 | 2 | 哈佛大学自然与人工智能研究肯普纳研究所（Kempner Institute for the Study of Natural and Art… | [查看档案](labs/Harvard%20Kempner%20Institute.md) |
 | HKU MMLab | [Project Website](https://mmlab.hk/egowild2dex) | [EgoWild2Dex: Learning Dexterous Robotic Manip…](https://arxiv.org/abs/2609.23755) | 1 | 1 | 1 | — | [查看档案](labs/HKU%20MMLab.md) |
 | HKUST VisGraph (Long Quan Group) | [Academic Homepage](https://cse.hkust.edu.hk/) | [MVSNet: Depth Inference for Unstructured Mult…](https://arxiv.org/abs/1804.02505) | 1 | 1 | 4 | 权龙 VisGraph 实验室与 MVSNet 学术源头所在机构 | [查看档案](labs/HKUST%20VisGraph%20%28Long%20Quan%20Group%29.md) |

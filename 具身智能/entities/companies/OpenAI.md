@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Deployment Safety Hub 发行主体
+- 定位与说明：复用库内既有 OpenAI 主体
 - 关联账号与官方入口：
-  - 官网（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — Deployment Safety Hub 发行主体
+  - Official Site（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — 复用库内既有 OpenAI 主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -24,6 +24,7 @@
 - ← [SB Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SB%20Energy.md) · 供应 / 服务 · PORTS-Pike 8 GW-IT 20年租约（rule_verified/verified）
 - → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+- ← [Peter Welinder](../people/Peter%20Welinder.md) · 任职 / 隶属（rule_verified/verified）
 - ← [John Schulman](../people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
 - ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 供应 / 服务（rule_verified/verified）
 - ← [Baseten](../../../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/entities/companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
@@ -49,6 +50,21 @@
 
 - Introducing OpenAI Voyager and GPT-Ada（OpenAI）· [原站](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596) · [本地原件](../../../../raw/715a8bcc8167705bfdf5d441c19ec6b78c717141f682b85a92e7b21414c0c666) · 版本 `digest-material-715a8bcc8167705bfdf5d441c19ec6b78c717141f682b85a92e7b21414c0c666@1`
   > We’re extending the frontier of AI beyond our lab with OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. — 原文提取
+
+### [Peter Welinder：Agentic Robotics 与自动化机器人工程师的范式转向](../../blogs/Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md)
+
+2026-12-26 · 来源：Peter Welinder (@npew) · X · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md) · [微信原件](../../../../raw/86e577ef4cb7774b086bad6bf06afd527a793bcf53a83c14e90f9aae79319e7f) · 固定版本 `digest-material-86e577ef4cb7774b086bad6bf06afd527a793bcf53a83c14e90f9aae79319e7f@1`
+
+> I thought I had a pretty good idea of how we'd eventually make general-purpose robots work. I didn't expect we'd get there by automating the robotics engineer.
+
+> It's been incredible to see the paradigm shift towards "agentic robotics" over the past six months.
+
+关联一手材料：
+
+- GPT-6 Astra: A new generation of intelligence（OpenAI）· [原站](https://openai.com/index/gpt-6-astra/) · [本地原件](../../../../raw/a5d473e36545f05d2091729b56fee21e14e4b1443c8e55dcae81bb24a6d1f34f) · 版本 `digest-material-a5d473e36545f05d2091729b56fee21e14e4b1443c8e55dcae81bb24a6d1f34f@1`
+  > Update on December 11, 2026: Learn about GPT‑6.3 Astra⁠. — 原文提取
 
 ### [具身进入大仿真时代——基模加仿真（李鹏翼）](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)
 
@@ -160,6 +176,9 @@
 
 - `unavailable`：York Yang 本篇响应 GPT Ada 的英文原文直链未在触发稿或公开检索中定位到（X 平台及 dyna.co/research、dyna.co/news 暂未见该文）；文末引用其前作《硬科技的三道关》X 链（https://x.com/YorkYang5050/status/2098603079784702154）亦受门禁限制无法直抓。正文依据已入库中文译本整理，并交叉核验了 OpenAI Voyager / GPT-Ada（2026-12-21）官方公告及 Dyna 官网历史材料。（关联：[《After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat》](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)）
 - `not_disclosed`：本文未披露 Dyna Robotics 最新部署机器人总台数、单站硬件成本、毛利率、客户续费率，也未披露文末提及的真机与仿真接触物理并排回放实验的量化误差或成功率指标。（关联：[《After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat》](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)）
+- `not_disclosed`：原帖属观点长推，未给出任何定量成功率、延迟、单价或真机基准数据 [线索](https://x.com/npew/status/2136595923979604240)（关联：[《Peter Welinder：Agentic Robotics 与自动化机器人工程师的范式转向》](../../blogs/Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md)）
+- `not_disclosed`：原帖未点名所指 2022 年具体论文标题（本工作台以 arXiv:2209.07753 Code as Policies 作方向锚点） [线索](https://arxiv.org/abs/2209.07753)（关联：[《Peter Welinder：Agentic Robotics 与自动化机器人工程师的范式转向》](../../blogs/Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md)）
+- `not_disclosed`：未披露 OpenAI 内部机器人测试进展、硬件路线或对速度/成本/可靠性的量化收敛节点 [线索](https://x.com/npew/status/2136595923979604240)（关联：[《Peter Welinder：Agentic Robotics 与自动化机器人工程师的范式转向》](../../blogs/Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md)）
 - `unavailable`：李鹏翼小红书原帖《具身进入大仿真时代–基模加仿真》（2026-12-16）未取得公开直链，当前正文源自智猩猩AI 2026-12-17 整理转载；原帖内真机与仿真对比图像未随纯文本入库。（关联：[《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)）
 - `not_disclosed`：原文未披露 GPT-6.3 Astra 生成仿真场景的定量成功率、Token 成本与真机任务对比指标，仅给出复杂场景耗时半天至一天的经验区间。（关联：[《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)）
 - `unavailable`：Yoni Rechtman 原文附带的 Slide Deck 未在归档正文中展开，其中引用 Science Robotics 对比 GPT-3 约 8000 倍数据规模差距的具体换算口径未能直接核验。（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
@@ -180,6 +199,7 @@
 - `not_disclosed`：闭源托管模型（GPT-6 Astra / Codex）服务端内部是否启用未公开系统工具或推理加速策略未予披露，无法将底层模型原生能力与服务端脚手架完全剥离。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 
 - [《After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat》](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)：已完成对 OpenAI Voyager / GPT-Ada（2026-12-21）官方公告与 Dyna Robotics 库内现有档案（Dyna-2、Dyna-2.1、Scaling Customer Deployments、curated profile）的核对；SourceMind（2026-12-27）署名 York Yang 刊发且文末未附英文原链，检索公开网页暂未发现对应英文直链，按 original\_column 收录并在 gaps 中如实保留上游英文链接未定位缺口。
+- [《Peter Welinder：Agentic Robotics 与自动化机器人工程师的范式转向》](../../blogs/Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md)：X 原帖无外链与附件，已通过 fxtwitter API 核对完整 Note Tweet 与互动快照；交叉核验 OpenAI GPT-6 Astra 官方发布日（2026-09-03）、2022 年代表论文 Code as Policies（arXiv:2209.07753）及工作台既有 Astranomy / VABAR / Cléo 实证记录。
 - [《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)：作者李鹏翼（天津大学软件学院长聘副教授）2026-12-16 晚间首发于小红书，触发稿为智猩猩AI 2026-12-17 整理转载全文；已穿透 OpenAI GPT-6.3 Astra（2026-12-11）与 PEAR（arXiv:2611.18562）及作者学术主页核验技术与身份边界，范围限定于具身智能仿真供给与 Sim2Real 路线判断，不涉及工业制造仿真或引擎底层优化。
 - [《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)：已穿透至两份上游一手原件：1) Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在 Substack 专栏 99% Derisible 发布的原文；2) NVIDIA Seattle Robotics Lab 于 2026-10-14 发布的 CoRL 2026 LBR 研究 Astranomy（评测 GPT-6 Astra 在 RoboLab-120 上的表现）。已完成两份一手材料的数据对齐、成本与失效边界核查。
 - [《格秩科技 Envision AI 拆解：权龙团队的物理 AI 路线、Direct3D 开源实证与长程操作边界》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)：微信原文（新质动能，2026-11-26）系对 2026-11-25 多家科技媒体同日首发通稿的二次改写。本工作台穿透抓取了首发专访报道（量子位、投资界）、团队前期已发表的算法谱系原件（HKUST/Altizure MVSNet arXiv:1804.02505；DreamTech Direct3D-S2 arXiv:2505.17412；SIGGRAPH Asia 2026 / ACM TOG Direct3D-V3；蚂蚁灵波 LingBot-Map arXiv:2604.14141 与 LingBot-World 2.0 arXiv:2607.07534）、NVIDIA Seattle Robotics Lab 的 RoboLab-120 实测报告（Astranomy）、NYU AdaJEPA（arXiv:2606.32026）及 2020 年 Niantic 收购 6D.ai 原始报道。逐项核实了团队谱系与 74.8% 基准的隐藏前提（仿真推理期间暂停物理时钟且单集开销 36.40 美元），同时纠正原文将 6D.ai 买方误写为谷歌的事实偏差，并将格秩科技未公开的模型权重、客户合同与单场景 10 美元建模基准显式隔离为 not\_disclosed / pending\_verification 缺口。

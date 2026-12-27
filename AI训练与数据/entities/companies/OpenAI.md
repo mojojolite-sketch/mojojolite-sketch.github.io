@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：Deployment Safety Hub 发行主体
+- 定位与说明：复用库内既有 OpenAI 主体
 - 关联账号与官方入口：
-  - 官网（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — Deployment Safety Hub 发行主体
+  - Official Site（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — 复用库内既有 OpenAI 主体
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -24,6 +24,7 @@
 - ← [SB Energy](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SB%20Energy.md) · 供应 / 服务 · PORTS-Pike 8 GW-IT 20年租约（rule_verified/verified）
 - → [Orchestra Bio](../../../AI%E5%8C%BB%E8%8D%AF/entities/companies/Orchestra%20Bio.md) · 收购药研协同多智能体平台并入 Rosalind [2026-10-20..至今]（rule_verified/verified）
 - → [Cognition](../../../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/entities/companies/Cognition.md) · 供应 / 服务（rule_verified/verified）
+- ← [Peter Welinder](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/Peter%20Welinder.md) · 任职 / 隶属（rule_verified/verified）
 - ← [John Schulman](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/people/John%20Schulman.md) · 创立 · Co-founder（decision1_verified/verified）
 - ← [Cerebras Systems Inc.](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/Cerebras%20Systems%20Inc..md) · 供应 / 服务（rule_verified/verified）
 - ← [Baseten](../companies/Baseten.md) · 合作 / 联合研发（rule_verified/verified）
