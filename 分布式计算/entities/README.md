@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 130 | 128 | 80 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 130 | 129 | 81 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 13 | 18 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 23 | 19 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 24 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -200,7 +200,7 @@
 | NuvaCore | [Official Site](https://nuvacore.ai/) | [NUVACORE to Raise Over \$200 Million to Redef…](https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era) +1 | 1 | 2 | 3 | 管理层履历与工程分工一手档案 | [查看档案](companies/NuvaCore.md) |
 | Nuvia | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Nuvia.md) |
 | nVent Electric | [Investor Relations](https://investors.nvent.com/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/nVent%20Electric.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/) | [NVIDIA GB200 NVL72 Official Architecture & Sp…](https://www.nvidia.com/en-sg/data-center/gb200-nvl72/) +4 | 5 | 5 | 10 | — | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [website](https://www.nvidia.com/) | [NVIDIA GB200 NVL72 Official Architecture & Sp…](https://www.nvidia.com/en-sg/data-center/gb200-nvl72/) +5 | 6 | 6 | 10 | NVIDIA 官方网站 | [查看档案](companies/NVIDIA.md) |
 | OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) | 1 | 1 | 3 | — | [查看档案](companies/OnePWR%20Solutions.md) |
 | OpenAI | [Official Site](https://openai.com/) | [From better models to faster inference with E…](https://openai.com/index/faster-inference-with-etched) | 1 | 1 | 1 | — | [查看档案](companies/OpenAI.md) |
 | OPPO | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/OPPO.md) |
@@ -286,6 +286,7 @@
 | Bloomberg | [Official Site](https://www.bloomberg.com/) | [Weekend Listen: Apple’s Former Chief Chip Arc…](https://podcasts.apple.com/gb/podcast/weekend-listen-apples-former-chief-chip-architect-on/id1611767434?i=1000801895131) | 1 | 1 | 3 | Power On / Bloomberg Tech 节目发布方 | [查看档案](labs/Bloomberg.md) |
 | Cushman & Wakefield | [Cushman & Wakefield Official Site](https://www.cushmanwakefield.com/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 全球商业地产与数据中心基础设施容量研究机构。 | [查看档案](labs/Cushman%20%26%20Wakefield.md) |
 | IMDA Singapore | [IMDA Official Site](https://www.imda.gov.sg/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 新加坡数字基础设施与AI算力准入核心监管机构。 | [查看档案](labs/IMDA%20Singapore.md) |
+| Latitude Media | [website](https://www.latitudemedia.com/) | [Every renewable energy law needs to be rewrit…](https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/) | 1 | 1 | 0 | 能源与气候科技媒体 Latitude Media 主站 | [查看档案](labs/Latitude%20Media.md) |
 | Lawrence Berkeley National Laboratory | [机构官网](https://www.lbl.gov/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • 美国能源部下属国家实验室，John Shalf 长期从事超算体系结构与互连研究。 • HotI 2026 论文合作方，提供 HPC 互连… | [查看档案](labs/Lawrence%20Berkeley%20National%20Laboratory.md) |
 | NTT Device Technology Laboratories | [机构官网](https://www.rd.ntt/e/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主… | [查看档案](labs/NTT%20Device%20Technology%20Laboratories.md) |
 | NVIDIA | [Official Site](https://research.nvidia.com/) | [A Code-Agnostic Streaming AI Decoder for Real…](https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction) | 1 | 1 | 1 | — | [查看档案](labs/NVIDIA.md) |

@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 93 | 70 | 58 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 127 | 253 | 101 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 95 | 72 | 60 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 129 | 255 | 103 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 36 | 47 | 30 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 39 | 51 | 34 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -24,6 +24,7 @@
 | @VirtualElena (X) | [X](https://x.com/VirtualElena) | [查看档案](companies/%40VirtualElena%20%28X%29.md) |
 | @YODELAGARZA (X) | [X](https://x.com/YODELAGARZA) | [查看档案](companies/%40YODELAGARZA%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
+| aakaran | [GitHub](https://github.com/aakaran) | [查看档案](companies/aakaran.md) |
 | AI + a16z | [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) | [查看档案](labs/AI%20%2B%20a16z.md) |
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [查看档案](people/Alec%20Flowers.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
@@ -44,6 +45,8 @@
 | Flow Engineering | [LinkedIn](https://www.linkedin.com/company/flowengineer/) | [查看档案](companies/Flow%20Engineering.md) |
 | Flow Engineering | [X](https://x.com/flowenghq) | [查看档案](companies/Flow%20Engineering.md) |
 | Founders Podcast | [podcast\_rss](https://feeds.megaphone.fm/) | [查看档案](companies/Founders%20Podcast.md) |
+| Goodfire | [web](https://www.goodfire.com/) | [查看档案](companies/Goodfire.md) |
+| Goodfire | [x](https://x.com/GoodfireAI) | [查看档案](companies/Goodfire.md) |
 | Google | [Official Site](https://aistudio.google.com/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://antigravity.google/) | [查看档案](companies/Google.md) |
 | Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
@@ -115,6 +118,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +3 | 4 | 4 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshelman (X) | [X](https://x.com/joshelman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40joshelman%20%28X%29.md) |
+| @labenz (X) | [x](https://x.com/labenz) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | 主持人 Nathan Labenz 官方 X 账号 | [查看档案](people/%40labenz%20%28X%29.md) |
 | @melvinjohnsonp (X) | [X](https://x.com/melvinjohnsonp) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40melvinjohnsonp%20%28X%29.md) |
 | @OfficialLoganK (X) | [X](https://x.com/OfficialLoganK) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40OfficialLoganK%20%28X%29.md) |
 | @reidhoffman (X) | [X](https://x.com/reidhoffman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40reidhoffman%20%28X%29.md) |
@@ -135,6 +139,7 @@
 | Carolyn Jane Anderson | [arXiv](https://arxiv.org/search/?searchtype=author&query=Anderson%2C+C+J) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Carolyn Jane Anderson, Wellesley College | [查看档案](people/Carolyn%20Jane%20Anderson.md) |
 | Charlie Holtz | [X](https://x.com/charlieholtz) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | Conductor (Melty Labs) 联合创始人兼 CEO，2026年11月率团队加入 Meta Superintelligence… | [查看档案](people/Charlie%20Holtz.md) |
 | cubk | [github](https://github.com/cubk1) | [别他妈使用 Rust 重写 Minecraft 的东西了](https://cubk.cn/articles/stop-rewriting-minecraft-stuff-with-llm) | 1 | 1 | 3 | 独立开发者与逆向工程师，个人站点 cubk.cn，GitHub 353 followers | [查看档案](people/cubk.md) |
+| Daniel Balsam | [x](https://x.com/DanJBalsam) | [Do AI Models Know When They’re Cheating? — Da…](https://latent.space/p/goodfire-2/) | 1 | 1 | 0 | Goodfire 联合创始人兼 CTO 官方 X 账号 | [查看档案](people/Daniel%20Balsam.md) |
 | Dave Rensin | [Medium](https://medium.com/@drensin) | [EGM Architecture & System Lifecycle (docs/des…](https://raw.githubusercontent.com/google/elephant-goldfish-model/main/docs/designs/architecture.md) | 1 | 1 | 2 | 发表 EGM 原型理念文章并署名仓库系统架构文档 | [查看档案](people/Dave%20Rensin.md) |
 | David George | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=George%2C+David) | [The a16z Show: The \$1 Trillion AI Buildout (S…](https://a16z.com/podcasts/a16z-podcast/the-1-trillion-ai-buildout-state-of-markets) | 1 | 1 | 2 | — | [查看档案](people/David%20George.md) |
 | David Haber | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/David%20Haber.md) |
@@ -220,6 +225,7 @@
 | @OwenColby (X) | [X](https://x.com/OwenColby) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40OwenColby%20%28X%29.md) |
 | @VirtualElena (X) | [X](https://x.com/VirtualElena) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40VirtualElena%20%28X%29.md) |
 | @YODELAGARZA (X) | [X](https://x.com/YODELAGARZA) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](companies/%40YODELAGARZA%20%28X%29.md) |
+| aakaran | [GitHub](https://github.com/aakaran) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) | 1 | 1 | 1 | — | [查看档案](companies/aakaran.md) |
 | ABB | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/ABB.md) |
 | Akamai | [Official Website](https://www.akamai.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 8 | — | [查看档案](companies/Akamai.md) |
 | Amazon Web Services (AWS) | [Official Site](https://aws.amazon.com/) | [Amazon and Instinct partner to make agentic s…](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) | 1 | 1 | 0 | — | [查看档案](companies/Amazon%20Web%20Services%20%28AWS%29.md) |
@@ -259,6 +265,7 @@
 | Founders Podcast | [podcast\_rss](https://feeds.megaphone.fm/) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +1 | 2 | 2 | 4 | — | [查看档案](companies/Founders%20Podcast.md) |
 | GC AI | [Official Site](https://gc.ai/) | [GC AI Raises \$60 Million Series B to Give Eve…](https://gc.ai/blog/gc-ai-raises-60-million-series-b-to-give-every-company-a-legal-advantage) +6 | 1 | 7 | 2 | 聚焦企业内部法务团队的 Legal AI 工作台，由 Cecilia Ziniti 与 Bardia Pourvakil 于 2023-11… | [查看档案](companies/GC%20AI.md) |
 | GoEngineer | [Official Website](https://www.goengineer.com/) | [SOLIDWORKS AI Blue Tokens - FAQ (GoEngineer)](https://www.goengineer.com/blog/solidworks-ai-blue-tokens-faq) | 1 | 1 | 3 | 负责企业级 SOLIDWORKS 许可与 Blue Tokens 线下/企业租户交付。 | [查看档案](companies/GoEngineer.md) |
+| Goodfire | [web](https://www.goodfire.com/)、[x](https://x.com/GoodfireAI) | [Do AI Models Know When They’re Cheating? — Da…](https://latent.space/p/goodfire-2/) | 1 | 1 | 0 | 受访公司 Goodfire 官网 Goodfire 官方 X 账号 | [查看档案](companies/Goodfire.md) |
 | Google | [GitHub](https://github.com/google)、[Official Site](https://egm.dev/)、[Official Site](https://blog.google/)、[Official Site](https://one.google.com/)、[Official Site](https://support.google.com/)、[Official Site](https://developers.google.com/)、[Official Site](https://aistudio.google.com/)、[Official Site](https://antigravity.google/)、[website](https://developers.googleblog.com/)、[GitHub](https://github.com/googlecolab)、[GitHub](https://github.com/googleworkspace) | [Google AI plans with cloud storage](https://one.google.com/about/google-ai-plans/) +17 | 3 | 18 | 7 | Google 官方开源组织账号 EGM 官网 Google 官方发布与产品进展信源 Google One 订阅服务入口 Google Hel… | [查看档案](companies/Google.md) |
 | Harvey | [机构官网](https://www.harvey.ai/) | [How Harvey is Building a Frontier Marketing O…](https://www.harvey.ai/blog/how-harvey-is-building-a-frontier-marketing-org) | 1 | 1 | 2 | • 法律与专业服务AI，客户是律所与企业法务。 • 覆盖合同、尽调、合规、研究与工作流。 • 官网披露融资\$550m，估值\$15.5b。 | [查看档案](companies/Harvey.md) |
 | Hatchery | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Hatchery.md) |
@@ -289,7 +296,7 @@
 | moonbitlang | [GitHub](https://github.com/moonbitlang) | [Office for MoonBit (office.mbt): DOCX/XLSX/PP…](https://github.com/moonbitlang/office.mbt) +1 | 1 | 2 | 3 | 托管 moonbitlang/SWE-AGI 与 moonbitlang/SWE-AGI-Eval。 | [查看档案](companies/moonbitlang.md) |
 | Notion | [website](https://www.notion.com/) | [The Next Era of Notion](https://www.notion.com/blog/the-next-era-of-notion) +4 | 1 | 5 | 3 | — | [查看档案](companies/Notion.md) |
 | Nutanix | [Official Site](https://www.nutanix.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 企业级超融合与虚拟化替代纯正龙头（NASDAQ: NTNX），凭自研 KVM 虚拟化管理程序 AHV（核心采用率 92%）大举承接逃离 Br… | [查看档案](companies/Nutanix.md) |
-| NVIDIA | [Official Website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +8 | 7 | 9 | 12 | 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [website](https://www.nvidia.com/)、[GitHub](https://github.com/NVIDIA) | [NVIDIA/auto-ontology: Open-Source Enterprise …](https://github.com/NVIDIA/auto-ontology) +8 | 7 | 9 | 12 | NVIDIA 官方网站 母体研发代码主页 | [查看档案](companies/NVIDIA.md) |
 | Ollama | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Ollama.md) |
 | Omarchy | [Official Site](https://omarchy.org/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) +3 | 1 | 4 | 2 | Omarchy 官方手册 | [查看档案](companies/Omarchy.md) |
 | OnePWR Solutions | [机构官网](https://www.onepwrsolutions.com/) | [Turn ideas into physical objects with Claude …](https://claude.com/resources/articles/claude-3d-builds) | 1 | 1 | 0 | — | [查看档案](companies/OnePWR%20Solutions.md) |
@@ -365,6 +372,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| @cogrev\_podcast (X) | [x](https://x.com/cogrev_podcast) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | Cognitive Revolution 官方 X 账号 | [查看档案](labs/%40cogrev_podcast%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [How Spawn Uses Claude to Build Games and Run …](https://www.youtube.com/watch?v=5SLCzk56hb8) | 1 | 1 | 3 | — | [查看档案](labs/a16z%20YouTube.md) |
 | AI + a16z | [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | Andreessen Horowitz 旗下 AI 主题播客 | [查看档案](labs/AI%20%2B%20a16z.md) |
 | AIPressRoom | [News Media](https://aipressroom.com/) | [Arda Industries Lands \$232M to Automate US Ma…](https://aipressroom.com/arda-industries-232m-manufacturing-ai/) | 1 | 1 | 3 | 跟踪 AI 工业自动化与大额融资交易的新闻站点。 | [查看档案](labs/AIPressRoom.md) |
@@ -372,14 +380,16 @@
 | Blender Skills | [official\_site](https://blender-skills.vercel.app/) | [arjun988/blender-skills: 95 Specialized Skill…](https://github.com/arjun988/blender-skills) | 1 | 1 | 1 | 承载 95 项 Blender MCP 技能树、12 类标准管线与跨宿主安装规范的官方站点 | [查看档案](labs/Blender%20Skills.md) |
 | Business Insider | [Website](https://www.businessinsider.com/) | [Shopify CEO Says Jensen Huang's Ouster Looked…](https://www.businessinsider.com/shopify-ceo-says-jensen-huangs-ouster-looked-choreographed-2026-11) | 1 | 1 | 2 | — | [查看档案](labs/Business%20Insider.md) |
 | CNBC | [CNBC Press Room](https://pressroom.versantmedia.com/cnbc/press-releases) | [CNBC Exclusive: Transcript: Prometheus Co-Fou…](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik) | 1 | 1 | 3 | • CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。 | [查看档案](labs/CNBC.md) |
+| Cognitive Revolution | [web](https://www.cognitiverevolution.ai/) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | Nathan Labenz 主持的 AI 播客官网 | [查看档案](labs/Cognitive%20Revolution.md) |
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Crunchbase News | [News Media](https://news.crunchbase.com/) | [A Startup General Counsel Knew What Corporate…](https://news.crunchbase.com/venture/nontech-startup-general-counsel-built-legal-tech-gc-ai-ziniti/) | 1 | 1 | 2 | 美国创投媒体 Crunchbase News 官方报道入口。 | [查看档案](labs/Crunchbase%20News.md) |
 | Delphi | [YouTube](https://www.youtube.com/@withdelphi) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) | 1 | 1 | 4 | • 海外AI访谈平台，推出数字分身与对话播客。 • 深度对谈全球顶尖科技创始人与工程师。 • 原视频发布频道，非受访者个人账号。 | [查看档案](labs/Delphi.md) |
 | Fortune | [web](https://fortune.com/) | [Exclusive: Cognition launches Devin Bots to c…](https://fortune.com/2026/11/17/exclusive-cognition-bets-on-devin-bots-coding-agents-in-challenge-to-anthropics-duet-and-openais-dots/) | 1 | 1 | 3 | — | [查看档案](labs/Fortune.md) |
-| Google DeepMind | [Web](https://deepmind.google/) | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | 1 | 1 | 3 | — | [查看档案](labs/Google%20DeepMind.md) |
+| Google DeepMind | [website](https://deepmind.google/)、[github](https://github.com/google-deepmind) | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) +1 | 2 | 2 | 3 | Google DeepMind 官方主站 Google DeepMind 官方 GitHub 组织入口 | [查看档案](labs/Google%20DeepMind.md) |
 | Google Research | [GitHub](https://github.com/google-research)、[Official Website](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) +3 | 2 | 4 | 4 | Google Research 官方 GitHub 组织入口 Google Research 机构官方网站 | [查看档案](labs/Google%20Research.md) |
 | Hello工控 | [wechat](https://mp.weixin.qq.com/) | [从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？](https://mp.weixin.qq.com/s/qCv7NSjJBxT0xR2vwudzsw) | 1 | 1 | 2 | 工业自动化与工业 AI Agent 原创专栏 | [查看档案](labs/Hello%E5%B7%A5%E6%8E%A7.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
+| Latent Space (@LatentSpacePod) | [YouTube](https://www.youtube.com/@LatentSpacePod)、[web](https://latent.space/) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +1 | 2 | 2 | 1 | Latent Space 播客官网 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
 | MIT LAMM | [official\_site](https://lamm.mit.edu/)、[github](https://github.com/lamm-mit) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) +1 | 1 | 2 | 2 | MIT Laboratory for Atomistic and Molecular Mechanics (PI: Markus J. Bu… | [查看档案](labs/MIT%20LAMM.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |
 | Moneycontrol | [web](https://www.moneycontrol.com/) | [Emergent’s \$100 million ARR puzzle: What coun…](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) +1 | 1 | 2 | 3 | 报道 Emergent \$100M ARR 口径拆解与投资方访谈 | [查看档案](labs/Moneycontrol.md) |
@@ -400,7 +410,7 @@
 | The Economic Times | [web](https://economictimes.indiatimes.com/) | [AI startup Rocket in talks to raise \$40-50 mi…](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms) | 1 | 1 | 3 | 首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道 | [查看档案](labs/The%20Economic%20Times.md) |
 | The Market Reporter | [News Media](https://www.themarketreporter.co.uk/) | [Bezos explores \$100 billion AI-driven manufac…](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html) | 1 | 1 | 3 | 留存《华尔街日报》关于 Jeff Bezos 探索设立 \$100B 制造业转型收购基金的公开报道摘要。 | [查看档案](labs/The%20Market%20Reporter.md) |
 | University of Technology Sydney | [机构官网](https://www.uts.edu.au/) | [Replacing Large Language Models with Jev Deci…](https://arxiv.org/abs/2609.22753) | 1 | 1 | 1 | • 悉尼科技大学（UTS）工程研究团队，发布边缘计算低延迟 Jev 替代实证论文。 | [查看档案](labs/University%20of%20Technology%20Sydney.md) |
-| UploadVR | [News Media](https://www.uploadvr.com/) | [John Carmack Reminds Microsoft He'll Guarante…](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/) | 1 | 1 | 2 | 报道并存档 John Carmack 2025-02 与 2026-07 两度为 Team Beef VR 移植提出 \$1M 担保的推文原… | [查看档案](labs/UploadVR.md) |
+| UploadVR | [News Media](https://www.uploadvr.com/) | [John Carmack Reminds Microsoft He'll Guarante…](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/) | 1 | 1 | 2 | — | [查看档案](labs/UploadVR.md) |
 
 
 待补账号入口：Fal (fal.ai)、Flow Engineering、Noah Ziems、Stanford CS329Z (John Yang)、Stanford CS329Z (Michael Ryan)、Stanford University (CS329Z)、Tigris Data。

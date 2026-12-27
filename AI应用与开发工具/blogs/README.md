@@ -6,6 +6,9 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | Do AI Models Know When They’re Cheating? — Daniel … | Latent Space · Goodfire | 1 | 已整理 | [查看导读](Do%20AI%20Models%20Know%20When%20They%E2%80%99re%20Cheating_%20%E2%80%94%20Daniel%20Balsam%2C%20Goodfire%20CTO.md) |
+| 2026-12-24 | google-deepmind/torax — TORAX: Tokamak transport s… | Google DeepMind | 1 | 已整理 | [查看导读](google-deepmind_torax%20%E2%80%94%20TORAX_%20Tokamak%20transport%20simulation%20in%20JAX.md) |
+| 2026-12-24 | AI:AM: GPT-Ada the Discovery Machine, Anthropic's … | Cognitive Revolution | 1 | 已整理 | [查看导读](AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md) |
 | 2026-12-21 | claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构 | Anthropic（GitHub） | 1 | 有来源缺口 | [查看导读](claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md) |
 | 2026-12-21 | Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说… | Anthropic（GitHub） | 1 | 有来源缺口 | [查看导读](Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md) |
 | 2026-12-21 | Claude Code v2.1.354：默认切至 Opus/Sonnet 5.6（1M 上下文）与… | Anthropic（GitHub Releases） | 1 | 有来源缺口 | [查看导读](Claude%20Code%20v2.1.354%EF%BC%9A%E9%BB%98%E8%AE%A4%E5%88%87%E8%87%B3%20Opus_Sonnet%205.6%EF%BC%881M%20%E4%B8%8A%E4%B8%8B%E6%96%87%EF%BC%89%E4%B8%8E%E4%BC%81%E4%B8%9A%E7%95%99%E5%AD%98%E9%97%A8%E6%8E%A7.md) |

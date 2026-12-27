@@ -3,9 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：—
+- 定位与说明：Google DeepMind 官方主站 Google DeepMind 官方 GitHub 组织入口
 - 关联账号与官方入口：
-  - Web（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492`
+  - github（Google DeepMind）：[账号主页](https://github.com/google-deepmind) · 登记对象 `digest-publisher-6bc3c4afa37f0ba20240f781` — Google DeepMind 官方 GitHub 组织入口
+  - website（Google DeepMind）：[机构／作者主页](https://deepmind.google/) · 登记对象 `digest-publisher-0ef9b0fe0f3c92b4cf35b492` — Google DeepMind 官方主站
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -46,6 +47,21 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### [google-deepmind/torax — TORAX: Tokamak transport simulation in JAX](../../blogs/google-deepmind_torax%20%E2%80%94%20TORAX_%20Tokamak%20transport%20simulation%20in%20JAX.md)
+
+2026-12-24 · 来源：Google DeepMind · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/google-deepmind_torax%20%E2%80%94%20TORAX_%20Tokamak%20transport%20simulation%20in%20JAX.md) · [微信原件](../../../../raw/a133b4673f6f8183b8f4c7a3773290e0715bae2b2976273139d7cc78fd90edde) · 固定版本 `digest-material-a133b4673f6f8183b8f4c7a3773290e0715bae2b2976273139d7cc78fd90edde@1`
+
+> diffusion with a variety of boundary conditions.
+
+> Built-in coupling to the Extended Lengyel 1D SOL/divertor model.
+
+关联一手材料：
+
+- google-deepmind/torax — TORAX: Tokamak transport simulation in JAX（Google DeepMind）· [原站](https://github.com/google-deepmind/torax) · [本地原件](../../../../raw/a133b4673f6f8183b8f4c7a3773290e0715bae2b2976273139d7cc78fd90edde) · 版本 `digest-material-a133b4673f6f8183b8f4c7a3773290e0715bae2b2976273139d7cc78fd90edde@1`
+  > diffusion with a variety of boundary conditions. — 原文提取
+
 ### [Gemini 4 Neon 上下文工程实践：单屏规则、单一 Schema、按需技能树与 500k 交接分叉](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)
 
 2026-11-28 · 来源：Philipp Schmid (philschmid.de / @\_philschmid) · 状态：有来源缺口
@@ -70,4 +86,5 @@
 - `not_disclosed`：Google 官方发布公告与作者长文均未披露 Gemini API 服务端与 Google Antigravity 客户端各自 Context Compaction 的内部摘要策略或缓存命中率衰减曲线。 [线索](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)（关联：[《Gemini 4 Neon 上下文工程实践：单屏规则、单一 Schema、按需技能树与 500k 交接分叉》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
 - `unavailable`：X 原生网页端依赖客户端动态渲染无法直接抓取完整 HTML，X 原文区块系经 fxtwitter 接口与作者个人站点 philschmid.de 全文交叉核验补全。 [线索](https://x.com/_philschmid/status/2125579472594223340)（关联：[《Gemini 4 Neon 上下文工程实践：单屏规则、单一 Schema、按需技能树与 500k 交接分叉》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)）
 
+- [《google-deepmind/torax — TORAX: Tokamak transport simulation in JAX》](../../blogs/google-deepmind_torax%20%E2%80%94%20TORAX_%20Tokamak%20transport%20simulation%20in%20JAX.md)：基于 GitHub 仓库 README 全文完成入库（5,499 字符），涵盖物理模块、JAX 可微求解架构、安装运行接口及引用论文信息。仓库注记为非 Google 官方支持产品。
 - [《Gemini 4 Neon 上下文工程实践：单屏规则、单一 Schema、按需技能树与 500k 交接分叉》](../../blogs/%E8%B0%B7%E6%AD%8CTibo%E4%BA%B2%E6%8E%88Gemini%204%20Neon%E5%86%85%E9%83%A8%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F%EF%BC%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%88%A0%E5%85%89%E6%97%A7%E8%A7%84%E5%88%99.md)：已穿透量子位（QbitAI）二次编译稿（2026-11-28），取回作者 Philipp Schmid 于 2026-11-25 在个人站点 philschmid.de 发布的一手英文全文、X 原帖（status/2125579472594223340 及关联 X Article 2125577971788386305）与 Google 2026-11-18 官方 Gemini 4 Neon 发布公告；补齐作者履历与模型发布关系边，同时显式保留基准消融明细与内部压缩触发阈值未披露缺口。

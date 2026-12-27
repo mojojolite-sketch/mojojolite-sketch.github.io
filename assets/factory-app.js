@@ -1556,7 +1556,12 @@
     const tossRows = mojoPoses.toss || simmerRows;
 
     const getRestMode = () => {
-      if (!state.calLockedDate) return 'simmer';
+      if (!state.calLockedDate) {
+        const pose = DATA.synthesis_meter && DATA.synthesis_meter.mojo_pose;
+        if (pose === 'deadpan') return 'deadpan';
+        if (pose === 'toss') return 'wok_hei';
+        return 'simmer';
+      }
       const info = calDays[state.calLockedDate];
       const lvl = info ? Number(info.level || 1) : 0;
       if (lvl <= 0) return 'deadpan';
@@ -2384,9 +2389,140 @@
     window.addEventListener('blur', pbStopBoil);
   }
 
+  function initSynthesisInitiator() {
+    const dataEl = document.getElementById('wb-synthesis-data');
+    const spineEl = document.getElementById('wbSynthSpine');
+    const stageEl = document.getElementById('wbSynthStage');
+    const asideEl = document.getElementById('wbSynthAside');
+    if (!dataEl || !spineEl || !stageEl) return;
+
+    let payload;
+    try {
+      payload = JSON.parse(dataEl.textContent || '{}');
+    } catch (_e) {
+      return;
+    }
+    const meter = payload.meter || {};
+    const cards = Array.isArray(payload.cards) ? payload.cards : [];
+    const esc = v => String(v == null ? '' : v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+    if (asideEl && typeof meter.unsettled_engaged === 'number') {
+      asideEl.textContent = '待合成深度输入 ' + meter.unsettled_engaged + ' / ' + (meter.target_ratio || 20) + ' 篇 · 已沉淀输出 ' + (meter.committed_outputs || 0) + ' 次';
+    }
+
+    if (!cards.length) {
+      spineEl.innerHTML = '';
+      stageEl.innerHTML = '<p class="wb-synth-empty">当前待合成深度输入尚不足以构成多源对撞簇，继续阅读或批注后自动浮现候选命题。</p>';
+      return;
+    }
+
+    let activeCardId = cards[0].card_id;
+    const wispSvg = () => (
+      '<svg class="pbS-wisp" viewBox="0 0 180 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">' +
+        '<g data-pb-brush filter="url(#pbSDry)">' +
+          '<path d="M2 8.4C50 5.4 118 4.2 175 2.8L172 7.5C118 8.9 54 9.7 5 10.6Z"/>' +
+          '<circle cx="177" cy="4.4" r="1.25"/>' +
+        '</g>' +
+      '</svg>'
+    );
+
+    function renderSynthSpine() {
+      spineEl.innerHTML = cards.map(c => {
+        const on = c.card_id === activeCardId;
+        return (
+          '<button type="button" role="tab" class="pbS-item pbS-boilable' + (on ? ' is-active' : '') + '"' +
+            ' data-synth-card="' + esc(c.card_id) + '" style="--c:' + esc(c.color || '#1d5c47') + '" aria-selected="' + (on ? 'true' : 'false') + '">' +
+            '<span class="pbS-dot" aria-hidden="true"></span>' +
+            '<span class="pbS-item-name-wrap">' + wispSvg() + '<span class="pbS-item-name">' + esc(c.spine_en || 'Synthesis') + '</span></span>' +
+            '<span class="pbS-item-meta">' + esc(c.spine_meta || c.sector || '') + '</span>' +
+          '</button>'
+        );
+      }).join('');
+    }
+
+    function renderSideColumn(side, sideCode) {
+      if (!side) return '';
+      const itemsHtml = (side.items || []).map(it => (
+        '<li class="wb-synth-src-item">' +
+          '<span class="wb-synth-vgrade">' + esc(it.v_grade || 'V2') + '</span>' +
+          '<a class="wb-synth-src-link" href="' + esc(it.href || '../index.html') + '">' + esc(it.title || '') + '</a>' +
+          (it.publisher ? '<span class="wb-synth-src-pub"> · ' + esc(it.publisher) + '</span>' : '') +
+        '</li>'
+      )).join('');
+      return (
+        '<div class="wb-synth-side">' +
+          '<div class="wb-synth-side-head">' +
+            '<span class="wb-synth-side-code">' + esc(sideCode) + '</span>' +
+            '<span class="wb-synth-side-stance">' + esc(side.stance_label || '') + '</span>' +
+          '</div>' +
+          (side.regime_assumption ? '<div class="wb-synth-regime">适用域：' + esc(side.regime_assumption) + '</div>' : '') +
+          '<ul class="wb-synth-src-list">' + itemsHtml + '</ul>' +
+        '</div>'
+      );
+    }
+
+    function renderSynthStage() {
+      const c = cards.find(x => x.card_id === activeCardId) || cards[0];
+      const wlPills = (c.watchlist_symbols || []).map(sym => '<span class="wb-synth-wl-tag">' + esc(sym) + '</span>').join('');
+      const gapsHtml = (c.open_gaps || []).slice(0, 2).map(g => '<span>' + esc(g) + '</span>').join(' · ');
+      const ks = c.proposed_kill_signal || {};
+      const killLine = ks.metric_or_event ? (ks.metric_or_event + ' → ' + (ks.threshold || '')) : '';
+
+      stageEl.innerHTML =
+        '<div class="wb-synth-meta-row">' +
+          '<span class="wb-synth-thesis-ref">' + esc(c.governing_thesis_ref || c.sector || '') + ' · ' + esc(c.governing_thesis_title || '') + '</span>' +
+          (wlPills ? '<span class="wb-synth-wl-wrap">' + wlPills + '</span>' : '') +
+        '</div>' +
+        '<p class="wb-synth-crux">' + esc(c.crux_question || '') + '</p>' +
+        (c.regime_split ? '<p class="wb-synth-split-note">' + esc(c.regime_split) + '</p>' : '') +
+        '<div class="wb-synth-duel">' +
+          renderSideColumn(c.side_a, 'Side A') +
+          renderSideColumn(c.side_b, 'Side B') +
+        '</div>' +
+        '<div class="wb-synth-foot">' +
+          '<div class="wb-synth-gaps-kill">' +
+            (gapsHtml ? '<div class="wb-synth-foot-line"><span class="wb-synth-foot-lbl">待核缺口</span>' + gapsHtml + '</div>' : '') +
+            (killLine ? '<div class="wb-synth-foot-line"><span class="wb-synth-foot-lbl">建议证伪线</span>' + esc(killLine) + '</div>' : '') +
+          '</div>' +
+          '<button type="button" class="wb-synth-cmd-btn" data-copy-synth="' + esc(c.cli_command || '') + '">' +
+            '<span class="wb-synth-cmd-code">' + esc(c.cli_command || '') + '</span>' +
+            '<span class="wb-synth-cmd-act">复制指令</span>' +
+          '</button>' +
+        '</div>';
+
+      const cmdBtn = stageEl.querySelector('[data-copy-synth]');
+      if (cmdBtn) {
+        cmdBtn.addEventListener('click', () => {
+          const cmd = cmdBtn.getAttribute('data-copy-synth') || '';
+          const actEl = cmdBtn.querySelector('.wb-synth-cmd-act');
+          const done = () => {
+            if (actEl) actEl.textContent = '已复制';
+            setTimeout(() => { if (actEl) actEl.textContent = '复制指令'; }, 1600);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(cmd).then(done, done);
+          } else {
+            done();
+          }
+        });
+      }
+    }
+
+    renderSynthSpine();
+    renderSynthStage();
+    spineEl.addEventListener('click', ev => {
+      const btn = ev.target.closest('[data-synth-card]');
+      if (!btn) return;
+      activeCardId = btn.getAttribute('data-synth-card');
+      renderSynthSpine();
+      renderSynthStage();
+    });
+  }
+
   initEmailCopy();
   initSkillTree();
   initActivityCalendar();
   renderKnowledgeView();
+  initSynthesisInitiator();
   initPersonalBenchmarks();
 })();

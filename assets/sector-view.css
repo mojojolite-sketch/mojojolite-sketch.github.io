@@ -2210,3 +2210,230 @@ svg {
     gap: 6px;
   }
 }
+
+/* Topic Mastery Rung (V0..V4), 4-Quarter Ring, Fog-of-War & Drawer Prescription (Problem 3) */
+.topic-ring-track {
+  fill: none;
+  stroke: var(--tb-ink, #176b5e);
+  stroke-width: 1.5px;
+  stroke-opacity: 0.18;
+  pointer-events: none;
+}
+.topic-ring-lit {
+  fill: none;
+  stroke: var(--tb-ink, #176b5e);
+  stroke-width: 2.25px;
+  stroke-linecap: round;
+  stroke-opacity: 0.84;
+  pointer-events: none;
+  transition: stroke-opacity 160ms ease, stroke-width 160ms ease;
+}
+.topic-bubble-group:hover .topic-ring-lit,
+.topic-bubble-group.is-selected .topic-ring-lit {
+  stroke-opacity: 0.96;
+  stroke-width: 2.6px;
+}
+.topic-fog-veil {
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+.topic-bubble-group.is-rung-v0 .topic-bubble-label {
+  fill-opacity: 0.70;
+}
+.topic-bubble-dot.is-passive {
+  fill: var(--paper, #f8f7f2);
+  fill-opacity: 0.92;
+  stroke: var(--tb-ink, #176b5e);
+  stroke-width: 1.35px;
+  stroke-opacity: 0.64;
+  mix-blend-mode: normal;
+}
+.topic-bubble-dot.is-passive[data-kind="dialogue"],
+.topic-bubble-dot.is-passive[data-kind="research"] {
+  stroke: #546e66;
+}
+.topic-bubble-dot.is-passive[data-kind="news"] {
+  stroke: #b83324;
+}
+.topic-legend-dot.is-hollow {
+  background: var(--paper, #f8f7f2);
+  border: 1.4px solid #176b5e;
+  width: 8px;
+  height: 8px;
+  box-sizing: border-box;
+}
+.topic-rx-banner {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper-alt, #f1efe8);
+  border-left: 2.5px solid var(--accent, #b83324);
+  padding: 7px 10px;
+  margin: 6px 0 8px;
+}
+.topic-rx-banner.is-ready-expand {
+  border-left-color: #176b5e;
+}
+.topic-rx-cornerstones,
+.topic-outward-leads {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0 0 10px;
+}
+.topic-rx-card,
+.topic-outward-card {
+  display: block;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: var(--paper, #f8f7f2);
+  border: 1px solid var(--rule, rgba(26, 29, 27, 0.14));
+  padding: 6px 9px;
+}
+.topic-rx-card:hover,
+.topic-outward-card:hover {
+  border-color: var(--accent, #176b5e);
+}
+.topic-rx-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent, #176b5e);
+  margin-right: 6px;
+}
+.topic-eng-seg {
+  display: inline-flex;
+  gap: 4px;
+  margin: 4px 0 8px;
+}
+.topic-eng-btn {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--rule, rgba(26, 29, 27, 0.16));
+  color: var(--muted);
+  font-size: 11.5px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+.topic-eng-btn.is-active {
+  color: var(--ink);
+  border-color: var(--ink);
+  background: var(--paper-alt, #f1efe8);
+}
+
+/* L1 Problem-Lineage Hover Card & L2 Vectorized Cross-Blog Footer (Problem 6) */
+.rw-term-ref {
+  cursor: pointer;
+  border-bottom: 1px dotted var(--accent, #22543d);
+  text-underline-offset: 3px;
+  transition: color 120ms ease, background-color 120ms ease;
+}
+.rw-term-ref:hover,
+.rw-term-ref:focus-visible {
+  color: var(--accent, #22543d);
+  background: var(--highlight, rgba(34, 84, 61, 0.08));
+  outline: none;
+}
+.term-hover-card {
+  position: fixed;
+  z-index: 95;
+  width: min(360px, calc(100vw - 24px));
+  background: var(--paper, #f8f7f2);
+  color: var(--ink, #1c211e);
+  border: 1px solid var(--rule-strong, #c8c4b8);
+  border-left: 2.5px solid var(--accent, #22543d);
+  padding: 10px 12px;
+  box-shadow: 0 8px 24px rgba(20, 24, 22, 0.14);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: 12px;
+  line-height: 1.48;
+  pointer-events: auto;
+}
+.term-hover-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 8px;
+  padding-bottom: 5px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--rule, rgba(26, 29, 27, 0.12));
+}
+.term-hover-title {
+  font-size: 13px;
+  color: var(--ink);
+}
+.term-hover-unit {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--accent, #22543d);
+}
+.term-hover-step {
+  margin: 4px 0;
+  color: var(--ink-body);
+}
+.term-hover-kicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  margin-right: 6px;
+}
+.term-hover-chain {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  margin-top: 5px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--rule, rgba(26, 29, 27, 0.14));
+}
+.term-hover-entry {
+  display: inline-block;
+  margin-top: 5px;
+  font-size: 11.5px;
+  color: var(--ink-blue, #234b5e);
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+.term-hover-entry:hover {
+  color: var(--accent);
+}
+.blog-vector-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 11px;
+  line-height: 1.25;
+  padding: 1px 6px;
+  border: 1px solid var(--rule-strong, #c8c4b8);
+  color: var(--ink);
+  background: var(--paper-alt, #f1efe8);
+}
+.blog-vector-badge.is-prereq {
+  color: #5e5648;
+  border-style: dotted;
+}
+.blog-vector-badge.is-next {
+  color: var(--accent, #22543d);
+  border-color: var(--accent, #22543d);
+}
+.blog-vector-badge.is-collision {
+  color: #8b3a2b;
+  border-color: #8b3a2b;
+}
+.blog-vector-badge.is-deploy {
+  color: #234b5e;
+  border-color: #234b5e;
+}
+.blog-vgrade-pill {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  padding: 0 4px;
+}
+.blog-vector-delta {
+  font-size: 11.8px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-top: 2px;
+}

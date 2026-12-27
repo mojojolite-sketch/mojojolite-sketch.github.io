@@ -1123,13 +1123,72 @@ function renderFullTextBoxHtml(ft, opts) {
   '</section>';
 }
 
+function decorateFirstOccurrenceL1Terms(htmlStr, termsLookup) {
+  if (!htmlStr || !termsLookup || !Array.isArray(termsLookup.patterns) || !termsLookup.patterns.length) {
+    return htmlStr;
+  }
+  const patterns = termsLookup.patterns;
+  const seenTerms = new Set();
+  const skipTags = new Set([
+    'a', 'code', 'pre', 'math', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
+    'summary', 'figcaption', 'button', 'script', 'style',
+  ]);
+  const skipStack = [];
+  const tokens = String(htmlStr).split(/(<[^>]+>)/g);
+
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
+    if (!tok) continue;
+    if (tok[0] === '<' && tok[tok.length - 1] === '>') {
+      const mClose = tok.match(/^<\/\s*([a-zA-Z0-9]+)\b/);
+      if (mClose) {
+        const tag = mClose[1].toLowerCase();
+        if (skipTags.has(tag)) {
+          const idx = skipStack.lastIndexOf(tag);
+          if (idx !== -1) skipStack.splice(idx, 1);
+        }
+      } else if (!tok.startsWith('<!') && !/\/>\s*$/.test(tok)) {
+        const mOpen = tok.match(/^<\s*([a-zA-Z0-9]+)\b/);
+        if (mOpen) {
+          const tag = mOpen[1].toLowerCase();
+          if (skipTags.has(tag)) skipStack.push(tag);
+        }
+      }
+      continue;
+    }
+    if (skipStack.length > 0 || seenTerms.size >= patterns.length) continue;
+
+    let textSeg = tok;
+    const placeholders = [];
+    for (let pi = 0; pi < patterns.length; pi++) {
+      const pat = patterns[pi];
+      if (seenTerms.has(pat.termId)) continue;
+      pat.regex.lastIndex = 0;
+      const m = pat.regex.exec(textSeg);
+      if (!m) continue;
+      const matched = m[0];
+      const ph = '\x00TERM_' + placeholders.length + '\x00';
+      placeholders.push(
+        '<span class="rw-term-ref" tabindex="0" role="button" data-term-id="' + escHtml(pat.termId) + '">' + matched + '</span>'
+      );
+      seenTerms.add(pat.termId);
+      textSeg = textSeg.slice(0, m.index) + ph + textSeg.slice(m.index + matched.length);
+    }
+    if (placeholders.length > 0) {
+      tokens[i] = textSeg.replace(/\x00TERM_(\d+)\x00/g, (_, idxStr) => placeholders[Number(idxStr)] || '');
+    }
+  }
+  return tokens.join('');
+}
+
 function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
   const raw = String(cleanBody || '');
   const splitRe = /(?:\r?\n)+---\s*(?:\r?\n)+## 原文摘录与一手信源存证\s*(?:\r?\n)+/;
   const splitIdx = raw.search(splitRe);
   if (splitIdx === -1) {
     const ext = extractFullTextAppendix(raw);
-    return renderMdSnippet(ext.cleanedMd, opts) + renderFullTextBoxHtml(ext.fulltext, opts);
+    const baseOut = renderMdSnippet(ext.cleanedMd, opts) + renderFullTextBoxHtml(ext.fulltext, opts);
+    return (opts && opts.termsLookup) ? decorateFirstOccurrenceL1Terms(baseOut, opts.termsLookup) : baseOut;
   }
   const matchLen = raw.slice(splitIdx).match(splitRe)[0].length;
   let mainMd = raw.slice(0, splitIdx);
@@ -1280,6 +1339,9 @@ function renderBlogBodyWithAuditDrawer(cleanBody, opts = {}) {
   const excerptCount = (triggerMd.match(/—\s*原文摘录，/g) || []).length;
 
   let html = renderMdSnippet(mainMd, opts);
+  if (opts && opts.termsLookup) {
+    html = decorateFirstOccurrenceL1Terms(html, opts.termsLookup);
+  }
 
   if (sec2Md) {
     html += '<details class="fiveq-drawer audit-drawer sec2-audit-drawer"><summary>核查备忘与口径注记（无明显事实错误或跨文冲突，默认折叠 · 点击展开）</summary><div class="audit-drawer-body">' + renderMdSnippet(sec2Md, opts) + '</div></details>';
@@ -1326,6 +1388,7 @@ if (typeof module !== 'undefined' && module.exports) {
     renderInlineMd,
     renderVisualDeckHtml,
     renderMdSnippet,
+    decorateFirstOccurrenceL1Terms,
     renderBlogBodyWithAuditDrawer,
     renderWeeklyBoardHtml,
     renderWeeklyFootHtml,

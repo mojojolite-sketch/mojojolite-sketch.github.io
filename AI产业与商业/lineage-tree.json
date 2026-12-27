@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mode": "sector_lineage",
   "title": "AI产业与商业 · 因果演进脉络",
   "subtitle": "3 Current Theses <- 10 Primary Sources <- 3 Falsified Priors",
@@ -10,7 +10,23 @@
       "title": "闭源前沿短期吸纳企业预算，但被研发军备与表外租约锁定",
       "sub": "Anthropic S-1/A 9M26 营收 332.42 亿美元、900% NRR 印证高速渗透，但 57.88% 研发占比、43% 全口径利润率与 8,954 亿美元租约锁死现金",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「闭源前沿短期吸纳企业预算，但被研发军备与表外租约锁定」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-637664f36973"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T1-K1",
+          "metric_or_event": "AI产业与商业 · 闭源前沿短期吸纳企业预算，但被研发军备与表外租约锁定 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Anthropic S-1/A 9M26 营收 332.42 亿美元、900% NRR 印证高速渗透，但 57.），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-05-T1-K1"
+        }
+      ]
     },
     {
       "id": "T2",
@@ -18,7 +34,23 @@
       "title": "长期超额收益向独占工作流、结果交付与并购运营控制点收敛",
       "sub": "Navan Ava 5×脉冲守住 ~80% 解决率与 Bending Spoons $3.68B 杠杆并购 Mailchimp 证明“直接交付业务结果+既有分发控制点”最抗通缩",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「长期超额收益向独占工作流、结果交付与并购运营控制点收敛」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-637664f36973"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T2-K1",
+          "metric_or_event": "AI产业与商业 · 长期超额收益向独占工作流、结果交付与并购运营控制点收敛 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Navan Ava 5×脉冲守住 ~80% 解决率与 Bending Spoons $3.68B 杠杆并购 Ma），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-05-T2-K1"
+        }
+      ]
     },
     {
       "id": "T3",
@@ -26,7 +58,23 @@
       "title": "AI 交易进入口径分裂高波动期，单一外部指标失效",
       "sub": "Info Tech 4-sigma+ 净卖出、38% 基金经理担忧过度 CAPEX，且 Ramp/Databricks/OpenRouter 口径严重打架、代际标签亦失效",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「AI 交易进入口径分裂高波动期，单一外部指标失效」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-637664f36973"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T3-K1",
+          "metric_or_event": "AI产业与商业 · AI 交易进入口径分裂高波动期，单一外部指标失效 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Info Tech 4-sigma+ 净卖出、38% 基金经理担忧过度 CAPEX，且 Ramp/Databri），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-05-T3-K1"
+        }
+      ]
     }
   ],
   "stages": [
@@ -404,5 +452,43 @@
         "Info Tech 4-sigma+ 净卖出、38% 基金经理担忧过度 CAPEX，且 Ramp/Databricks/OpenRouter 口径严重打架、代际标签亦失效"
       ]
     }
-  }
+  },
+  "thesis_exposures": [
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-bendingspoons-367c14",
+      "entity_name": "Bending Spoons",
+      "entity_route": "entity:companies/Bending Spoons.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Bending Spoons 在 长期超额收益向独占工作流、结果交付与并购运营控制点收敛 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-dropbox-751705",
+      "entity_name": "Dropbox",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Dropbox 在 长期超额收益向独占工作流、结果交付与并购运营控制点收敛 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-palantir-c21b96",
+      "entity_name": "Palantir",
+      "entity_route": "entity:companies/Palantir.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Palantir 在 长期超额收益向独占工作流、结果交付与并购运营控制点收敛 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    }
+  ]
 }

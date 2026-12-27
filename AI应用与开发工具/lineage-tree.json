@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mode": "sector_lineage",
   "title": "AI应用与开发工具 · 因果演进脉络",
   "subtitle": "4 Current Theses <- 14 Primary Sources <- 3 Falsified Priors",
@@ -10,7 +10,24 @@
       "title": "生成边际成本归零，瓶颈移至长程状态漂移与验证",
       "sub": "APEX-Agents 多应用 Pass^8 <=13.4%、ACE 比价 <50%，胜负由生成转向代价加权校验器与反作弊测试门禁",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「生成边际成本归零，瓶颈移至长程状态漂移与验证」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-hand-rolled-prompt-routing-harness-1761d6",
+        "term-stateful-microvm-verifier-sandbox-5a1fad"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T1-K1",
+          "metric_or_event": "AI应用与开发工具 · 生成边际成本归零，瓶颈移至长程状态漂移与验证 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 APEX-Agents 多应用 Pass^8 <=13.4%、ACE 比价 <50%，胜负由生成转向代价加权校验），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-04-T1-K1"
+        }
+      ]
     },
     {
       "id": "T2",
@@ -18,7 +35,24 @@
       "title": "多 Agent 竞争决胜 MicroVM 沙盒与持久化状态底座",
       "sub": "Meta 收 Conductor、Dropbox $350M 购 Tigris、Fal $16B 融资证明并发隔离与零拷贝分叉状态层才是真控制点",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「多 Agent 竞争决胜 MicroVM 沙盒与持久化状态底座」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-hand-rolled-prompt-routing-harness-1761d6",
+        "term-stateful-microvm-verifier-sandbox-5a1fad"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T2-K1",
+          "metric_or_event": "AI应用与开发工具 · 多 Agent 竞争决胜 MicroVM 沙盒与持久化状态底座 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Meta 收 Conductor、Dropbox $350M 购 Tigris、Fal $16B 融资证明并发隔），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-04-T2-K1"
+        }
+      ]
     },
     {
       "id": "T3",
@@ -26,7 +60,24 @@
       "title": "规则代码化与全血缘治理替代昂贵人工 FDE 驻场",
       "sub": "Harvey 规则库、Hex 4.0 全代码重写与 NVIDIA Auto Ontology 语义约束将重度 FDE 经验沉淀为可复审资产",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「规则代码化与全血缘治理替代昂贵人工 FDE 驻场」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-hand-rolled-prompt-routing-harness-1761d6",
+        "term-stateful-microvm-verifier-sandbox-5a1fad"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T3-K1",
+          "metric_or_event": "AI应用与开发工具 · 规则代码化与全血缘治理替代昂贵人工 FDE 驻场 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Harvey 规则库、Hex 4.0 全代码重写与 NVIDIA Auto Ontology 语义约束将重度 F），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-04-T3-K1"
+        }
+      ]
     },
     {
       "id": "T4",
@@ -34,7 +85,24 @@
       "title": "垂直物理工作流价值在源头定价与线下履约闭环",
       "sub": "Xometry 首现季度 GAAP 盈利、Broccoli AI 接单预约证明结合 CAD 报价或线下服务派单才能逃脱纯软件内卷",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「垂直物理工作流价值在源头定价与线下履约闭环」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-hand-rolled-prompt-routing-harness-1761d6",
+        "term-stateful-microvm-verifier-sandbox-5a1fad"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T4-K1",
+          "metric_or_event": "AI应用与开发工具 · 垂直物理工作流价值在源头定价与线下履约闭环 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Xometry 首现季度 GAAP 盈利、Broccoli AI 接单预约证明结合 CAD 报价或线下服务派单才），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-04-T4-K1"
+        }
+      ]
     }
   ],
   "stages": [
@@ -512,5 +580,91 @@
         "Xometry 首现季度 GAAP 盈利、Broccoli AI 接单预约证明结合 CAD 报价或线下服务派单才能逃脱纯软件内卷"
       ]
     }
-  }
+  },
+  "thesis_exposures": [
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-bendingspoons-367c14",
+      "entity_name": "Bending Spoons",
+      "entity_route": "entity:companies/Bending Spoons.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Bending Spoons 在 多 Agent 竞争决胜 MicroVM 沙盒与持久化状态底座 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-dropbox-751705",
+      "entity_name": "Dropbox",
+      "entity_route": "entity:companies/Dropbox.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Dropbox 在 多 Agent 竞争决胜 MicroVM 沙盒与持久化状态底座 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-palantir-c21b96",
+      "entity_name": "Palantir",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Palantir 在 多 Agent 竞争决胜 MicroVM 沙盒与持久化状态底座 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-bendingspoons-367c14",
+      "entity_name": "Bending Spoons",
+      "entity_route": "entity:companies/Bending Spoons.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Bending Spoons 在 规则代码化与全血缘治理替代昂贵人工 FDE 驻场 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-dropbox-751705",
+      "entity_name": "Dropbox",
+      "entity_route": "entity:companies/Dropbox.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Dropbox 在 规则代码化与全血缘治理替代昂贵人工 FDE 驻场 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-palantir-c21b96",
+      "entity_name": "Palantir",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Palantir 在 规则代码化与全血缘治理替代昂贵人工 FDE 驻场 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T4",
+      "entity_id": "entity-company-siemens",
+      "entity_name": "Siemens AG",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Siemens AG 在 垂直物理工作流价值在源头定价与线下履约闭环 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T4-K1",
+      "evidence_routes": []
+    }
+  ]
 }

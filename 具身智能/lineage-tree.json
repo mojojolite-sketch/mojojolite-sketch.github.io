@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mode": "sector_lineage",
   "title": "具身智能 · 核心判断演进",
   "subtitle": "4 Current Theses ← 29 Dated Primary Sources ← 4 Falsified Priors",
@@ -10,7 +10,24 @@
       "title": "全身运控趋于收敛，胜负手移至端侧操作与真机触觉",
       "sub": "1,000 Hz 伺服频率墙锁死底层蒸馏，核心转向端侧 WAM/快权重（RoboTTT）、场端机柜与 1 ms 视触力反馈；可推翻边界：若纯仿真或无触觉方案 12–18 个月内令多指手零样本过产线验收",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「全身运控趋于收敛，胜负手移至端侧操作与真机触觉」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-fa0a106198bd",
+        "term-vision-language-action-vla-policy-357964"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T1-K1",
+          "metric_or_event": "具身智能 · 全身运控趋于收敛，胜负手移至端侧操作与真机触觉 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 1,000 Hz 伺服频率墙锁死底层蒸馏，核心转向端侧 WAM/快权重（RoboTTT）、场端机柜与 1 ms ），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-01-T1-K1"
+        }
+      ]
     },
     {
       "id": "T2",
@@ -18,7 +35,24 @@
       "title": "千万小时重在信息密度与 I/O，真机触觉补齐视频缺口",
       "sub": "$50M–$200M 采买、10–100 PB 吞吐与 2.18 TB Manifest 内存重于 B300 算力；47 家实盘仅双目与触觉紧缺，触觉残差补齐 15%→94% 鸿沟；可推翻边界：若合成数据将真机单价打穿 $1/h",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「千万小时重在信息密度与 I/O，真机触觉补齐视频缺口」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-fa0a106198bd",
+        "term-vision-language-action-vla-policy-357964"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T2-K1",
+          "metric_or_event": "具身智能 · 千万小时重在信息密度与 I/O，真机触觉补齐视频缺口 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 $50M–$200M 采买、10–100 PB 吞吐与 2.18 TB Manifest 内存重于 B300 算），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-01-T2-K1"
+        }
+      ]
     },
     {
       "id": "T3",
@@ -26,7 +60,24 @@
       "title": "工业三象限：流程代码护栏 × 神经物理原语与独立验证",
       "sub": "Code-as-Policy/ASPIRE 与 XR Harness 管确定性流程并配独立 Verifier（防 213/800 自检误报），连续接触交由端侧神经原语；可推翻边界：若纯代码+仿真在柔体折叠突破 99% 产线良率",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「工业三象限：流程代码护栏 × 神经物理原语与独立验证」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-fa0a106198bd",
+        "term-vision-language-action-vla-policy-357964"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T3-K1",
+          "metric_or_event": "具身智能 · 工业三象限：流程代码护栏 × 神经物理原语与独立验证 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Code-as-Policy/ASPIRE 与 XR Harness 管确定性流程并配独立 Verifier（防），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-01-T3-K1"
+        }
+      ]
     },
     {
       "id": "T4",
@@ -34,7 +85,24 @@
       "title": "数采价值集中于硬件、情报与评测，结构化工位 RaaS 优先",
       "sub": "低良率中小作坊出清后仅剩绑定头部模型（TSMC 式）、跨客户情报与中立评测三极；30 万次灵巧手寿限与轮式转向锁死结构化 RaaS 优先；可推翻边界：若开放家庭免适配低于家政 TCO",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「数采价值集中于硬件、情报与评测，结构化工位 RaaS 优先」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-fa0a106198bd",
+        "term-vision-language-action-vla-policy-357964"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T4-K1",
+          "metric_or_event": "具身智能 · 数采价值集中于硬件、情报与评测，结构化工位 RaaS 优先 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 低良率中小作坊出清后仅剩绑定头部模型（TSMC 式）、跨客户情报与中立评测三极；30 万次灵巧手寿限与轮式转向锁），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-01-T4-K1"
+        }
+      ]
     }
   ],
   "stages": [
@@ -298,48 +366,216 @@
     }
   ],
   "edges": [
-    { "thesis": "T1", "target": "ev-sonic", "rel": "support" },
-    { "thesis": "T1", "target": "ev-groot2", "rel": "support" },
-    { "thesis": "T1", "target": "ev-vflash", "rel": "support" },
-    { "thesis": "T1", "target": "ev-syndexy", "rel": "support" },
-    { "thesis": "T1", "target": "ev-pi07", "rel": "refute" },
-    { "thesis": "T1", "target": "ev-goodfire", "rel": "refute" },
-    { "thesis": "T1", "target": "err-sonic-pi", "rel": "revised" },
-    { "thesis": "T1", "target": "ev-mawam", "rel": "support" },
-    { "thesis": "T2", "target": "ev-generalist", "rel": "support" },
-    { "thesis": "T2", "target": "ev-maxinsights", "rel": "support" },
-    { "thesis": "T2", "target": "ev-b300", "rel": "support" },
-    { "thesis": "T2", "target": "ev-ego4wam", "rel": "support" },
-    { "thesis": "T2", "target": "ev-lightwheel", "rel": "refute" },
-    { "thesis": "T2", "target": "err-llm-label", "rel": "revised" },
-    { "thesis": "T2", "target": "ev-dexroam", "rel": "support" },
-    { "thesis": "T3", "target": "ev-liuchong", "rel": "support" },
-    { "thesis": "T3", "target": "ev-path", "rel": "support" },
-    { "thesis": "T3", "target": "ev-dyna21", "rel": "support" },
-    { "thesis": "T3", "target": "ev-daxiao", "rel": "refute" },
-    { "thesis": "T3", "target": "err-binary-code", "rel": "revised" },
-    { "thesis": "T3", "target": "ev-wall-oss", "rel": "support" },
-    { "thesis": "T4", "target": "ev-eidon", "rel": "support" },
-    { "thesis": "T4", "target": "ev-maxinsights", "rel": "support" },
-    { "thesis": "T4", "target": "ev-autostore", "rel": "support" },
-    { "thesis": "T4", "target": "ev-tutor", "rel": "support" },
-    { "thesis": "T4", "target": "ev-dex5s", "rel": "refute" },
-    { "thesis": "T4", "target": "err-lightwheel-monopoly", "rel": "revised" },
-    { "thesis": "T4", "target": "ev-wall-oss", "rel": "support" },
-    { "thesis": "T3", "target": "ev-groot2", "rel": "support" },
-    { "thesis": "T1", "target": "ev-omnitactune", "rel": "support" },
-    { "thesis": "T2", "target": "ev-omnitactune", "rel": "refute" },
-    { "thesis": "T1", "target": "ev-robottt", "rel": "support" },
-    { "thesis": "T3", "target": "ev-robottt", "rel": "support" },
-    { "thesis": "T1", "target": "ev-vesta", "rel": "support" },
-    { "thesis": "T2", "target": "ev-padilla-2027", "rel": "support" },
-    { "thesis": "T4", "target": "ev-padilla-2027", "rel": "support" },
-    { "thesis": "T3", "target": "ev-micro1", "rel": "refute" },
-    { "thesis": "T4", "target": "ev-micro1", "rel": "support" },
-    { "thesis": "T4", "target": "ev-genesis", "rel": "support" },
-    { "thesis": "T2", "target": "ev-genesis", "rel": "refute" },
-    { "thesis": "T1", "target": "ev-omron-onlogic", "rel": "support" },
-    { "thesis": "T3", "target": "ev-omron-onlogic", "rel": "support" }
+    {
+      "thesis": "T1",
+      "target": "ev-sonic",
+      "rel": "support"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-groot2",
+      "rel": "support"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-vflash",
+      "rel": "support"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-syndexy",
+      "rel": "support"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-pi07",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-goodfire",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T1",
+      "target": "err-sonic-pi",
+      "rel": "revised"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-mawam",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-generalist",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-maxinsights",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-b300",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-ego4wam",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-lightwheel",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T2",
+      "target": "err-llm-label",
+      "rel": "revised"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-dexroam",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-liuchong",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-path",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-dyna21",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-daxiao",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T3",
+      "target": "err-binary-code",
+      "rel": "revised"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-wall-oss",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-eidon",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-maxinsights",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-autostore",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-tutor",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-dex5s",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T4",
+      "target": "err-lightwheel-monopoly",
+      "rel": "revised"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-wall-oss",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-groot2",
+      "rel": "support"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-omnitactune",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-omnitactune",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-robottt",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-robottt",
+      "rel": "support"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-vesta",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-padilla-2027",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-padilla-2027",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-micro1",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-micro1",
+      "rel": "support"
+    },
+    {
+      "thesis": "T4",
+      "target": "ev-genesis",
+      "rel": "support"
+    },
+    {
+      "thesis": "T2",
+      "target": "ev-genesis",
+      "rel": "refute"
+    },
+    {
+      "thesis": "T1",
+      "target": "ev-omron-onlogic",
+      "rel": "support"
+    },
+    {
+      "thesis": "T3",
+      "target": "ev-omron-onlogic",
+      "rel": "support"
+    }
   ],
   "docs": {
     "ev-liuchong": {
@@ -704,5 +940,43 @@
         "当前依赖 H100 单卡 0.32 s 集中推理且锁死底盘无触力觉（最难洗衣袋仅 53.3%），强化 T1 向端侧蒸馏减算与触力觉残差补盲演进的必要性。"
       ]
     }
-  }
+  },
+  "thesis_exposures": [
+    {
+      "thesis_id": "T1",
+      "entity_id": "entity-company-ouster",
+      "entity_name": "Ouster",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Ouster 在 全身运控趋于收敛，胜负手移至端侧操作与真机触觉 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T1-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T1",
+      "entity_id": "entity-company-rocketlab-c5333e",
+      "entity_name": "Rocket Lab",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Rocket Lab 在 全身运控趋于收敛，胜负手移至端侧操作与真机触觉 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T1-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T1",
+      "entity_id": "entity-company-spacex-e78bde",
+      "entity_name": "SpaceX",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "SpaceX 在 全身运控趋于收敛，胜负手移至端侧操作与真机触觉 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T1-K1",
+      "evidence_routes": []
+    }
+  ]
 }

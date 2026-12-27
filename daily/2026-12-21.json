@@ -2,12 +2,12 @@
   "date": "2026-12-21",
   "weekday": "周一",
   "generated_at": "2026-12-21T02:09:09+00:00",
-  "headline": "AI产业与商业 · AI应用与开发工具 · 宏观与金融 · 具身智能 · 分布式计算 · AI医药（2 篇主动收录 · 8 篇信源推荐：@Yusen DAI（本地 PDF 原件）、Elad Gil（具身阿尔法 / Berryxia.AI 译）、The a16z Show (a16z Podcast)、Knowles Corporation (SEC 8-K Exhibit 10.1)、Horizon Robotics World Model Team (arXiv)）",
+  "headline": "AI产业与商业 · AI应用与开发工具 · 具身智能 · 分布式计算（2 篇主动收录 · 4 篇信源推荐：@Yusen DAI（本地 PDF 原件）、Elad Gil（具身阿尔法 / Berryxia.AI 译）、The a16z Show (a16z Podcast)、Horizon Robotics World Model Team (arXiv)、DeepSeek（深度求索））",
   "counts": {
     "discovered_total": 18,
     "approved_updates": 8,
     "direct_updates": 2,
-    "total_updates": 10,
+    "total_updates": 6,
     "pending_tg": 0,
     "skipped_tg": 10,
     "approved_sources": 146,
@@ -16,7 +16,7 @@
     "open_questions": 249,
     "casualties_30d": 1,
     "casualties_total": 7,
-    "radar_updates": 8
+    "radar_updates": 4
   },
   "direct_signals": [
     {
@@ -75,25 +75,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "“The secret to being a Silicon Valley founder,” John Collison joked last spring, “is you have to get lucky many years in a row and then you go back and pretend that was your plan all along.” John is being modest. Stripe has caught…",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.9
-    },
-    {
-      "id": "d0428",
-      "item_id": "1e00922fd38c535399cacc0358cf4ff7af405ecc012a89be1cbf1f1b165a4359",
-      "card_id": "d0428",
-      "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "Knowles Corp (KN) 签署 4 亿美元五年期修订重述循环信贷协议.md",
-      "origin_group": "radar",
-      "sector": "宏观与金融",
-      "title": "Knowles Corp (KN) (8-K) — 重大合同/订单披露 (2026-12-17)",
-      "source": "Knowles Corporation (SEC 8-K Exhibit 10.1)",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/exhibit101tokn8k121526.htm",
-      "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Knowles%20Corp%20%28KN%29%20%E7%AD%BE%E7%BD%B2%204%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BA%94%E5%B9%B4%E6%9C%9F%E4%BF%AE%E8%AE%A2%E9%87%8D%E8%BF%B0%E5%BE%AA%E7%8E%AF%E4%BF%A1%E8%B4%B7%E5%8D%8F%E8%AE%AE.md",
-      "has_blog": true,
-      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "SEC 8-K (Items: 1.01, 2.03, 9.01, SIC: 3651) | EX-10.1 2 exhibit101tokn8k121526.htm EX-10.1 exhibit101tokn8k121526 EXECUTION VERSION SECOND AMENDED AND RESTATED CREDIT AGREEMENT dated as of December 15, 2026, among KNOWLES CORPORA…",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.88
+      "triage_score": 0.9,
+      "source_track": "narrative"
     },
     {
       "id": "d0420",
@@ -111,61 +94,8 @@
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
       "takeaway": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and …",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.87
-    },
-    {
-      "id": "d0429",
-      "item_id": "6b0549ba11682c8418893d1229a781d2a1a5370a2a1b8eff09f6c8eb96b24fcf",
-      "card_id": "d0429",
-      "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心.md",
-      "origin_group": "radar",
-      "sector": "分布式计算",
-      "title": "FUELCELL ENERGY INC (FCEL, FCELB) (8-K) — 重大合同/订单披露 (2026-12-17)",
-      "source": "FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2)",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm",
-      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md",
-      "has_blog": true,
-      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "SEC 8-K (Items: 2.02, 7.01, 9.01, SIC: 3620) | ... risk that our bid awards (or other non-binding commitments) will not convert to contracts or that our contracts will not convert to revenue; market acceptance of our products; cha…",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.85
-    },
-    {
-      "id": "d0430",
-      "item_id": "97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c",
-      "card_id": "d0430",
-      "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包.md",
-      "origin_group": "radar",
-      "sector": "AI产业与商业",
-      "title": "ELBIT SYSTEMS LTD (ESLT) (6-K) — 重大合同/订单披露 (2026-12-17)",
-      "source": "Elbit Systems Ltd. (SEC 6-K Exhibit 1)",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm",
-      "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md",
-      "has_blog": true,
-      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "SEC 6-K (Items: N/A, SIC: 3728) | EX-99 2 exhibit_1.htm EXHIBIT 1 Exhibit 1 Elbit Systems Awarded Contracts Totaling Approximately $5 Billion to Supply Surface-to-Surface Missiles to the German Armed Forces and Establish a Missile…",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.83
-    },
-    {
-      "id": "d0432",
-      "item_id": "1229f8c4bc97076affdb2a0bf7f3624df205831061a2cab1c59c99dd9a87e48c",
-      "card_id": "d0432",
-      "entity_ref": "digest-publisher-69642183e00015f1c3da12a3",
-      "blog_file": "GRAIL (GRAL) 完成公开发行募资：预计净筹资约 3.286 亿美元.md",
-      "origin_group": "radar",
-      "sector": "AI医药",
-      "title": "GRAIL, Inc. · SEC Form 8-K (2026-12-18)",
-      "source": "GRAIL, Inc. (SEC Form 8-K)",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026080381/gral-20261216.htm",
-      "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20%28GRAL%29%20%E5%AE%8C%E6%88%90%E5%85%AC%E5%BC%80%E5%8F%91%E8%A1%8C%E5%8B%9F%E8%B5%84%EF%BC%9A%E9%A2%84%E8%AE%A1%E5%87%80%E7%AD%B9%E8%B5%84%E7%BA%A6%203.286%20%E4%BA%BF%E7%BE%8E%E5%85%83.md",
-      "has_blog": true,
-      "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
-      "takeaway": "法定披露主体：GRAIL, Inc. (CIK 0001699031)；表格：8-K；披露日期：2026-12-18。 8-K 事项代码：8.01,9.01",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.87,
+      "source_track": "narrative"
     },
     {
       "id": "d0457",
@@ -183,7 +113,8 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "GitHub 仓库更新：A kernel library written in tilelang (Stars: 2128, Language: Python)",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.82,
+      "source_track": "narrative"
     },
     {
       "id": "d0459",
@@ -201,17 +132,12 @@
       "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
       "takeaway": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
+      "triage_score": 0.82,
+      "source_track": "narrative"
     }
   ],
   "pending_cards": [],
   "quant_observations": [
-    {
-      "sector": "AI产业与商业",
-      "source": "Elbit Systems Ltd. (SEC 6-K Exhibit 1)",
-      "metric_text": "SEC 6-K (Items: N/A, SIC: 3728) | EX-99 2 exhibit_1.htm EXHIBIT 1 Exhibit 1 Elbit Systems Awarded Contracts Totaling…",
-      "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm"
-    },
     {
       "sector": "分布式计算",
       "source": "OpenAI",
@@ -237,7 +163,8 @@
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
         "takeaway": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and …",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.87
+        "triage_score": 0.87,
+        "source_track": "narrative"
       }
     ],
     "AI应用与开发工具": [
@@ -257,28 +184,11 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "“The secret to being a Silicon Valley founder,” John Collison joked last spring, “is you have to get lucky many years in a row and then you go back and pretend that was your plan all along.” John is being modest. Stripe has caught…",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.9
+        "triage_score": 0.9,
+        "source_track": "narrative"
       }
     ],
     "分布式计算": [
-      {
-        "id": "d0429",
-        "item_id": "6b0549ba11682c8418893d1229a781d2a1a5370a2a1b8eff09f6c8eb96b24fcf",
-        "card_id": "d0429",
-        "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心.md",
-        "origin_group": "radar",
-        "sector": "分布式计算",
-        "title": "FUELCELL ENERGY INC (FCEL, FCELB) (8-K) — 重大合同/订单披露 (2026-12-17)",
-        "source": "FuelCell Energy, Inc. (SEC 8-K Exhibit 99.2)",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm",
-        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md",
-        "has_blog": true,
-        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "SEC 8-K (Items: 2.02, 7.01, 9.01, SIC: 3620) | ... risk that our bid awards (or other non-binding commitments) will not convert to contracts or that our contracts will not convert to revenue; market acceptance of our products; cha…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.85
-      },
       {
         "id": "d0457",
         "item_id": "98aec8c0df2d9b8899fc0b2436b9836c543862ef23de639dfbc6b35ae19a9db4",
@@ -295,7 +205,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "GitHub 仓库更新：A kernel library written in tilelang (Stars: 2128, Language: Python)",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "source_track": "narrative"
       },
       {
         "id": "d0459",
@@ -313,7 +224,8 @@
         "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
         "takeaway": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "source_track": "narrative"
       }
     ],
     "AI产业与商业": [
@@ -354,64 +266,6 @@
         "action_label": "主动收录 · Site 导读",
         "triage_score": null,
         "discovered_at": "2026-12-21T07:15:21+08:00"
-      },
-      {
-        "id": "d0430",
-        "item_id": "97467323faa14f81686d66ba39ab1585477126abb761bd5909d031868c10ca0c",
-        "card_id": "d0430",
-        "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "Elbit Systems (ESLT) 斩获约 49.15 亿美元德国 EuroPULS 导弹历史最大合同包.md",
-        "origin_group": "radar",
-        "sector": "AI产业与商业",
-        "title": "ELBIT SYSTEMS LTD (ESLT) (6-K) — 重大合同/订单披露 (2026-12-17)",
-        "source": "Elbit Systems Ltd. (SEC 6-K Exhibit 1)",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm",
-        "blog_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Elbit%20Systems%20%28ESLT%29%20%E6%96%A9%E8%8E%B7%E7%BA%A6%2049.15%20%E4%BA%BF%E7%BE%8E%E5%85%83%E5%BE%B7%E5%9B%BD%20EuroPULS%20%E5%AF%BC%E5%BC%B9%E5%8E%86%E5%8F%B2%E6%9C%80%E5%A4%A7%E5%90%88%E5%90%8C%E5%8C%85.md",
-        "has_blog": true,
-        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "SEC 6-K (Items: N/A, SIC: 3728) | EX-99 2 exhibit_1.htm EXHIBIT 1 Exhibit 1 Elbit Systems Awarded Contracts Totaling Approximately $5 Billion to Supply Surface-to-Surface Missiles to the German Armed Forces and Establish a Missile…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.83
-      }
-    ],
-    "宏观与金融": [
-      {
-        "id": "d0428",
-        "item_id": "1e00922fd38c535399cacc0358cf4ff7af405ecc012a89be1cbf1f1b165a4359",
-        "card_id": "d0428",
-        "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "Knowles Corp (KN) 签署 4 亿美元五年期修订重述循环信贷协议.md",
-        "origin_group": "radar",
-        "sector": "宏观与金融",
-        "title": "Knowles Corp (KN) (8-K) — 重大合同/订单披露 (2026-12-17)",
-        "source": "Knowles Corporation (SEC 8-K Exhibit 10.1)",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/exhibit101tokn8k121526.htm",
-        "blog_rel_url": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Knowles%20Corp%20%28KN%29%20%E7%AD%BE%E7%BD%B2%204%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BA%94%E5%B9%B4%E6%9C%9F%E4%BF%AE%E8%AE%A2%E9%87%8D%E8%BF%B0%E5%BE%AA%E7%8E%AF%E4%BF%A1%E8%B4%B7%E5%8D%8F%E8%AE%AE.md",
-        "has_blog": true,
-        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "SEC 8-K (Items: 1.01, 2.03, 9.01, SIC: 3651) | EX-10.1 2 exhibit101tokn8k121526.htm EX-10.1 exhibit101tokn8k121526 EXECUTION VERSION SECOND AMENDED AND RESTATED CREDIT AGREEMENT dated as of December 15, 2026, among KNOWLES CORPORA…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.88
-      }
-    ],
-    "AI医药": [
-      {
-        "id": "d0432",
-        "item_id": "1229f8c4bc97076affdb2a0bf7f3624df205831061a2cab1c59c99dd9a87e48c",
-        "card_id": "d0432",
-        "entity_ref": "digest-publisher-69642183e00015f1c3da12a3",
-        "blog_file": "GRAIL (GRAL) 完成公开发行募资：预计净筹资约 3.286 亿美元.md",
-        "origin_group": "radar",
-        "sector": "AI医药",
-        "title": "GRAIL, Inc. · SEC Form 8-K (2026-12-18)",
-        "source": "GRAIL, Inc. (SEC Form 8-K)",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1699031/000162828026080381/gral-20261216.htm",
-        "blog_rel_url": "../AI%E5%8C%BB%E8%8D%AF/index.html#blog=GRAIL%20%28GRAL%29%20%E5%AE%8C%E6%88%90%E5%85%AC%E5%BC%80%E5%8F%91%E8%A1%8C%E5%8B%9F%E8%B5%84%EF%BC%9A%E9%A2%84%E8%AE%A1%E5%87%80%E7%AD%B9%E8%B5%84%E7%BA%A6%203.286%20%E4%BA%BF%E7%BE%8E%E5%85%83.md",
-        "has_blog": true,
-        "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
-        "takeaway": "法定披露主体：GRAIL, Inc. (CIK 0001699031)；表格：8-K；披露日期：2026-12-18。 8-K 事项代码：8.01,9.01",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
       }
     ]
   },
@@ -1151,6 +1005,1257 @@
         "last_success_at": "2026-12-21T00:47:33+00:00",
         "consecutive_failures": 0,
         "hits_30d": 0
+      }
+    ]
+  },
+  "focus_pulse": {
+    "schema_version": 1,
+    "ref_date": "2026-12-21",
+    "active_window": "7d",
+    "lit_count": 3,
+    "quiet_count": 17,
+    "recent_total_events": 75,
+    "total_90d_events": 202,
+    "clusters": {
+      "power_turbine_fuelcell": {
+        "label": "表后供电 · 燃机与燃料电池",
+        "theses": [
+          "分布式计算:T2"
+        ]
+      },
+      "ai_storage_memory": {
+        "label": "AI 存储 · NAND 与近线 HAMR",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ]
+      },
+      "ai_compute_interconnect": {
+        "label": "算力芯片 · CPO 光互连与边缘网络",
+        "theses": [
+          "分布式计算:T1",
+          "分布式计算:T3"
+        ]
+      },
+      "cn_compute_networking": {
+        "label": "国产交换机与算力底座",
+        "theses": [
+          "分布式计算:T3"
+        ]
+      },
+      "software_rollup_ai": {
+        "label": "Agent 状态层 · 并购与决策底座",
+        "theses": [
+          "AI产业与商业:T2",
+          "AI应用与开发工具:T2",
+          "AI应用与开发工具:T3"
+        ]
+      },
+      "space_physical_ai": {
+        "label": "商业航天 · 轨道算力与物理传感",
+        "theses": [
+          "分布式计算:T4",
+          "具身智能:T1"
+        ]
+      },
+      "industrial_power_automation": {
+        "label": "电网自动化与工业数字孪生",
+        "theses": [
+          "分布式计算:T2",
+          "AI应用与开发工具:T4"
+        ]
+      },
+      "macro_crypto_liquidity": {
+        "label": "美元流动性 · 美债与稳定币储备",
+        "theses": [
+          "宏观与金融:T3"
+        ]
+      }
+    },
+    "symbols": [
+      {
+        "symbol": "034020",
+        "market": "KRX",
+        "name": "Doosan Enerbility Co Ltd",
+        "cn_alias": "斗山能源",
+        "entity_id": "doosan-enerbility",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Doosan%20Enerbility.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-04",
+        "days_since": 17,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-fb78d1ec5b17aaf8",
+            "d": "12-04",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "俄亥俄州 AIDC 与表后燃气电站研究：装机台账、物理约束与 2030 交付情景",
+            "rp": "SB Energy --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://mp.weixin.qq.com/s/3hXTJQopGHE5qUK-3G0rLw",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "285A",
+        "market": "TSE",
+        "name": "Kioxia Holdings Corp",
+        "cn_alias": "铠侠",
+        "entity_id": "entity-company-kioxia-1dfe7d",
+        "cluster": "ai_storage_memory",
+        "cluster_short": "存储芯片",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "AVGO",
+        "market": "NASDAQ",
+        "name": "Broadcom Inc",
+        "cn_alias": "博通",
+        "entity_id": "entity-company-broadcom-373ac0",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T3",
+          "分布式计算:T1"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Broadcom.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-13",
+        "days_since": 8,
+        "has_kill_hit": false,
+        "rollup_90d": "2 笔未披露金额协议 · 涟漪 11 条",
+        "count_90d": 14,
+        "timeline": [
+          {
+            "id": "cat-f6416a119c68ba3c",
+            "d": "12-13",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP（计算的五个世界：Tim Roughgarden 谈 P vs. NP 与 AI 密码学冲击）",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T4",
+            "u": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+            "bu": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Five%20Worlds%20of%20Computing%20_%20Tim%20Roughgarden%20on%20P%20vs.%20NP%EF%BC%88%E8%AE%A1%E7%AE%97%E7%9A%84%E4%BA%94%E4%B8%AA%E4%B8%96%E7%95%8C%EF%BC%9ATim%20Roughgarden%20%E8%B0%88%20P%20vs.%20NP%20%E4%B8%8E%20AI%20%E5%AF%86%E7%A0%81%E5%AD%A6%E5%86%B2%E5%87%BB%EF%BC%89.md"
+          },
+          {
+            "id": "cat-f502c00b823220c6",
+            "d": "12-07",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "+$11.6B",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          },
+          {
+            "id": "cat-88d1d3020e476c2d",
+            "d": "11-30",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Situational Awareness LP 2026 Q3 致投资者信：7 月去杠杆复盘、RSI 激进押注与 S-1/A 独立审计核查",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md"
+          },
+          {
+            "id": "cat-b17efa252ca5e327",
+            "d": "11-24",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "World Labs Atlas/Frameboy 与蚂蚁 LingBot-World 路线对照：空间智能派 vs 视频生成派及字节传闻核验",
+            "rp": "",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T3",
+            "u": "https://mp.weixin.qq.com/s/sz7cpCZiXIipppgX0mq3bg",
+            "bu": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E4%B8%A8%E5%AD%97%E8%8A%82%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E8%8A%82%E5%A5%8F%EF%BC%9A12%E6%9C%88%E4%BA%A4%E5%AE%9E%E6%97%B6%E4%BA%A4%E4%BA%92%E7%89%88%EF%BC%8C10T%E5%BA%95%E5%BA%A7%E5%B7%B2%E5%9C%A8%E7%AD%B9%E5%A4%87.md"
+          },
+          {
+            "id": "cat-47b17faaabb78488",
+            "d": "11-23",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\\$900.9B 算力承诺与买方多空撕裂",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "+$900.9B",
+            "th": "分布式计算:T4",
+            "u": "https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md"
+          },
+          {
+            "id": "cat-dfb9b18405a6d2ff",
+            "d": "11-20",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to pur",
+            "rp": "",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T3",
+            "u": "https://www.anthropic.com/news/ipo-close",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BE",
+        "market": "NYSE",
+        "name": "Bloom Energy Corp",
+        "cn_alias": "Bloom Energy",
+        "entity_id": "entity-company-bloomenergy-4de96c",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Bloom%20Energy.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-04",
+        "days_since": 17,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 5 条",
+        "count_90d": 6,
+        "timeline": [
+          {
+            "id": "cat-fb78d1ec5b17aaf8",
+            "d": "12-04",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "俄亥俄州 AIDC 与表后燃气电站研究：装机台账、物理约束与 2030 交付情景",
+            "rp": "SB Energy --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://mp.weixin.qq.com/s/3hXTJQopGHE5qUK-3G0rLw",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md"
+          },
+          {
+            "id": "cat-44d2a627845db7e6",
+            "d": "11-28",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "Situational Awareness LP Q3 2026 投资者信（Letter 5）拆解：7 月 67% 强平复盘、RSI/HPMA 曲线与 S-1/METR 交叉核查",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://mp.weixin.qq.com/s/Tj1Q95yb2GZJQyFJ61lNsg",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Leopold%E4%B8%89%E5%AD%A3%E5%BA%A6%E6%8A%95%E8%B5%84%E8%80%85%E4%BF%A1.md"
+          },
+          {
+            "id": "cat-f9f0f69e0edbf334",
+            "d": "11-23",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$500M · +$300M",
+            "th": "分布式计算:T2",
+            "u": "https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md"
+          },
+          {
+            "id": "cat-a3bb5b526501dba5",
+            "d": "11-15",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "分布式计算:T2",
+            "u": "https://fal.ai/blog/the-work-and-the-people-behind-the-build",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          },
+          {
+            "id": "cat-df972033d6b5c330",
+            "d": "11-11",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "What the Dot-Com Crash Teaches Us About AI Infrastructure (with Mike Volpi)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, BE",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=What%20the%20Dot-Com%20Crash%20Teaches%20Us%20About%20AI%20Infrastructure%20%28with%20Mike%20Volpi%29.md"
+          },
+          {
+            "id": "cat-b09533e37482f5e8",
+            "d": "11-06",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "ING 5 亿美元数据中心贷款抛售与 Project Jupiter 不可抗力：AI 基建信贷定价裂变",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+9.91 GW · +1.1 GW",
+            "th": "分布式计算:T2",
+            "u": "https://mp.weixin.qq.com/s/s7J11ZHvRZhWCFitndBEHg",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BSP",
+        "market": "PRIVATE",
+        "name": "Bending Spoons SpA",
+        "cn_alias": "Bending Spoons",
+        "entity_id": "entity-company-bendingspoons-367c14",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI产业与商业:T2"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Bending%20Spoons.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 3,
+          "ripple": 0
+        },
+        "last_date": "2026-12-15",
+        "days_since": 6,
+        "has_kill_hit": false,
+        "rollup_90d": "+$3.15B (3单) · 涟漪 1 条",
+        "count_90d": 17,
+        "timeline": [
+          {
+            "id": "cat-17dfac7886367599",
+            "d": "12-15",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-09-10) — FORM 6-K",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000015/bsp-20260910x6k.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K_%20Definitive%20Agreement%20to%20Acquire%20Miro%20for%20%241.355B%20EV%EF%BC%88Bending%20Spoons%20%E7%AD%BE%E7%BD%B2%E5%8D%8F%E8%AE%AE%E4%BB%A5%2013.55.md"
+          },
+          {
+            "id": "cat-6f1cd9d9aca94ce5",
+            "d": "12-15",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-08-13) — FORM 6-K",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000011/bsp-20260630x6k.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K_%20Q2%202026%20Results%20%28%E6%88%AA%E8%87%B32026%E5%B9%B46%E6%9C%8830%E6%97%A5%E4%BA%8C%E5%AD%A3%E5%BA%A6%E4%B8%9A%E7%BB%A9%E6%8A%A5%E5%91%8A%29.md"
+          },
+          {
+            "id": "cat-6a1ea8a4c9b60f6d",
+            "d": "12-15",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-07-28) — FORM 6-K",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000110465926087587/tm2621445d1_6k.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K_%20%E2%82%AC500M%20SACE-Backed%20Term%20Loan%20Facility%EF%BC%88Bending%20Spoons%20%E7%AD%BE%E7%BD%B2%205%20%E4%BA%BF%E6%AC%A7%E5%85%83%20SACE%20%E6%8B%85%E4%BF%9D%E5%AE%9A%E6%9C%9F%E8%B4%B7%E6%AC%BE%E5%8D%8F%E8%AE%AE%EF%BC%89.md"
+          },
+          {
+            "id": "cat-c1fe1fcc1b7386b0",
+            "d": "12-07",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing)",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md"
+          },
+          {
+            "id": "cat-625465363d95806b",
+            "d": "12-02",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Aries Global 获 General Catalyst CVF 5 亿美元非稀释融资：B2B 老软件并购改造与微软 CSP 用量计费底座",
+            "rp": "",
+            "dl": "+$500M",
+            "th": "AI产业与商业:T2",
+            "u": "https://mp.weixin.qq.com/s/hG2r1hqBYcaGMjK95LY4Fg",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%E8%AE%A9%E8%BD%AF%E4%BB%B6%E6%9B%B4%E5%A5%BD%E5%81%9A%E4%BA%86%EF%BC%8C%E4%B8%80%E5%AE%B6%E8%8B%B1%E5%9B%BD%E5%88%9D%E5%88%9B%E5%85%AC%E5%8F%B8%E5%8D%B4%E8%9E%8D%E4%BA%865%E4%BA%BF%E7%BE%8E%E5%85%83%E5%8E%BB%E6%94%B6%E8%B4%AD%E8%80%81%E8%BD%AF%E4%BB%B6.md"
+          },
+          {
+            "id": "cat-cbf8fc8c8d851c0e",
+            "d": "12-02",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-12-02) — FORM 6-K REPORT",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000029/bsp-20261202x6k.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 3,
+        "lit_ripple": 0,
+        "is_lit": true
+      },
+      {
+        "symbol": "BTC/USDT",
+        "market": "CRYPTO",
+        "name": "Bitcoin / Tether",
+        "cn_alias": "比特币 / Tether",
+        "entity_id": "entity-company-tether-3dc708",
+        "cluster": "macro_crypto_liquidity",
+        "cluster_short": "美元/BTC",
+        "theses": [
+          "宏观与金融:T3"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "CBRS",
+        "market": "PRIVATE",
+        "name": "Cerebras Systems Inc",
+        "cn_alias": "Cerebras",
+        "entity_id": "entity-company-cerebras-systems",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Cerebras%20Systems%20Inc..md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-13",
+        "days_since": 8,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 7 条",
+        "count_90d": 7,
+        "timeline": [
+          {
+            "id": "cat-f6416a119c68ba3c",
+            "d": "12-13",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP（计算的五个世界：Tim Roughgarden 谈 P vs. NP 与 AI 密码学冲击）",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T4",
+            "u": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+            "bu": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Five%20Worlds%20of%20Computing%20_%20Tim%20Roughgarden%20on%20P%20vs.%20NP%EF%BC%88%E8%AE%A1%E7%AE%97%E7%9A%84%E4%BA%94%E4%B8%AA%E4%B8%96%E7%95%8C%EF%BC%9ATim%20Roughgarden%20%E8%B0%88%20P%20vs.%20NP%20%E4%B8%8E%20AI%20%E5%AF%86%E7%A0%81%E5%AD%A6%E5%86%B2%E5%87%BB%EF%BC%89.md"
+          },
+          {
+            "id": "cat-f9f0f69e0edbf334",
+            "d": "11-23",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "$500M Data Center Debt Auction Fizzles, Leaving Dutch Bank To Shop For Buyers",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$500M · +$300M",
+            "th": "分布式计算:T2",
+            "u": "https://www.bisnow.com/news/national/data-center/-500m-data-center-debt-auction-fizzles-leaving-dutch-bank-to-shop-for-buyers",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=%24500M%20Data%20Center%20Debt%20Auction%20Fizzles%2C%20Leaving%20Dutch%20Bank%20To%20Shop%20For%20Buyers.md"
+          },
+          {
+            "id": "cat-a3bb5b526501dba5",
+            "d": "11-15",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "分布式计算:T2",
+            "u": "https://fal.ai/blog/the-work-and-the-people-behind-the-build",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          },
+          {
+            "id": "cat-01bc9b8ead878ef7",
+            "d": "11-12",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Shaun Maguire X Commentary Defending Nvidia CEO Jensen Huang",
+            "rp": "NVIDIA --[竞争 / 对标]--> CBRS",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Shaun%20Maguire%20X%20Commentary%20Defending%20Nvidia%20CEO%20Jensen%20Huang.md"
+          },
+          {
+            "id": "cat-3c5582556d6fce6b",
+            "d": "11-11",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic IPO 路演纪要与 53 页 PPT 归档：85.5% 毛利与 9,009 亿美元租约穿透",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://mp.weixin.qq.com/s/oz7-GyJ28BX1SK8K38W_yw",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%20%E8%B7%AF%E6%BC%94%E7%BA%AA%E8%A6%81%E5%85%A8%E6%96%87%2BPPT.md"
+          },
+          {
+            "id": "cat-b09533e37482f5e8",
+            "d": "11-06",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "ING 5 亿美元数据中心贷款抛售与 Project Jupiter 不可抗力：AI 基建信贷定价裂变",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+9.91 GW · +1.1 GW",
+            "th": "分布式计算:T2",
+            "u": "https://mp.weixin.qq.com/s/s7J11ZHvRZhWCFitndBEHg",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E8%BD%AF%E9%93%B6%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E8%AE%A2%E5%8D%95%E6%AD%A3%E5%9C%A8%E8%BF%9D%E7%BA%A6%20%26%2011.19%E9%9C%80%E8%A6%81%E9%87%8D%E7%82%B9%E5%85%B3%E6%B3%A8%E8%8D%B7%E5%85%B0%E9%93%B6%E8%A1%8CING%E5%87%BA%E5%94%AE%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E5%80%BA%E7%9A%84%E4%BB%B7%E6%A0%BC.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "DBX",
+        "market": "NASDAQ",
+        "name": "Dropbox Inc",
+        "cn_alias": "Dropbox",
+        "entity_id": "entity-company-dropbox-751705",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI应用与开发工具:T2"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Dropbox.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-17",
+        "days_since": 34,
+        "has_kill_hit": false,
+        "rollup_90d": "+$16.35B (2单)",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-fb22818b19f8387c",
+            "d": "11-17",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "Dropbox plans to acquire Tigris (Acquisition Completed Nov 17, 2026)",
+            "rp": "",
+            "dl": "+$350M",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.tigrisdata.com/blog/dropbox-plans-acquire-tigris/",
+            "bu": ""
+          },
+          {
+            "id": "cat-ddb5f3dd966ec26f",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "AI应用与开发工具:T2",
+            "u": "",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "FCEL",
+        "market": "NASDAQ",
+        "name": "FuelCell Energy Inc",
+        "cn_alias": "FuelCell Energy",
+        "entity_id": "entity-company-fuelcellenergy-fac1a3",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/FuelCell%20Energy.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 1,
+          "ripple": 0
+        },
+        "last_date": "2026-12-17",
+        "days_since": 4,
+        "has_kill_hit": false,
+        "rollup_90d": "+500 MW (1单) · +$4.03B (1单)",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-c12ace1be8e70c77",
+            "d": "12-17",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心",
+            "rp": "",
+            "dl": "+100 MW · +500 MW",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md"
+          },
+          {
+            "id": "cat-fb78d1ec5b17aaf8",
+            "d": "12-04",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "俄亥俄州 AIDC 与表后燃气电站研究：装机台账、物理约束与 2030 交付情景",
+            "rp": "SB Energy --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://mp.weixin.qq.com/s/3hXTJQopGHE5qUK-3G0rLw",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E4%BF%84%E4%BA%A5%E4%BF%84%E5%B7%9E%20AIDC%20%E5%BB%BA%E8%AE%BE%E4%B8%8E%E8%A1%A8%E5%90%8E%E7%87%83%E6%B0%94%E7%94%B5%E7%AB%99%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6.md"
+          }
+        ],
+        "lit_direct": 1,
+        "lit_ripple": 0,
+        "is_lit": true
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "NASDAQ",
+        "name": "Alphabet Inc Class A",
+        "cn_alias": "Alphabet / Google",
+        "entity_id": "entity-company-alphabet-4dd4f3",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1",
+          "分布式计算:T2"
+        ],
+        "entity_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#entity=companies/Google%20Cloud.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "INTC",
+        "market": "NASDAQ",
+        "name": "Intel Corp",
+        "cn_alias": "英特尔",
+        "entity_id": "entity-company-intel-96eebb",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "NET",
+        "market": "NYSE",
+        "name": "Cloudflare Inc",
+        "cn_alias": "Cloudflare",
+        "entity_id": "cloudflare",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "AI应用与开发工具:T2",
+          "分布式计算:T1"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Cloudflare.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-08",
+        "days_since": 13,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-31a3c25548d12386",
+            "d": "12-08",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "AMD 收购 Robotec.ai：补齐数字孪生与 HIL 工具链，联手 World Labs 成型物理 AI 全栈",
+            "rp": "AMD --[供应 / 服务]--> NET",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://mp.weixin.qq.com/s/EuZQ8keJsBg-chNbKBSxCQ",
+            "bu": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=AMD%20%E6%94%B6%E8%B4%AD%C2%A0Robotec.ai%EF%BC%9A%E8%8A%AF%E7%89%87%E5%B7%A8%E5%A4%B4%E5%BC%80%E5%A7%8B%E4%BA%89%E5%A4%BA%E7%89%A9%E7%90%86%20AI%20%E7%94%9F%E6%80%81.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "OUST",
+        "market": "NYSE",
+        "name": "Ouster Inc",
+        "cn_alias": "Ouster",
+        "entity_id": "entity-company-ouster",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "具身智能:T1"
+        ],
+        "entity_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#entity=companies/Ouster%20IR.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-03",
+        "days_since": 48,
+        "has_kill_hit": false,
+        "rollup_90d": "+$421.23M (1单)",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-6127e82d6d03042b",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster Announces Results for Third Quarter 2026 (SEC Form 8-K Exhibit 99.1)",
+            "rp": "",
+            "dl": "+$61M · +$64M",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm",
+            "bu": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Announces%20Results%20for%20Third%20Quarter%202026%20%28SEC%20Form%208-K%20Exhibit%2099.1%29.md"
+          },
+          {
+            "id": "cat-4ee2e42fced0a889",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster, Inc. · SEC Form 8-K (2026-11-03)",
+            "rp": "",
+            "dl": "",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/oust-20261103.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "PLTR",
+        "market": "NASDAQ",
+        "name": "Palantir Technologies Inc",
+        "cn_alias": "Palantir",
+        "entity_id": "entity-company-palantir-c21b96",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI应用与开发工具:T3",
+          "AI产业与商业:T2"
+        ],
+        "entity_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#entity=companies/Palantir.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "RKLB",
+        "market": "NASDAQ",
+        "name": "Rocket Lab Corp",
+        "cn_alias": "Rocket Lab",
+        "entity_id": "entity-company-rocketlab-c5333e",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "分布式计算:T4"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Rocket%20Lab%20%28X%29.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-22",
+        "days_since": 29,
+        "has_kill_hit": false,
+        "rollup_90d": "+$150M (1单)",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-5815bce719f47b1d",
+            "d": "11-22",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Rocket Lab Q3 2026 财报与五角大楼 OSC \\$150M 贷款拆解：Iridium 并购现金垫与 Neutron 2027 首飞约束",
+            "rp": "",
+            "dl": "+$150M · +$7.2M",
+            "th": "分布式计算:T4",
+            "u": "https://mp.weixin.qq.com/s/avMDYQA5toLBAt8Cql-pvg",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E6%9C%80%E6%96%B0%EF%BC%81%E7%81%AB%E7%AE%AD%E5%AE%9E%E9%AA%8C%E5%AE%A41%E5%B0%8F%E6%97%B6%E9%95%BF%E8%AE%BF%E8%B0%88%E2%80%A6Peter%20beck%20%E8%A7%A3%E9%87%8A%E9%98%BF%E5%9F%BA%E7%B1%B3%E5%BE%B7%E5%8F%91%E5%8A%A8%E6%9C%BA%E8%AE%A4%E8%AF%81%E9%97%AE%E9%A2%98.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "SIE",
+        "market": "XETRA",
+        "name": "Siemens AG",
+        "cn_alias": "西门子",
+        "entity_id": "entity-company-siemens",
+        "cluster": "industrial_power_automation",
+        "cluster_short": "电网工业",
+        "theses": [
+          "分布式计算:T2",
+          "AI应用与开发工具:T4"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 25
+        },
+        "last_date": "2026-12-15",
+        "days_since": 6,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 31 条",
+        "count_90d": 36,
+        "timeline": [
+          {
+            "id": "cat-29b98ccf99712130",
+            "d": "12-15",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry, Inc. · SEC Form 8-K (2025-06-12)",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312525139895/d936959d8k.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20%28XMTR%29%20Form%208-K%20%282025-06-12%29%EF%BC%9A%E5%AE%8C%E6%88%90%202.5%20%E4%BA%BF%E7%BE%8E%E5%85%83%200.75%25%202030%20%E5%B9%B4%E5%88%B0%E6%9C%9F%E5%8F%AF%E8%BD%AC%E5%80%BA%E7%A7%81%E5%8B%9F%E5%8F%91%E8%A1%8C.md"
+          },
+          {
+            "id": "cat-5cd36f6059e4538d",
+            "d": "12-15",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry, Inc. · SEC Form 8-K (2024-02-29)",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024022637/xmtr-20240226.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%EF%BC%9A2023%E5%B9%B4Q4%E4%B8%8E%E5%85%A8%E5%B9%B4%E4%B8%9A%E7%BB%A9%E5%8F%8ACFO%E4%BA%A4%E6%8E%A5%E5%85%AC%E5%91%8A.md"
+          },
+          {
+            "id": "cat-1a344cef10310b3c",
+            "d": "12-15",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry, Inc. · SEC Form 8-K (2026-05-08)",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526214604/xmtr-20260506.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%282026-05-08%29%EF%BC%9ASiemens%20%E7%BA%A6%205%2C000%20%E4%B8%87%E7%BE%8E%E5%85%83%E6%88%98%E7%95%A5%E5%AE%9A%E5%A2%9E%E5%8F%8A%20Xcelerator%20%E9%9B%86%E6%88%90%E5%90%88%E4%BD%9C.md"
+          },
+          {
+            "id": "cat-3621e51ca9f9d93c",
+            "d": "12-15",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry, Inc. · SEC Form 8-K (2025-01-08)",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000095017025003292/xmtr-20250108.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%282025-01-08%29%EF%BC%9A%E4%BB%BB%E5%91%BD%20Sanjeev%20Singh%20Sahni%20%E4%B8%BA%E6%80%BB%E8%A3%81.md"
+          },
+          {
+            "id": "cat-148828b5304dc95f",
+            "d": "12-15",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry, Inc. · SEC Form 8-K (2024-10-17)",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024115163/xmtr-20241015.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%EF%BC%9A%E5%A7%94%E4%BB%BB%E5%89%8D%E9%9B%B7%E7%A5%9E%E9%AB%98%E7%AE%A1%20Roy%20Azevedo%20%E4%B8%BA%E8%91%A3%E4%BA%8B%E5%8F%8A%E5%AE%A1%E8%AE%A1%E5%A7%94%E5%91%98%E4%BC%9A%E6%88%90%E5%91%98.md"
+          },
+          {
+            "id": "cat-58ace43c9ff5ab6d",
+            "d": "12-15",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry, Inc. · SEC Form 8-K (2024-05-15)",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000095017024060546/xmtr-20240513.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%2C%20Inc.%20%C2%B7%20SEC%20Form%208-K%EF%BC%882024-05-15%EF%BC%89%EF%BC%9A%E4%BB%BB%E5%91%BD%20Subir%20Dutt%20%E4%B8%BA%E9%A6%96%E5%B8%AD%E9%94%80%E5%94%AE%E5%AE%98.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 25,
+        "is_lit": true
+      },
+      {
+        "symbol": "SPCX",
+        "market": "PRIVATE",
+        "name": "Space Exploration Technologies Corp",
+        "cn_alias": "SpaceX",
+        "entity_id": "entity-company-spacex-e78bde",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "分布式计算:T4"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/SpaceX.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-13",
+        "days_since": 8,
+        "has_kill_hit": false,
+        "rollup_90d": "+4.56 GW (1单) · +$8.61B (2单)",
+        "count_90d": 15,
+        "timeline": [
+          {
+            "id": "cat-f6416a119c68ba3c",
+            "d": "12-13",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP（计算的五个世界：Tim Roughgarden 谈 P vs. NP 与 AI 密码学冲击）",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T4",
+            "u": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+            "bu": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=The%20Five%20Worlds%20of%20Computing%20_%20Tim%20Roughgarden%20on%20P%20vs.%20NP%EF%BC%88%E8%AE%A1%E7%AE%97%E7%9A%84%E4%BA%94%E4%B8%AA%E4%B8%96%E7%95%8C%EF%BC%9ATim%20Roughgarden%20%E8%B0%88%20P%20vs.%20NP%20%E4%B8%8E%20AI%20%E5%AF%86%E7%A0%81%E5%AD%A6%E5%86%B2%E5%87%BB%EF%BC%89.md"
+          },
+          {
+            "id": "cat-f502c00b823220c6",
+            "d": "12-07",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "+$11.6B",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          },
+          {
+            "id": "cat-88d1d3020e476c2d",
+            "d": "11-30",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Situational Awareness LP 2026 Q3 致投资者信：7 月去杠杆复盘、RSI 激进押注与 S-1/A 独立审计核查",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.morningstar.com/news/marketwatch/2026113018/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=After%20nearly%20going%20bust%20in%20the%20summer%2C%20this%20AI%20hedge%20fund%20is%20backing%20Anthropic%20and%20betting%20on%20these%20stocks%20for.md"
+          },
+          {
+            "id": "cat-a9c95e92c57fdf09",
+            "d": "11-25",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Anthropic, PBC · SEC Form 8-K (2026-11-25)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-47b17faaabb78488",
+            "d": "11-23",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI 资本开支重定价与 Anthropic IPO 压力测试：VIX 40 倒挂、\\$900.9B 算力承诺与买方多空撕裂",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "+$900.9B",
+            "th": "分布式计算:T4",
+            "u": "https://mp.weixin.qq.com/s/YymQxACHgr0vbfld6eZF1g",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=AI%C2%A0%E6%8A%95%E7%A0%94%E8%AE%B2%E4%BA%86%E4%B8%80%E4%B8%AA%E9%AC%BC%E6%95%85%E4%BA%8B%EF%BC%8C%E5%90%8E%E7%9F%A5%E5%90%8E%E8%A7%89%E5%91%80.md"
+          },
+          {
+            "id": "cat-8049b7e1e425afef",
+            "d": "11-17",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "STX",
+        "market": "NASDAQ",
+        "name": "Seagate Technology Holdings PLC",
+        "cn_alias": "希捷",
+        "entity_id": "entity-company-seagate-40a8db",
+        "cluster": "ai_storage_memory",
+        "cluster_short": "存储芯片",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-16",
+        "days_since": 35,
+        "has_kill_hit": false,
+        "rollup_90d": "+$5.21B (1单)",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-ca4bf01a9c291ddd",
+            "d": "11-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Duquesne Family Office LLC Q3 2026 Form 13F Holdings Report",
+            "rp": "",
+            "dl": "+$4.494B · +$4.471B",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md"
+          },
+          {
+            "id": "cat-b6e685122a290ee2",
+            "d": "11-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Duquesne Family Office 2026 Q3 13F 拆解：组合缩表 14.2%、大举加仓 STX 至第二大重仓与削减台积电",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011.txt",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Form%2013F-HR%20%28Q3%202026%2C%20Period%20Ended%202026-09-30%29.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "000063",
+        "market": "SZSE",
+        "name": "ZTE Corporation",
+        "cn_alias": "中兴通讯",
+        "entity_id": "zte",
+        "cluster": "cn_compute_networking",
+        "cluster_short": "国产网络",
+        "theses": [
+          "分布式计算:T3"
+        ],
+        "entity_url": "../%E9%80%9A%E4%BF%A1%E8%AE%BE%E5%A4%87/zte/refs/index.html",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "301165",
+        "market": "SZSE",
+        "name": "Ruijie Networks Co., Ltd.",
+        "cn_alias": "锐捷网络",
+        "entity_id": "entity-company-ruijie-networks",
+        "cluster": "cn_compute_networking",
+        "cluster_short": "国产网络",
+        "theses": [
+          "分布式计算:T3"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
       }
     ]
   }

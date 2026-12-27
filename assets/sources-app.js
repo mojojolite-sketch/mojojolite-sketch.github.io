@@ -136,7 +136,38 @@
     var baseConfig = payload.config || {};
     var baseTh = baseConfig.tier_thresholds || {};
     var topicMap = payload.topics || {};
+    var payloadSummary = payload.summary || {};
+    var tailUrl = String(payload.tail_url || '');
+    var tailLoaded = !tailUrl;
+    var tailLoading = false;
     var rawSources = Array.isArray(payload.sources) ? payload.sources : [];
+
+    function ensureTailLoaded() {
+      if (tailLoaded || tailLoading || !tailUrl || typeof fetch !== 'function') return;
+      tailLoading = true;
+      fetch(tailUrl)
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (doc) {
+          tailLoaded = true;
+          tailLoading = false;
+          if (doc && Array.isArray(doc.sources) && doc.sources.length) {
+            var seen = {};
+            rawSources.forEach(function (s) { seen[s.entity_ref || s.id] = true; });
+            doc.sources.forEach(function (s) {
+              var k = s.entity_ref || s.id;
+              if (!seen[k]) {
+                seen[k] = true;
+                rawSources.push(s);
+              }
+            });
+            recomputeAll();
+            renderAll();
+          }
+        })
+        .catch(function () {
+          tailLoading = false;
+        });
+    }
 
     var defaultParams = {
       secondPeakBonus: Number(baseConfig.second_peak_bonus != null ? baseConfig.second_peak_bonus : 0.08),
@@ -338,6 +369,14 @@
       });
     }
 
+    function isRecommendedFrontier(s) {
+      if (s.is_recommended) return true;
+      var prov = s.provenance || null;
+      return (s.status === 'probation' || s.status === 'candidate')
+        && Number(s.trust_score || 0) >= 0.35
+        && Boolean(prov && prov.causal_sentence_zh);
+    }
+
     function matchesScope(s) {
       if (state.scope === 'active') return s.status === 'approved' || s.status === 'probation';
       if (state.scope === 'alpha') {
@@ -347,6 +386,7 @@
       }
       if (state.scope === 'approved') return s.status === 'approved';
       if (state.scope === 'probation') return s.status === 'probation';
+      if (state.scope === 'recommended') return isRecommendedFrontier(s);
       if (state.scope === 'candidate') return s.status === 'candidate';
       if (state.scope === 'calibrated') return s.calibrated;
       return true;
@@ -361,7 +401,8 @@
         if (state.topic !== 'all' && (!s.topics || s.topics.indexOf(state.topic) === -1)) return false;
         if (q) {
           var catLbl = CAT_TYPE_LABELS[s.catalyst_type] || '';
-          var hay = (s.name + ' ' + s.entity_ref + ' ' + catLbl + ' ' + (AXIS_LABELS[s.dominant_axis] || '') + ' ' + (s.tags || []).join(' ')).toLowerCase();
+          var provTxt = (s.provenance && s.provenance.causal_sentence_zh) ? s.provenance.causal_sentence_zh : '';
+          var hay = (s.name + ' ' + s.entity_ref + ' ' + catLbl + ' ' + provTxt + ' ' + (AXIS_LABELS[s.dominant_axis] || '') + ' ' + (s.tags || []).join(' ')).toLowerCase();
           if (hay.indexOf(q) === -1) return false;
         }
         return true;
@@ -386,6 +427,9 @@
           var pb = b.tracking_policy === 'uncapped_daily' ? 0 : (b.tracking_policy === 'watchlist' ? 1 : 2);
           return (pa - pb) || (b.catalyst - a.catalyst) || (b.C - a.C) || (b.I_peak - a.I_peak) || a.name.localeCompare(b.name);
         }
+        if (state.sortBy === 'trust_score') {
+          return (Number(b.trust_score || 0) - Number(a.trust_score || 0)) || (b.I_peak - a.I_peak) || (b.SNR - a.SNR);
+        }
         if (state.sortBy === 'SNR') return b.SNR - a.SNR || b.I_peak - a.I_peak;
         if (state.sortBy === 'stance') return b.stance - a.stance || b.I_peak - a.I_peak;
         if (state.sortBy === 'frontier') return b.frontier - a.frontier || b.I_peak - a.I_peak;
@@ -409,7 +453,7 @@
       if (clearBtn) clearBtn.hidden = draftCount === 0;
 
       var narAll = 0, narAct = 0, catAll = 0, catAct = 0;
-      var scopeCounts = { active: 0, alpha: 0, approved: 0, probation: 0, candidate: 0, all: 0 };
+      var scopeCounts = { active: 0, alpha: 0, approved: 0, probation: 0, recommended: 0, candidate: 0, all: 0 };
       computedSources.forEach(function (s) {
         var isAct = s.status === 'approved' || s.status === 'probation';
         if (s.track === 'catalyst') {
@@ -424,12 +468,17 @@
           if (isAct) scopeCounts.active += 1;
           if (s.status === 'approved') scopeCounts.approved += 1;
           if (s.status === 'probation') scopeCounts.probation += 1;
+          if (isRecommendedFrontier(s)) scopeCounts.recommended += 1;
           if (s.status === 'candidate') scopeCounts.candidate += 1;
           if (state.track === 'catalyst' ? s.tracking_policy === 'uncapped_daily' : (s.tier === 'S' || s.tier === 'S-Filter')) {
             scopeCounts.alpha += 1;
           }
         }
       });
+      if (!tailLoaded && payloadSummary.tracks_all) {
+        narAll = Math.max(narAll, Number(payloadSummary.tracks_all.narrative || narAll));
+        catAll = Math.max(catAll, Number(payloadSummary.tracks_all.catalyst || catAll));
+      }
 
       var narMeta = document.getElementById('sc-track-meta-narrative');
       var catMeta = document.getElementById('sc-track-meta-catalyst');
@@ -449,8 +498,9 @@
         'sc-scope-alpha': (state.track === 'catalyst' ? '每日不限额 (' : 'S / 滤网 (') + scopeCounts.alpha + ')',
         'sc-scope-approved': '已接入 (' + scopeCounts.approved + ')',
         'sc-scope-probation': '试用 (' + scopeCounts.probation + ')',
-        'sc-scope-candidate': '候选 (' + scopeCounts.candidate + ')',
-        'sc-scope-all': '全部 (' + scopeCounts.all + ')'
+        'sc-scope-recommended': '拓荒推荐 (' + scopeCounts.recommended + ')',
+        'sc-scope-candidate': '候选 (' + scopeCounts.candidate + (tailLoaded ? ')' : '+)'),
+        'sc-scope-all': '全部 (' + scopeCounts.all + (tailLoaded ? ')' : '+)')
       };
       Object.keys(mapBtnText).forEach(function (id) {
         var el = document.getElementById(id);
@@ -1047,11 +1097,20 @@
           '</div>';
       }
 
+      var provObj = src.provenance || null;
+      var inspProvHtml = (provObj && provObj.causal_sentence_zh)
+        ? '<div class="sc-insp-prov" title="' + RW.escHtml(provObj.breadcrumb_text || '') + '">'
+          + '<div>' + RW.escHtml(provObj.causal_sentence_zh) + '</div>'
+          + (provObj.breadcrumb_text ? '<div class="sc-insp-prov-chain">' + RW.escHtml(provObj.breadcrumb_text) + '</div>' : '')
+          + '</div>'
+        : '';
+
       body.innerHTML =
         '<div class="sc-insp-header"><h3 class="sc-insp-name">' + RW.escHtml(src.name) + '</h3>' +
         (ov.taste != null || ov.snr != null || ov.pin_tier || ov.note || ov.track ? '<button type="button" class="sc-mini-btn" id="sc-reset-one">还原该源</button>' : '') +
         '</div>' +
         '<div class="sc-meta-badges">' + badgesHtml + linksHtml + '</div>' +
+        inspProvHtml +
         '<div class="sc-radar-row"><div id="sc-radar-slot"></div>' +
         '<div class="sc-stat-list">' +
         '<div class="sc-stat-box"><span class="sc-stat-lbl">' + (src.track === 'catalyst' ? '催化强度 / 峰值' : '峰值密度 I_peak (Δ排名)') + '</span><span class="sc-stat-val">' + (src.track === 'catalyst' ? ('Cat ' + src.catalyst.toFixed(2) + ' · I ' + src.I_peak.toFixed(2)) : (src.I_peak.toFixed(3) + ' ' + deltaStr)) + '</span></div>' +
@@ -1179,10 +1238,19 @@
         }
 
         var domLbl = AXIS_LABELS[s.dominant_axis] || s.dominant_axis;
+        var prov = s.provenance || null;
+        var showProv = (s.status === 'probation' || s.status === 'candidate' || s.is_recommended) && prov && prov.causal_sentence_zh;
+        var provRowHtml = showProv
+          ? '<div class="sc-prov-crumb" data-breadcrumb="' + RW.escHtml(prov.breadcrumb_text || '') + '" title="' + RW.escHtml(prov.breadcrumb_text || '') + '">' + RW.escHtml(prov.causal_sentence_zh) + '</div>'
+          : '';
+        var trustBadge = (Number(s.trust_score || 0) > 0 && (s.status === 'probation' || s.status === 'candidate' || s.is_recommended))
+          ? ' · Trust ' + Number(s.trust_score).toFixed(2)
+          : '';
         return '<tr class="sc-row' + (isSel ? ' is-selected' : '') + '" data-src-key="' + RW.escHtml(key) + '">' +
           '<td><span class="sc-tier-badge sc-tier-' + s.tier + '">' + s.tier + '</span> <span class="sc-policy-pill ' + adm.cls + '">' + RW.escHtml(adm.text) + '</span> <span class="sc-src-sub">#' + (idx + 1) + '</span></td>' +
           '<td><div class="sc-src-name"><span class="sc-tier-badge sc-tier-' + s.tier + ' sc-mob-tier">' + s.tier + '</span>' + RW.escHtml(s.name) + (s.calibrated ? ' <span class="sc-pill">已校准</span>' : '') + '</div>' +
-          '<div class="sc-src-sub">原型 ' + RW.escHtml(domLbl) + ' · C=' + s.C.toFixed(2) + ' · ' + RW.escHtml(s.status + ' · ' + s.role) + (topicTxt ? ' · ' + RW.escHtml(topicTxt) : '') + '</div></td>' +
+          '<div class="sc-src-sub">原型 ' + RW.escHtml(domLbl) + ' · C=' + s.C.toFixed(2) + trustBadge + ' · ' + RW.escHtml(s.status + ' · ' + s.role) + (topicTxt ? ' · ' + RW.escHtml(topicTxt) : '') + '</div>' +
+          provRowHtml + '</td>' +
           '<td><div class="sc-vec-strip">' +
           microBar('立场', s.stance, '#2c587c') +
           microBar('前沿', s.frontier, '#22543d') +
@@ -1333,6 +1401,14 @@
         document.querySelectorAll('[data-scope]').forEach(function (b) { b.classList.remove('is-active'); });
         btn.classList.add('is-active');
         state.scope = btn.getAttribute('data-scope') || 'active';
+        if (state.scope === 'candidate' || state.scope === 'all' || state.scope === 'calibrated') {
+          ensureTailLoaded();
+        }
+        if (state.scope === 'recommended') {
+          state.sortBy = 'trust_score';
+          var sel = document.getElementById('sc-sort-select');
+          if (sel) sel.value = 'trust_score';
+        }
         state.showAllRows = false;
         renderAll();
       });
@@ -1360,6 +1436,9 @@
     if (searchEl) {
       searchEl.addEventListener('input', function () {
         state.query = searchEl.value || '';
+        if (state.query.trim().length >= 2) {
+          ensureTailLoaded();
+        }
         state.showAllRows = false;
         renderAll();
       });

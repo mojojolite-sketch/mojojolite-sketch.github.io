@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mode": "sector_lineage",
   "title": "宏观与金融 · 因果演进脉络",
   "subtitle": "3 Current Theses <- 12 Primary Sources <- 3 Falsified Priors",
@@ -10,7 +10,23 @@
       "title": "日本加息对地方银行冲击高度非均质，须穿透抵押与计提",
       "sub": "日本央行加息后仅 2 次调升与 5 年规则滞后缓冲整体按揭，但近畿产业全额引当覆盖 vs 高知银行承压证明区域抵押流动性分化决定信用尾部",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「日本加息对地方银行冲击高度非均质，须穿透抵押与计提」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-4b31b3b61a1c"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T1-K1",
+          "metric_or_event": "宏观与金融 · 日本加息对地方银行冲击高度非均质，须穿透抵押与计提 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 日本央行加息后仅 2 次调升与 5 年规则滞后缓冲整体按揭，但近畿产业全额引当覆盖 vs 高知银行承压证明区域抵），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-06-T1-K1"
+        }
+      ]
     },
     {
       "id": "T2",
@@ -18,7 +34,23 @@
       "title": "AI CapEx 步入信用重定价期，头部多空资金减仓观望",
       "sub": "Duquesne Q3 去期权杠杆（-$627M）、撤代工转 HAMR 硬盘，Druckenmiller 称 12 个月可见度史上最低；AI CDS 交易与 BTM 供电基建分流并行",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「AI CapEx 步入信用重定价期，头部多空资金减仓观望」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-4b31b3b61a1c"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T2-K1",
+          "metric_or_event": "宏观与金融 · AI CapEx 步入信用重定价期，头部多空资金减仓观望 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Duquesne Q3 去期权杠杆（-$627M）、撤代工转 HAMR 硬盘，Druckenmiller 称 1），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-06-T2-K1"
+        }
+      ]
     },
     {
       "id": "T3",
@@ -26,7 +58,23 @@
       "title": "联储与财政流动性不能单向线性外推信用利差",
       "sub": "TGA、准备金与 SOFR 周度均值/时点存在技术摩擦且卖方跨资产与信用口径分歧，必须结合财政净发债结构判断资金价格",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「联储与财政流动性不能单向线性外推信用利差」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-4b31b3b61a1c"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T3-K1",
+          "metric_or_event": "宏观与金融 · 联储与财政流动性不能单向线性外推信用利差 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 TGA、准备金与 SOFR 周度均值/时点存在技术摩擦且卖方跨资产与信用口径分歧，必须结合财政净发债结构判断资金），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-06-T3-K1"
+        }
+      ]
     }
   ],
   "stages": [
@@ -440,5 +488,43 @@
         "TGA、准备金与 SOFR 周度均值/时点存在技术摩擦且卖方跨资产与信用口径分歧，必须结合财政净发债结构判断资金价格"
       ]
     }
-  }
+  },
+  "thesis_exposures": [
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-kioxia-1dfe7d",
+      "entity_name": "Kioxia",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Kioxia 在 AI CapEx 步入信用重定价期，头部多空资金减仓观望 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-seagate-40a8db",
+      "entity_name": "Seagate",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Seagate 在 AI CapEx 步入信用重定价期，头部多空资金减仓观望 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-tether-3dc708",
+      "entity_name": "Tether",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Tether 在 联储与财政流动性不能单向线性外推信用利差 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    }
+  ]
 }

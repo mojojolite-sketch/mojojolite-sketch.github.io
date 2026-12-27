@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mode": "sector_lineage",
   "title": "分布式计算 · 因果演进脉络",
   "subtitle": "4 Current Theses <- 15 Primary Sources <- 3 Falsified Priors",
@@ -10,7 +10,25 @@
       "title": "算力有效产出取决于 Goodput 与微沙盒 CPU 占空比",
       "sub": "拒绝唯名义算力论：多并发 Agent 呈 1:20 GPU/CPU 剪刀差，胜负在于 Goodput、互连拓扑与持久 MicroVM 执行底座",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「算力有效产出取决于 Goodput 与微沙盒 CPU 占空比」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-2d9cf2ed8b6b",
+        "term-pluggable-optical-transceiver-393585",
+        "term-co-packaged-optics-cpo-ff3b46"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T1-K1",
+          "metric_or_event": "分布式计算 · 算力有效产出取决于 Goodput 与微沙盒 CPU 占空比 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 拒绝唯名义算力论：多并发 Agent 呈 1:20 GPU/CPU 剪刀差，胜负在于 Goodput、互连拓扑与），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-03-T1-K1"
+        }
+      ]
     },
     {
       "id": "T2",
@@ -18,15 +36,51 @@
       "title": "电力审批、液冷超纯水与项目信贷构成真实扩产上限",
       "sub": "名义 GW 与表外租约并不自动通电：PJM 并网改制、东南亚能评冻结、银团杠杆上限与 ING BWIC 清算价共同定价产能",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「电力审批、液冷超纯水与项目信贷构成真实扩产上限」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-2d9cf2ed8b6b",
+        "term-pluggable-optical-transceiver-393585",
+        "term-co-packaged-optics-cpo-ff3b46"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T2-K1",
+          "metric_or_event": "分布式计算 · 电力审批、液冷超纯水与项目信贷构成真实扩产上限 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 名义 GW 与表外租约并不自动通电：PJM 并网改制、东南亚能评冻结、银团杠杆上限与 ING BWIC 清算价共），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-03-T2-K1"
+        }
+      ]
     },
     {
       "id": "T3",
       "code": "THESIS 03",
       "title": "光互连 CPO 与高密液冷耗材卡住机架物理墙",
-      "sub": "高频铜缆触及功耗与距离瓶颈，CPO 1024-ASIC 协同互连与微通道冷板/超纯水/CDU 流体闭环成为机架刚需",
+      "sub": "高频铜缆触及功耗与距离瓶颈，CPO 1024-ASIC 协同互连与微通道冷板/超纯水/CDU 流体循环成为机架刚需",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「光互连 CPO 与高密液冷耗材卡住机架物理墙」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-2d9cf2ed8b6b",
+        "term-pluggable-optical-transceiver-393585",
+        "term-co-packaged-optics-cpo-ff3b46"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T3-K1",
+          "metric_or_event": "分布式计算 · 光互连 CPO 与高密液冷耗材卡住机架物理墙 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 高频铜缆触及功耗与距离瓶颈，CPO 1024-ASIC 协同互连与微通道冷板/超纯水/CDU 流体循环成为机架刚），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-03-T3-K1"
+        }
+      ]
     },
     {
       "id": "T4",
@@ -34,7 +88,25 @@
       "title": "轨道算力受制空间辐射热墙，短期难替地面沙漠集群",
       "sub": "Stefan-Boltzmann 四次方散热与结温漏电双约束叠加大规模入轨频次限制，近中期仍属地面集群外延探索",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「轨道算力受制空间辐射热墙，短期难替地面沙漠集群」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [
+        "term-2d9cf2ed8b6b",
+        "term-pluggable-optical-transceiver-393585",
+        "term-co-packaged-optics-cpo-ff3b46"
+      ],
+      "kill_signals": [
+        {
+          "signal_id": "T4-K1",
+          "metric_or_event": "分布式计算 · 轨道算力受制空间辐射热墙，短期难替地面沙漠集群 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 Stefan-Boltzmann 四次方散热与结温漏电双约束叠加大规模入轨频次限制，近中期仍属地面集群外延探索），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-03-T4-K1"
+        }
+      ]
     }
   ],
   "stages": [
@@ -540,5 +612,151 @@
         "Stefan-Boltzmann 四次方散热与结温漏电双约束叠加大规模入轨频次限制，近中期仍属地面集群外延探索"
       ]
     }
-  }
+  },
+  "thesis_exposures": [
+    {
+      "thesis_id": "T1",
+      "entity_id": "entity-company-kioxia-1dfe7d",
+      "entity_name": "Kioxia",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Kioxia 在 算力有效产出取决于 Goodput 与微沙盒 CPU 占空比 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T1-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T1",
+      "entity_id": "entity-company-seagate-40a8db",
+      "entity_name": "Seagate",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Seagate 在 算力有效产出取决于 Goodput 与微沙盒 CPU 占空比 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T1-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T1",
+      "entity_id": "entity-company-broadcom-373ac0",
+      "entity_name": "Broadcom",
+      "entity_route": "entity:companies/Broadcom.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Broadcom 在 算力有效产出取决于 Goodput 与微沙盒 CPU 占空比 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T1-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "doosan-enerbility",
+      "entity_name": "Doosan Enerbility",
+      "entity_route": "entity:companies/Doosan Enerbility.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Doosan Enerbility 在 电力审批、液冷超纯水与项目信贷构成真实扩产上限 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-bloomenergy-4de96c",
+      "entity_name": "Bloom Energy",
+      "entity_route": "entity:companies/Bloom Energy.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Bloom Energy 在 电力审批、液冷超纯水与项目信贷构成真实扩产上限 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T2",
+      "entity_id": "entity-company-fuelcellenergy-fac1a3",
+      "entity_name": "FuelCell Energy",
+      "entity_route": "entity:companies/FuelCell Energy.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "FuelCell Energy 在 电力审批、液冷超纯水与项目信贷构成真实扩产上限 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T2-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-broadcom-373ac0",
+      "entity_name": "Broadcom",
+      "entity_route": "entity:companies/Broadcom.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Broadcom 在 光互连 CPO 与高密液冷耗材卡住机架物理墙 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-cerebras-systems",
+      "entity_name": "Cerebras",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Cerebras 在 光互连 CPO 与高密液冷耗材卡住机架物理墙 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T3",
+      "entity_id": "entity-company-alphabet-4dd4f3",
+      "entity_name": "Alphabet Inc",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Alphabet Inc 在 光互连 CPO 与高密液冷耗材卡住机架物理墙 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T3-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T4",
+      "entity_id": "entity-company-ouster",
+      "entity_name": "Ouster",
+      "entity_route": "",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Ouster 在 轨道算力受制空间辐射热墙，短期难替地面沙漠集群 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T4-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T4",
+      "entity_id": "entity-company-rocketlab-c5333e",
+      "entity_name": "Rocket Lab",
+      "entity_route": "entity:companies/Rocket Lab.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "Rocket Lab 在 轨道算力受制空间辐射热墙，短期难替地面沙漠集群 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T4-K1",
+      "evidence_routes": []
+    },
+    {
+      "thesis_id": "T4",
+      "entity_id": "entity-company-spacex-e78bde",
+      "entity_name": "SpaceX",
+      "entity_route": "entity:companies/SpaceX.md",
+      "exposure_role": "bottleneck_beneficiary",
+      "polarity": "tailwind",
+      "lock_in_driver": "endogenous_asset",
+      "mechanism_note": "SpaceX 在 轨道算力受制空间辐射热墙，短期难替地面沙漠集群 链路中的核心瓶颈与订单敞口",
+      "kill_signal_ref": "T4-K1",
+      "evidence_routes": []
+    }
+  ]
 }

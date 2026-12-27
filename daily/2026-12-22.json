@@ -2,12 +2,12 @@
   "date": "2026-12-22",
   "weekday": "周二",
   "generated_at": "2026-12-22T00:52:07+00:00",
-  "headline": "分布式计算 · 视频与传感器分析 · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · BookList · AI医药 · 具身智能 · 宏观与金融（31 篇一手研究更新：SEC EDGAR（Eco Wave Power 6-K）、SEC EDGAR（Hesai Group 6-K）、SEC EDGAR（Airship AI Holdings 8-K）、Anthropic（GitHub）、DeepSeek（GitHub））",
+  "headline": "AI训练与数据 · AI产业与商业 · BookList · AI医药 · AI应用与开发工具 · 具身智能（10 篇一手研究更新：DeepSeek（GitHub）、The a16z Show (a16z Podcast)、Modal、Founders Podcast、Anthropic, PBC（GitHub））",
   "counts": {
     "discovered_total": 31,
     "approved_updates": 31,
     "direct_updates": 0,
-    "total_updates": 31,
+    "total_updates": 10,
     "pending_tg": 0,
     "skipped_tg": 0,
     "approved_sources": 146,
@@ -16,82 +16,10 @@
     "open_questions": 249,
     "casualties_30d": 1,
     "casualties_total": 7,
-    "radar_updates": 31
+    "radar_updates": 10
   },
   "direct_signals": [],
   "top_signals": [
-    {
-      "id": "d0472",
-      "item_id": "504150ab4407f1fc4b57a20922db6f6d69f57a916047e14acfda7133421687fb",
-      "card_id": "d0472",
-      "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "Eco Wave Power（WAVE）6-K：雅法港波浪能电站升级后发电量增 17.3%.md",
-      "origin_group": "radar",
-      "sector": "分布式计算",
-      "title": "Eco Wave Power Global AB (publ) (WAVE) (6-K) — 重大合同/订单披露 (2026-12-21)",
-      "source": "SEC EDGAR（Eco Wave Power 6-K）",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026131135/ea031612301ex99-1.htm",
-      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Eco%20Wave%20Power%EF%BC%88WAVE%EF%BC%896-K%EF%BC%9A%E9%9B%85%E6%B3%95%E6%B8%AF%E6%B3%A2%E6%B5%AA%E8%83%BD%E7%94%B5%E7%AB%99%E5%8D%87%E7%BA%A7%E5%90%8E%E5%8F%91%E7%94%B5%E9%87%8F%E5%A2%9E%2017.3%25.md",
-      "has_blog": true,
-      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-      "takeaway": "SEC 6-K (Items: N/A, SIC: 4911) | ... oximately 77% of comparable wave intervals as Eco Wave Power advances its 833.7 MW global project pipeline and AI data center energy strategy. Tel Aviv, Israel – December 21, 2026 – Eco Wave P…",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.95
-    },
-    {
-      "id": "d0473",
-      "item_id": "d899896dba8203b5f97d991f5f14dfa25bba2d52637ac1cf758157f04294c2b4",
-      "card_id": "d0473",
-      "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "禾赛科技（HSAI_2525）6-K：与 Sharpa 续签产品供应框架协议（2027–2028 上限 8 亿_15 亿元）.md",
-      "origin_group": "radar",
-      "sector": "视频与传感器分析",
-      "title": "Hesai Group (HSAI, HSIGF) (6-K) — 重大合同/订单披露 (2026-12-21)",
-      "source": "SEC EDGAR（Hesai Group 6-K）",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926139435/tm2632445d1_ex99-2.htm",
-      "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80%EF%BC%88HSAI_2525%EF%BC%896-K%EF%BC%9A%E4%B8%8E%20Sharpa%20%E7%BB%AD%E7%AD%BE%E4%BA%A7%E5%93%81%E4%BE%9B%E5%BA%94%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%EF%BC%882027%E2%80%932028%20%E4%B8%8A%E9%99%90%208%20%E4%BA%BF_15%20%E4%BA%BF%E5%85%83%EF%BC%89.md",
-      "has_blog": true,
-      "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-      "takeaway": "SEC 6-K (Items: N/A, SIC: 3569) | ... k, the specific terms of which shall be agreed by the parties in writing in the purchase order. 1 IMPLICATIONS UNDER THE LISTING RULES As at the date of this announcement, the Co-Founders toge…",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.87
-    },
-    {
-      "id": "d0488",
-      "item_id": "1f5c5b02c8b8eb3eccf2fd131339fa7024b231891c265a807781ea4b6511118f",
-      "card_id": "d0488",
-      "entity_ref": "airship-ai",
-      "blog_file": "Airship AI（AISP）8-K：年度股东大会通过董事选举，迁册内华达州提案未过半落败.md",
-      "origin_group": "radar",
-      "sector": "视频与传感器分析",
-      "title": "Airship AI Holdings, Inc. · SEC Form 8-K (2026-12-21) — FORM 8-K",
-      "source": "SEC EDGAR（Airship AI Holdings 8-K）",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426010674/airsp_8k.htm",
-      "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Airship%20AI%EF%BC%88AISP%EF%BC%898-K%EF%BC%9A%E5%B9%B4%E5%BA%A6%E8%82%A1%E4%B8%9C%E5%A4%A7%E4%BC%9A%E9%80%9A%E8%BF%87%E8%91%A3%E4%BA%8B%E9%80%89%E4%B8%BE%EF%BC%8C%E8%BF%81%E5%86%8C%E5%86%85%E5%8D%8E%E8%BE%BE%E5%B7%9E%E6%8F%90%E6%A1%88%E6%9C%AA%E8%BF%87%E5%8D%8A%E8%90%BD%E8%B4%A5.md",
-      "has_blog": true,
-      "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-      "takeaway": "法定披露主体：Airship AI Holdings, Inc. (CIK 0001842566)；表格：8-K；披露日期：2026-12-21。 8-K 事项代码：5.02,5.07,9.01",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.85
-    },
-    {
-      "id": "d0475",
-      "item_id": "06d7ac59395943b9089951b2443254ec679b7bd88c46edbdc26f4dc924893c22",
-      "card_id": "d0475",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "Anthropic 开源 defending-code-reference-harness：Claude 漏洞挖掘与检测响应参考管线.md",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "anthropics/defending-code-reference-harness — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-      "source": "Anthropic（GitHub）",
-      "origin_url": "https://github.com/anthropics/defending-code-reference-harness",
-      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md",
-      "has_blog": true,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "GitHub 仓库更新：Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize (Stars: 8099, Language: Python)",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
-    },
     {
       "id": "d0499",
       "item_id": "7f841291ee58f9a168d76367d4dff605c492b6fba39ee97750294df0a796a42b",
@@ -108,25 +36,8 @@
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
       "takeaway": "GitHub 仓库更新：DeepSeek LLM: Let there be answers (Stars: 7277, Language: Makefile)",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.82
-    },
-    {
-      "id": "d0476",
-      "item_id": "b263c0d4b49ca45c077cbdc49bfcb30103a978661fbceaf5d2182dfb46a02ce9",
-      "card_id": "d0476",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件.md",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "anthropics/claude-for-legal — A suite of plugins for legal workflows",
-      "source": "Anthropic（GitHub）",
-      "origin_url": "https://github.com/anthropics/claude-for-legal",
-      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md",
-      "has_blog": true,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "GitHub 仓库更新：A suite of plugins for legal workflows (Stars: 10297, Language: Python)",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.81
+      "triage_score": 0.82,
+      "source_track": "narrative"
     },
     {
       "id": "d0493",
@@ -144,7 +55,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, Yo…",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.8
+      "triage_score": 0.8,
+      "source_track": "narrative"
     },
     {
       "id": "d0497",
@@ -160,63 +72,10 @@
       "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md",
       "has_blog": true,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "站点增量发现链接（来源入口：",
+      "takeaway": "",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.8
-    },
-    {
-      "id": "d0480",
-      "item_id": "3dbd04a22e904d4cbc478e2a98cc2129e89dae89841f87b9c753fed071f1a734",
-      "card_id": "d0480",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明.md",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "anthropics/claude-code — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "source": "Anthropic（GitHub）",
-      "origin_url": "https://github.com/anthropics/claude-code",
-      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md",
-      "has_blog": true,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "GitHub 仓库更新：Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natu…",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.78
-    },
-    {
-      "id": "d0481",
-      "item_id": "7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b",
-      "card_id": "d0481",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.",
-      "source": "Anthropic（GitHub）",
-      "origin_url": "https://github.com/anthropics/claude-code-base-action",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "GitHub 仓库更新：This repo is a mirror of the contents of base-action in (Stars: 1109, Language: TypeScript)",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.78
-    },
-    {
-      "id": "d0483",
-      "item_id": "11b524bef3e79209ee920fdb999e9bd914a719f2c6cdb01fadbc89bb50748726",
-      "card_id": "d0483",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构.md",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "anthropics/claude-code-action — GitHub Repository Update",
-      "source": "Anthropic（GitHub）",
-      "origin_url": "https://github.com/anthropics/claude-code-action",
-      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md",
-      "has_blog": true,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "GitHub 仓库更新： (Stars: 10406, Language: TypeScript)",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.78
+      "triage_score": 0.8,
+      "source_track": "narrative"
     },
     {
       "id": "d0494",
@@ -234,25 +93,8 @@
       "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
       "takeaway": "Travis Kalanick says Uber beat Lyft with an efficiency edge that let it subsidize less. Easier signups and shorter pickups meant Uber grew faster.",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.78
-    },
-    {
-      "id": "d0485",
-      "item_id": "3ce4847a88b2a5417e60c0b1ac82acf333f01131ff53fdea01971ad2aff24725",
-      "card_id": "d0485",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕.md",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "anthropics/prompt-eng-interactive-tutorial — Anthropic's Interactive Prompt Engineering Tutorial",
-      "source": "Anthropic（GitHub）",
-      "origin_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
-      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md",
-      "has_blog": true,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "GitHub 仓库更新：Anthropic's Interactive Prompt Engineering Tutorial (Stars: 40912, Language: Jupyter Notebook)",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.77
+      "triage_score": 0.78,
+      "source_track": "narrative"
     },
     {
       "id": "d0501",
@@ -270,25 +112,8 @@
       "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
       "takeaway": "GitHub 仓库更新：Fast search and alignment of protein structures. (Stars: 71, Language: C++)",
       "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.77
-    },
-    {
-      "id": "d0474",
-      "item_id": "5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015",
-      "card_id": "d0474",
-      "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-      "blog_file": "Xometry CNC 钻削指南（第 2 篇）：断柄舌、钻尖受损与孔壁粗糙排查（更新于 2026-12-21）.md",
-      "origin_group": "radar",
-      "sector": "具身智能",
-      "title": "Tackling Drill Bits Part 02: Chipped Lips and Damaged Points",
-      "source": "Xometry Resources",
-      "origin_url": "https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/",
-      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md",
-      "has_blog": true,
-      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more.",
-      "action_label": "Site 导读 + W 档案",
-      "triage_score": 0.72
+      "triage_score": 0.77,
+      "source_track": "narrative"
     },
     {
       "id": "d0500",
@@ -306,115 +131,8 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "GitHub 仓库更新：NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract tex…",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.72
-    },
-    {
-      "id": "d0486",
-      "item_id": "3a9c82d3eb38bed6de181aa01a5fdcd6ef9e2dd5164c5221257aecaed1c3830a",
-      "card_id": "d0486",
-      "entity_ref": "ent-sec-us-equipment-contracts",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "AI产业与商业",
-      "title": "Trane Technologies plc (TT) (8-K/A) — 重大合同/订单披露 (2026-12-21)",
-      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
-      "origin_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "SEC 8-K/A (Items: 1.01, 7.01, 9.01, SIC: 3822) | ... ters 35 5.12. Intellectual Property 36 5.13. Data Privacy and Security 38 5.14. Contracts 39 5.15. Legal Compliance; Permits 41 5.16. CFIUS 41 i 5.17. Sanctions and Trade Contro…",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.71
-    },
-    {
-      "id": "d0477",
-      "item_id": "55c36e513e80a1d99abc458225ee6b4ff5699063fe978e378acc33698b765045",
-      "card_id": "d0477",
-      "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "具身智能",
-      "title": "8 Ways to Extend Tool Life",
-      "source": "Xometry 26Q3 财报 / SEC 10-Q",
-      "origin_url": "https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Extending tool life can be beneficial for manufacturers in terms of cost and profitability. Learn how you can do it too.",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.7
-    },
-    {
-      "id": "d0478",
-      "item_id": "a54fb96f8d6af73afda3c164524c2cfedb4b2d43228541b06f351a6ac952e6d0",
-      "card_id": "d0478",
-      "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "具身智能",
-      "title": "G-Code and M-Code Differences in CNC Programming",
-      "source": "Xometry 26Q3 财报 / SEC 10-Q",
-      "origin_url": "https://www.xometry.com/resources/machining/g-code-and-m-code-differences/",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "【具身智能】一手信源：涉及 SEC EDGAR, Siemens AG；关联未决问题「Xometry, Inc. · SEC Form」",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.69
-    },
-    {
-      "id": "d0479",
-      "item_id": "7f76da2435f6315616c77efc2bf3be16820828dd0beef25799242911059fc9f5",
-      "card_id": "d0479",
-      "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "具身智能",
-      "title": "Climb Milling vs. Conventional Milling: Their Key Differences",
-      "source": "Xometry 26Q3 财报 / SEC 10-Q",
-      "origin_url": "https://www.xometry.com/resources/machining/climb-milling-vs-conventional-milling/",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "【具身智能】一手信源：涉及 SEC EDGAR, Siemens AG；关联未决问题「Xometry, Inc. · SEC Form」",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.68
-    },
-    {
-      "id": "d0482",
-      "item_id": "59f8458d85f39f13736d866501bfdbf28c29e0aa83655744fd79187c8c18b05f",
-      "card_id": "d0482",
-      "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "具身智能",
-      "title": "How to Prevent Ridges, Tool Gouges, and Scratches When Machining",
-      "source": "Xometry 26Q3 财报 / SEC 10-Q",
-      "origin_url": "https://www.xometry.com/resources/machining/how-to-prevent-ridges-tool-gouges-and-scratches-when-machining/",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "While minor tool marks may be unavoidable, significant surface defects like ridges, tool gouges, and scratches can be prevented. Let’s take a look at how these surface defects are formed and what steps can be taken to prevent them…",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.67
-    },
-    {
-      "id": "d0491",
-      "item_id": "2fc6f7c079f0b0a19280421c3ccc3aeb5a89e9f0fefd87e163182266df7920f4",
-      "card_id": "d0491",
-      "entity_ref": "digest-publisher-9b9f2fe82c9a06dbb2312516",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "宏观与金融",
-      "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
-      "source": "日本銀行 (Bank of Japan)",
-      "origin_url": "https://www.boj.or.jp/research/imes/dps/dps261221b.htm",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.67
+      "triage_score": 0.72,
+      "source_track": "narrative"
     },
     {
       "id": "d0496",
@@ -430,99 +148,10 @@
       "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "站点增量发现链接（来源入口：",
+      "takeaway": "",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.67
-    },
-    {
-      "id": "d0484",
-      "item_id": "a091de3c4b3bb5fed43ef6a4d56c6a10a43b1c41666880292a1942059a8c0122",
-      "card_id": "d0484",
-      "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "具身智能",
-      "title": "How to Avoid Poor Surface Finishes on Machined Parts",
-      "source": "Xometry 26Q3 财报 / SEC 10-Q",
-      "origin_url": "https://www.xometry.com/resources/machining/how-to-avoid-poor-surface-finishes-on-machined-parts/",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-      "takeaway": "Scrapping parts due to poor surface finish is an outcome no manufacturer ever wants. Let’s take a look at some tips, tools, and processes that can help limit the number of visible tool marks and to ensure excellent as-machined sur…",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.66
-    },
-    {
-      "id": "d0492",
-      "item_id": "85803d0c57a7e0652ccfd35fd42c2fb459df9d56939edafc215f31db89b8285e",
-      "card_id": "d0492",
-      "entity_ref": "digest-publisher-9b9f2fe82c9a06dbb2312516",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "宏观与金融",
-      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
-      "source": "日本銀行 (Bank of Japan)",
-      "origin_url": "https://www.boj.or.jp/research/imes/dps/dps261221a.htm",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "站点增量发现链接（来源入口：",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.66
-    },
-    {
-      "id": "d0487",
-      "item_id": "8705bc341acb85cc6c2c9bdae8e6ffa2d4c3b87d536f958e65bc45da932842a5",
-      "card_id": "d0487",
-      "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "AI产业与商业",
-      "title": "anthropics/FlashProve — A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
-      "source": "OnePWR Solutions",
-      "origin_url": "https://github.com/anthropics/FlashProve",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-      "takeaway": "GitHub 仓库更新：A research prototype for zero-knowledge proofs of AI inference. Not maintained. (Stars: 1338, Language: Lean)",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.63
-    },
-    {
-      "id": "d0490",
-      "item_id": "336bf8183f64c7b862c12be437610c4953ee57451f15c4f30f1af421d5a573ca",
-      "card_id": "d0490",
-      "entity_ref": "ent-eqs-eu-equipment-orders",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "宏观与金融",
-      "title": "PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations",
-      "source": "EQS News 欧洲中小设备商大额订单公告（Ad-hoc",
-      "origin_url": "https://www.eqs-news.com/news/ad-hoc/pva-tepla-ag-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/22552629-f50b-4ede-97ca-6ed64941819c_en",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-      "takeaway": "[Ad-hoc] PVA TePla AG (ISIN: DE0007461006) — PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations | PVA TePla AG / Key word(s): Results / Full year/Foreca…",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.62
-    },
-    {
-      "id": "d0489",
-      "item_id": "83ce2c98358fa89f59a7458a5078356ed717b1e68e9bf55db903e50b3c0492a0",
-      "card_id": "d0489",
-      "entity_ref": "aws",
-      "blog_file": "",
-      "origin_group": "radar",
-      "sector": "AI应用与开发工具",
-      "title": "Amazon and Instinct partner to make agentic shopping easier",
-      "source": "Amazon Web Services (AWS)",
-      "origin_url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-      "blog_rel_url": "",
-      "has_blog": false,
-      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-      "takeaway": "Alexa for Shopping brings relevant items from Amazon’s broad selection of products at everyday low prices with fast delivery to Instinct, helping users find the products that are right for them.",
-      "action_label": "W 档案沉淀",
-      "triage_score": 0.61
+      "triage_score": 0.67,
+      "source_track": "narrative"
     },
     {
       "id": "d0495",
@@ -540,7 +169,8 @@
       "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
       "takeaway": "Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.6
+      "triage_score": 0.6,
+      "source_track": "narrative"
     },
     {
       "id": "d0498",
@@ -556,9 +186,10 @@
       "blog_rel_url": "",
       "has_blog": false,
       "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-      "takeaway": "站点增量发现链接（来源入口：",
+      "takeaway": "",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.56
+      "triage_score": 0.56,
+      "source_track": "narrative"
     },
     {
       "id": "d0502",
@@ -576,110 +207,14 @@
       "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
       "takeaway": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "action_label": "W 档案沉淀",
-      "triage_score": 0.53
+      "triage_score": 0.53,
+      "source_track": "narrative"
     }
   ],
   "pending_cards": [],
-  "quant_observations": [
-    {
-      "sector": "分布式计算",
-      "source": "SEC EDGAR（Eco Wave Power 6-K）",
-      "metric_text": "oximately 77% of comparable wave intervals as Eco Wave Power advances its 833.7 MW global project pipeline and AI data center…",
-      "url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026131135/ea031612301ex99-1.htm"
-    }
-  ],
+  "quant_observations": [],
   "sector_increments": {
     "具身智能": [
-      {
-        "id": "d0474",
-        "item_id": "5d866c2ee0fff5a348d1a4c3dc416f64412897182947e131f8c36c8fb1917015",
-        "card_id": "d0474",
-        "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-        "blog_file": "Xometry CNC 钻削指南（第 2 篇）：断柄舌、钻尖受损与孔壁粗糙排查（更新于 2026-12-21）.md",
-        "origin_group": "radar",
-        "sector": "具身智能",
-        "title": "Tackling Drill Bits Part 02: Chipped Lips and Damaged Points",
-        "source": "Xometry Resources",
-        "origin_url": "https://www.xometry.com/resources/machining/tackling-drill-bit-chipped-lips-damaged-points/",
-        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Xometry%20CNC%20%E9%92%BB%E5%89%8A%E6%8C%87%E5%8D%97%EF%BC%88%E7%AC%AC%202%20%E7%AF%87%EF%BC%89%EF%BC%9A%E6%96%AD%E6%9F%84%E8%88%8C%E3%80%81%E9%92%BB%E5%B0%96%E5%8F%97%E6%8D%9F%E4%B8%8E%E5%AD%94%E5%A3%81%E7%B2%97%E7%B3%99%E6%8E%92%E6%9F%A5%EF%BC%88%E6%9B%B4%E6%96%B0%E4%BA%8E%202026-12-21%EF%BC%89.md",
-        "has_blog": true,
-        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "In part 02 of tackling common drill bit issues machinists might run into, we look at chipped lips, damaged points, and more.",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.72
-      },
-      {
-        "id": "d0477",
-        "item_id": "55c36e513e80a1d99abc458225ee6b4ff5699063fe978e378acc33698b765045",
-        "card_id": "d0477",
-        "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "具身智能",
-        "title": "8 Ways to Extend Tool Life",
-        "source": "Xometry 26Q3 财报 / SEC 10-Q",
-        "origin_url": "https://www.xometry.com/resources/machining/8-ways-to-extend-tool-life/",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Extending tool life can be beneficial for manufacturers in terms of cost and profitability. Learn how you can do it too.",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.7
-      },
-      {
-        "id": "d0478",
-        "item_id": "a54fb96f8d6af73afda3c164524c2cfedb4b2d43228541b06f351a6ac952e6d0",
-        "card_id": "d0478",
-        "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "具身智能",
-        "title": "G-Code and M-Code Differences in CNC Programming",
-        "source": "Xometry 26Q3 财报 / SEC 10-Q",
-        "origin_url": "https://www.xometry.com/resources/machining/g-code-and-m-code-differences/",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "【具身智能】一手信源：涉及 SEC EDGAR, Siemens AG；关联未决问题「Xometry, Inc. · SEC Form」",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.69
-      },
-      {
-        "id": "d0479",
-        "item_id": "7f76da2435f6315616c77efc2bf3be16820828dd0beef25799242911059fc9f5",
-        "card_id": "d0479",
-        "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "具身智能",
-        "title": "Climb Milling vs. Conventional Milling: Their Key Differences",
-        "source": "Xometry 26Q3 财报 / SEC 10-Q",
-        "origin_url": "https://www.xometry.com/resources/machining/climb-milling-vs-conventional-milling/",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "【具身智能】一手信源：涉及 SEC EDGAR, Siemens AG；关联未决问题「Xometry, Inc. · SEC Form」",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.68
-      },
-      {
-        "id": "d0482",
-        "item_id": "59f8458d85f39f13736d866501bfdbf28c29e0aa83655744fd79187c8c18b05f",
-        "card_id": "d0482",
-        "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "具身智能",
-        "title": "How to Prevent Ridges, Tool Gouges, and Scratches When Machining",
-        "source": "Xometry 26Q3 财报 / SEC 10-Q",
-        "origin_url": "https://www.xometry.com/resources/machining/how-to-prevent-ridges-tool-gouges-and-scratches-when-machining/",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "While minor tool marks may be unavoidable, significant surface defects like ridges, tool gouges, and scratches can be prevented. Let’s take a look at how these surface defects are formed and what steps can be taken to prevent them…",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.67
-      },
       {
         "id": "d0496",
         "item_id": "d91c3d2c7a915c915b5156b37ddd47f9b6ba1de29b5ff9fa440cd767773963fe",
@@ -694,138 +229,13 @@
         "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "站点增量发现链接（来源入口：",
+        "takeaway": "",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.67
-      },
-      {
-        "id": "d0484",
-        "item_id": "a091de3c4b3bb5fed43ef6a4d56c6a10a43b1c41666880292a1942059a8c0122",
-        "card_id": "d0484",
-        "entity_ref": "digest-source-1a1d73af5dff5b4b95b99f86",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "具身智能",
-        "title": "How to Avoid Poor Surface Finishes on Machined Parts",
-        "source": "Xometry 26Q3 财报 / SEC 10-Q",
-        "origin_url": "https://www.xometry.com/resources/machining/how-to-avoid-poor-surface-finishes-on-machined-parts/",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
-        "takeaway": "Scrapping parts due to poor surface finish is an outcome no manufacturer ever wants. Let’s take a look at some tips, tools, and processes that can help limit the number of visible tool marks and to ensure excellent as-machined sur…",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.66
+        "triage_score": 0.67,
+        "source_track": "narrative"
       }
     ],
     "AI应用与开发工具": [
-      {
-        "id": "d0475",
-        "item_id": "06d7ac59395943b9089951b2443254ec679b7bd88c46edbdc26f4dc924893c22",
-        "card_id": "d0475",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "Anthropic 开源 defending-code-reference-harness：Claude 漏洞挖掘与检测响应参考管线.md",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "anthropics/defending-code-reference-harness — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-        "source": "Anthropic（GitHub）",
-        "origin_url": "https://github.com/anthropics/defending-code-reference-harness",
-        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20defending-code-reference-harness%EF%BC%9AClaude%20%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E4%B8%8E%E6%A3%80%E6%B5%8B%E5%93%8D%E5%BA%94%E5%8F%82%E8%80%83%E7%AE%A1%E7%BA%BF.md",
-        "has_blog": true,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "GitHub 仓库更新：Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize (Stars: 8099, Language: Python)",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
-      },
-      {
-        "id": "d0476",
-        "item_id": "b263c0d4b49ca45c077cbdc49bfcb30103a978661fbceaf5d2182dfb46a02ce9",
-        "card_id": "d0476",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "Anthropic 开源 claude-for-legal：单源双部署法律工作流插件与 MCP 套件.md",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "anthropics/claude-for-legal — A suite of plugins for legal workflows",
-        "source": "Anthropic（GitHub）",
-        "origin_url": "https://github.com/anthropics/claude-for-legal",
-        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E5%BC%80%E6%BA%90%20claude-for-legal%EF%BC%9A%E5%8D%95%E6%BA%90%E5%8F%8C%E9%83%A8%E7%BD%B2%E6%B3%95%E5%BE%8B%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%8F%92%E4%BB%B6%E4%B8%8E%20MCP%20%E5%A5%97%E4%BB%B6.md",
-        "has_blog": true,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "GitHub 仓库更新：A suite of plugins for legal workflows (Stars: 10297, Language: Python)",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.81
-      },
-      {
-        "id": "d0480",
-        "item_id": "3dbd04a22e904d4cbc478e2a98cc2129e89dae89841f87b9c753fed071f1a734",
-        "card_id": "d0480",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "Claude Code 官方仓库（160k Stars）：弃用 NPM 转向原生安装与数据隐私策略说明.md",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "anthropics/claude-code — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-        "source": "Anthropic（GitHub）",
-        "origin_url": "https://github.com/anthropics/claude-code",
-        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Claude%20Code%20%E5%AE%98%E6%96%B9%E4%BB%93%E5%BA%93%EF%BC%88160k%20Stars%EF%BC%89%EF%BC%9A%E5%BC%83%E7%94%A8%20NPM%20%E8%BD%AC%E5%90%91%E5%8E%9F%E7%94%9F%E5%AE%89%E8%A3%85%E4%B8%8E%E6%95%B0%E6%8D%AE%E9%9A%90%E7%A7%81%E7%AD%96%E7%95%A5%E8%AF%B4%E6%98%8E.md",
-        "has_blog": true,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "GitHub 仓库更新：Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natu…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.78
-      },
-      {
-        "id": "d0481",
-        "item_id": "7ba6626fc9508f6e654a643743e55af9657222b9faced55994acad0e2bf7a45b",
-        "card_id": "d0481",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "anthropics/claude-code-base-action — This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.",
-        "source": "Anthropic（GitHub）",
-        "origin_url": "https://github.com/anthropics/claude-code-base-action",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "GitHub 仓库更新：This repo is a mirror of the contents of base-action in (Stars: 1109, Language: TypeScript)",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.78
-      },
-      {
-        "id": "d0483",
-        "item_id": "11b524bef3e79209ee920fdb999e9bd914a719f2c6cdb01fadbc89bb50748726",
-        "card_id": "d0483",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "claude-code-action 官方主仓（10.4k Stars）：智能模式探测与四云认证架构.md",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "anthropics/claude-code-action — GitHub Repository Update",
-        "source": "Anthropic（GitHub）",
-        "origin_url": "https://github.com/anthropics/claude-code-action",
-        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=claude-code-action%20%E5%AE%98%E6%96%B9%E4%B8%BB%E4%BB%93%EF%BC%8810.4k%20Stars%EF%BC%89%EF%BC%9A%E6%99%BA%E8%83%BD%E6%A8%A1%E5%BC%8F%E6%8E%A2%E6%B5%8B%E4%B8%8E%E5%9B%9B%E4%BA%91%E8%AE%A4%E8%AF%81%E6%9E%B6%E6%9E%84.md",
-        "has_blog": true,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "GitHub 仓库更新： (Stars: 10406, Language: TypeScript)",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.78
-      },
-      {
-        "id": "d0485",
-        "item_id": "3ce4847a88b2a5417e60c0b1ac82acf333f01131ff53fdea01971ad2aff24725",
-        "card_id": "d0485",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "Anthropic 提示词交互教程（40.9k Stars）宣布归档：面向旧版 Claude 3 的教学谢幕.md",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "anthropics/prompt-eng-interactive-tutorial — Anthropic's Interactive Prompt Engineering Tutorial",
-        "source": "Anthropic（GitHub）",
-        "origin_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
-        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=Anthropic%20%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%BA%A4%E4%BA%92%E6%95%99%E7%A8%8B%EF%BC%8840.9k%20Stars%EF%BC%89%E5%AE%A3%E5%B8%83%E5%BD%92%E6%A1%A3%EF%BC%9A%E9%9D%A2%E5%90%91%E6%97%A7%E7%89%88%20Claude%203%20%E7%9A%84%E6%95%99%E5%AD%A6%E8%B0%A2%E5%B9%95.md",
-        "has_blog": true,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "GitHub 仓库更新：Anthropic's Interactive Prompt Engineering Tutorial (Stars: 40912, Language: Jupyter Notebook)",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.77
-      },
       {
         "id": "d0500",
         "item_id": "cd7b212444e8602358ce4bc612958ebc1900f1821d72818c0c93d345d70060e0",
@@ -842,25 +252,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "GitHub 仓库更新：NeMo Retriever Library is a scalable, performance-oriented document content and metadata extraction microservice. NeMo Retriever Library uses specialized NVIDIA NIM microservices to find, contextualize, and extract tex…",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.72
-      },
-      {
-        "id": "d0489",
-        "item_id": "83ce2c98358fa89f59a7458a5078356ed717b1e68e9bf55db903e50b3c0492a0",
-        "card_id": "d0489",
-        "entity_ref": "aws",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "AI应用与开发工具",
-        "title": "Amazon and Instinct partner to make agentic shopping easier",
-        "source": "Amazon Web Services (AWS)",
-        "origin_url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
-        "takeaway": "Alexa for Shopping brings relevant items from Amazon’s broad selection of products at everyday low prices with fast delivery to Instinct, helping users find the products that are right for them.",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.61
+        "triage_score": 0.72,
+        "source_track": "narrative"
       },
       {
         "id": "d0502",
@@ -878,27 +271,8 @@
         "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
         "takeaway": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.53
-      }
-    ],
-    "分布式计算": [
-      {
-        "id": "d0472",
-        "item_id": "504150ab4407f1fc4b57a20922db6f6d69f57a916047e14acfda7133421687fb",
-        "card_id": "d0472",
-        "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "Eco Wave Power（WAVE）6-K：雅法港波浪能电站升级后发电量增 17.3%.md",
-        "origin_group": "radar",
-        "sector": "分布式计算",
-        "title": "Eco Wave Power Global AB (publ) (WAVE) (6-K) — 重大合同/订单披露 (2026-12-21)",
-        "source": "SEC EDGAR（Eco Wave Power 6-K）",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026131135/ea031612301ex99-1.htm",
-        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Eco%20Wave%20Power%EF%BC%88WAVE%EF%BC%896-K%EF%BC%9A%E9%9B%85%E6%B3%95%E6%B8%AF%E6%B3%A2%E6%B5%AA%E8%83%BD%E7%94%B5%E7%AB%99%E5%8D%87%E7%BA%A7%E5%90%8E%E5%8F%91%E7%94%B5%E9%87%8F%E5%A2%9E%2017.3%25.md",
-        "has_blog": true,
-        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
-        "takeaway": "SEC 6-K (Items: N/A, SIC: 4911) | ... oximately 77% of comparable wave intervals as Eco Wave Power advances its 833.7 MW global project pipeline and AI data center energy strategy. Tel Aviv, Israel – December 21, 2026 – Eco Wave P…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.95
+        "triage_score": 0.53,
+        "source_track": "narrative"
       }
     ],
     "AI训练与数据": [
@@ -918,7 +292,8 @@
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
         "takeaway": "GitHub 仓库更新：DeepSeek LLM: Let there be answers (Stars: 7277, Language: Makefile)",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.82
+        "triage_score": 0.82,
+        "source_track": "narrative"
       },
       {
         "id": "d0497",
@@ -934,9 +309,10 @@
         "blog_rel_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#blog=Modal-Bench%20%E5%AE%9E%E6%B5%8B%2030%20%E4%B8%AA%E7%BC%96%E7%A8%8B%20Agent%EF%BC%9A%E5%A4%B4%E9%83%A8%E5%BE%97%E5%88%86%E6%94%B6%E6%95%9B%EF%BC%8C%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%88%90%E6%9C%AC%E5%B7%AE%E4%B8%80%E4%B8%AA%E6%95%B0%E9%87%8F%E7%BA%A7.md",
         "has_blog": true,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "站点增量发现链接（来源入口：",
+        "takeaway": "",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.8
+        "triage_score": 0.8,
+        "source_track": "narrative"
       },
       {
         "id": "d0498",
@@ -952,9 +328,10 @@
         "blog_rel_url": "",
         "has_blog": false,
         "hub_impact": "S1: 从静态任务标注向长程交互式 RL 训练环境（Gym / 沙箱）的范式迁移",
-        "takeaway": "站点增量发现链接（来源入口：",
+        "takeaway": "",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.56
+        "triage_score": 0.56,
+        "source_track": "narrative"
       }
     ],
     "AI产业与商业": [
@@ -974,43 +351,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "a16z Partner Josh Elman sits down with longtime product leader Manuel Bronstein to discuss what previous platform shifts can teach us about building consumer products in the AI era. Drawing on his experience across Xbox, Zynga, Yo…",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.8
-      },
-      {
-        "id": "d0486",
-        "item_id": "3a9c82d3eb38bed6de181aa01a5fdcd6ef9e2dd5164c5221257aecaed1c3830a",
-        "card_id": "d0486",
-        "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "AI产业与商业",
-        "title": "Trane Technologies plc (TT) (8-K/A) — 重大合同/订单披露 (2026-12-21)",
-        "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/projectcamden-equitypurcha.htm",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "SEC 8-K/A (Items: 1.01, 7.01, 9.01, SIC: 3822) | ... ters 35 5.12. Intellectual Property 36 5.13. Data Privacy and Security 38 5.14. Contracts 39 5.15. Legal Compliance; Permits 41 5.16. CFIUS 41 i 5.17. Sanctions and Trade Contro…",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.71
-      },
-      {
-        "id": "d0487",
-        "item_id": "8705bc341acb85cc6c2c9bdae8e6ffa2d4c3b87d536f958e65bc45da932842a5",
-        "card_id": "d0487",
-        "entity_ref": "digest-publisher-9ca56c021fb1350fa8a9898f",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "AI产业与商业",
-        "title": "anthropics/FlashProve — A research prototype for zero-knowledge proofs of AI inference. Not maintained.",
-        "source": "OnePWR Solutions",
-        "origin_url": "https://github.com/anthropics/FlashProve",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
-        "takeaway": "GitHub 仓库更新：A research prototype for zero-knowledge proofs of AI inference. Not maintained. (Stars: 1338, Language: Lean)",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.63
+        "triage_score": 0.8,
+        "source_track": "narrative"
       },
       {
         "id": "d0495",
@@ -1028,101 +370,8 @@
         "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
         "takeaway": "Thanks to the show’s premiere sponsors: Atlassian, Granola, and Mercury.",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.6
-      }
-    ],
-    "宏观与金融": [
-      {
-        "id": "d0491",
-        "item_id": "2fc6f7c079f0b0a19280421c3ccc3aeb5a89e9f0fefd87e163182266df7920f4",
-        "card_id": "d0491",
-        "entity_ref": "digest-publisher-9b9f2fe82c9a06dbb2312516",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "宏观与金融",
-        "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
-        "source": "日本銀行 (Bank of Japan)",
-        "origin_url": "https://www.boj.or.jp/research/imes/dps/dps261221b.htm",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.67
-      },
-      {
-        "id": "d0492",
-        "item_id": "85803d0c57a7e0652ccfd35fd42c2fb459df9d56939edafc215f31db89b8285e",
-        "card_id": "d0492",
-        "entity_ref": "digest-publisher-9b9f2fe82c9a06dbb2312516",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "宏观与金融",
-        "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
-        "source": "日本銀行 (Bank of Japan)",
-        "origin_url": "https://www.boj.or.jp/research/imes/dps/dps261221a.htm",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "站点增量发现链接（来源入口：",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.66
-      },
-      {
-        "id": "d0490",
-        "item_id": "336bf8183f64c7b862c12be437610c4953ee57451f15c4f30f1af421d5a573ca",
-        "card_id": "d0490",
-        "entity_ref": "ent-eqs-eu-equipment-orders",
-        "blog_file": "",
-        "origin_group": "radar",
-        "sector": "宏观与金融",
-        "title": "PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations",
-        "source": "EQS News 欧洲中小设备商大额订单公告（Ad-hoc",
-        "origin_url": "https://www.eqs-news.com/news/ad-hoc/pva-tepla-ag-pva-tepla-expects-ebitda-for-2026-to-fall-short-of-guidance-order-intake-significantly-above-market-expectations/22552629-f50b-4ede-97ca-6ed64941819c_en",
-        "blog_rel_url": "",
-        "has_blog": false,
-        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
-        "takeaway": "[Ad-hoc] PVA TePla AG (ISIN: DE0007461006) — PVA TePla AG: PVA TePla expects EBITDA for 2026 to fall short of guidance – order intake significantly above market expectations | PVA TePla AG / Key word(s): Results / Full year/Foreca…",
-        "action_label": "W 档案沉淀",
-        "triage_score": 0.62
-      }
-    ],
-    "视频与传感器分析": [
-      {
-        "id": "d0473",
-        "item_id": "d899896dba8203b5f97d991f5f14dfa25bba2d52637ac1cf758157f04294c2b4",
-        "card_id": "d0473",
-        "entity_ref": "ent-sec-us-equipment-contracts",
-        "blog_file": "禾赛科技（HSAI_2525）6-K：与 Sharpa 续签产品供应框架协议（2027–2028 上限 8 亿_15 亿元）.md",
-        "origin_group": "radar",
-        "sector": "视频与传感器分析",
-        "title": "Hesai Group (HSAI, HSIGF) (6-K) — 重大合同/订单披露 (2026-12-21)",
-        "source": "SEC EDGAR（Hesai Group 6-K）",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1861737/000110465926139435/tm2632445d1_ex99-2.htm",
-        "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80%EF%BC%88HSAI_2525%EF%BC%896-K%EF%BC%9A%E4%B8%8E%20Sharpa%20%E7%BB%AD%E7%AD%BE%E4%BA%A7%E5%93%81%E4%BE%9B%E5%BA%94%E6%A1%86%E6%9E%B6%E5%8D%8F%E8%AE%AE%EF%BC%882027%E2%80%932028%20%E4%B8%8A%E9%99%90%208%20%E4%BA%BF_15%20%E4%BA%BF%E5%85%83%EF%BC%89.md",
-        "has_blog": true,
-        "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-        "takeaway": "SEC 6-K (Items: N/A, SIC: 3569) | ... k, the specific terms of which shall be agreed by the parties in writing in the purchase order. 1 IMPLICATIONS UNDER THE LISTING RULES As at the date of this announcement, the Co-Founders toge…",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.87
-      },
-      {
-        "id": "d0488",
-        "item_id": "1f5c5b02c8b8eb3eccf2fd131339fa7024b231891c265a807781ea4b6511118f",
-        "card_id": "d0488",
-        "entity_ref": "airship-ai",
-        "blog_file": "Airship AI（AISP）8-K：年度股东大会通过董事选举，迁册内华达州提案未过半落败.md",
-        "origin_group": "radar",
-        "sector": "视频与传感器分析",
-        "title": "Airship AI Holdings, Inc. · SEC Form 8-K (2026-12-21) — FORM 8-K",
-        "source": "SEC EDGAR（Airship AI Holdings 8-K）",
-        "origin_url": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426010674/airsp_8k.htm",
-        "blog_rel_url": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Airship%20AI%EF%BC%88AISP%EF%BC%898-K%EF%BC%9A%E5%B9%B4%E5%BA%A6%E8%82%A1%E4%B8%9C%E5%A4%A7%E4%BC%9A%E9%80%9A%E8%BF%87%E8%91%A3%E4%BA%8B%E9%80%89%E4%B8%BE%EF%BC%8C%E8%BF%81%E5%86%8C%E5%86%85%E5%8D%8E%E8%BE%BE%E5%B7%9E%E6%8F%90%E6%A1%88%E6%9C%AA%E8%BF%87%E5%8D%8A%E8%90%BD%E8%B4%A5.md",
-        "has_blog": true,
-        "hub_impact": "S1: 弱网与严苛合规场景下边缘推理硬件与中心模型协同的单位部署经济学",
-        "takeaway": "法定披露主体：Airship AI Holdings, Inc. (CIK 0001842566)；表格：8-K；披露日期：2026-12-21。 8-K 事项代码：5.02,5.07,9.01",
-        "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.85
+        "triage_score": 0.6,
+        "source_track": "narrative"
       }
     ],
     "AI医药": [
@@ -1142,7 +391,8 @@
         "hub_impact": "S1: AI 从头分子/蛋白质/环肽设计与自动化湿实验免纯化闭环（Self-Driving Labs）",
         "takeaway": "GitHub 仓库更新：Fast search and alignment of protein structures. (Stars: 71, Language: C++)",
         "action_label": "Site 导读 + W 档案",
-        "triage_score": 0.77
+        "triage_score": 0.77,
+        "source_track": "narrative"
       }
     ],
     "BookList": [
@@ -1162,7 +412,8 @@
         "hub_impact": "S1: 行为心理学与不确定性决策（可重复实验证据 vs 畅销书叙事外推边界）",
         "takeaway": "Travis Kalanick says Uber beat Lyft with an efficiency edge that let it subsidize less. Easier signups and shorter pickups meant Uber grew faster.",
         "action_label": "W 档案沉淀",
-        "triage_score": 0.78
+        "triage_score": 0.78,
+        "source_track": "narrative"
       }
     ]
   },
@@ -1893,6 +1144,1123 @@
         "last_success_at": "2026-12-22T00:37:36+00:00",
         "consecutive_failures": 0,
         "hits_30d": 0
+      }
+    ]
+  },
+  "focus_pulse": {
+    "schema_version": 1,
+    "ref_date": "2026-12-22",
+    "active_window": "7d",
+    "lit_count": 1,
+    "quiet_count": 19,
+    "recent_total_events": 33,
+    "total_90d_events": 141,
+    "clusters": {
+      "power_turbine_fuelcell": {
+        "label": "表后供电 · 燃机与燃料电池",
+        "theses": [
+          "分布式计算:T2"
+        ]
+      },
+      "ai_storage_memory": {
+        "label": "AI 存储 · NAND 与近线 HAMR",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ]
+      },
+      "ai_compute_interconnect": {
+        "label": "算力芯片 · CPO 光互连与边缘网络",
+        "theses": [
+          "分布式计算:T1",
+          "分布式计算:T3"
+        ]
+      },
+      "cn_compute_networking": {
+        "label": "国产交换机与算力底座",
+        "theses": [
+          "分布式计算:T3"
+        ]
+      },
+      "software_rollup_ai": {
+        "label": "Agent 状态层 · 并购与决策底座",
+        "theses": [
+          "AI产业与商业:T2",
+          "AI应用与开发工具:T2",
+          "AI应用与开发工具:T3"
+        ]
+      },
+      "space_physical_ai": {
+        "label": "商业航天 · 轨道算力与物理传感",
+        "theses": [
+          "分布式计算:T4",
+          "具身智能:T1"
+        ]
+      },
+      "industrial_power_automation": {
+        "label": "电网自动化与工业数字孪生",
+        "theses": [
+          "分布式计算:T2",
+          "AI应用与开发工具:T4"
+        ]
+      },
+      "macro_crypto_liquidity": {
+        "label": "美元流动性 · 美债与稳定币储备",
+        "theses": [
+          "宏观与金融:T3"
+        ]
+      }
+    },
+    "symbols": [
+      {
+        "symbol": "034020",
+        "market": "KRX",
+        "name": "Doosan Enerbility Co Ltd",
+        "cn_alias": "斗山能源",
+        "entity_id": "doosan-enerbility",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Doosan%20Enerbility.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-05",
+        "days_since": 47,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "285A",
+        "market": "TSE",
+        "name": "Kioxia Holdings Corp",
+        "cn_alias": "铠侠",
+        "entity_id": "entity-company-kioxia-1dfe7d",
+        "cluster": "ai_storage_memory",
+        "cluster_short": "存储芯片",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "AVGO",
+        "market": "NASDAQ",
+        "name": "Broadcom Inc",
+        "cn_alias": "博通",
+        "entity_id": "entity-company-broadcom-373ac0",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T3",
+          "分布式计算:T1"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Broadcom.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-07",
+        "days_since": 15,
+        "has_kill_hit": false,
+        "rollup_90d": "1 笔未披露金额协议 · 涟漪 5 条",
+        "count_90d": 6,
+        "timeline": [
+          {
+            "id": "cat-f502c00b823220c6",
+            "d": "12-07",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$11.6B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          },
+          {
+            "id": "cat-dfb9b18405a6d2ff",
+            "d": "11-20",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to pur",
+            "rp": "",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T3",
+            "u": "https://www.anthropic.com/news/ipo-close",
+            "bu": ""
+          },
+          {
+            "id": "cat-8049b7e1e425afef",
+            "d": "11-17",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md"
+          },
+          {
+            "id": "cat-2be902fdbb5a3b86",
+            "d": "11-12",
+            "hit": "ripple",
+            "sub": "并购/重组",
+            "t": "Akamai Technologies, Inc. Form 8-K (Closing of $2.5B 1.00% Convertible Senior Notes)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$2.5B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Closing%20of%20%242.5B%201.00%25%20Convertible%20Senior%20Notes%29.md"
+          },
+          {
+            "id": "cat-bb11d8d674f0c3f2",
+            "d": "11-10",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic, PBC 向 SEC 提交 Form S-1/A 第二次修订版（IPO 定价 $70–$78，代码 ANT）",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$84.6B · +$93.7B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Anthropic%2C%20PBC%20%E5%90%91%20SEC%20%E6%8F%90%E4%BA%A4%20Form%20S-1_A%20%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%88IPO%20%E5%AE%9A%E4%BB%B7%20%2470%E2%80%93%2478%EF%BC%8C%E4%BB%A3%E7%A0%81%20ANT%EF%BC%89.md"
+          },
+          {
+            "id": "cat-0de4a3e276e62914",
+            "d": "09-24",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$11.6B · +$5.5B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000091/akam-20260918.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BE",
+        "market": "NYSE",
+        "name": "Bloom Energy Corp",
+        "cn_alias": "Bloom Energy",
+        "entity_id": "entity-company-bloomenergy-4de96c",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Bloom%20Energy.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-15",
+        "days_since": 37,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 2 条",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-a3bb5b526501dba5",
+            "d": "11-15",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "分布式计算:T2",
+            "u": "https://fal.ai/blog/the-work-and-the-people-behind-the-build",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          },
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BSP",
+        "market": "PRIVATE",
+        "name": "Bending Spoons SpA",
+        "cn_alias": "Bending Spoons",
+        "entity_id": "entity-company-bendingspoons-367c14",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI产业与商业:T2"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Bending%20Spoons.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-07",
+        "days_since": 15,
+        "has_kill_hit": false,
+        "rollup_90d": "+$6.23B (3单) · 涟漪 1 条",
+        "count_90d": 12,
+        "timeline": [
+          {
+            "id": "cat-c1fe1fcc1b7386b0",
+            "d": "12-07",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing)",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md"
+          },
+          {
+            "id": "cat-cbf8fc8c8d851c0e",
+            "d": "12-02",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-12-02) — FORM 6-K REPORT",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000029/bsp-20261202x6k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-d57bdb17b1f8ebe5",
+            "d": "11-28",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry S-3 & Form 8-K: $225M Public Offering of Class A Common Stock",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE, BSP",
+            "dl": "+$225M",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md"
+          },
+          {
+            "id": "cat-fc05147a578dfb49",
+            "d": "11-19",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "INTUIT INC. · SEC Form 8-K: FY2026 10-K Segment Reporting Recast (2026-11-19)（Intuit 2026财年分部重述8-K公告）",
+            "rp": "",
+            "dl": "+$641M · +$3.68B",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md"
+          },
+          {
+            "id": "cat-76ca52d2182f5783",
+            "d": "11-19",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "Bending Spoons S.p.A. Form 6-K: $1.30B Private Placement of 32.5M Ordinary Shares",
+            "rp": "",
+            "dl": "+$1.3B",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000025/bsp-20261119x6k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-b937427e397c0b31",
+            "d": "11-19",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-11-19) — FORM 6-K",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000027/bsp-20260930x6k.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BTC/USDT",
+        "market": "CRYPTO",
+        "name": "Bitcoin / Tether",
+        "cn_alias": "比特币 / Tether",
+        "entity_id": "entity-company-tether-3dc708",
+        "cluster": "macro_crypto_liquidity",
+        "cluster_short": "美元/BTC",
+        "theses": [
+          "宏观与金融:T3"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "CBRS",
+        "market": "PRIVATE",
+        "name": "Cerebras Systems Inc",
+        "cn_alias": "Cerebras",
+        "entity_id": "entity-company-cerebras-systems",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Cerebras%20Systems%20Inc..md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-15",
+        "days_since": 37,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-a3bb5b526501dba5",
+            "d": "11-15",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "分布式计算:T2",
+            "u": "https://fal.ai/blog/the-work-and-the-people-behind-the-build",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "DBX",
+        "market": "NASDAQ",
+        "name": "Dropbox Inc",
+        "cn_alias": "Dropbox",
+        "entity_id": "entity-company-dropbox-751705",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI应用与开发工具:T2"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Dropbox.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-17",
+        "days_since": 35,
+        "has_kill_hit": false,
+        "rollup_90d": "+$350M (1单)",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-fb22818b19f8387c",
+            "d": "11-17",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "Dropbox plans to acquire Tigris (Acquisition Completed Nov 17, 2026)",
+            "rp": "",
+            "dl": "+$350M",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.tigrisdata.com/blog/dropbox-plans-acquire-tigris/",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "FCEL",
+        "market": "NASDAQ",
+        "name": "FuelCell Energy Inc",
+        "cn_alias": "FuelCell Energy",
+        "entity_id": "entity-company-fuelcellenergy-fac1a3",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/FuelCell%20Energy.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 1,
+          "ripple": 0
+        },
+        "last_date": "2026-12-17",
+        "days_since": 5,
+        "has_kill_hit": false,
+        "rollup_90d": "+$4.03B (1单) · 涟漪 1 条",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-c12ace1be8e70c77",
+            "d": "12-17",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心",
+            "rp": "",
+            "dl": "+$4.03B · +$2.85B",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md"
+          },
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          }
+        ],
+        "lit_direct": 1,
+        "lit_ripple": 0,
+        "is_lit": true
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "NASDAQ",
+        "name": "Alphabet Inc Class A",
+        "cn_alias": "Alphabet / Google",
+        "entity_id": "entity-company-alphabet-4dd4f3",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1",
+          "分布式计算:T2"
+        ],
+        "entity_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#entity=companies/Google%20Cloud.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "INTC",
+        "market": "NASDAQ",
+        "name": "Intel Corp",
+        "cn_alias": "英特尔",
+        "entity_id": "entity-company-intel-96eebb",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "NET",
+        "market": "NYSE",
+        "name": "Cloudflare Inc",
+        "cn_alias": "Cloudflare",
+        "entity_id": "cloudflare",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "AI应用与开发工具:T2",
+          "分布式计算:T1"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Cloudflare.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "OUST",
+        "market": "NYSE",
+        "name": "Ouster Inc",
+        "cn_alias": "Ouster",
+        "entity_id": "entity-company-ouster",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "具身智能:T1"
+        ],
+        "entity_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#entity=companies/Ouster%20IR.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-06",
+        "days_since": 46,
+        "has_kill_hit": false,
+        "rollup_90d": "+$480.33M (2单)",
+        "count_90d": 3,
+        "timeline": [
+          {
+            "id": "cat-bde1959d0efe4b74",
+            "d": "11-06",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster 2026 Q3 财报：营收增 50% 至 5933 万美元，非车规多模态传感守住 47% 毛利",
+            "rp": "",
+            "dl": "+$59.33M · +$3M",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001816581",
+            "bu": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md"
+          },
+          {
+            "id": "cat-6127e82d6d03042b",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster Announces Results for Third Quarter 2026 (SEC Form 8-K Exhibit 99.1)",
+            "rp": "",
+            "dl": "+$59.33M · +$3.39M",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm",
+            "bu": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Announces%20Results%20for%20Third%20Quarter%202026%20%28SEC%20Form%208-K%20Exhibit%2099.1%29.md"
+          },
+          {
+            "id": "cat-4ee2e42fced0a889",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster, Inc. · SEC Form 8-K (2026-11-03)",
+            "rp": "",
+            "dl": "",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/oust-20261103.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "PLTR",
+        "market": "NASDAQ",
+        "name": "Palantir Technologies Inc",
+        "cn_alias": "Palantir",
+        "entity_id": "entity-company-palantir-c21b96",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI应用与开发工具:T3",
+          "AI产业与商业:T2"
+        ],
+        "entity_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#entity=companies/Palantir.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "RKLB",
+        "market": "NASDAQ",
+        "name": "Rocket Lab Corp",
+        "cn_alias": "Rocket Lab",
+        "entity_id": "entity-company-rocketlab-c5333e",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "分布式计算:T4"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Rocket%20Lab%20%28X%29.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "SIE",
+        "market": "XETRA",
+        "name": "Siemens AG",
+        "cn_alias": "西门子",
+        "entity_id": "entity-company-siemens",
+        "cluster": "industrial_power_automation",
+        "cluster_short": "电网工业",
+        "theses": [
+          "分布式计算:T2",
+          "AI应用与开发工具:T4"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-28",
+        "days_since": 24,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 6 条",
+        "count_90d": 6,
+        "timeline": [
+          {
+            "id": "cat-d57bdb17b1f8ebe5",
+            "d": "11-28",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry S-3 & Form 8-K: $225M Public Offering of Class A Common Stock",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE, BSP",
+            "dl": "+$225M",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md"
+          },
+          {
+            "id": "cat-13b7a8cca1729b0a",
+            "d": "11-27",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$85M",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md"
+          },
+          {
+            "id": "cat-bb7b3bdd3e8c00fa",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$85M",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526449980/xmtr-20261105.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md"
+          },
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          },
+          {
+            "id": "cat-a7961e1499ebd053",
+            "d": "11-03",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry 2026 Q3 8-K：年化营收破 10 亿美元并首次单季营业盈利，现金流与 Q4 增速指引承压",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$1B",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md"
+          },
+          {
+            "id": "cat-0e40ed3ebdf6fb62",
+            "d": "11-03",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry Reports Record Third Quarter 2026 Results",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$252M · +$1B",
+            "th": "分布式计算:T2",
+            "u": "https://investors.xometry.com/news-releases/news-release-details/xometry-reports-record-third-quarter-2026-results",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "SPCX",
+        "market": "PRIVATE",
+        "name": "Space Exploration Technologies Corp",
+        "cn_alias": "SpaceX",
+        "entity_id": "entity-company-spacex-e78bde",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "分布式计算:T4"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/SpaceX.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-07",
+        "days_since": 15,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 7 条",
+        "count_90d": 7,
+        "timeline": [
+          {
+            "id": "cat-f502c00b823220c6",
+            "d": "12-07",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$11.6B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          },
+          {
+            "id": "cat-a9c95e92c57fdf09",
+            "d": "11-25",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Anthropic, PBC · SEC Form 8-K (2026-11-25)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-8049b7e1e425afef",
+            "d": "11-17",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md"
+          },
+          {
+            "id": "cat-2be902fdbb5a3b86",
+            "d": "11-12",
+            "hit": "ripple",
+            "sub": "并购/重组",
+            "t": "Akamai Technologies, Inc. Form 8-K (Closing of $2.5B 1.00% Convertible Senior Notes)",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$2.5B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Closing%20of%20%242.5B%201.00%25%20Convertible%20Senior%20Notes%29.md"
+          },
+          {
+            "id": "cat-bb11d8d674f0c3f2",
+            "d": "11-10",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic, PBC 向 SEC 提交 Form S-1/A 第二次修订版（IPO 定价 $70–$78，代码 ANT）",
+            "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+            "dl": "+$84.6B · +$93.7B",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Anthropic%2C%20PBC%20%E5%90%91%20SEC%20%E6%8F%90%E4%BA%A4%20Form%20S-1_A%20%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%88IPO%20%E5%AE%9A%E4%BB%B7%20%2470%E2%80%93%2478%EF%BC%8C%E4%BB%A3%E7%A0%81%20ANT%EF%BC%89.md"
+          },
+          {
+            "id": "cat-cbf21322c77e28b9",
+            "d": "10-13",
+            "hit": "ripple",
+            "sub": "并购/重组",
+            "t": "Character.AI：破产重整（2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney）",
+            "rp": "Google --[供应 / 服务]--> SPCX",
+            "dl": "+$50M · +$100M",
+            "th": "分布式计算:T4",
+            "u": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "STX",
+        "market": "NASDAQ",
+        "name": "Seagate Technology Holdings PLC",
+        "cn_alias": "希捷",
+        "entity_id": "entity-company-seagate-40a8db",
+        "cluster": "ai_storage_memory",
+        "cluster_short": "存储芯片",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-16",
+        "days_since": 36,
+        "has_kill_hit": false,
+        "rollup_90d": "+$4.47B (1单)",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-ca4bf01a9c291ddd",
+            "d": "11-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Duquesne Family Office LLC Q3 2026 Form 13F Holdings Report",
+            "rp": "",
+            "dl": "+$4.471B",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md"
+          },
+          {
+            "id": "cat-b6e685122a290ee2",
+            "d": "11-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Duquesne Family Office 2026 Q3 13F 拆解：组合缩表 14.2%、大举加仓 STX 至第二大重仓与削减台积电",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011.txt",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Form%2013F-HR%20%28Q3%202026%2C%20Period%20Ended%202026-09-30%29.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "000063",
+        "market": "SZSE",
+        "name": "ZTE Corporation",
+        "cn_alias": "中兴通讯",
+        "entity_id": "zte",
+        "cluster": "cn_compute_networking",
+        "cluster_short": "国产网络",
+        "theses": [
+          "分布式计算:T3"
+        ],
+        "entity_url": "../%E9%80%9A%E4%BF%A1%E8%AE%BE%E5%A4%87/zte/refs/index.html",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "301165",
+        "market": "SZSE",
+        "name": "Ruijie Networks Co., Ltd.",
+        "cn_alias": "锐捷网络",
+        "entity_id": "entity-company-ruijie-networks",
+        "cluster": "cn_compute_networking",
+        "cluster_short": "国产网络",
+        "theses": [
+          "分布式计算:T3"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
       }
     ]
   }

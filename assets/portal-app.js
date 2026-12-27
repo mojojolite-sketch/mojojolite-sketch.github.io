@@ -653,4 +653,137 @@ const escHtml = RWCommon.escHtml;
   }
 })();
 
+(function initFocusRadarDrawer() {
+  const radarEl = document.getElementById('focus-radar');
+  const drawerEl = document.getElementById('focus-radar-drawer');
+  const pulseEl = document.getElementById('focus-pulse-data');
+  if (!radarEl || !drawerEl || !pulseEl) return;
+
+  let pulse = {};
+  try {
+    pulse = JSON.parse(pulseEl.textContent || '{}');
+  } catch (_e) {
+    return;
+  }
+  const bySym = {};
+  (pulse.symbols || []).forEach(function (s) {
+    if (s && s.symbol) bySym[s.symbol] = s;
+  });
+
+  const rootPrefix = radarEl.getAttribute('data-root-prefix') || '';
+  const catalystsHref = radarEl.getAttribute('data-catalysts-href') || (rootPrefix + 'catalysts/index.html');
+  const pills = Array.from(radarEl.querySelectorAll('.focus-pill[data-focus-sym]'));
+  let openSym = '';
+
+  function esc(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function closeDrawer() {
+    openSym = '';
+    drawerEl.hidden = true;
+    drawerEl.innerHTML = '';
+    pills.forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+  }
+
+  function prefixHref(rel) {
+    const s = String(rel || '');
+    if (!s || !rootPrefix) return s;
+    if (s.startsWith(rootPrefix) || s.startsWith('../') || s.startsWith('http://') || s.startsWith('https://')) return s;
+    return rootPrefix + s;
+  }
+
+  function openDrawer(sym) {
+    const item = bySym[sym];
+    if (!item) return;
+    openSym = sym;
+    pills.forEach(function (b) {
+      b.setAttribute('aria-expanded', b.getAttribute('data-focus-sym') === sym ? 'true' : 'false');
+    });
+
+    const thText = (item.theses && item.theses.length) ? ('关联：' + item.theses.join(' · ')) : '';
+    const entLink = item.entity_url
+      ? ('<a href="' + esc(prefixHref(item.entity_url)) + '">主体档案 ↗</a>')
+      : '';
+    const matrixLink = '<a href="' + esc(catalystsHref + '#sym=' + encodeURIComponent(sym)) + '">在矩阵中打开 →</a>';
+
+    const rows = (item.timeline || []).map(function (ev) {
+      const isDir = ev.hit === 'direct';
+      const kindCls = isDir ? 'fd-kind is-direct' : 'fd-kind is-ripple';
+      const kindTxt = (isDir ? '● ' : '⇢ ') + (ev.sub || '披露');
+      const rpNote = (!isDir && ev.rp) ? (' <span class="muted">(' + esc(ev.rp) + ')</span>') : '';
+      const acts = [];
+      if (ev.u) {
+        acts.push('<a href="' + esc(ev.u) + '" target="_blank" rel="noopener">原件 ↗</a>');
+      }
+      if (ev.bu) {
+        acts.push('<a href="' + esc(prefixHref(ev.bu)) + '">因果导读</a>');
+      } else if (ev.u) {
+        const cmd = '/c ' + ev.u + ' [Catalyst: ' + sym + (ev.dl ? (' ' + ev.dl) : '') + (ev.th ? (' -> ' + ev.th) : '') + ']';
+        acts.push('<button type="button" class="fd-promote-btn" data-promote-cmd="' + esc(cmd) + '">生成因果导读</button>');
+      }
+      return (
+        '<tr>' +
+        '<td class="fd-date">' + esc(ev.d) + '</td>' +
+        '<td class="' + kindCls + '">' + esc(kindTxt) + '</td>' +
+        '<td>' + esc(ev.t) + rpNote + '</td>' +
+        '<td class="fd-delta">' + esc(ev.dl || '—') + '</td>' +
+        '<td class="fd-actions">' + acts.join(' · ') + '</td>' +
+        '</tr>'
+      );
+    });
+
+    drawerEl.innerHTML =
+      '<div class="focus-drawer-head">' +
+      '<span class="focus-drawer-title">' + esc(item.symbol + ' · ' + (item.cn_alias || item.name)) +
+      (item.market ? (' (' + esc(item.market) + ')') : '') + '</span>' +
+      (thText ? ('<span>' + esc(thText) + '</span>') : '') +
+      '<span class="focus-drawer-rollup">90d：' + esc(item.rollup_90d || '') + '</span>' +
+      '<span class="focus-drawer-links">' +
+      (entLink ? (entLink + ' · ') : '') +
+      matrixLink + ' · ' +
+      '<button type="button" class="focus-drawer-close" aria-label="收起">收起</button>' +
+      '</span>' +
+      '</div>' +
+      '<div class="focus-drawer-table-wrap"><table class="focus-drawer-table"><tbody>' +
+      (rows.join('') || '<tr><td class="muted">近 90d 暂无披露明细。</td></tr>') +
+      '</tbody></table></div>';
+    drawerEl.hidden = false;
+  }
+
+  pills.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const sym = btn.getAttribute('data-focus-sym') || '';
+      if (openSym === sym) closeDrawer();
+      else openDrawer(sym);
+    });
+  });
+
+  drawerEl.addEventListener('click', function (e) {
+    if (e.target && e.target.closest('.focus-drawer-close')) {
+      closeDrawer();
+      return;
+    }
+    const pBtn = e.target && e.target.closest('.fd-promote-btn');
+    if (pBtn) {
+      const cmd = pBtn.getAttribute('data-promote-cmd') || '';
+      if (cmd && navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(cmd).then(function () {
+          const prev = pBtn.textContent;
+          pBtn.textContent = '已复制 /c';
+          window.setTimeout(function () { pBtn.textContent = prev; }, 1500);
+        }).catch(function () {});
+      }
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && openSym) closeDrawer();
+  });
+})();
+
 RWCommon.initScrollSpy({ offset: 140 });

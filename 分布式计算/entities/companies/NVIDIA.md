@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：NVIDIA 官方网站
 - 关联账号与官方入口：
-  - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0`
+  - website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0` — NVIDIA 官方网站
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）
@@ -117,6 +117,21 @@
 - A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction（NVIDIA）· [原站](https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction) · [本地原件](../../../../raw/0c7d4b2881c3712059bd016acb2fd12a1b15ccb40b399995299e2ece8ffd9e06) · 版本 `digest-material-0c7d4b2881c3712059bd016acb2fd12a1b15ccb40b399995299e2ece8ffd9e06@1`
   > 【信源巡检核心摘要】 A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. — 原文提取
 
+### [Reflex 2 Frame Warp Available Now In The Finals](../../blogs/Reflex%202%20Frame%20Warp%20Available%20Now%20In%20The%20Finals.md)
+
+2026-12-09 · 来源：NVIDIA · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/Reflex%202%20Frame%20Warp%20Available%20Now%20In%20The%20Finals.md) · [微信原件](../../../../raw/c4843088634b91f4b9a882ee10e49dae112e3ec8ad5756b5b0cfbed61d5102dc) · 固定版本 `digest-material-c4843088634b91f4b9a882ee10e49dae112e3ec8ad5756b5b0cfbed61d5102dc@1`
+
+> In competitive multiplayer games, a few milliseconds of lag can mean the difference between victory and defeat.
+
+> In 2020, we released NVIDIA Reflex, reducing PC latency by up to 50%, making player actions occur in-game in half the time, giving gamers a competitive edge in multiplayer games, and making single-player titles more responsive and enjoyable.
+
+关联一手材料：
+
+- Reflex 2 Frame Warp Available Now In The Finals（NVIDIA）· [原站](https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/) · [本地原件](../../../../raw/c4843088634b91f4b9a882ee10e49dae112e3ec8ad5756b5b0cfbed61d5102dc) · 版本 `digest-material-c4843088634b91f4b9a882ee10e49dae112e3ec8ad5756b5b0cfbed61d5102dc@1`
+  > In competitive multiplayer games, a few milliseconds of lag can mean the difference between victory and defeat. — 原文提取
+
 ### [两岸半导体产业格局拆解：存储、设计与腰部代工追赶实证](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)
 
 2026-12-06 · 来源：宁南山（深圳宁南山）· 引 TrendForce / NVIDIA / IDC 披露 · 状态：有来源缺口
@@ -185,6 +200,7 @@
 - `not_disclosed`：本次逾 2 亿美元 A 轮融资（Coatue 领投、Arm 拟战略参投、目标估值超 22 亿美元）尚处于敲定交割阶段，Arm 的具体出资额、与 NuvaCore 的技术合作条款以及是否存在任何具名云厂商采购承诺均未公开披露。（关联：[《NuvaCore 拟完成逾 2 亿美元 A 轮（估值超 22 亿美元）：前苹果 CPU 架构师押注 AI Agent 顺序计算》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)）
 
 - 《A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction》：A Code-Agnostic Streaming AI Decoder for Real-Time Quantum Error Correction Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, …
+- [《Reflex 2 Frame Warp Available Now In The Finals》](../../blogs/Reflex%202%20Frame%20Warp%20Available%20Now%20In%20The%20Finals.md)：基于 NVIDIA GeForce News 2026-12-09 官方发布全文完成入库，包含 Frame Warp 技术机制、空洞修复、THE FINALS 实测延迟及兼容性边界。
 - [《两岸半导体产业格局拆解：存储、设计与腰部代工追赶实证》](../../blogs/%E9%9D%99%E6%82%84%E6%82%84%E7%9A%84%E8%B6%85%E8%B6%8A---%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E5%AF%B9%E5%A4%A7%E9%99%86%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%BA%A7%E4%B8%9A%E6%9C%80%E7%BB%88%E8%B6%85%E8%BF%87%E5%8F%B0%E6%B9%BE%E6%84%9F%E5%88%B0%E4%B9%90%E8%A7%82.md)：已穿透核验 TrendForce 2026Q2 晶圆代工与 2025 Fabless IC 设计官方新闻稿、NVIDIA 2025 财年可持续发展报告中文版 PDF，并交叉核对 TSMC 2025Q4–2026Q3 财报毛利率、A/H 股与台股存储及 AI 芯片公司 2026 年季报、晶合集成股权变动及本库 Bernstein 2026-12-03 导读；IDC 报告 prAP53970525 原链接返回 403 及 TSMC 官网受反爬阻断已显式登记 gaps，原文全文按用户批注完整保留于导读末尾。
 - [《Bernstein 中国算力快评：DeepSeek 协同昇腾 950DT 与非 CUDA 经济账》](../../blogs/Bernstein%EF%BC%9AChina%20AI_%20DeepSeek%20%2B%20Huawei%20-%20Is%20there%20any%20CUDA%20moat%20left_.md)：已完成 Bernstein 2026-12-03 研报全文 6 页完整转录核验（保留 Exhibit 1–4 全部指标与 Page 6 中国半导体 8 家/10 行标的估值表），并穿透抓取 DeepSeek DeepInfer 官方开源仓库（README 与部署 Q&A 文档）、TileLang 官方仓库、华为 Connect 2025 徐直军演讲与 Atlas 950 SuperPoD 官方规格页、以及 NVIDIA GB200 NVL72 / Vera Rubin NVL72 官方产品页进行交叉核验；针对未公开的 5x HBM / 3x GB200 渠道底稿、付费估值模型与待兑现的 1H27 8,192 卡训练里程碑显式登记缺口，并锚定 12 个核心实体及工程 stack\_claims。
 - [《NuvaCore 拟完成逾 2 亿美元 A 轮（估值超 22 亿美元）：前苹果 CPU 架构师押注 AI Agent 顺序计算》](../../blogs/%E5%89%8D%E8%8B%B9%E6%9E%9C%E9%A6%96%E5%B8%ADCPU%E6%9E%B6%E6%9E%84%E5%B8%88%E8%8E%B7Coatue%E4%B8%A4%E4%BA%BF%E7%BE%8E%E5%85%83%E9%A2%86%E6%8A%95%EF%BC%8C%E6%8A%BC%E6%B3%A8AI%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83CPU.md)：已穿透 NuvaCore 官方系列公告与管理层页面、Sequoia Capital 合伙人 Konstantine Buhler 投资专栏、TechCrunch 专访及 Apple Podcasts 平台上的 Bloomberg Tech / Power On 节目元数据（Mark Gurman 专访 Gerard Williams III），并交叉比对本工作台既有 Qualcomm / Nuvia（\$1.4B 收购及 Oryon CPU）实体档案。Bloomberg 音频完整逐字稿与付费全文暂无法直读，NuvaCore 芯片制程、代工方、指令集细节、跑分实测及流片时间表等未披露字段已按 unavailable / not\_disclosed 诚实记录。

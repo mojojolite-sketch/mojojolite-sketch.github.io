@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mode": "sector_lineage",
   "title": "AI医药 · 因果演进脉络",
   "subtitle": "3 Current Theses <- 9 Primary Sources <- 3 Falsified Priors",
@@ -10,7 +10,21 @@
       "title": "分子设计跨越两步割裂，胜负在过渡态精度与流合成闭环",
       "sub": "RFD4-Proteina 潜空间全原子共设计 + 肽为 CycloBot 20–27 min 流合成（粗品 >95%）打通“设计药→造出药”硬关隘",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「分子设计跨越两步割裂，胜负在过渡态精度与流合成闭环」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [],
+      "kill_signals": [
+        {
+          "signal_id": "T1-K1",
+          "metric_or_event": "AI医药 · 分子设计跨越两步割裂，胜负在过渡态精度与流合成闭环 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 RFD4-Proteina 潜空间全原子共设计 + 肽为 CycloBot 20–27 min 流合成（粗品 >），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-99-T1-K1"
+        }
+      ]
     },
     {
       "id": "T2",
@@ -18,7 +32,21 @@
       "title": "液体活检受制基底膜解剖墙，组织知情 MRD 现金流领跑",
       "sub": "癌前腺瘤无 ctDNA 入血锁死血检灵敏度（13.2%），Natera（339.5k MRD/+34.1% 营收）现金流领先，GRAIL 承压 2029 医保真空",
       "primary": true,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「液体活检受制基底膜解剖墙，组织知情 MRD 现金流领跑」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [],
+      "kill_signals": [
+        {
+          "signal_id": "T2-K1",
+          "metric_or_event": "AI医药 · 液体活检受制基底膜解剖墙，组织知情 MRD 现金流领跑 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 癌前腺瘤无 ctDNA 入血锁死血检灵敏度（13.2%），Natera（339.5k MRD/+34.1% 营收），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-99-T2-K1"
+        }
+      ]
     },
     {
       "id": "T3",
@@ -26,7 +54,21 @@
       "title": "临床 EHR 智能体核心壁垒是缺失值下的校准拒答与合规",
       "sub": "静态医考高分无法覆盖真实纵向病历缺项与异构时序噪声，CliniCARE-Bench 与真实临床数据脱敏授权决定商业化上限",
       "primary": false,
-      "verdict": null
+      "verdict": null,
+      "status": "active",
+      "crux_question": "围绕「临床 EHR 智能体核心壁垒是缺失值下的校准拒答与合规」，当前主导路线与替代架构在未来 4–6 个季度的量产良率、单位成本或真实回款谁先撞墙？",
+      "presupposed_terms": [],
+      "kill_signals": [
+        {
+          "signal_id": "T3-K1",
+          "metric_or_event": "AI医药 · 临床 EHR 智能体核心壁垒是缺失值下的校准拒答与合规 关键履约与实测边界指标",
+          "threshold": "若连续两季核心披露口径逆转或替代路线在同成本下反超现有假设（参照 静态医考高分无法覆盖真实纵向病历缺项与异构时序噪声，CliniCARE-Bench 与真实临床数据脱敏授权决定商），则降级该判断",
+          "window": "2027Q1–2027Q4",
+          "observer_source": "一手季报 10-Q/年报 / 监管备案 / 基准实测复现",
+          "status": "watching",
+          "linked_question_id": "kill-watch-99-T3-K1"
+        }
+      ]
     }
   ],
   "stages": [
@@ -371,5 +413,6 @@
         "静态医考高分无法覆盖真实纵向病历缺项与异构时序噪声，CliniCARE-Bench 与真实临床数据脱敏授权决定商业化上限"
       ]
     }
-  }
+  },
+  "thesis_exposures": []
 }

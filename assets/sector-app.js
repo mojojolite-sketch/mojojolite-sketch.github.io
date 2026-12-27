@@ -5,6 +5,66 @@ const _blogDetailInflight = new Map();
 const _entityDetailInflight = new Map();
 let _stackInflight = null;
 let _rollupCache = null;
+let _termsLineageInflight = null;
+let _termsLookupCache = null;
+
+function buildTermsLookupFromJson(doc) {
+  const terms = (doc && doc.terms && typeof doc.terms === 'object') ? doc.terms : {};
+  const entries = [];
+  for (const [termId, tobj] of Object.entries(terms)) {
+    if (!tobj || typeof tobj !== 'object') continue;
+    const rawNames = [tobj.zh, tobj.name, ...(Array.isArray(tobj.aliases) ? tobj.aliases : [])];
+    const cleanCands = [];
+    const seenLow = new Set();
+    for (const rn of rawNames) {
+      const base = String(rn || '').split(/[（(]/)[0].trim();
+      for (const cand of [String(rn || '').trim(), base]) {
+        if (!cand || cand.length < 2) continue;
+        const cl = cand.toLowerCase();
+        if (seenLow.has(cl)) continue;
+        seenLow.add(cl);
+        cleanCands.push(cand);
+      }
+    }
+    if (!cleanCands.length) continue;
+    cleanCands.sort((a, b) => b.length - a.length);
+    const regexParts = cleanCands.map(c => {
+      const esc = c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      if (/^[A-Za-z0-9.+-]+$/.test(c)) {
+        return `(?:^|(?<![A-Za-z0-9]))${esc}(?![A-Za-z0-9])`;
+      }
+      return esc;
+    });
+    try {
+      entries.push({
+        termId,
+        maxLen: cleanCands[0].length,
+        regex: new RegExp(regexParts.join('|'), 'i'),
+      });
+    } catch (_e) {}
+  }
+  entries.sort((a, b) => b.maxLen - a.maxLen);
+  return { terms, patterns: entries };
+}
+
+function ensureTermsLineage() {
+  if (_termsLookupCache) return Promise.resolve(_termsLookupCache);
+  if (_termsLineageInflight) return _termsLineageInflight;
+  _termsLineageInflight = fetch('../assets/terms-lineage.json')
+    .then(r => {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(doc => {
+      _termsLookupCache = buildTermsLookupFromJson(doc);
+      return _termsLookupCache;
+    })
+    .catch(() => {
+      _termsLookupCache = { terms: {}, patterns: [] };
+      return _termsLookupCache;
+    });
+  return _termsLineageInflight;
+}
 
 function mountSharedEntityCoverage(containerEl, kindCounts, entName, getLens, setLens, isStillCurrent, extraOpts) {
   if (!containerEl || !window.RWCommon || typeof RWCommon.renderEntityCoverageHtml !== 'function') return;
@@ -1390,6 +1450,7 @@ const findSameEntityOverlapBlogs = findOverlapLineageBlogs;
 
 function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
   const peers = Array.isArray(precomputedPeers) ? precomputedPeers : findOverlapLineageBlogs(b);
+  const vectorizedPeers = Array.isArray(b && b.vectorizedPeers) ? b.vectorizedPeers : [];
   const latentEdges = Array.isArray(precomputedLatent)
     ? precomputedLatent
     : ((DATA.engineeringStack && DATA.engineeringStack.blogLatentEdges && DATA.engineeringStack.blogLatentEdges[b.rawFile]) || []);
@@ -1440,6 +1501,7 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
       sharedTopic: '',
       topicScore: 0,
       latentEdges: [],
+      vectorEdge: null,
       lineageOrder: 998,
       sameSector: cp.sameSector,
       peerSector: cp.sector,
@@ -1449,6 +1511,42 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
       citeKind: cp.citeKind,
       citeAnchor: cp.anchor || '',
     });
+  }
+  for (const ve of vectorizedPeers) {
+    const rf = (ve && ve.peerFile) || '';
+    if (!rf) continue;
+    const sameSec = ve.sameSector !== false && (!ve.peerSector || ve.peerSector === DATA.sector);
+    const key = sameSec ? rf : `${ve.peerSector || ''}::${rf}`;
+    const matched = sameSec && typeof findBlog === 'function' ? findBlog(rf) : null;
+    let rec = byFile.get(key);
+    if (!rec) {
+      rec = {
+        peer: matched || {
+          rawFile: rf,
+          title: ve.peerTitle || rf,
+          deepHash: ve.peerHref || ('#blog=' + encodeURIComponent(rf)),
+          date: ve.peerDate || '',
+          summary: '',
+        },
+        dir: null,
+        entities: [],
+        sharedTopic: '',
+        topicScore: 0,
+        latentEdges: [],
+        vectorEdge: ve,
+        lineageOrder: byFile.size,
+        sameSector: sameSec,
+        peerSector: ve.peerSector || '',
+        peerHref: ve.peerHref || ('#blog=' + encodeURIComponent(rf)),
+        hasForward: false,
+        hasBacklink: false,
+        citeKind: '',
+        citeAnchor: '',
+      };
+      byFile.set(key, rec);
+    } else if (!rec.vectorEdge) {
+      rec.vectorEdge = ve;
+    }
   }
   for (const p of peers) {
     const rf = (p && p.peer && p.peer.rawFile) || '';
@@ -1460,7 +1558,7 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
       prev.entities = Array.isArray(p.entities) ? p.entities : [];
       prev.sharedTopic = p.sharedTopic || '';
       prev.topicScore = Number(p.topicScore) || 0;
-      prev.lineageOrder = byFile.size;
+      prev.lineageOrder = Math.min(prev.lineageOrder, byFile.size);
     } else {
       byFile.set(rf, {
         peer: p.peer,
@@ -1469,6 +1567,7 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
         sharedTopic: p.sharedTopic || '',
         topicScore: Number(p.topicScore) || 0,
         latentEdges: [],
+        vectorEdge: null,
         lineageOrder: byFile.size,
         sameSector: true,
         peerSector: '',
@@ -1499,6 +1598,7 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
         sharedTopic: '',
         topicScore: 0,
         latentEdges: [],
+        vectorEdge: null,
         lineageOrder: 999,
         sameSector: true,
         peerSector: '',
@@ -1517,6 +1617,13 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
   rows.sort((a, c) => {
     const cr = (citeRank[c.citeKind] || 0) - (citeRank[a.citeKind] || 0);
     if (cr !== 0) return cr;
+    const aHasVec = a.vectorEdge ? 1 : 0;
+    const cHasVec = c.vectorEdge ? 1 : 0;
+    if (cHasVec !== aHasVec) return cHasVec - aHasVec;
+    if (aHasVec && cHasVec) {
+      const scDiff = Number(c.vectorEdge.score || 0) - Number(a.vectorEdge.score || 0);
+      if (scDiff !== 0) return scDiff;
+    }
     const aHasLat = a.latentEdges.length > 0 ? 1 : 0;
     const cHasLat = c.latentEdges.length > 0 ? 1 : 0;
     if (cHasLat !== aHasLat) return cHasLat - aHasLat;
@@ -1539,18 +1646,20 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
   let fwdCnt = 0;
   let bwdCnt = 0;
   let contrastCnt = 0;
+  let vectorCnt = 0;
   for (const r of rows) {
     for (const e of r.entities) sharedNames.add(e.name);
     if (r.topicScore > 0) topicOnlyCount += 1;
     if (r.hasForward) fwdCnt += 1;
     if (r.hasBacklink) bwdCnt += 1;
+    if (r.vectorEdge) vectorCnt += 1;
   }
   for (const le of latentEdges) {
     if (le && le.kind === 'contrasts_with') contrastCnt += 1;
   }
-  const highSignal = rows.filter(r => Boolean(r.citeKind) || r.latentEdges.length > 0);
+  const highSignal = rows.filter(r => Boolean(r.citeKind) || Boolean(r.vectorEdge) || r.latentEdges.length > 0);
   const visibleCount = highSignal.length > 0
-    ? Math.min(3, highSignal.length)
+    ? Math.min(4, highSignal.length)
     : Math.min(2, rows.length);
   return {
     rows,
@@ -1560,6 +1669,7 @@ function buildBlogCrossRefModel(b, precomputedPeers, precomputedLatent) {
     fwdCnt,
     bwdCnt,
     contrastCnt,
+    vectorCnt,
     highSignalCount: highSignal.length,
     visibleCount,
   };
@@ -1630,8 +1740,29 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
     const topicTag = (item.topicScore > 0 && item.sharedTopic)
       ? `<span class="blog-lineage-topic">同话题 · ${escHtml(item.sharedTopic)}</span>`
       : '';
+    const ve = item.vectorEdge || null;
+    const vecClsMap = {
+      prerequisite_problem: 'is-prereq',
+      next_bottleneck: 'is-next',
+      competing_route: 'is-collision',
+      empirical_collision: 'is-collision',
+      industrial_deployment: 'is-deploy',
+    };
+    const vecLabelMap = {
+      prerequisite_problem: 'V-1 · 垫脚先修',
+      next_bottleneck: 'V+1 · 进阶深潜',
+      competing_route: '⇄ 同题对撞',
+      empirical_collision: '⇄ 同题对撞',
+      industrial_deployment: '⇢ 商业与订单验证',
+    };
+    const vecSpan = ve
+      ? `<span class="blog-vector-badge ${vecClsMap[ve.vectorKind] || ''}">${escHtml(ve.badge || vecLabelMap[ve.vectorKind] || ve.vectorKind)}</span>` +
+        (ve.peerVGrade ? `<span class="blog-vgrade-pill">${escHtml(ve.peerVGrade)}</span>` : '')
+      : '';
     let detailHtml = '';
-    if (uniqueLatent.length > 0) {
+    if (ve && ve.vectorDelta) {
+      detailHtml = `<div class="blog-vector-delta">${escHtml(ve.vectorDelta)}</div>`;
+    } else if (uniqueLatent.length > 0) {
       const latItems = uniqueLatent.slice(0, 2).map(e => {
         const metricBit = e.peerMetric ? ' · ' + escHtml(e.peerMetric) : '';
         const itemBadge = mixedCrossLayerKinds
@@ -1648,11 +1779,12 @@ function renderBlogCrossRefBlock(b, precomputedPeers, precomputedLatent) {
     }
     const href = item.peerHref || p.deepHash || ('#blog=' + encodeURIComponent(p.rawFile || ''));
     const openBlogAttr = item.sameSector !== false ? ` data-open-blog="${escHtml(p.rawFile || '')}"` : '';
-    const primaryTag = citeSpan || latBadges[0] || sectorSpan || topicTag;
-    return `<div class="blog-lineage-row${uniqueLatent.length ? ' has-latent' : ''}${item.citeKind ? ' has-cite' : ''}">
+    const primaryTag = citeSpan || vecSpan || latBadges[0] || sectorSpan || topicTag;
+    return `<div class="blog-lineage-row${ve ? ' has-vector' : ''}${uniqueLatent.length ? ' has-latent' : ''}${item.citeKind ? ' has-cite' : ''}">
       <div class="blog-lineage-top">
         ${dateSpan}
         ${primaryTag}
+        ${(ve && sectorSpan) ? sectorSpan : ''}
         <a class="blog-lineage-title" href="${escHtml(href)}"${openBlogAttr}>${escHtml(p.title || p.rawFile || '')}</a>
       </div>
       ${detailHtml}
@@ -1825,6 +1957,7 @@ function openBlogModal(blogRef, updateHash = true) {
       humanRefined: Boolean(b.humanRefined),
       sec2Collapse: Boolean(b.sec2Collapse),
       sec2CollapseHeadings: Array.isArray(b.sec2CollapseHeadings) ? b.sec2CollapseHeadings : undefined,
+      termsLookup: _termsLookupCache,
     });
     const upgradeHtml = renderBlogUpgradeBanner(b, upgradeItems);
     if (upgradeHtml) {
@@ -1850,8 +1983,21 @@ function openBlogModal(blogRef, updateHash = true) {
       window.RWCommon.Feedback.autoMountHosts(contentEl);
     }
     enhanceReaderSemanticCallouts(contentEl);
+    bindReaderTermHoverCards(contentEl);
     syncCrossRefJumpStrip(lineagePeers);
     populateReaderSidebar(contentEl, b.linkedNodes || [], blogEntities, lineagePeers, buildBlogCitePeers(b), { blog: b });
+    if (!_termsLookupCache) {
+      ensureTermsLineage().then(lookup => {
+        if (mySeq !== readerLoadSeq || !lookup || !lookup.patterns || !lookup.patterns.length) return;
+        if (typeof decorateFirstOccurrenceL1Terms === 'function') {
+          contentEl.innerHTML = decorateFirstOccurrenceL1Terms(contentEl.innerHTML, lookup);
+          if (window.RWCommon && window.RWCommon.Feedback && typeof window.RWCommon.Feedback.autoMountHosts === 'function') {
+            window.RWCommon.Feedback.autoMountHosts(contentEl);
+          }
+          bindReaderTermHoverCards(contentEl);
+        }
+      });
+    }
   };
 
   const patchBlogCrossRefAfterStack = () => {
@@ -1921,8 +2067,133 @@ function openBlogModal(blogRef, updateHash = true) {
 }
 
 function closeFullPageReader() {
+  hideTermHoverCard();
   if (readerDialog.open) readerDialog.close();
 }
+
+let _termHoverEl = null;
+let _termHideTimer = null;
+
+function ensureTermHoverCardEl() {
+  if (_termHoverEl && _termHoverEl.isConnected) return _termHoverEl;
+  const host = readerDialog || document.body;
+  _termHoverEl = document.createElement('div');
+  _termHoverEl.className = 'term-hover-card';
+  _termHoverEl.setAttribute('role', 'tooltip');
+  _termHoverEl.style.display = 'none';
+  _termHoverEl.addEventListener('mouseenter', () => {
+    if (_termHideTimer) {
+      clearTimeout(_termHideTimer);
+      _termHideTimer = null;
+    }
+  });
+  _termHoverEl.addEventListener('mouseleave', () => {
+    scheduleHideTermHoverCard();
+  });
+  host.appendChild(_termHoverEl);
+  return _termHoverEl;
+}
+
+function hideTermHoverCard() {
+  if (_termHideTimer) {
+    clearTimeout(_termHideTimer);
+    _termHideTimer = null;
+  }
+  if (_termHoverEl) _termHoverEl.style.display = 'none';
+}
+
+function scheduleHideTermHoverCard() {
+  if (_termHideTimer) clearTimeout(_termHideTimer);
+  _termHideTimer = setTimeout(() => {
+    hideTermHoverCard();
+  }, 160);
+}
+
+function showTermHoverCard(anchorEl, termId) {
+  const terms = (_termsLookupCache && _termsLookupCache.terms) || {};
+  const t = terms[termId];
+  if (!t || !anchorEl) return;
+  if (_termHideTimer) {
+    clearTimeout(_termHideTimer);
+    _termHideTimer = null;
+  }
+  const card = ensureTermHoverCardEl();
+  const up = t.upstream || {};
+  const chainNames = Array.isArray(up.chain) ? up.chain.map(x => x && x.name).filter(Boolean) : [];
+  let entryHtml = '';
+  if (t.entry_blog && t.entry_blog.route && String(t.entry_blog.route).startsWith('blog:')) {
+    const bf = String(t.entry_blog.route).slice(5);
+    const sameSec = !t.entry_blog.sector || t.entry_blog.sector === DATA.sector;
+    const href = sameSec
+      ? ('#blog=' + encodeURIComponent(bf))
+      : ('../' + encodeURIComponent(t.entry_blog.sector) + '/index.html#blog=' + encodeURIComponent(bf));
+    const openAttr = sameSec ? ` data-open-blog="${escHtml(bf)}"` : '';
+    const vgStr = String(t.entry_blog.v_grade || 'V2').toUpperCase();
+    const entryPrefix = (vgStr === 'V1' || vgStr === 'V2') ? '入门导读' : '代表导读';
+    entryHtml = `<a class="term-hover-entry" href="${escHtml(href)}"${openAttr}>${entryPrefix} (${escHtml(vgStr)}) →</a>`;
+  }
+  card.innerHTML =
+    `<div class="term-hover-head">` +
+      `<span class="term-hover-title">${escHtml(t.zh || t.name || termId)}</span>` +
+      (t.unit ? `<span class="term-hover-unit">${escHtml(t.unit)}</span>` : '') +
+    `</div>` +
+    (t.def ? `<div class="term-hover-step">${escHtml(t.def)}</div>` : '') +
+    ((up.prior_problem || up.prior_solution)
+      ? `<div class="term-hover-step"><span class="term-hover-kicker">旧题与前解</span>${escHtml([up.prior_problem, up.prior_solution].filter(Boolean).join(' → '))}</div>`
+      : '') +
+    (t.why_urgent_now
+      ? `<div class="term-hover-step"><span class="term-hover-kicker">撞墙拐点</span>${escHtml(t.why_urgent_now)}</div>`
+      : '') +
+    (t.target_problem
+      ? `<div class="term-hover-step"><span class="term-hover-kicker">当前目标</span>${escHtml(t.target_problem)}</div>`
+      : '') +
+    (chainNames.length > 1
+      ? `<div class="term-hover-chain">${escHtml(chainNames.join(' → '))}</div>`
+      : '') +
+    entryHtml;
+
+  card.style.display = 'block';
+  const rect = anchorEl.getBoundingClientRect();
+  const cw = card.offsetWidth || 340;
+  const ch = card.offsetHeight || 180;
+  const vw = window.innerWidth || 1280;
+  const vh = window.innerHeight || 800;
+  let left = Math.max(12, Math.min(vw - cw - 12, rect.left));
+  let top = rect.bottom + 6;
+  if (top + ch > vh - 12 && rect.top - ch - 6 >= 12) {
+    top = rect.top - ch - 6;
+  }
+  card.style.left = `${Math.round(left)}px`;
+  card.style.top = `${Math.round(top)}px`;
+}
+
+function bindReaderTermHoverCards(containerEl) {
+  if (!containerEl) return;
+  containerEl.querySelectorAll('.rw-term-ref[data-term-id]').forEach(el => {
+    if (el.dataset.termBound) return;
+    el.dataset.termBound = '1';
+    const tid = el.getAttribute('data-term-id') || '';
+    el.addEventListener('mouseenter', () => showTermHoverCard(el, tid));
+    el.addEventListener('mouseleave', () => scheduleHideTermHoverCard());
+    el.addEventListener('focus', () => showTermHoverCard(el, tid));
+    el.addEventListener('blur', () => scheduleHideTermHoverCard());
+    el.addEventListener('click', ev => {
+      ev.stopPropagation();
+      showTermHoverCard(el, tid);
+    });
+  });
+}
+
+document.addEventListener('keydown', ev => {
+  if (ev.key === 'Escape') hideTermHoverCard();
+});
+document.addEventListener('click', ev => {
+  if (_termHoverEl && _termHoverEl.style.display !== 'none') {
+    if (!_termHoverEl.contains(ev.target) && !(ev.target && ev.target.closest && ev.target.closest('.rw-term-ref'))) {
+      hideTermHoverCard();
+    }
+  }
+});
 document.getElementById('rd-close')?.addEventListener('click', closeFullPageReader);
 document.getElementById('rd-back-btn')?.addEventListener('click', closeFullPageReader);
 document.getElementById('rd-prev-btn')?.addEventListener('click', () => stepReaderBlog(-1));
