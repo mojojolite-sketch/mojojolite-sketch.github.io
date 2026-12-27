@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 54 | 46 | 41 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 77 | 115 | 91 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 55 | 47 | 42 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 78 | 116 | 92 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 28 | 32 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -60,6 +60,7 @@
 | Robinhood | [website](https://robinhood.com/) | [查看档案](companies/Robinhood.md) |
 | Sabrina Halper | [website](https://www.sabrinahalper.com/) | [查看档案](people/Sabrina%20Halper.md) |
 | Sabrina Halper | [youtube](https://www.youtube.com/@SabrinaHalper) | [查看档案](people/Sabrina%20Halper.md) |
+| Sacra | [Web](https://sacra.com/) | [查看档案](companies/Sacra.md) |
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam) | [查看档案](people/Sam%20Altman.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [查看档案](companies/Shopify.md) |
 | Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [查看档案](people/Sources%20Podcast.md) |
@@ -88,6 +89,7 @@
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
+| Aravind Srinivas | [X](https://x.com/AravSrinivas) | [Perplexity Secures \$35 Billion Valuation as I…](https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/) | 1 | 1 | 6 | 2026-12-14 披露估值、ARR 结构与 Nvidia 合作一手帖文。 | [查看档案](people/Aravind%20Srinivas.md) |
 | Audrow Nash | [x](https://x.com/audrow) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | Audrow Nash 官方 X 账号。 | [查看档案](people/Audrow%20Nash.md) |
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) +1 | 1 | 2 | 1 | Phys. Rev. Lett. 132, 181901 同源预印本归档 | [查看档案](people/BESIII%20Collaboration.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
@@ -191,7 +193,7 @@
 | NVIDIA | [website](https://www.nvidia.com/) | [NVIDIA Form 8-K & Exhibit 99.1 (2026-11-12): …](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm) +1 | 1 | 2 | 3 | NVIDIA 官方网站 | [查看档案](companies/NVIDIA.md) |
 | Oculus | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Oculus.md) |
 | One Stop Systems, Inc. | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/One%20Stop%20Systems%2C%20Inc..md) |
-| OpenAI | [Official Site](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +6 | 4 | 7 | 9 | — | [查看档案](companies/OpenAI.md) |
+| OpenAI | [web](https://openai.com/) | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet/) +6 | 4 | 7 | 9 | OpenAI 官方网站。 | [查看档案](companies/OpenAI.md) |
 | OpenRouter | [website](https://openrouter.ai/) | [State of AI 2026](https://openrouter.ai/state-of-ai/2026) | 1 | 1 | 3 | Multi-model LLM gateway and token marketplace; publisher of State of A… | [查看档案](companies/OpenRouter.md) |
 | Palantir | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Palantir.md) |
 | Palo Alto Networks | [Official Site](https://www.paloaltonetworks.com/)、[Investor Relations](https://investors.paloaltonetworks.com/) | [Palo Alto Networks Q1 FY2027 Financial Result…](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm) +4 | 1 | 5 | 3 | 全球网络安全平台产品与 AI 安全方案官方主站 季度财报、业绩新闻稿与 SEC 申报汇总入口 | [查看档案](companies/Palo%20Alto%20Networks.md) |
@@ -200,6 +202,7 @@
 | Reddit | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Reddit.md) |
 | Reflection AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Reflection%20AI.md) |
 | Robinhood | [website](https://robinhood.com/) | [Robinhood’s CEO on letting AI trade your mone…](https://sources.news/p/robinhood-ceo-ai-trading) | 1 | 1 | 3 | Robinhood Markets 官方网站 | [查看档案](companies/Robinhood.md) |
+| Sacra | [Web](https://sacra.com/) | [Perplexity Revenue, Valuation & News Tracker](https://sacra.com/c/perplexity/news/) | 1 | 1 | 6 | 第三方收入与融资跟踪。 | [查看档案](companies/Sacra.md) |
 | Shopify | [Official Website](https://www.shopify.com/) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) | 2 | 1 | 4 | 独立商户电商基础设施平台 | [查看档案](companies/Shopify.md) |
 | Silver Lake | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Silver%20Lake.md) |
 | Snapchat | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/Snapchat.md) |
@@ -257,8 +260,10 @@
 | Founders Podcast (X) | [X](https://x.com/FoundersPodcast) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +1 | 2 | 2 | 4 | @FoundersPodcast | [查看档案](labs/Founders%20Podcast%20%28X%29.md) |
 | Future of Life Institute | [website](https://futureoflife.org/) | [12/7/26: Secret NSA Plan On AI Encryption, Sa…](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) | 1 | 1 | 5 | Future of Life Institute 官方网站 | [查看档案](labs/Future%20of%20Life%20Institute.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
+| Latent Space | [Substack / Web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) | 1 | 1 | 6 | AI News 每日汇总。 | [查看档案](labs/Latent%20Space.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | 苹果生态资讯站点 | [查看档案](labs/MacRumors.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
+| PYMNTS | [Web](https://www.pymnts.com/) | [Perplexity Secures \$35 Billion Valuation as I…](https://www.pymnts.com/news/artificial-intelligence/2026/perplexity-secures-35-billion-dollar-valuation-pivots-enterprise-work-agents/) | 1 | 1 | 6 | 收录并嵌引 Aravind Srinivas 2026-12-14 X 原帖全文。 | [查看档案](labs/PYMNTS.md) |
 | QbitAI Research | [Official Site](https://www.qbitai.com/) | [这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了（MEET…](https://www.qbitai.com/2026/12/516096.html) | 1 | 1 | 2 | AI 产业媒体与智库研究机构 | [查看档案](labs/QbitAI%20Research.md) |
 | SocialNews.XYZ | [Official Website](https://www.socialnews.xyz/) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | 刊载 IANS 2026-11-08 关于 Musk、Ackman 与 Maguire 声援黄仁勋的完整电讯 | [查看档案](labs/SocialNews.XYZ.md) |
 | TechCrunch | [web](https://techcrunch.com/) | [AI inference startup fal doubles its valuatio…](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) +1 | 2 | 2 | 5 | — | [查看档案](labs/TechCrunch.md) |

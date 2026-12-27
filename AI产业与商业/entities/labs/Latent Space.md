@@ -1,0 +1,45 @@
+# Latent Space
+
+[返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
+
+- 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
+- 定位与说明：AI News 每日汇总。
+- 关联账号与官方入口：
+  - Substack / Web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — AI News 每日汇总。
+
+## 1. 关联实体网络（Verified Entity Ontology）
+
+- ← Shawn Wang · 创立（rule_verified/verified）
+- ← Alessio Fanelli · 创立（rule_verified/verified）
+
+
+## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)
+
+2026-12-14 · 来源：Perplexity · Aravind Srinivas · PYMNTS · Latent Space · Sacra · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md) · [微信原件](../../../../raw/b9ca4ec3ce8a9f5cf9343c20f8bbb9e9c9dce85b83ffa0903594553c5300d429) · 固定版本 `digest-material-b9ca4ec3ce8a9f5cf9343c20f8bbb9e9c9dce85b83ffa0903594553c5300d429@1`
+
+> 2025 年 8 月，Perplexity 向 Google 开价 345 亿美元，想买下 Chrome。这个价格，比 Perplexity 自己当时的估值还高出近一倍。
+
+> 16 个月过去，Chrome 没买成，Perplexity 的估值倒是涨到了 350 亿美元。但这家靠 AI 搜索起家的公司，搜索也不做了，浏览器也不做了，已经换了一门生意。
+
+关联一手材料：
+
+- Perplexity hits a \$1B revenue run rate, up 4x in 2026（Latent Space）· [原站](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) · [本地原件](../../../../raw/8667e2a795308b8b477310e45dae532e8863a717a9e90e6de249945d7657be0e) · 版本 `digest-material-8667e2a795308b8b477310e45dae532e8863a717a9e90e6de249945d7657be0e@1`
+  > November 16, 2026 — Computer gets Teammates, Perplexity ships Monitor API, and a new research lab launches. — 原文提取
+
+
+## 3. 研究问题与待核查争议（Questions & Open Debates）
+
+### 🔍 待核查缺口与证据边界（Open Gaps）
+
+- `unavailable`：Perplexity 官方 Computer 发布博客在当前抓站环境触发 Cloudflare/JS 挑战，未取回完整 HTML 正文。 [线索](https://www.perplexity.ai/hub/blog/introducing-perplexity-computer)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
+- `unavailable`：Perplexity Teammates 帮助中心文档在当前抓站环境触发 Cloudflare/JS 挑战，未取回完整 HTML 正文。 [线索](https://www.perplexity.ai/help-center/en/articles/2026102601-perplexity-teammates)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
+- `unavailable`：Perplexity Get Maine Lobster 官方案例页在当前抓站环境触发 Cloudflare/JS 挑战，未取回完整 HTML 正文。 [线索](https://www.perplexity.ai/hub/customers/get-maine-lobster)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
+- `unavailable`：Financial Times 2026 年 4 月关于 Perplexity 月营收增 50%、3 月估算年化超 \$450M 的报道受付费墙限制，未抓回原文正文。 [线索](https://www.ft.com/)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
+- `unavailable`：HUMAN Security 2026 年 11 月 Agentic Traffic 报告页面在当前环境返回 JS 挑战/空正文，Comet 份额从 47.6% 跌至 0.82% 的具体统计周期与分母口径待二次核验。 [线索](https://www.humansecurity.com/learn/blog/november-2026-agentic-traffic/)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
+- `not_disclosed`：Perplexity 2026 年 12 月 \$35B 估值轮次的具体融资金额、Nvidia 持股比例与优先股条款，以及未经审计 ARR 对应的 GAAP 收入、NDR 与绝对毛利率未公开。（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
+
+- [《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)：已穿透至 Aravind Srinivas 2026-12-14 X 原帖（PYMNTS 完整嵌引）、2026-11-16 Semafor 现场活动（Latent Space / Dealroom）、Perplexity 官方 Computer 与 Teammates 文档、Get Maine Lobster 官方案例及 Sacra 跟踪记录。Financial Times 2026-04 报道与 HUMAN Security 2026-11 报告正文存在访问拦截/付费墙，已显式登记 unavailable 缺口；所有自报 ARR、毛利与融资数据均标注口径归属。

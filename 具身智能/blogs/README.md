@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | After GPT Ada: The Model Is No Longer the Bottlene… | SourceMind（York Yang 署名文章） | 1 | 有来源缺口 | [查看导读](After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md) |
 | 2026-12-24 | Litchi World：将 Coding Agent 下沉至物理求解器的多尺度仿真平台 | Litchi AI 白皮书 | 1 | 有来源缺口 | [查看导读](Litchi%20World%EF%BC%9A%E5%B0%86%20Coding%20Agent%20%E4%B8%8B%E6%B2%89%E8%87%B3%E7%89%A9%E7%90%86%E6%B1%82%E8%A7%A3%E5%99%A8%E7%9A%84%E5%A4%9A%E5%B0%BA%E5%BA%A6%E4%BB%BF%E7%9C%9F%E5%B9%B3%E5%8F%B0.md) |
 | 2026-12-23 | google-deepmind/mujoco — Multi-Joint dynamics with… | Google DeepMind · GitHub | 1 | 已整理 | [查看导读](google-deepmind_mujoco%20%E2%80%94%20Multi-Joint%20dynamics%20with%20Contact.%20A%20general%20purpose%20physics%20simulator..md) |
 | 2026-12-22 | Sergey Levine × Dwarkesh：通用机器人 2027 拐点、真实世界经验飞轮与 π… | Dwarkesh Podcast | 1 | 有来源缺口 | [查看导读](Dwarkesh%20Podcast.md) |

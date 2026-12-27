@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：OpenAI 官方网站。
 - 关联账号与官方入口：
-  - Official Site（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9`
+  - web（OpenAI）：[机构／作者主页](https://openai.com/) · 登记对象 `digest-publisher-04d39e8bd5d50dd5367f9de9` — OpenAI 官方网站。
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -34,6 +34,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)
+
+2026-12-27 · 来源：SourceMind（York Yang 署名文章） · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md) · [微信原件](../../../../raw/46d758fb4fecd9f98d11c8753da05f3bff6d9d372cfcd8fb42b0fa0cca1115e5) · 固定版本 `digest-material-46d758fb4fecd9f98d11c8753da05f3bff6d9d372cfcd8fb42b0fa0cca1115e5@1`
+
+> OpenAI 发布 GPT Ada 后，业内再次响起“具身智能已死”的声音。Dyna Robotics 联合创始人 York Yang 在这篇长文中给出相反判断：模型不再是头号瓶颈，现场部署才是；瓶颈和护城河是两码事，比好模型更稀缺的，是已经进驻客户现场、每天都有人在用的“分发渠道”。
+
+> 为什么重要： 大语言模型问世时，用户手里早已有手机和电脑；自动驾驶出现时，路上早已跑满汽车。机器人行业没有这样的现成载体。前沿实验室可以把通用模型做强，但无论谁来、块头多大，到了现场都得把硬件造出来、把可靠性做上去、弄清楚客户到底需要什么再不断调整——这里没有捷径。谁能率先建起这条持续运转的分发渠道，谁才握住了真正的护城河。
+
+关联一手材料：
+
+- Introducing OpenAI Voyager and GPT-Ada（OpenAI）· [原站](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596) · [本地原件](../../../../raw/715a8bcc8167705bfdf5d441c19ec6b78c717141f682b85a92e7b21414c0c666) · 版本 `digest-material-715a8bcc8167705bfdf5d441c19ec6b78c717141f682b85a92e7b21414c0c666@1`
+  > We’re extending the frontier of AI beyond our lab with OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier. — 原文提取
 
 ### [具身进入大仿真时代——基模加仿真（李鹏翼）](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)
 
@@ -143,6 +158,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：York Yang 本篇响应 GPT Ada 的英文原文直链未在触发稿或公开检索中定位到（X 平台及 dyna.co/research、dyna.co/news 暂未见该文）；文末引用其前作《硬科技的三道关》X 链（https://x.com/YorkYang5050/status/2098603079784702154）亦受门禁限制无法直抓。正文依据已入库中文译本整理，并交叉核验了 OpenAI Voyager / GPT-Ada（2026-12-21）官方公告及 Dyna 官网历史材料。（关联：[《After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat》](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)）
+- `not_disclosed`：本文未披露 Dyna Robotics 最新部署机器人总台数、单站硬件成本、毛利率、客户续费率，也未披露文末提及的真机与仿真接触物理并排回放实验的量化误差或成功率指标。（关联：[《After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat》](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)）
 - `unavailable`：李鹏翼小红书原帖《具身进入大仿真时代–基模加仿真》（2026-12-16）未取得公开直链，当前正文源自智猩猩AI 2026-12-17 整理转载；原帖内真机与仿真对比图像未随纯文本入库。（关联：[《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)）
 - `not_disclosed`：原文未披露 GPT-6.3 Astra 生成仿真场景的定量成功率、Token 成本与真机任务对比指标，仅给出复杂场景耗时半天至一天的经验区间。（关联：[《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)）
 - `unavailable`：Yoni Rechtman 原文附带的 Slide Deck 未在归档正文中展开，其中引用 Science Robotics 对比 GPT-3 约 8000 倍数据规模差距的具体换算口径未能直接核验。（关联：[《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)）
@@ -162,6 +179,7 @@
 - `pending_verification`：实验在等待大模型 API 期间暂停物理仿真时钟、仅覆盖 DROID 拾取放置任务且每任务仅测 5 个固定种子（0–4），缺少动态连续物理环境、接触富集装配与真机闭环部署实测；Astranomy 正式 arXiv 预印本页面当前仍标注 coming soon。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 - `not_disclosed`：闭源托管模型（GPT-6 Astra / Codex）服务端内部是否启用未公开系统工具或推理加速策略未予披露，无法将底层模型原生能力与服务端脚手架完全剥离。 [线索](https://research.nvidia.com/labs/srl/projects/astranomy/)（关联：[《Astranomy: An empirical study of GPT-6 Astra as a native robot policy》](../../blogs/Astranomy_%20An%20empirical%20study%20of%20GPT-6%20Astra%20as%20a%20native%20robot%20policy.md)）
 
+- [《After GPT Ada: The Model Is No Longer the Bottleneck, Deployment Is the Moat》](../../blogs/After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md)：已完成对 OpenAI Voyager / GPT-Ada（2026-12-21）官方公告与 Dyna Robotics 库内现有档案（Dyna-2、Dyna-2.1、Scaling Customer Deployments、curated profile）的核对；SourceMind（2026-12-27）署名 York Yang 刊发且文末未附英文原链，检索公开网页暂未发现对应英文直链，按 original\_column 收录并在 gaps 中如实保留上游英文链接未定位缺口。
 - [《具身进入大仿真时代——基模加仿真（李鹏翼）》](../../blogs/%E5%85%B7%E8%BA%AB%E8%BF%9B%E5%85%A5%E5%A4%A7%E4%BB%BF%E7%9C%9F%E6%97%B6%E4%BB%A3%E2%80%94%E2%80%94%E5%9F%BA%E6%A8%A1%E5%8A%A0%E4%BB%BF%E7%9C%9F%EF%BC%88%E6%9D%8E%E9%B9%8F%E7%BF%BC%EF%BC%89.md)：作者李鹏翼（天津大学软件学院长聘副教授）2026-12-16 晚间首发于小红书，触发稿为智猩猩AI 2026-12-17 整理转载全文；已穿透 OpenAI GPT-6.3 Astra（2026-12-11）与 PEAR（arXiv:2611.18562）及作者学术主页核验技术与身份边界，范围限定于具身智能仿真供给与 Sim2Real 路线判断，不涉及工业制造仿真或引擎底层优化。
 - [《There is no internet for robots（机器人没有互联网：数据生意终局是部署公司）》](../../blogs/%E8%81%8A%E5%AE%8C%2050%20%E4%BD%8D%E4%B8%80%E7%BA%BF%E4%BB%8E%E4%B8%9A%E8%80%85%EF%BC%8C%E4%BB%96%E5%8F%91%E7%8E%B0%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E5%85%AC%E5%8F%B8%E6%9B%B4%E5%83%8F%E6%97%A9%E6%9C%9F%20Uber.md)：已穿透至两份上游一手原件：1) Slow Ventures 合伙人 Yoni Rechtman 于 2026-12-10 在 Substack 专栏 99% Derisible 发布的原文；2) NVIDIA Seattle Robotics Lab 于 2026-10-14 发布的 CoRL 2026 LBR 研究 Astranomy（评测 GPT-6 Astra 在 RoboLab-120 上的表现）。已完成两份一手材料的数据对齐、成本与失效边界核查。
 - [《格秩科技 Envision AI 拆解：权龙团队的物理 AI 路线、Direct3D 开源实证与长程操作边界》](../../blogs/%E8%8B%B9%E6%9E%9C%E8%83%8C%E5%90%8E%E7%9A%84%E5%8D%8E%E4%BA%BA%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%8C%E8%A6%81%E5%81%9A%E4%B8%80%E5%AE%B6%E7%89%A9%E7%90%86AI%E7%8B%AC%E8%A7%92%E5%85%BD.md)：微信原文（新质动能，2026-11-26）系对 2026-11-25 多家科技媒体同日首发通稿的二次改写。本工作台穿透抓取了首发专访报道（量子位、投资界）、团队前期已发表的算法谱系原件（HKUST/Altizure MVSNet arXiv:1804.02505；DreamTech Direct3D-S2 arXiv:2505.17412；SIGGRAPH Asia 2026 / ACM TOG Direct3D-V3；蚂蚁灵波 LingBot-Map arXiv:2604.14141 与 LingBot-World 2.0 arXiv:2607.07534）、NVIDIA Seattle Robotics Lab 的 RoboLab-120 实测报告（Astranomy）、NYU AdaJEPA（arXiv:2606.32026）及 2020 年 Niantic 收购 6D.ai 原始报道。逐项核实了团队谱系与 74.8% 基准的隐藏前提（仿真推理期间暂停物理时钟且单集开销 36.40 美元），同时纠正原文将 6D.ai 买方误写为谷歌的事实偏差，并将格秩科技未公开的模型权重、客户合同与单场景 10 美元建模基准显式隔离为 not\_disclosed / pending\_verification 缺口。
