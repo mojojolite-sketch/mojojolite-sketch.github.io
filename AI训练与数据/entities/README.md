@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 78 | 37 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 79 | 38 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 46 | 68 | 38 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 30 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -104,6 +104,7 @@
 | Jia Shi | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Shi%2C+Jia) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/Jia%20Shi.md) |
 | Jianyi Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Jianyi) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | — | [查看档案](people/Jianyi%20Liu.md) |
 | Jiarui Yao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yao%2C+Jiarui) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | — | [查看档案](people/Jiarui%20Yao.md) |
+| Jiayi Weng (n+e's blog) | [personal\_blog](https://trinkle23897.github.io/) | [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) | 1 | 1 | 2 | 博客声明为个人观点，不代表雇主立场。 | [查看档案](people/Jiayi%20Weng%20%28n%2Be%27s%20blog%29.md) |
 | Joel Z. Leibo | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Joel%20Z.%20Leibo.md) |
 | John Galeotti | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Galeotti%2C+John) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | CMU 合著者 | [查看档案](people/John%20Galeotti.md) |
 | Jonas Mueller | [Hugging Face](https://huggingface.co/jonasmueller) | [VIALS: A Benchmark for Visual Interpretation …](https://arxiv.org/abs/2608.21357) | 1 | 1 | 2 | Handshake AI 前沿评测负责人，AutoML 与数据策展研究者。 | [查看档案](people/Jonas%20Mueller.md) |
