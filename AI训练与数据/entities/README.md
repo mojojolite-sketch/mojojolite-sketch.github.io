@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 79 | 38 | 39 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 46 | 68 | 38 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 75 | 37 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 47 | 69 | 40 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 30 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 24 | 31 | 24 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -19,6 +19,7 @@
 | --- | --- | --- |
 | @smc90 (X) | [X](https://x.com/smc90) | [查看档案](companies/%40smc90%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
+| AMI Labs | [official\_site](https://amilabs.xyz/) | [查看档案](companies/AMI%20Labs.md) |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger) | [查看档案](people/Ari%20Spiesberger.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [GitHub](https://github.com/basetenlabs) | [查看档案](companies/Baseten.md) |
@@ -114,15 +115,12 @@
 | Mark Zhao | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhao%2C+Mark) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | — | [查看档案](people/Mark%20Zhao.md) |
 | Martin Dimakis | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dimakis%2C+Martin) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Martin%20Dimakis.md) |
 | Max Jaderberg | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Max%20Jaderberg.md) |
-| Nicolas Dufour | [arXiv](https://arxiv.org/search/cs?searchtype=author&query=Dufour%2C+N) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 生成模型与计算机视觉研究者（巴黎高科桥路学院 ENPC / Inria）。 • 针对本论文指出Recap-DataComp-1B依赖LL… | [查看档案](people/Nicolas%20Dufour.md) |
 | Oriol Vinyals | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Oriol%20Vinyals.md) |
 | Pengcheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Pengcheng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Pengcheng%20Wang.md) |
 | Percy Liang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Liang%2C+Percy) | [Rewriting Scaling Laws for Synthetic Data wit…](https://arxiv.org/abs/2610.31867) | 1 | 1 | 2 | Stanford University / CRFM（arXiv 作者索引） | [查看档案](people/Percy%20Liang.md) |
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) +1 | 1 | 2 | 2 | MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。 | [查看档案](people/Peter%20Holderrieth.md) |
-| Phillip Isola | [个人学术主页](https://web.mit.edu/phillipi/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • MIT EECS副教授，计算机视觉与表征学习知名学者。 • 2024年提出柏拉图表征假说（PRH），引发跨模态表征收敛广泛讨论。 | [查看档案](people/Phillip%20Isola.md) |
 | Qiuyang Mang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) | [FrontierCS 2: A Benchmark for Computer Scienc…](https://arxiv.org/abs/2610.29932) | 1 | 1 | 1 | UC Berkeley 一作作者检索 | [查看档案](people/Qiuyang%20Mang.md) |
 | Quoc Le | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Quoc%20Le.md) |
-| Randall Balestriero | [个人学术主页](https://randallbalestriero.github.io/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 布朗大学计算机科学系助理教授，GalilAI实验室负责人。 • 前Meta FAIR博士后，AMI Labs核心合作学者。 • 主攻自监… | [查看档案](people/Randall%20Balestriero.md) |
 | Richard S. Sutton | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Richard%20S.%20Sutton.md) |
 | Ronak Malde | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Malde%2C+Ronak) | [Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bess…](https://www.sequoiacap.com/companies/trajectory/) | 1 | 1 | 1 | — | [查看档案](people/Ronak%20Malde.md) |
 | Ru Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Ru) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | — | [查看档案](people/Ru%20Zhang.md) |
@@ -141,7 +139,6 @@
 | Xingang Guo | [GitHub](https://github.com/xingang2) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | — | [查看档案](people/Xingang%20Guo.md) |
 | Xirui Jiang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Jiang%2C+Xirui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Xirui%20Jiang.md) |
 | Xuanchang Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Xuanchang) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Xuanchang%20Zhang.md) |
-| Yann LeCun (@ylecun) | [X](https://x.com/ylecun) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 2018年图灵奖得主，NYU教授，前Meta首席AI科学家。 • 巴黎世界模型独角兽AMI Labs联合创始人兼执行董事长（种子轮融资1… | [查看档案](people/Yann%20LeCun%20%28%40ylecun%29.md) |
 | Yilun Du | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Yilun%20Du.md) |
 | Yitao Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Yitao) | [Where Do Spatial Answers Come From? Tracing U…](https://arxiv.org/abs/2612.28669v1) | 1 | 1 | 0 | — | [查看档案](people/Yitao%20Xu.md) |
 | Yuke Zhu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhu%2C+Yuke) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) | 1 | 1 | 1 | NVIDIA / UT Austin | [查看档案](people/Yuke%20Zhu.md) |
@@ -158,6 +155,7 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @smc90 (X) | [X](https://x.com/smc90) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](companies/%40smc90%20%28X%29.md) |
+| AMI Labs | [official\_site](https://amilabs.xyz/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 与 arXiv:2610.39302 作者署名机构一致。 | [查看档案](companies/AMI%20Labs.md) |
 | Anthropic | [web](https://www.anthropic.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | — | [查看档案](companies/Anthropic.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
@@ -227,10 +225,10 @@
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [OpenAI’s Mark Chen: The Future Is Models Alig…](https://www.youtube.com/shorts/5OszlMNUZD0) | 1 | 1 | 2 | — | [查看档案](labs/a16z%20YouTube.md) |
 | Arb Research | [Official Site](https://arbresearch.com/) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | 独立机器学习泛化与 AI 评估研究机构（Gavin Leech、Tomáš Gavenčiak、Juan Vazquez 联合主导），arX… | [查看档案](labs/Arb%20Research.md) |
 | BAIR (Berkeley AI Research) | [Official Research Lab](https://bair.berkeley.edu/) | [Delete the Paper, Beat the Authors: Introduci…](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | 1 | 1 | 1 | 同主体统一归入 BAIR 实体。 | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
-| Brown University Computer Science | [机构官网](https://cs.brown.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 美国常春藤盟校布朗大学计算机科学系。 • 在自监督表征学习数学理论、计算机视觉与机器人领域拥有深厚积累。 | [查看档案](labs/Brown%20University%20Computer%20Science.md) |
+| Brown University Computer Science | [official\_site](https://cs.brown.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 与 arXiv:2610.39302 署名机构一致。 | [查看档案](labs/Brown%20University%20Computer%20Science.md) |
 | Carnegie Mellon University (CMU) | [official](https://www.cmu.edu/) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | Cléo 联合发布高校之一 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
 | Forbes Australia | [web](https://www.forbes.com.au/) | [Mercor and Micro1 billionaire CEOs clash over…](https://www.forbes.com.au/news/innovation/mercor-and-micro1-billionaire-ceos-clash-over-selling-ai-training-data-to-china/) | 1 | 1 | 4 | — | [查看档案](labs/Forbes%20Australia.md) |
-| GalilAI Group | [GitHub](https://github.com/galilai-group) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 布朗大学Randall Balestriero团队官方GitHub开源组织。 • 托管prh-proof（柏拉图表征定理证明与345组实… | [查看档案](labs/GalilAI%20Group.md) |
+| GalilAI Group | [github](https://github.com/galilai-group) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 托管论文复现代码与 runs.csv 实验登记表。 | [查看档案](labs/GalilAI%20Group.md) |
 | Google DeepMind | [website](https://deepmind.google/)、[github](https://github.com/google-deepmind) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) +4 | 5 | 5 | 7 | Google DeepMind 官方主站 Google DeepMind 官方 GitHub 组织入口 | [查看档案](labs/Google%20DeepMind.md) |
 | Griffith University | [机构官网](https://www.griffith.edu.au/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBen… | [查看档案](labs/Griffith%20University.md) |
 | Handshake-AI-Research | [GitHub](https://github.com/Handshake-AI-Research) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +1 | 1 | 2 | 2 | 含 VIALS 开源仓库。 | [查看档案](labs/Handshake-AI-Research.md) |
@@ -242,10 +240,11 @@
 | Nanyang Technological University | [机构官网](https://www.ntu.edu.sg/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 新加坡南洋理工大学（NTU），Gelei Deng 参与 AI 安全与对齐失效零样本检测研究。 | [查看档案](labs/Nanyang%20Technological%20University.md) |
 | No Priors | [youtube](https://www.youtube.com/@NoPriorsPodcast) | [Powering AI-Driven Drug Discovery with Presid…](https://www.youtube.com/watch?v=IiKf3BgBezE) | 1 | 1 | 5 | — | [查看档案](labs/No%20Priors.md) |
 | NVIDIA | [Official Site](https://research.nvidia.com/) | [PhySpark: Physics-Aligned Post-Training for V…](https://arxiv.org/html/2612.08573v1) +2 | 2 | 3 | 4 | — | [查看档案](labs/NVIDIA.md) |
-| NYU Courant Institute | [机构官网](https://cims.nyu.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 1 | 1 | 3 | • 纽约大学库朗数学科学研究所（Courant Institute of Mathematical Sciences）。 • Yann Le… | [查看档案](labs/NYU%20Courant%20Institute.md) |
+| NYU Courant Institute | [official\_site](https://cims.nyu.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 与 arXiv:2610.39302 署名机构一致。 | [查看档案](labs/NYU%20Courant%20Institute.md) |
 | TechCrunch | [web](https://techcrunch.com/) | [Trajectory raises \$45M to make AI model train…](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts) +3 | 4 | 4 | 13 | — | [查看档案](labs/TechCrunch.md) |
 | TTS-Eval-VisGen | [official\_site](https://tts-eval-visgen.github.io/) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](labs/TTS-Eval-VisGen.md) |
 | UC Santa Cruz | [高校官网](https://www.ucsc.edu/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | 加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。 | [查看档案](labs/UC%20Santa%20Cruz.md) |
+| UCSC-VLAA | [github](https://github.com/UCSC-VLAA) | [What If We Recaption Billions of Web Images w…](https://arxiv.org/abs/2406.08478) | 1 | 1 | 2 | 托管 Recap-DataComp-1B 说明与复现入口。 | [查看档案](labs/UCSC-VLAA.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [UK backs company building breakthrough AI tha…](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge) | 1 | 1 | 4 | 英国科学、创新与技术部（DSIT）官方发布入口 | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |
 
 

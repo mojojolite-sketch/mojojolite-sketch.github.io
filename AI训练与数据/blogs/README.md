@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | AI教父离职单干，用1亿小模型反杀720亿巨无霸！扒开底层数据，真相太黑色幽默 | arXiv:2610.39302 · LeCun & Balestriero | 2 | 有来源缺口 | [查看导读](AI%E6%95%99%E7%88%B6%E7%A6%BB%E8%81%8C%E5%8D%95%E5%B9%B2%EF%BC%8C%E7%94%A81%E4%BA%BF%E5%B0%8F%E6%A8%A1%E5%9E%8B%E5%8F%8D%E6%9D%80720%E4%BA%BF%E5%B7%A8%E6%97%A0%E9%9C%B8%EF%BC%81%E6%89%92%E5%BC%80%E5%BA%95%E5%B1%82%E6%95%B0%E6%8D%AE%EF%BC%8C%E7%9C%9F%E7%9B%B8%E5%A4%AA%E9%BB%91%E8%89%B2%E5%B9%BD%E9%BB%98.md) |
 | 2026-12-24 | google-deepmind/formal-conjectures — A collection … | Google DeepMind · GitHub | 1 | 已整理 | [查看导读](google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md) |
 | 2026-12-24 | Beating Neural Nets with Code（用代码击败神经网络） | Jiayi Weng 个人博客（n+e's blog） | 1 | 有来源缺口 | [查看导读](Beating%20Neural%20Nets%20with%20Code%EF%BC%88%E7%94%A8%E4%BB%A3%E7%A0%81%E5%87%BB%E8%B4%A5%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%89.md) |
 | 2026-12-23 | Memor：面向空间智能的可扩展灵活记忆解码（Meta & CMU） | Meta & CMU · arXiv:2612.38632 | 0 | 有来源缺口 | [查看导读](Memor%EF%BC%9A%E9%9D%A2%E5%90%91%E7%A9%BA%E9%97%B4%E6%99%BA%E8%83%BD%E7%9A%84%E5%8F%AF%E6%89%A9%E5%B1%95%E7%81%B5%E6%B4%BB%E8%AE%B0%E5%BF%86%E8%A7%A3%E7%A0%81%EF%BC%88Meta%20%26%20CMU%EF%BC%89.md) |

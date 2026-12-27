@@ -29,7 +29,7 @@
 - ← [Oriol Vinyals](../people/Oriol%20Vinyals.md) · 创立 · Co-Founder [2026-08-05..至今]（rule_verified/verified）
 - ← Lightspeed Venture Partners · 投资 / 领投 · Participant · Seed [2026-12-02..至今]（rule_verified/verified）
 - ← [Radical Ventures](../funds/Radical%20Ventures.md) · 投资 / 领投 · Co-lead · \$1.2B (co-lead) · Seed [2026-12-02..至今]（rule_verified/verified）
-- ← [Yann LeCun (@ylecun)](../people/Yann%20LeCun%20%28%40ylecun%29.md) · 投资 / 领投 · Individual angel investor · Seed [2026-12-02..至今]（rule_verified/verified）
+- ← Yann LeCun (@ylecun) · 投资 / 领投 · Individual angel investor · Seed [2026-12-02..至今]（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
