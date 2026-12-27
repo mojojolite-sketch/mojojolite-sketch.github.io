@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 54 | 45 | 41 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 78 | 115 | 91 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 54 | 46 | 41 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 77 | 115 | 91 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 30 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -88,7 +88,7 @@
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
 | Andrew Chen (@andrewchen) | [X](https://x.com/andrewchen) | [Replay: From Swipe to Scale: How Tinder Becam…](https://a16z.simplecast.com/episodes/replay-from-swipe-to-scale-how-tinder-became-1-2024-6396tu7J) +1 | 1 | 2 | 1 | Andrew Chen 官方 X 账号 | [查看档案](people/Andrew%20Chen%20%28%40andrewchen%29.md) |
-| Audrow Nash | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Audrow%20Nash.md) |
+| Audrow Nash | [x](https://x.com/audrow) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | Audrow Nash 官方 X 账号。 | [查看档案](people/Audrow%20Nash.md) |
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) +1 | 1 | 2 | 1 | Phys. Rev. Lett. 132, 181901 同源预印本归档 | [查看档案](people/BESIII%20Collaboration.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
 | Brian McCullough | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Brian%20McCullough.md) |
@@ -154,7 +154,7 @@
 | AppXite | [Official Site](https://www.appxite.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | 多层级 IT 渠道市场管理、CPQ 与订阅/用量计费 SaaS 平台 | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) | 1 | 1 | 3 | 英国伦敦总部人工智能并购与转型平台官网 | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | AppXite 原控股股东与核心商业伙伴 | [查看档案](companies/Atea.md) |
-| Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | — | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
+| Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | 前 Open Robotics 工程师、ROS 2 Humble 发布负责人 Audrow Nash 个人播客官方网站。 | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | Bending Spoons | [web](https://bendingspoons.com/)、[Official IR](https://bendingspoons.com/investors)、[web](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. (NASDAQ: BSP) SEC Form …](https://www.sec.gov/edgar/browse/?CIK=0002004711) +7 | 6 | 8 | 14 | SEC CIK 0002004711 / NASDAQ: BSP | [查看档案](companies/Bending%20Spoons.md) |
 | Bessemer Venture Partners | [VC Official Site](https://www.bvp.com/) | [Investing in fal: the generative media compan…](https://www.bvp.com/atlas/investing-in-fal-the-generative-media-company) | 1 | 1 | 2 | 领投 Fal \$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会 | [查看档案](companies/Bessemer%20Venture%20Partners.md) |
 | Bureau of Industry and Security | [美国政府官网](https://www.bis.gov/) | [Addressing Remote Access to Advanced Semicond…](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) | 1 | 1 | 3 | — | [查看档案](companies/Bureau%20of%20Industry%20and%20Security.md) |
@@ -179,7 +179,6 @@
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [a16z Podcast: How the Internet Happened (2018…](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/) | 1 | 1 | 1 | — | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [Cloudflare Lands Record \$8.6 Billion AI Deal …](https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/) | 1 | 1 | 0 | — | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
-| Maxinsights | [web](https://www.maxinsights.ai/)、[linkedin](https://www.linkedin.com/company/maxinsights-ai/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | Maxinsights 公司官方网站。 Maxinsights 官方 LinkedIn 主页。 | [查看档案](companies/Maxinsights.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |

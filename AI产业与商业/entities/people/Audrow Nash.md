@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：—
-- 关联账号与官方入口：—
+- 定位与说明：Audrow Nash 官方 X 账号。
+- 关联账号与官方入口：
+  - x（Audrow Nash）：[账号主页](https://x.com/audrow) · 登记对象 `digest-publisher-73792776d618de906621173b` — Audrow Nash 官方 X 账号。
 
 <!-- curated-profile:begin -->
 Audrow Nash 为机器人技术与商业播客 Audrow Nash Podcast 创始人兼主持人，曾在 Open Robotics 参与 ROS 2 相关工作，自 2014 年起长期访谈全球机器人工程负责人与创业公司创始人。其播客以工程细节、硬件架构、车队运营与商业化落地为访谈重点，官网同步提供完整文字稿与章节时间轴，覆盖人形机器人、具身数据采集、越野自主系统与机器人保险等细分方向，是追踪物理 AI 一线工程实践的高信噪比一手信源。
@@ -21,6 +22,11 @@ Audrow Nash 为机器人技术与商业播客 Audrow Nash Podcast 创始人兼�
 > Maxinsights Ai Maxinsights Has Grown From 200 Hours To 2 Activity 7537236147001896961 Ml
 
 > Maxinsights, Link；含指标 200 Hours；关联未决问题「Open Source AI with
+
+关联一手材料：
+
+- Two Million Hours of Human Data for Robots: Maxinsights' YG Yuan（Audrow Nash Podcast）· [原站](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) · [本地原件](../../../../raw/6b352f7b713bcacd30c5532ac7ae690528eadb41e9be49dd2975e5247471606e) · 版本 `digest-material-6b352f7b713bcacd30c5532ac7ae690528eadb41e9be49dd2975e5247471606e@1`
+  > YG Yuan told me Maxinsights went from 200 hours of human hand video in 2025 to 2 million hours in 2026, coordinating nearly 4,000 operators across eight countries. — 原文提取
 
 
 ## 2. 研究问题与待核查争议（Questions & Open Debates）

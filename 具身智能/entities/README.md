@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 301 | 184 | 137 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 207 | 354 | 181 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 302 | 185 | 138 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 208 | 355 | 182 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 154 | 107 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -29,6 +29,7 @@
 | Anubha Mahajan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mahajan%2C+Anubha) | [查看档案](people/Anubha%20Mahajan.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [查看档案](companies/ARISE%20Initiative.md) |
 | Association for Advancing Automation (A3) | [website](https://www.automate.org/) | [查看档案](labs/Association%20for%20Advancing%20Automation%20%28A3%29.md) |
+| Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | Ben Mildenhall | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mildenhall%2C+Ben) | [查看档案](people/Ben%20Mildenhall.md) |
 | Bernhard Kerbl | [arXiv Author Index](https://arxiv.org/search/cs?searchtype=author&query=Kerbl%2C+B) | [查看档案](people/Bernhard%20Kerbl.md) |
 | Bingxin Xu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Bingxin) | [查看档案](people/Bingxin%20Xu.md) |
@@ -105,7 +106,7 @@
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
-| MicroAGI | [web](https://www.microagi.ai/) | [查看档案](companies/MicroAGI.md) |
+| microagi | [web](https://www.microagi.ai/) | [查看档案](companies/microagi.md) |
 | Mohan Kumar Srirama | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Srirama%2C+Mohan) | [查看档案](people/Mohan%20Kumar%20Srirama.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
@@ -239,6 +240,7 @@
 | Anthony Brohan | [arXiv 作者索引](https://arxiv.org/search/?searchtype=author&query=Brohan%2C+Anthony) | [RT-2: Vision-Language-Action Models Transfer …](https://arxiv.org/abs/2307.15818) +1 | 2 | 2 | 3 | • RT-1/RT-2论文作者，聚焦机器人Transformer控制。 • arXiv仅证明同名署名，不合并社交账号。 | [查看档案](people/Anthony%20Brohan.md) |
 | Anubha Mahajan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mahajan%2C+Anubha) | [What Your Policy Cannot See: Robot Data Curat…](https://arxiv.org/abs/2612.29411v1) | 1 | 1 | 0 | — | [查看档案](people/Anubha%20Mahajan.md) |
 | Ashok Elluswamy | [X](https://x.com/aelluswamy) | [Tesla's approach to Autonomy (ICCV 2025 WDFM-…](https://x.com/aelluswamy/article/1981644831790379245) | 1 | 1 | 3 | — | [查看档案](people/Ashok%20Elluswamy.md) |
+| Audrow Nash | [x](https://x.com/audrow) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 2 | Audrow Nash 官方 X 账号。 | [查看档案](people/Audrow%20Nash.md) |
 | Bangzhe Huang | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bangzhe%20Huang.md) |
 | Bayley Wang | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bayley%20Wang.md) |
 | Ben Mildenhall | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mildenhall%2C+Ben) | [NeRF: Representing Scenes as Neural Radiance …](https://arxiv.org/abs/2003.08934) | 1 | 1 | 1 | First author of NeRF (ECCV 2020) and later co-founder of World Labs | [查看档案](people/Ben%20Mildenhall.md) |
@@ -545,6 +547,7 @@
 | Anthropic | [web](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) +1 | 2 | 2 | 12 | — | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
+| Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 2 | 前 Open Robotics 工程师、ROS 2 Humble 发布负责人 Audrow Nash 个人播客官方网站。 | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | Black Forest Labs | [Official Website](https://bfl.ai/) | [Black Forest Labs acquires @mimicrobotics to …](https://x.com/bfl_ai/status/2130936846410518746) | 1 | 1 | 5 | — | [查看档案](companies/Black%20Forest%20Labs.md) |
 | By Crux | [Web](https://bycrux.com/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | — | [查看档案](companies/By%20Crux.md) |
 | Cadence Design Systems | [web](https://www.cadence.com/) | [Data Movement Enabling Physical AI](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) | 1 | 1 | 2 | 硅 IP 与 EDA 厂商官方域名根目录 | [查看档案](companies/Cadence%20Design%20Systems.md) |
@@ -605,7 +608,7 @@
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
-| MicroAGI | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/MicroAGI.md) |
+| microagi | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/microagi.md) |
 | mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |

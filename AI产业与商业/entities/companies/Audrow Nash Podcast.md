@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：前 Open Robotics 工程师、ROS 2 Humble 发布负责人 Audrow Nash 个人播客官方网站。
 - 关联账号与官方入口：
-  - web（Audrow Nash Podcast）：[机构／作者主页](https://audrownashpodcast.com/) · 登记对象 `digest-publisher-5983a8840f64f99105a449f1`
+  - web（Audrow Nash Podcast）：[机构／作者主页](https://audrownashpodcast.com/) · 登记对象 `digest-publisher-5983a8840f64f99105a449f1` — 前 Open Robotics 工程师、ROS 2 Humble 发布负责人 Audrow Nash 个人播客官方网站。
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

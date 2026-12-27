@@ -86,7 +86,7 @@ origin_domain: "other"
 
 一手材料：
 
-- Two Million Hours of Human Data for Robots: Maxinsights' YG Yuan · Audrow Nash Podcast · [原站](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) · [主体档案：Audrow Nash Podcast](../entities/companies/Audrow%20Nash%20Podcast.md) / [主体档案：Maxinsights](../entities/companies/Maxinsights.md) · [本地原件](../../../raw/6b352f7b713bcacd30c5532ac7ae690528eadb41e9be49dd2975e5247471606e)
+- Two Million Hours of Human Data for Robots: Maxinsights' YG Yuan · Audrow Nash Podcast · [原站](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) · [主体档案：Audrow Nash Podcast](../entities/companies/Audrow%20Nash%20Podcast.md) / [主体档案：Audrow Nash](../entities/people/Audrow%20Nash.md) · [本地原件](../../../raw/6b352f7b713bcacd30c5532ac7ae690528eadb41e9be49dd2975e5247471606e)
   材料版本 `digest-material-6b352f7b713bcacd30c5532ac7ae690528eadb41e9be49dd2975e5247471606e@1`；获取方式 `http_full_text`。
   > YG Yuan told me Maxinsights went from 200 hours of human hand video in 2025 to 2 million hours in 2026, coordinating nearly 4,000 operators across eight countries. — 原文提取
   > I sat down with YG Yuan, co-founder and CEO of Maxinsights, to hear how his team turns everyday human tasks into robotics training data for imitation learning. — 原文提取

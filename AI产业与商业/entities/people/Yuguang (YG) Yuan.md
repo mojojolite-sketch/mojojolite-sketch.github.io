@@ -12,8 +12,8 @@ Yuguang (YG) Yuan（袁宇光）为物理 AI 数据基础设施公司 Maxinsight
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → [Maxinsights](../companies/Maxinsights.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
-- → [Maxinsights](../companies/Maxinsights.md) · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
+- → [Maxinsights](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Maxinsights.md) · 任职 / 隶属 · CEO（decision1_verified/verified）
+- → [Maxinsights](../../../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/entities/companies/Maxinsights.md) · 创立 · co-founder [2025-01-01..至今]（human_certified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
