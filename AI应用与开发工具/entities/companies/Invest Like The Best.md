@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breaking Into Companies）
+- 定位与说明：—
 - 关联账号与官方入口：
-  - YouTube（Invest Like The Best）：[账号主页](https://www.youtube.com/@ILTB_Podcast) · 登记对象 `digest-publisher-cf35cbd0132dfc2d509a91c1` — 发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breaking Into Companies）
+  - YouTube（Invest Like The Best）：[账号主页](https://www.youtube.com/@ILTB_Podcast) · 登记对象 `digest-publisher-cf35cbd0132dfc2d509a91c1`
 
 <!-- curated-profile:begin -->
 ## 公司/主体概况

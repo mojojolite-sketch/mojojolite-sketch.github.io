@@ -5,7 +5,7 @@
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
 - 定位与说明：—
 - 关联账号与官方入口：
-  - youtube（No Priors）：[账号主页](https://www.youtube.com/@NoPriorsPodcast) · 登记对象 `digest-publisher-dadd8b32fdd82c8b7817f21f`
+  - YouTube（No Priors）：[账号主页](https://www.youtube.com/@NoPriorsPodcast) · 登记对象 `digest-publisher-dadd8b32fdd82c8b7817f21f`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

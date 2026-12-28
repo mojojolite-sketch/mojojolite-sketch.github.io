@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 23 | 14 | 13 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 23 | 15 | 14 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 20 | 42 | 13 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 2 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 68 | 96 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -50,7 +50,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshhix (X) | [X](https://x.com/joshhix) | [Replay: On Food as Medicine (2020)](https://a16z.simplecast.com/episodes/replay-on-food-as-medicine-2020-6pgEsA1X) | 1 | 1 | 2 | — | [查看档案](people/%40joshhix%20%28X%29.md) |
-| Andrew Huberman | [Official](https://www.hubermanlab.com/) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +2 | 3 | 3 | 5 | Andrew Huberman 播客与健康科学工具官方入口 | [查看档案](people/Andrew%20Huberman.md) |
+| Andrew Huberman | [official\_site](https://www.hubermanlab.com/) | [How Sugar & Processed Foods Impact Your Healt…](https://www.hubermanlab.com/episode/dr-robert-lustig-how-sugar-processed-foods-impact-your-health) +3 | 4 | 4 | 6 | 官方单集及参考资料分发站。 | [查看档案](people/Andrew%20Huberman.md) |
 | Bear Liu (@bearliu) | [X](https://x.com/bearliu) | [@bearliu：体检微弱缺钙与生物电检查原帖](https://x.com/bearliu/status/2015571895362433348) | 1 | 1 | 2 | X 账号 @bearliu | [查看档案](people/Bear%20Liu%20%28%40bearliu%29.md) |
 | Benjamin Bikman | [个人官网](https://benbikman.com/) | [Ben Bikman, PhD \| Metabolic Health, The Metab…](https://benbikman.com/) | 1 | 1 | 3 | 杨百翰大学细胞生物学与生理学教授、代谢科学家 | [查看档案](people/Benjamin%20Bikman.md) |
 | Bruce Qin (@qzhxjhj) | [X](https://x.com/qzhxjhj) | [@qzhxjhj (Bruce Qin)：其实这些正确的话，反而需要在特定条件下才能成立](https://x.com/qzhxjhj/status/2124441238908878981) | 1 | 1 | 2 | AI/超级个体/身心整合创作者，Base Chingmai（粉丝数 17,308） | [查看档案](people/Bruce%20Qin%20%28%40qzhxjhj%29.md) |

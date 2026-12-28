@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：主持人 Nathan Labenz 官方 X 账号
+- 定位与说明：—
 - 关联账号与官方入口：
-  - x（@labenz (X)）：[账号主页](https://x.com/labenz) · 登记对象 `digest-publisher-32587a8cfde5f61dfa9324c8` — 主持人 Nathan Labenz 官方 X 账号
+  - X（@labenz (X)）：[账号主页](https://x.com/labenz) · 登记对象 `digest-publisher-32587a8cfde5f61dfa9324c8`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

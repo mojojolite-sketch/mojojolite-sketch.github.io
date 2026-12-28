@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "ref_date": "2026-12-27",
+  "ref_date": "2026-12-28",
   "active_window": "7d",
   "lit_count": 3,
   "quiet_count": 17,
   "recent_total_events": 9,
-  "total_90d_events": 166,
+  "total_90d_events": 169,
   "clusters": {
     "power_turbine_fuelcell": {
       "label": "表后供电 · 燃机与燃料电池",
@@ -84,7 +84,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-05",
-      "days_since": 52,
+      "days_since": 53,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 1 条",
       "count_90d": 1,
@@ -159,7 +159,7 @@
         "ripple": 1
       },
       "last_date": "2026-12-24",
-      "days_since": 3,
+      "days_since": 4,
       "has_kill_hit": false,
       "rollup_90d": "1 笔未披露金额协议 · 涟漪 6 条",
       "count_90d": 9,
@@ -170,9 +170,9 @@
           "hit": "ripple",
           "sub": "产品首发",
           "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, CBRS, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, CBRS, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
           "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
         },
@@ -194,9 +194,9 @@
           "hit": "ripple",
           "sub": "订单/Backlog",
           "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "+$11.6B",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
           "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
         },
@@ -206,9 +206,9 @@
           "hit": "ripple",
           "sub": "融资/S-1",
           "t": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101对话】",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
           "bu": ""
         },
@@ -230,9 +230,9 @@
           "hit": "ripple",
           "sub": "融资/S-1",
           "t": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
           "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md"
         },
@@ -242,9 +242,9 @@
           "hit": "ripple",
           "sub": "并购/重组",
           "t": "Akamai Technologies, Inc. Form 8-K (Closing of $2.5B 1.00% Convertible Senior Notes)",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "+$2.5B",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm",
           "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Closing%20of%20%242.5B%201.00%25%20Convertible%20Senior%20Notes%29.md"
         },
@@ -254,9 +254,9 @@
           "hit": "ripple",
           "sub": "融资/S-1",
           "t": "Anthropic, PBC 向 SEC 提交 Form S-1/A 第二次修订版（IPO 定价 $70–$78，代码 ANT）",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "+$84.6B · +$93.7B",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
           "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Anthropic%2C%20PBC%20%E5%90%91%20SEC%20%E6%8F%90%E4%BA%A4%20Form%20S-1_A%20%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%88IPO%20%E5%AE%9A%E4%BB%B7%20%2470%E2%80%93%2478%EF%BC%8C%E4%BB%A3%E7%A0%81%20ANT%EF%BC%89.md"
         },
@@ -298,7 +298,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-15",
-      "days_since": 42,
+      "days_since": 43,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 2 条",
       "count_90d": 3,
@@ -365,7 +365,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-07",
-      "days_since": 20,
+      "days_since": 21,
       "has_kill_hit": false,
       "rollup_90d": "+$6.23B (3单) · 涟漪 1 条",
       "count_90d": 12,
@@ -570,10 +570,10 @@
         "ripple": 1
       },
       "last_date": "2026-12-24",
-      "days_since": 3,
+      "days_since": 4,
       "has_kill_hit": false,
-      "rollup_90d": "涟漪 2 条",
-      "count_90d": 2,
+      "rollup_90d": "涟漪 4 条",
+      "count_90d": 4,
       "timeline": [
         {
           "id": "cat-9a4aa1b098aeca94",
@@ -581,11 +581,35 @@
           "hit": "ripple",
           "sub": "产品首发",
           "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, CBRS, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, CBRS, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
           "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
+        },
+        {
+          "id": "cat-9b36c2169fa4f2f6",
+          "d": "12-09",
+          "hit": "ripple",
+          "sub": "8-K/6-K",
+          "t": "NVIDIA CORP · SEC Form 8-K (2026-12-09)",
+          "rp": "NVIDIA --[竞争 / 对标]--> CBRS",
+          "dl": "",
+          "th": "分布式计算:T1",
+          "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "bu": ""
+        },
+        {
+          "id": "cat-1866a693801e8f04",
+          "d": "11-17",
+          "hit": "ripple",
+          "sub": "8-K/6-K",
+          "t": "NVIDIA CORP · SEC Form 8-K (2026-11-17)",
+          "rp": "NVIDIA --[竞争 / 对标]--> CBRS",
+          "dl": "",
+          "th": "分布式计算:T1",
+          "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+          "bu": ""
         },
         {
           "id": "cat-a3bb5b526501dba5",
@@ -625,7 +649,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-16",
-      "days_since": 11,
+      "days_since": 12,
       "has_kill_hit": false,
       "rollup_90d": "+$350M (1单)",
       "count_90d": 5,
@@ -716,7 +740,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-17",
-      "days_since": 10,
+      "days_since": 11,
       "has_kill_hit": false,
       "rollup_90d": "+$4.03B (1单) · 涟漪 1 条",
       "count_90d": 5,
@@ -808,7 +832,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-24",
-      "days_since": 33,
+      "days_since": 34,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 3 条",
       "count_90d": 3,
@@ -875,7 +899,7 @@
         "ripple": 0
       },
       "last_date": "2026-10-29",
-      "days_since": 59,
+      "days_since": 60,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 1 条",
       "count_90d": 1,
@@ -919,7 +943,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-14",
-      "days_since": 13,
+      "days_since": 14,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 2 条",
       "count_90d": 2,
@@ -974,7 +998,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-06",
-      "days_since": 51,
+      "days_since": 52,
       "has_kill_hit": false,
       "rollup_90d": "+$480.33M (2单)",
       "count_90d": 3,
@@ -1042,7 +1066,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-02",
-      "days_since": 55,
+      "days_since": 56,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 1 条",
       "count_90d": 1,
@@ -1085,7 +1109,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-17",
-      "days_since": 10,
+      "days_since": 11,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 4 条",
       "count_90d": 4,
@@ -1165,7 +1189,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-28",
-      "days_since": 29,
+      "days_since": 30,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 6 条",
       "count_90d": 6,
@@ -1268,7 +1292,7 @@
         "ripple": 1
       },
       "last_date": "2026-12-24",
-      "days_since": 3,
+      "days_since": 4,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 8 条",
       "count_90d": 8,
@@ -1279,9 +1303,9 @@
           "hit": "ripple",
           "sub": "产品首发",
           "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, CBRS, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, CBRS, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
           "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
         },
@@ -1291,9 +1315,9 @@
           "hit": "ripple",
           "sub": "订单/Backlog",
           "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "+$11.6B",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
           "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
         },
@@ -1303,9 +1327,9 @@
           "hit": "ripple",
           "sub": "融资/S-1",
           "t": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101对话】",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
           "bu": ""
         },
@@ -1327,9 +1351,9 @@
           "hit": "ripple",
           "sub": "融资/S-1",
           "t": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
           "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md"
         },
@@ -1339,9 +1363,9 @@
           "hit": "ripple",
           "sub": "并购/重组",
           "t": "Akamai Technologies, Inc. Form 8-K (Closing of $2.5B 1.00% Convertible Senior Notes)",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "+$2.5B",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000101/akam-20261112.htm",
           "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Closing%20of%20%242.5B%201.00%25%20Convertible%20Senior%20Notes%29.md"
         },
@@ -1351,9 +1375,9 @@
           "hit": "ripple",
           "sub": "融资/S-1",
           "t": "Anthropic, PBC 向 SEC 提交 Form S-1/A 第二次修订版（IPO 定价 $70–$78，代码 ANT）",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, SPCX",
+          "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
           "dl": "+$84.6B · +$93.7B",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T4",
           "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
           "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Anthropic%2C%20PBC%20%E5%90%91%20SEC%20%E6%8F%90%E4%BA%A4%20Form%20S-1_A%20%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%88IPO%20%E5%AE%9A%E4%BB%B7%20%2470%E2%80%93%2478%EF%BC%8C%E4%BB%A3%E7%A0%81%20ANT%EF%BC%89.md"
         },
@@ -1396,7 +1420,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-16",
-      "days_since": 41,
+      "days_since": 42,
       "has_kill_hit": false,
       "rollup_90d": "+$4.47B (1单)",
       "count_90d": 4,
@@ -1505,7 +1529,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-16",
-      "days_since": 11,
+      "days_since": 12,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 1 条",
       "count_90d": 1,

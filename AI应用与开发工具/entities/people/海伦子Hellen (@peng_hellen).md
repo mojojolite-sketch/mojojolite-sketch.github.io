@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：商业太空与美股标的评论博主入口
+- 定位与说明：—
 - 关联账号与官方入口：
-  - X（海伦子Hellen (@peng\_hellen) · X账号）：[账号主页](https://x.com/peng_hellen) · 登记对象 `digest-publisher-b57b51a3dab0adc285ae4516` — 商业太空与美股标的评论博主入口
+  - X（海伦子Hellen (@peng\_hellen) · X账号）：[账号主页](https://x.com/peng_hellen) · 登记对象 `digest-publisher-b57b51a3dab0adc285ae4516`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

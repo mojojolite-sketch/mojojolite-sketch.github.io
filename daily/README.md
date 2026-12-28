@@ -2,7 +2,8 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
-| 2026-12-27 | AI应用与开发工具 · 分布式计算 · AI产业与商业 · Longevity · 具身智能（11 篇一手研究更新：Latent Space · Goodfire、Latitude Media、The a16z Show (a16z Podcast)、Latent Space · YouTube频道、Journal of Clinical Biochemistry and Nutrition） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-27.html) · [Markdown](2026-12-27.md) |
+| 2026-12-28 | 分布式计算 · AI产业与商业 · Longevity · AI应用与开发工具 · 视频与传感器分析（20 篇一手研究更新：The Motley Fool · YouTube频道、The Monetary Matters Network · YouTube频道、Asianometry · YouTube频道、Latitude Media · YouTube频道、Huberman Lab） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-28.html) · [Markdown](2026-12-28.md) |
+| 2026-12-27 | 具身智能 · AI产业与商业 · AI训练与数据 · AI应用与开发工具 · 分布式计算（6 篇主动收录 · 8 篇信源推荐：Peter Welinder (@npew) · X、Founder Park（9 位一线研究者圆桌/访谈）、arXiv:2610.39302 · LeCun & Balestriero、Perplexity · Aravind Srinivas · PYMNTS · Latent Space · Sacra、SourceMind（York Yang 署名文章）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-27.html) · [Markdown](2026-12-27.md) |
 | 2026-12-26 | Longevity · 视频与传感器分析 · 具身智能 · AI训练与数据 · AI医药（5 篇一手研究更新：Frontiers in Science、UAntwerpen IDLab、Google DeepMind · GitHub、Tacit Labs） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-26.html) · [Markdown](2026-12-26.md) |
 | 2026-12-25 | 分布式计算 · 具身智能 · AI训练与数据 · AI医药 · Longevity · BookList · AI应用与开发工具（3 篇主动收录 · 8 篇信源推荐：ECOC 2026 Market Focus · Broadcom、Litchi AI 白皮书、Shani Singh (@iykshani · propabAI)、JMIR Publications、I/O Fund） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-25.html) · [Markdown](2026-12-25.md) |
 | 2026-12-23 | AI产业与商业 · AI应用与开发工具 · 分布式计算 · 具身智能 · AI训练与数据（2 篇主动收录 · 9 篇信源推荐：SCI医学科研论文助手（微信公众号）、普热喾冷（微信公众号）、Anthropic（GitHub Releases）、Seraphim Space、Y Combinator） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-23.html) · [Markdown](2026-12-23.md) |

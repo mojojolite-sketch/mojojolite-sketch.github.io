@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 95 | 72 | 60 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 129 | 255 | 103 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 39 | 51 | 34 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 39 | 52 | 35 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -118,7 +118,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +3 | 4 | 4 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshelman (X) | [X](https://x.com/joshelman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40joshelman%20%28X%29.md) |
-| @labenz (X) | [x](https://x.com/labenz) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | 主持人 Nathan Labenz 官方 X 账号 | [查看档案](people/%40labenz%20%28X%29.md) |
+| @labenz (X) | [X](https://x.com/labenz) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | — | [查看档案](people/%40labenz%20%28X%29.md) |
 | @melvinjohnsonp (X) | [X](https://x.com/melvinjohnsonp) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40melvinjohnsonp%20%28X%29.md) |
 | @OfficialLoganK (X) | [X](https://x.com/OfficialLoganK) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40OfficialLoganK%20%28X%29.md) |
 | @reidhoffman (X) | [X](https://x.com/reidhoffman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40reidhoffman%20%28X%29.md) |
@@ -164,7 +164,7 @@
 | Ivan Zhao | [x](https://x.com/ivanhzhao) | [The Next Era of Notion](https://www.notion.com/blog/the-next-era-of-notion) | 1 | 1 | 3 | — | [查看档案](people/Ivan%20Zhao.md) |
 | Jacob Sansbury | [website](https://workbyjacob.com/) | [Entities: The New Work & Written for Readers …](https://workbyjacob.com/thoughts/entities) | 1 | 1 | 3 | Spawn 创始人兼 CEO 个人一手写作与工程记录主站 | [查看档案](people/Jacob%20Sansbury.md) |
 | Jason Jingzhou Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Jason+Jingzhou) | [Detecting and Mitigating Query-Based System P…](https://arxiv.org/abs/2610.36295v1) | 1 | 1 | 0 | — | [查看档案](people/Jason%20Jingzhou%20Liu.md) |
-| Jason Lemkin | [x](https://x.com/jasonlk) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) | 1 | 1 | 3 | SaaStr 创始人兼主理人，长期披露内部 3 人 + 20 Agent 实战运营数据。 | [查看档案](people/Jason%20Lemkin.md) |
+| Jason Lemkin | [X](https://x.com/jasonlk) | [KeyBanc's 2026 AI x Software Survey: 24% Medi…](https://www.saastr.com/keybancs-2026-ai-x-software-survey-24-growth-only-6-at-the-rule-of-40-and-43-of-vendors-watching-customers-vibe-code-their-product/) | 1 | 1 | 3 | — | [查看档案](people/Jason%20Lemkin.md) |
 | Jason Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Jason) | [Detecting and Mitigating Query-Based System P…](https://arxiv.org/abs/2610.36295v1) | 1 | 1 | 0 | — | [查看档案](people/Jason%20Liu.md) |
 | Jason Varbedian | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Jason%20Varbedian.md) |
 | John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack (@ID\_AA\_Carmack)：愿为 Team Beef VR…](https://x.com/ID_AA_Carmack/status/2075319665564234012) | 1 | 1 | 2 | Keen Technologies 创始人，前 Oculus VR CTO、Meta Consulting CTO 及 id Softwar… | [查看档案](people/John%20Carmack.md) |
@@ -210,7 +210,7 @@
 | Yoko Li | [X](https://x.com/stuffyokodraws)、[Substack](https://substack.com/@stuffyokodraws) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) +1 | 2 | 2 | 3 | a16z Partner，聚焦开发者与创意工具 | [查看档案](people/Yoko%20Li.md) |
 | Yuede Ji | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ji%2C+Yuede) | [Detecting and Mitigating Query-Based System P…](https://arxiv.org/abs/2610.36295v1) | 1 | 1 | 0 | — | [查看档案](people/Yuede%20Ji.md) |
 | Zixuan Wu | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wu%2C+Z) | [The Best Programming Language for Tokenmaxxin…](https://arxiv.org/abs/2607.22807) | 1 | 1 | 1 | Zixuan Wu, Northeastern University | [查看档案](people/Zixuan%20Wu.md) |
-| 海伦子Hellen (@peng\_hellen) | [X](https://x.com/peng_hellen) | [商业太空只买 SpaceX 就够了吗？SpaceX/RKLB/PL 2026总结](https://www.youtube.com/watch?v=KBxOYF-Vc9c) | 1 | 1 | 1 | 商业太空与美股标的评论博主入口 | [查看档案](people/%E6%B5%B7%E4%BC%A6%E5%AD%90Hellen%20%28%40peng_hellen%29.md) |
+| 海伦子Hellen (@peng\_hellen) | [X](https://x.com/peng_hellen) | [商业太空只买 SpaceX 就够了吗？SpaceX/RKLB/PL 2026总结](https://www.youtube.com/watch?v=KBxOYF-Vc9c) | 1 | 1 | 1 | — | [查看档案](people/%E6%B5%B7%E4%BC%A6%E5%AD%90Hellen%20%28%40peng_hellen%29.md) |
 
 <a id="companies"></a>
 ## 🏢 公司与产业主体 (Companies)
@@ -277,7 +277,7 @@
 | Horizon Team | [github](https://github.com/horizon-rust) | [Horizon: Minecraft 26.3 rewritten in Rust](https://github.com/horizon-rust/horizon) | 1 | 1 | 3 | 由 Ludovic Marie 发起的 Rust 重写 Minecraft 26.3 项目团队 | [查看档案](companies/Horizon%20Team.md) |
 | Hyperagent | [机构官网](https://hyperagent.com/) | [Hyperagent Official Site: Agents that ship re…](https://hyperagent.com/) | 1 | 1 | 2 | Hyperagent 官方产品与平台主页 | [查看档案](companies/Hyperagent.md) |
 | Ideogram | [Website](https://ideogram.ai/)、[GitHub](https://github.com/ideogram-oss)、[Hugging Face](https://huggingface.co/ideogram-ai) | [Ideogram 4.0 Technical Details: Open model at…](https://ideogram.ai/blog/ideogram-4.0/) +3 | 1 | 4 | 3 | 含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-… | [查看档案](companies/Ideogram.md) |
-| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | 发布 Scott Wu 第 502 期完整视频（YouTube 标题：How Swarms of AI Agents Are Breakin… | [查看档案](companies/Invest%20Like%20The%20Best.md) |
+| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | — | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | Jack & Jill | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Jack%20%26%20Jill.md) |
 | Jane Street | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Jane%20Street.md) |
 | Joby Aviation | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Joby%20Aviation.md) |
@@ -372,7 +372,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| @cogrev\_podcast (X) | [x](https://x.com/cogrev_podcast) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | Cognitive Revolution 官方 X 账号 | [查看档案](labs/%40cogrev_podcast%20%28X%29.md) |
+| @cogrev\_podcast (X) | [x](https://x.com/cogrev_podcast) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) +1 | 2 | 2 | 0 | Cognitive Revolution 官方发布账号 | [查看档案](labs/%40cogrev_podcast%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [How Spawn Uses Claude to Build Games and Run …](https://www.youtube.com/watch?v=5SLCzk56hb8) | 1 | 1 | 3 | — | [查看档案](labs/a16z%20YouTube.md) |
 | AI + a16z | [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | Andreessen Horowitz 旗下 AI 主题播客 | [查看档案](labs/AI%20%2B%20a16z.md) |
 | AIPressRoom | [News Media](https://aipressroom.com/) | [Arda Industries Lands \$232M to Automate US Ma…](https://aipressroom.com/arda-industries-232m-manufacturing-ai/) | 1 | 1 | 3 | 跟踪 AI 工业自动化与大额融资交易的新闻站点。 | [查看档案](labs/AIPressRoom.md) |
@@ -380,7 +380,7 @@
 | Blender Skills | [official\_site](https://blender-skills.vercel.app/) | [arjun988/blender-skills: 95 Specialized Skill…](https://github.com/arjun988/blender-skills) | 1 | 1 | 1 | 承载 95 项 Blender MCP 技能树、12 类标准管线与跨宿主安装规范的官方站点 | [查看档案](labs/Blender%20Skills.md) |
 | Business Insider | [Website](https://www.businessinsider.com/) | [Shopify CEO Says Jensen Huang's Ouster Looked…](https://www.businessinsider.com/shopify-ceo-says-jensen-huangs-ouster-looked-choreographed-2026-11) | 1 | 1 | 2 | — | [查看档案](labs/Business%20Insider.md) |
 | CNBC | [CNBC Press Room](https://pressroom.versantmedia.com/cnbc/press-releases) | [CNBC Exclusive: Transcript: Prometheus Co-Fou…](https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik) | 1 | 1 | 3 | • CNBC商业新闻频道，Pressroom称月触达近5亿。 • 文章发布Prometheus创始人访谈记录。 • 受访者不等同发布主体。 | [查看档案](labs/CNBC.md) |
-| Cognitive Revolution | [web](https://www.cognitiverevolution.ai/) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | Nathan Labenz 主持的 AI 播客官网 | [查看档案](labs/Cognitive%20Revolution.md) |
+| Cognitive Revolution | [web](https://www.cognitiverevolution.ai/) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) +1 | 2 | 2 | 0 | Nathan Labenz 主持的 AI 播客 | [查看档案](labs/Cognitive%20Revolution.md) |
 | Colossus (Invest Like the Best) | [Podcast Site](https://colossus.com/) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | Colossus 音频研究矩阵 | [查看档案](labs/Colossus%20%28Invest%20Like%20the%20Best%29.md) |
 | Crunchbase News | [News Media](https://news.crunchbase.com/) | [A Startup General Counsel Knew What Corporate…](https://news.crunchbase.com/venture/nontech-startup-general-counsel-built-legal-tech-gc-ai-ziniti/) | 1 | 1 | 2 | 美国创投媒体 Crunchbase News 官方报道入口。 | [查看档案](labs/Crunchbase%20News.md) |
 | Delphi | [YouTube](https://www.youtube.com/@withdelphi) | [Vercel CEO: How 1 Person + AI Agents Could Bu…](https://www.youtube.com/watch?v=W9YfKZaK7KI) | 1 | 1 | 4 | • 海外AI访谈平台，推出数字分身与对话播客。 • 深度对谈全球顶尖科技创始人与工程师。 • 原视频发布频道，非受访者个人账号。 | [查看档案](labs/Delphi.md) |
