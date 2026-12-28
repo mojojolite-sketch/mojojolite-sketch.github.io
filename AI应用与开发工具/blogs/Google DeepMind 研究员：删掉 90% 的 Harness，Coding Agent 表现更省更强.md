@@ -12,8 +12,9 @@ trigger_url: "https://mp.weixin.qq.com/s/nDLZWDONG3n6NU9iO4jHIA"
 trigger_title: "Google DeepMind研究员：我删掉了90%的Harness，Coding Agent反而表现更好 | 演讲全文"
 user_comments: ""
 status: "processed_with_gaps"
-doc_kind: "engineering"
+doc_kind: "dialogue"
 research_lens: "tech_arch"
+origin_domain: "press"
 stack_claims: [{"layer_id": "context_retrieval", "pattern_id": "trajectory_compression", "system": "Single-Bash + view_media Harness", "entity": "Google DeepMind (Philipp Schmid)", "mechanism": "用单一异步子 Shell Bash 工具（附文件句柄追踪后台进程与文件系统充当规划/记忆）替代 read_file/edit_file 等 10–20 个专用工具，并辅以 view_media 读取图像", "metric_or_tradeoff": "350 任务上得分与复杂 Harness 相近，强模型（Gemini 4 Carbon）每次 Bash 平均串联 2.2–3.7 条命令（对比 Gemini 3.5 Flash 1.3–1.8 条），Token 最多省约 3 倍，部分任务成本降近一半", "source_url": "https://mp.weixin.qq.com/s/nDLZWDONG3n6NU9iO4jHIA"}]
 ---
 

@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 75 | 37 | 38 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 76 | 39 | 40 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 47 | 69 | 40 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 24 | 31 | 24 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 33 | 26 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -121,13 +121,14 @@
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) +1 | 1 | 2 | 2 | MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。 | [查看档案](people/Peter%20Holderrieth.md) |
 | Qiuyang Mang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) | [FrontierCS 2: A Benchmark for Computer Scienc…](https://arxiv.org/abs/2610.29932) | 1 | 1 | 1 | UC Berkeley 一作作者检索 | [查看档案](people/Qiuyang%20Mang.md) |
 | Quoc Le | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Quoc%20Le.md) |
-| Richard S. Sutton | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Richard%20S.%20Sutton.md) |
+| Richard S. Sutton | [official\_site](http://incompleteideas.net/) | [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) | 2 | 1 | 4 | University of Alberta 教授、Amii 首席科学顾问公开学术网站 | [查看档案](people/Richard%20S.%20Sutton.md) |
 | Ronak Malde | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Malde%2C+Ronak) | [Trajectory 获 Sequoia Capital 领投、NVIDIA 与 Bess…](https://www.sequoiacap.com/companies/trajectory/) | 1 | 1 | 1 | — | [查看档案](people/Ronak%20Malde.md) |
 | Ru Zhang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Ru) | [Did You Get the Reasoning You Paid For? Refer…](https://arxiv.org/pdf/2611.35912v1) | 1 | 1 | 1 | — | [查看档案](people/Ru%20Zhang.md) |
 | Rui Yang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Yang%2C+Rui) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Rui%20Yang.md) |
 | Sanjay Ghemawat | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Sanjay%20Ghemawat.md) |
 | Sarah Guo | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Sarah%20Guo.md) |
 | Shani Singh (@iykshani) | [x](https://x.com/iykshani) | [LLM post training and RL from the ground up, …](https://x.com/iykshani/status/2132494929977065958) | 1 | 1 | 0 | 个体研究员/实验室成员账号，发布 LLM 后训练与 RLVR 消融实验。 | [查看档案](people/Shani%20Singh%20%28%40iykshani%29.md) |
+| Shreya Shankar | [official\_site](https://www.sh-reya.com/) | [Who Validates the Validators? Aligning LLM-As…](https://arxiv.org/abs/2404.12272) | 1 | 1 | 4 | EvalGen 与 SPADE 论文第一作者公开研究入口 | [查看档案](people/Shreya%20Shankar.md) |
 | Shuang Wu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Shuang%20Wu.md) |
 | Subham Sekhar Sahoo | [arXiv](https://arxiv.org/search/?searchtype=author&query=Sahoo%2C+Subham+Sekhar) | [Simple and Effective Masked Diffusion Languag…](https://arxiv.org/abs/2406.07524) | 1 | 1 | 2 | Simple and Effective Masked Diffusion Language Models (MDLM) 第一作者。 | [查看档案](people/Subham%20Sekhar%20Sahoo.md) |
 | Tim Roughgarden | [website](https://timroughgarden.org/) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](people/Tim%20Roughgarden.md) |
@@ -235,6 +236,7 @@
 | Hazy Research | [Web](https://hazyresearch.stanford.edu/) | [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 1 | 1 | 2 | 一手研究博文发布机构官网 | [查看档案](labs/Hazy%20Research.md) |
 | Latent Space (@LatentSpacePod) | [Substack / Web](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +2 | 2 | 3 | 5 | AI News 每日汇总。 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
 | Latent Space (X) | [X](https://x.com/latentspacepod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) | 1 | 1 | 2 | 播客更新、Newsletter 与 AI Engineer 大会官方社媒入口。 | [查看档案](labs/Latent%20Space%20%28X%29.md) |
+| LMSYS Org | [official\_site](https://lmsys.org/) | [Chatbot Arena: An Open Platform for Evaluatin…](https://arxiv.org/abs/2403.04132) | 1 | 1 | 4 | Large Model Systems Organization 官方入口 | [查看档案](labs/LMSYS%20Org.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
 | MTS | [YouTube](https://www.youtube.com/@mtsituation) | [Why AI Research Won't Hit Fast Takeoff \| Char…](https://www.youtube.com/watch?v=xE3ZtaomcxI) | 1 | 1 | 2 | Monitoring the Situation (MTS) 科技与商业直播访谈频道 | [查看档案](labs/MTS.md) |
 | Nanyang Technological University | [机构官网](https://www.ntu.edu.sg/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 新加坡南洋理工大学（NTU），Gelei Deng 参与 AI 安全与对齐失效零样本检测研究。 | [查看档案](labs/Nanyang%20Technological%20University.md) |
@@ -243,6 +245,7 @@
 | NYU Courant Institute | [official\_site](https://cims.nyu.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 与 arXiv:2610.39302 署名机构一致。 | [查看档案](labs/NYU%20Courant%20Institute.md) |
 | TechCrunch | [web](https://techcrunch.com/) | [Trajectory raises \$45M to make AI model train…](https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts) +3 | 4 | 4 | 13 | — | [查看档案](labs/TechCrunch.md) |
 | TTS-Eval-VisGen | [official\_site](https://tts-eval-visgen.github.io/) | [How Should We Scale Visual Generation at Test…](https://arxiv.org/abs/2612.11710v1) | 1 | 1 | 0 | — | [查看档案](labs/TTS-Eval-VisGen.md) |
+| UC Berkeley EECS | [official\_site](https://eecs.berkeley.edu/) | [Who Validates the Validators? Aligning LLM-As…](https://arxiv.org/abs/2404.12272) +1 | 2 | 2 | 8 | UC Berkeley 电子工程与计算机科学系官方入口 | [查看档案](labs/UC%20Berkeley%20EECS.md) |
 | UC Santa Cruz | [高校官网](https://www.ucsc.edu/) | [Humanity's Sixth Sense (HSS): Benchmarking In…](https://arxiv.org/abs/2610.08966) | 1 | 1 | 2 | 加州大学圣克鲁兹分校（University of California, Santa Cruz），多模态与视觉推理合作研究高校。 | [查看档案](labs/UC%20Santa%20Cruz.md) |
 | UCSC-VLAA | [github](https://github.com/UCSC-VLAA) | [What If We Recaption Billions of Web Images w…](https://arxiv.org/abs/2406.08478) | 1 | 1 | 2 | 托管 Recap-DataComp-1B 说明与复现入口。 | [查看档案](labs/UCSC-VLAA.md) |
 | UK DSIT (Sovereign AI) | [Official Government Portal](https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology) | [UK backs company building breakthrough AI tha…](https://www.gov.uk/government/news/uk-backs-company-building-breakthrough-ai-that-can-discover-new-knowledge) | 1 | 1 | 4 | 英国科学、创新与技术部（DSIT）官方发布入口 | [查看档案](labs/UK%20DSIT%20%28Sovereign%20AI%29.md) |

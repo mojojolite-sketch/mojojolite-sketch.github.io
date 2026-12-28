@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "research"
 research_lens: "tech_arch"
+origin_domain: "press"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "RUA + Robot Harness 三闭环参考架构", "entity": "RobotsHub (综合 OpenRUA / Auriga / OpenSauce)", "mechanism": "拆分物理控制、任务决策与跨回合改进三类闭环，定义状态快照/动作提案/执行事件/验收记录四类消息，在执行入口校验 epoch、deadline 与前提，超时先按原请求号对账再决定重试", "metric_or_tradeoff": "满足 Δt ≤ (ε−e)/v 时间预算时可分离慢推理与快反馈；Auriga 同模型 RoboDojo 成功率 22.5% 升至 57.7%（移除臂端负担 76.2%）；OpenSauce v2 真机跨本体 30.0% 升至 94.4%", "source_url": "https://mp.weixin.qq.com/s/vDZ1kT7-ioYkqLJCkcx2SQ"}]
 ---
 

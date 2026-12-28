@@ -16,6 +16,7 @@ primary_topic: "抗炎饮食与营养代谢"
 topic_confidence: 0.877
 doc_kind: "paper"
 research_lens: "framework_bio"
+origin_domain: "journal"
 ---
 
 <a id="digest-a537d509918a85bc"></a>

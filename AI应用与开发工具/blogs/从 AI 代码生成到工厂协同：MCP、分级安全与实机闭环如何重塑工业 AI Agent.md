@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "research"
 research_lens: "tech_arch"
+origin_domain: "press"
 stack_claims: [{"layer_id": "verification_gate", "pattern_id": "independent_review_loop", "system": "Industrial MCP + L1-L4 HITL + PLC Verification", "entity": "Siemens / TUM / Fraunhofer / Midea AIRC", "mechanism": "以 MCP 封装 OPC UA/IDE 编译接口与物理前置条件工具过滤，配合 L1–L4 分级工具权限阶梯与强制输入/时序追踪验证门禁", "metric_or_tradeoff": "单体架构在移除实时状态注入后总解决率从 93% 降至 88%、挑战 9 从 40% 降至 20%；输入 Token 占 92%–98%；PLCBench 240 轮实机攻击实验中有 31.3% 达成持续物理影响", "source_url": "https://mp.weixin.qq.com/s/qCv7NSjJBxT0xR2vwudzsw"}]
 ---
 

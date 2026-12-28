@@ -15,6 +15,7 @@ primary_topic: "其他/独立议题"
 topic_confidence: 0.6785
 doc_kind: "dialogue"
 research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-bb817e60377afc88"></a>

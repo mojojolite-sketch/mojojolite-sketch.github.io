@@ -16,6 +16,7 @@ primary_topic: "液体活检、早筛与MRD"
 topic_confidence: 0.9839
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-1229f8c4bc97076a"></a>

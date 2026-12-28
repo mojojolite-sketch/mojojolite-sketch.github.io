@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：个人学者主页（University of Alberta / Amii）
+- 定位与说明：University of Alberta 教授、Amii 首席科学顾问公开学术网站
 - 关联账号与官方入口：
-  - Personal Site（Richard S. Sutton）：[机构／作者主页](http://incompleteideas.net/) · 登记对象 `digest-publisher-6cd5caefadbe6c4f2399ed22` — 个人学者主页（University of Alberta / Amii）
+  - official\_site（Richard S. Sutton）：[机构／作者主页](http://incompleteideas.net/) · 登记对象 `digest-publisher-6cd5caefadbe6c4f2399ed22` — University of Alberta 教授、Amii 首席科学顾问公开学术网站
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

@@ -17,6 +17,7 @@ secondary_topics: ["AI并购运营与企业转型"]
 topic_confidence: 0.6499
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-97467323faa14f81"></a>

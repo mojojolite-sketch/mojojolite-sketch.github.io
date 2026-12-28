@@ -15,6 +15,7 @@ primary_topic: "垂直与工业物理工作流"
 topic_confidence: 0.914
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-a133b4673f6f8183"></a>

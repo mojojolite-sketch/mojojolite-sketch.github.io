@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "dialogue"
 research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "wafer_sram_near_memory", "system": "Fractile 3D DRAM 推理芯片与整机柜", "entity": "Fractile", "mechanism": "自握后端物理设计，绕开博通平台化与前沿 HBM 拥挤队列，将定制 DRAM 直接 3D 堆叠在逻辑裸片上方（纵向铜线从几千根增至数百万根），底层面积全留给张量核心", "metric_or_tradeoff": "目标兼得 SRAM 带宽与 DRAM 容量，消除 GPU+SRAM 混搭导致的配比搁浅；目前已有硅片回片并在试产，尚未商用，整机柜跑通参考负载里程碑为 task zero", "source_url": "https://www.youtube.com/watch?v=UZ8eYaAf08M"}]
 ---
 

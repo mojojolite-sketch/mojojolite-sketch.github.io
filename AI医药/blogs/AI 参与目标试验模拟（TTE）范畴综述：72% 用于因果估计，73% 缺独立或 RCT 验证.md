@@ -16,6 +16,7 @@ primary_topic: "临床EHR与医疗数据AI"
 topic_confidence: 0.817
 doc_kind: "paper"
 research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-281b4bbdadc7e4ed"></a>

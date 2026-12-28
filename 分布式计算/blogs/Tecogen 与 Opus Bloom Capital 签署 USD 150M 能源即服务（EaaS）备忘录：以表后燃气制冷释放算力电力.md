@@ -16,6 +16,7 @@ primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.8726
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）", "entity": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）", "mechanism": "Tecogen 采用超清洁天然气往复式发动机与电网双源切换（Hybrid/Dual-Source Powertrain Module 与 Tecochill 混动风冷冷水机组），将制冷负荷移至表后燃气侧，在无需新电网并网的情况下释放最多 35% 的既有电力容量给 IT 算力。", "metric_or_tradeoff": "主市场并网等待 >4 年；制冷峰值预留容量高达 35%；历史交付 >3,200 台。", "source_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm"}, {"layer_id": "capex_orbital_frontier", "pattern_id": "project_finance_credit_hedging", "system": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）", "entity": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K / 6-K）", "mechanism": "Opus Bloom Capital 作为独家 EaaS 融资伙伴，通过其发起的融资载体持有制冷设备并按千瓦/年收取服务费，使数据中心运营商免除前期资本开支与建设执行风险。", "metric_or_tradeoff": "目标融资上限 USD 150 million（受信用审批及最终协议约束）。", "source_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tecogenopusbloomcapitalp.htm"}]
 ---
 

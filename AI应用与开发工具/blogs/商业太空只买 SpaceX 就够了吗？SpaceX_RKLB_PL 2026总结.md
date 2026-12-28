@@ -15,6 +15,7 @@ primary_topic: "其他/独立议题"
 topic_confidence: 0.9078
 doc_kind: "dialogue"
 research_lens: "company_deal"
+origin_domain: "youtube"
 ---
 
 <a id="digest-a7b2cd2fb79537a4"></a>

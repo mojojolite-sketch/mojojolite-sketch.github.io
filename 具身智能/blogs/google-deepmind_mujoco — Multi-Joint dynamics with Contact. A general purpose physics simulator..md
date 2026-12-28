@@ -15,6 +15,7 @@ primary_topic: "仿真与评测基准"
 topic_confidence: 0.9545
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "sim_verification", "pattern_id": "sim2real_domain_rand", "system": "MuJoCo / MJX / MuJoCo Playground", "entity": "Google DeepMind", "mechanism": "内置 XML 编译器在加载阶段预分配底层 C 数据结构，配合 MJX (JAX/XLA)、MuJoCo Warp 与 reaf-sim (PyTorch) 将硬件 I/O 与任务逻辑解耦，支撑 GPU 加速强化学习与 sim-to-real 迁移", "metric_or_tradeoff": "原生 C 性能优先；WebAssembly 版 MuJoCo Studio 免安装预览但运行速度低于原生 C；自 3.5.0 起改为每月第一周发版并采用改进型语义版本", "source_url": "https://github.com/google-deepmind/mujoco"}]
 ---
 

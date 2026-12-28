@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "架构、表征与缩放定律"
 topic_confidence: 0.6209
-doc_kind: "research"
+doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-6036a96069539696"></a>

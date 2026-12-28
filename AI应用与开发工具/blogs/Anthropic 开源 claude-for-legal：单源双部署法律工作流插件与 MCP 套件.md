@@ -16,6 +16,7 @@ primary_topic: "企业交付、评测与FDE治理"
 topic_confidence: 0.5303
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-b263c0d4b49ca45c"></a>

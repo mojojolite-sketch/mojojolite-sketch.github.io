@@ -16,6 +16,7 @@ primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.954
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "btm_gas_turbine_microgrid", "system": "FuelCell Energy 2.5 MW FCE Blocks", "entity": "FuelCell Energy", "mechanism": "在康州 Torrington 推进熔融碳酸盐燃料电池模块化部署，联合西门子电气整合与 DOE 国家实验室 StabilityMax 3 年测试台，面向 AI 数据中心表后供电，测算 LCOE 约 0.09 美元/kWh（30% ITC、4.50 美元/MMBtu 气价）", "metric_or_tradeoff": "2026-12 达产 100 MW 年化速率，目标 2028-06 达 500 MW；Q4 报价 5.8 GW（约 97% 数据中心），运营亏损 51.1M 美元", "source_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm"}]
 ---
 

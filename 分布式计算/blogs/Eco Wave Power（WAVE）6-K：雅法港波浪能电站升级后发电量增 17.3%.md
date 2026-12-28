@@ -16,6 +16,7 @@ primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.9529
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 stack_claims: [{"layer_id": "power_grid_generation", "pattern_id": "nuclear_solar_storage", "system": "EWP-EDF One 波浪能电站", "entity": "Eco Wave Power", "mechanism": "依托陆基浮筒与系统优化将近岸波浪能转化为并网电力，探索面向 AI 数据中心的可再生能源供电", "metric_or_tradeoff": "可比海况 163 个时段平均发电量 +17.3%（峰值 36 kW，65.25 小时发电约 685 kWh）；未披露升级成本与 LCOE", "source_url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026131135/ea031612301ex99-1.htm"}]
 ---
 

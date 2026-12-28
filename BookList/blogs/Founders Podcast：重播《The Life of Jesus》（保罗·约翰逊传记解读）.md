@@ -16,6 +16,7 @@ primary_topic: "商业史与人物传记"
 topic_confidence: 0.5228
 doc_kind: "dialogue"
 research_lens: "framework_bio"
+origin_domain: "podcast"
 ---
 
 <a id="digest-66b99aa8aeaf78cf"></a>

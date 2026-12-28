@@ -12,8 +12,9 @@ trigger_url: "https://mp.weixin.qq.com/s/r_oOaAv_K-dE4HV47O-E2g"
 trigger_title: "MaxUMI & MaxGlove 如切如磋 如琢如磨"
 user_comments: ""
 status: "processed_with_gaps"
-doc_kind: "engineering"
+doc_kind: "news"
 research_lens: "tech_arch"
+origin_domain: "press"
 stack_claims: [{"layer_id": "data_acquisition", "pattern_id": "teleop_umi_handheld", "system": "MaxUMI & MaxGlove", "entity": "Maxinsights", "mechanism": "MaxUMI 提供可扩展夹爪与压阻/视触觉模块集成；MaxGlove 以视触觉融合同步手部运动与接触信息，减少对 EMF 与 IMU 传统动捕传感器的依赖", "metric_or_tradeoff": "面向百万小时级数据采集规模设计，未披露硬件单价、采样率与实测误差", "source_url": "https://mp.weixin.qq.com/s/r_oOaAv_K-dE4HV47O-E2g"}]
 ---
 

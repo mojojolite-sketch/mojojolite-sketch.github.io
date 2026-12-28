@@ -16,6 +16,7 @@ secondary_topics: ["运动习惯与久坐拮抗"]
 topic_confidence: 0.4619
 doc_kind: "dialogue"
 research_lens: "framework_bio"
+origin_domain: "podcast"
 ---
 
 <a id="digest-2f9a8a7c29d5dda6"></a>

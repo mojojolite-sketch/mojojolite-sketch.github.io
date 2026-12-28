@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-1f5c5b02c8b8eb3e"></a>

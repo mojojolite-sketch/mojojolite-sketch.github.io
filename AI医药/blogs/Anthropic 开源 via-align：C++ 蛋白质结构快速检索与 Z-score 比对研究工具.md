@@ -16,6 +16,7 @@ primary_topic: "从头蛋白与分子设计"
 topic_confidence: 0.738
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-319e8ebf06de2505"></a>

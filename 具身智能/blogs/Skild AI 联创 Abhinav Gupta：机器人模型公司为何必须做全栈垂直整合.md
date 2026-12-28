@@ -13,7 +13,8 @@ trigger_title: "Skild AI联创：机器人模型公司必须做全栈，只有�
 user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "dialogue"
-research_lens: "company_deal"
+research_lens: "tech_arch"
+origin_domain: "youtube"
 stack_claims: [{"layer_id": "training_infra_deploy", "pattern_id": "raas_industrial_cell", "system": "Skild AI S1 + 全栈部署运营体系", "entity": "Skild AI", "mechanism": "自建呼叫中心、24 小时分级支持/维修与超千名合同工负责现场部署与长尾故障回收，S1 采用人类视频+仿真+真实数据联合训练并以视频提示实现少样本上下文微调", "metric_or_tradeoff": "模型容忍约 2 cm 偏差即可省去刚性传送带，S1 约 3 小时微调数据可在一天内接手人工工序；换任务仍需微调，家用通用机器人仍未到商业可行阶段", "source_url": "https://www.youtube.com/watch?v=SjRiS7S41HY"}]
 ---
 

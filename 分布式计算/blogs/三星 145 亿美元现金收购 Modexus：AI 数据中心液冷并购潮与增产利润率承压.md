@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed"
 primary_topic: "液冷、水务与机房落地"
 topic_confidence: 0.9272
-doc_kind: "research"
+doc_kind: "news"
 research_lens: "company_deal"
+origin_domain: "other"
 stack_claims: [{"layer_id": "thermal_cooling_facility", "pattern_id": "direct_to_chip_liquid", "system": "Modexus Airedale 数据中心冷却产品线", "entity": "Modexus Solutions", "mechanism": "提供 2 MW 与 3 MW 自由冷却冷水机组（chiller）、空气处理机组（AHU）、干冷器与冷却液分配单元（CDU），Grand Prairie 新厂投产并扩张至 20 条冷水机产线", "metric_or_tradeoff": "Q2 FY2027 营收同比增 95% 至 4.397 亿美元，扩产成本致调整后 EBITDA 利润率由 18.1% 降至 15.4%（-270 bps）", "source_url": "https://io-fund.com/ai-stocks/samsung-modexus-deal-data-center-cooling-stocks"}, {"layer_id": "thermal_cooling_facility", "pattern_id": "direct_to_chip_liquid", "system": "Nvidia Blackwell / Rubin / Kyber 机柜液冷演进", "entity": "Nvidia", "mechanism": "随单柜功耗升至 130 kW（NVL72）、150 kW（Rubin）、600 kW（Rubin Ultra NVL576）至 >1 MW（Feynman Ultra），GB200/GB300 液冷占比超 90%，Kyber 转向 100% 无风扇液冷与独立侧柜", "metric_or_tradeoff": "Rubin 支持最高 45°C 冷却液，有利气候区可主要依赖干冷器运行并减少冷水机开机天数", "source_url": "https://io-fund.com/ai-stocks/samsung-modexus-deal-data-center-cooling-stocks"}]
 ---
 

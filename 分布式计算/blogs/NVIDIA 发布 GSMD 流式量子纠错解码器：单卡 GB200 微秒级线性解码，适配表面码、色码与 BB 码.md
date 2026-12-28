@@ -15,8 +15,9 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 secondary_topics: ["芯片、算子与光互连"]
 topic_confidence: 0.7034
-doc_kind: "paper"
+doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "official_blog"
 ---
 
 <a id="digest-81d599c8abf43f35"></a>

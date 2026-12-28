@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "能力评测与基准缺口"
 topic_confidence: 0.9429
-doc_kind: "research"
-research_lens: "sector_macro"
+doc_kind: "engineering"
+research_lens: "tech_arch"
+origin_domain: "official_blog"
 ---
 
 <a id="digest-459bbfdc07798075"></a>

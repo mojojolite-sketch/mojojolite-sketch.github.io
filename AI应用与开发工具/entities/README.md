@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 95 | 72 | 60 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 96 | 73 | 61 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 129 | 255 | 103 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 39 | 52 | 35 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 40 | 53 | 36 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -152,6 +152,7 @@
 | Fabrizio Serafini | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Fabrizio%20Serafini.md) |
 | ffroliva | [GitHub](https://github.com/ffroliva) | [ffroliva/gflow-cli README](https://raw.githubusercontent.com/ffroliva/gflow-cli/main/README.md) | 1 | 1 | 2 | MIT 协议独立第三方作者 | [查看档案](people/ffroliva.md) |
 | Flesymeb (Haoyang Yan) | [GitHub](https://github.com/Flesymeb) | [GitHub - Flesymeb/HarnessOfHarness: Multi-Day…](https://github.com/Flesymeb/HarnessOfHarness) +1 | 1 | 2 | 3 | 项目页归属账户 | [查看档案](people/Flesymeb%20%28Haoyang%20Yan%29.md) |
+| Frederick P. Brooks, Jr. | [高校学术主页](https://www.cs.unc.edu/~brooks/) | [No Silver Bullet — Essence and Accident in So…](https://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf) | 1 | 1 | 0 | 论文唯一作者，北卡罗来纳大学教堂山分校计算机科学教授。 | [查看档案](people/Frederick%20P.%20Brooks%2C%20Jr..md) |
 | Gergely Orosz | [YouTube](https://www.youtube.com/@pragmaticengineer) | [How Anthropic builds software in 2026 with Ka…](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) | 1 | 1 | 3 | The Pragmatic Engineer 创始人兼播客主持人 | [查看档案](people/Gergely%20Orosz.md) |
 | Grant Gurvis | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Grant%20Gurvis.md) |
 | Greg Isenberg | [YouTube](https://www.youtube.com/@GregIsenberg) | [\$100M ARR Founder: The Next Big AI Opportunit…](https://www.youtube.com/watch?v=st61aKW8P5A) | 1 | 1 | 2 | • Late Checkout CEO，曾创办5by与Islands。 • 5by售予StumbleUpon，Islands售予WeWork… | [查看档案](people/Greg%20Isenberg.md) |
@@ -409,6 +410,7 @@
 | Tectonic Defense | [News Media](https://www.tectonicdefense.com/) | [Arda Emerges from Stealth with \$232M for Auto…](https://www.tectonicdefense.com/arda-emerges-from-stealth-with-232m-for-automated-manufacturing/) | 1 | 1 | 3 | 报道美国防务工业软件、ArsenalOS 与制造自动化融资的一手行业媒体。 | [查看档案](labs/Tectonic%20Defense.md) |
 | The Economic Times | [web](https://economictimes.indiatimes.com/) | [AI startup Rocket in talks to raise \$40-50 mi…](https://economictimes.indiatimes.com/tech/funding/ai-startup-rocket-in-talks-to-raise-40-50-million-sources/articleshow/132055768.cms) | 1 | 1 | 3 | 首发 2026-06 Rocket 与 360 ONE Asset 估值 \$500M 融资谈判报道 | [查看档案](labs/The%20Economic%20Times.md) |
 | The Market Reporter | [News Media](https://www.themarketreporter.co.uk/) | [Bezos explores \$100 billion AI-driven manufac…](https://www.themarketreporter.co.uk/companies/news/1089242/bezos-explores-100-billion-ai-driven-manufacturing-fund-wsj-reports-1089242.html) | 1 | 1 | 3 | 留存《华尔街日报》关于 Jeff Bezos 探索设立 \$100B 制造业转型收购基金的公开报道摘要。 | [查看档案](labs/The%20Market%20Reporter.md) |
+| UNC-Chapel Hill Department of Computer Science | [高校院系主页](https://www.cs.unc.edu/) | [No Silver Bullet — Essence and Accident in So…](https://worrydream.com/refs/Brooks_1986_-_No_Silver_Bullet.pdf) | 1 | 1 | 0 | 软件工程研究与《没有银弹》论文产出单位。 | [查看档案](labs/UNC-Chapel%20Hill%20Department%20of%20Computer%20Science.md) |
 | University of Technology Sydney | [机构官网](https://www.uts.edu.au/) | [Replacing Large Language Models with Jev Deci…](https://arxiv.org/abs/2609.22753) | 1 | 1 | 1 | • 悉尼科技大学（UTS）工程研究团队，发布边缘计算低延迟 Jev 替代实证论文。 | [查看档案](labs/University%20of%20Technology%20Sydney.md) |
 | UploadVR | [News Media](https://www.uploadvr.com/) | [John Carmack Reminds Microsoft He'll Guarante…](https://www.uploadvr.com/john-carmack-reminds-microsoft-hell-guarantee-1-million-to-bring-team-beefs-ports-to-vr/) | 1 | 1 | 2 | — | [查看档案](labs/UploadVR.md) |
 

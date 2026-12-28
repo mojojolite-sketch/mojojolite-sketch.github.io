@@ -16,6 +16,7 @@ primary_topic: "模型与策略架构"
 topic_confidence: 0.9224
 doc_kind: "paper"
 research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "world_action_model", "system": "HWM-0 Unified World-Action Model", "entity": "Horizon Robotics", "mechanism": "冻结 Qwen3.5 2B 理解分支（2.213B）输出语义条件，Video DiT（4.083B）与 Action DiT（0.952B）组成双分支 MoT，经非对称注意力与模态对齐 RoPE 联合预测未来 8 帧（5 Hz）与 48 步动作（30 Hz）", "metric_or_tradeoff": "主干 7.248B（不含 0.705B VAE）；RoboDojo 40.89%、RoboCasa365 64.1%、DexJoCo-10 77.5%、HandsOn 43.0%", "source_url": "https://arxiv.org/abs/2612.24933v1"}, {"layer_id": "data_acquisition", "pattern_id": "human_egocentric_video", "system": "HWM-0 108.2K Hours Corpus", "entity": "Horizon Robotics", "mechanism": "汇集 98,904.64 小时第一视角人类视频（约 91%）、7,029.42 小时真机与 2,221.34 小时仿真，经多 VLM 标注与校验门生成 119.83M QA 与 26.84M 子任务片段", "metric_or_tradeoff": "总规模 108,155.40 小时、568.31 万回合、16,306 任务；扩充人类视频无需增加真机数据即可提升执行表现", "source_url": "https://arxiv.org/abs/2612.24933v1"}]
 ---
 

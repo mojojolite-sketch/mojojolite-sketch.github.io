@@ -12,8 +12,9 @@ trigger_url: "https://mp.weixin.qq.com/s/p_bCV5qMZBHbFX7Oe9XzTg"
 trigger_title: "伯克利发布Cléo：用编程智能体开发机器人策略｜45毫秒推理，真机能打冰球、装手电筒"
 user_comments: ""
 status: "processed_with_gaps"
-doc_kind: "engineering"
+doc_kind: "paper"
 research_lens: "tech_arch"
+origin_domain: "arxiv"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Cléo (Robot-Dev Agent)", "entity": "UC Berkeley / CMU / Magenta Labs", "mechanism": "开发期由 GPT-6 Astra 或 Claude Opus 5.5 搭建仿真、读取特权状态生成示范并经仿真/真机 DAgger 双循环蒸馏学生策略；部署期由 π0.5 或 Qwen3.6-35B-A3B+NAT 高频执行，Qwen3.8-27B 异步下发语言技能指令", "metric_or_tradeoff": "单卡 RTX 5090 推理约 45 ms（π0.5）/ 83 ms（Qwen3.6+NAT），技能决策约 140 ms；仿真单次抓取累计推理耗时 0.32–0.61 s 对比 Astra 直接控制 74.2 s；未见物体真机抓取 V1 至 V6 由 18.3% 升至 88.3%", "source_url": "https://cleo.blog/"}]
 ---
 

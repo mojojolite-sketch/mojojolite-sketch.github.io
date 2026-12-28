@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "research"
 research_lens: "tech_arch"
+origin_domain: "press"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "vla_autoregressive", "system": "Physical Intelligence π1", "entity": "Physical Intelligence", "mechanism": "以纯文本 Qwen3-8B 为基座从头预训练视觉编码器并将动作纳入原生多模态预训练，挂载 flow matching 动作/未来视频联合预测专家（非对称注意力掩码，推理跳过视频生成）与 Q/V 价值专家，分层输出 task 与 motion CoT 推理", "metric_or_tradeoff": "长程任务每小时成功 9.8 次对比现成 Qwen3-VL 基线 3.4 次；50% 进度任务时域达约 7 分钟（6m53s），较 π0.7（39s）提升超 10 倍", "source_url": "https://www.pi.website/blog/pi1"}]
 ---
 

@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "research"
 research_lens: "sector_macro"
+origin_domain: "x"
 ---
 
 <a id="digest-fbc5720b3d0f1055"></a>

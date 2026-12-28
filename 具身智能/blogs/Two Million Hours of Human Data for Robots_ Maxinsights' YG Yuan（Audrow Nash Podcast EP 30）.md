@@ -15,7 +15,8 @@ status: "processed_with_gaps"
 primary_topic: "数据采集与数据基建"
 topic_confidence: 0.909
 doc_kind: "dialogue"
-research_lens: "company_deal"
+research_lens: "tech_arch"
+origin_domain: "podcast"
 ---
 
 <a id="digest-868751b5bb0a4b0a"></a>

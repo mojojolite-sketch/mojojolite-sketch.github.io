@@ -14,7 +14,8 @@ status: "processed_with_gaps"
 primary_topic: "模型经济学与护城河"
 topic_confidence: 0.8851
 doc_kind: "dialogue"
-research_lens: "sector_macro"
+research_lens: "tech_arch"
+origin_domain: "press"
 ---
 
 <a id="digest-82c75472910fa63c"></a>

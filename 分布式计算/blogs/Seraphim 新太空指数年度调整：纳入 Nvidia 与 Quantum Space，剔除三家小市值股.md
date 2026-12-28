@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "轨道算力与商业航天"
 topic_confidence: 0.9684
-doc_kind: "research"
-research_lens: "sector_macro"
+doc_kind: "news"
+research_lens: "company_deal"
+origin_domain: "other"
 stack_claims: [{"layer_id": "capex_orbital_frontier", "pattern_id": "orbital_space_compute", "system": "Seraphim New Space Index (2026 Reconstitution)", "entity": "Seraphim Space", "mechanism": "以信念加权组合覆盖轨道算力、发射与雷达遥感，通过 10% SSIT 权重维持未上市太空科技敞口", "metric_or_tradeoff": "Quantum Space 权重 2.7%，Rocket Lab 与 Planet 提至 6%，ICEYE 穿透权重 5.3%；成分股 TTM 营收增速中位数 51%", "source_url": "https://seraphim.vc/news/seraphim-announces-the-annual-reconstitution-for-the-seraphim-new-space-index/"}]
 ---
 

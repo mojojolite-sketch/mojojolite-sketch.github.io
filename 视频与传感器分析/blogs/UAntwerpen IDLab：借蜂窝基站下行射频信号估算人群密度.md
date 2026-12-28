@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "news"
 research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-d2890ba1db5be8c7"></a>

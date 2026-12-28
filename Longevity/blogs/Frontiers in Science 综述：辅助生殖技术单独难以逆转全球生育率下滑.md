@@ -15,7 +15,8 @@ status: "processed"
 primary_topic: "其他/独立议题"
 topic_confidence: 0.9673
 doc_kind: "news"
-research_lens: "framework_bio"
+research_lens: "sector_macro"
+origin_domain: "journal"
 ---
 
 <a id="digest-30216c5f3684583b"></a>

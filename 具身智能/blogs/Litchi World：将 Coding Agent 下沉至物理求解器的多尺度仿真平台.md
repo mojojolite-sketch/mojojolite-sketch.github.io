@@ -16,6 +16,7 @@ primary_topic: "仿真与评测基准"
 topic_confidence: 0.9446
 doc_kind: "paper"
 research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-a73e51d5b55f5e80"></a>

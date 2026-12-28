@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 topic_confidence: 0.9752
-doc_kind: "research"
-research_lens: "sector_macro"
+doc_kind: "paper"
+research_lens: "framework_bio"
+origin_domain: "press"
 ---
 
 <a id="digest-5966d7064a8af34e"></a>

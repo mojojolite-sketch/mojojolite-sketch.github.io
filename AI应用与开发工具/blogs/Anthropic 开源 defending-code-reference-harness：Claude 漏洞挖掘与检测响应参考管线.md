@@ -17,6 +17,7 @@ secondary_topics: ["沙盒、推理与状态基建"]
 topic_confidence: 0.4738
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-06d7ac59395943b9"></a>

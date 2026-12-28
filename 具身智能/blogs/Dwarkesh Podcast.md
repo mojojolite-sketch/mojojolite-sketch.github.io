@@ -17,6 +17,7 @@ secondary_topics: ["模型与策略架构"]
 topic_confidence: 0.3971
 doc_kind: "dialogue"
 research_lens: "tech_arch"
+origin_domain: "podcast"
 ---
 
 <a id="digest-cb4ad5f5dcb9702c"></a>

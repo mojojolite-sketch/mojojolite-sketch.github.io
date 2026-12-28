@@ -15,6 +15,7 @@ primary_topic: "从头蛋白与分子设计"
 topic_confidence: 0.3822
 doc_kind: "news"
 research_lens: "company_deal"
+origin_domain: "other"
 ---
 
 <a id="digest-c350d14709c47828"></a>

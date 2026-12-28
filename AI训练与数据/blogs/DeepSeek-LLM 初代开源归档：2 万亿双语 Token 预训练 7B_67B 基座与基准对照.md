@@ -17,6 +17,7 @@ secondary_topics: ["架构、表征与缩放定律"]
 topic_confidence: 0.6732
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-7f841291ee58f9a1"></a>

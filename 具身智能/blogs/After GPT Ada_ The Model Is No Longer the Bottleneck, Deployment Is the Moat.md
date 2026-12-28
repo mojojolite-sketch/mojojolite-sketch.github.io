@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "工业落地与商业模式"
 topic_confidence: 0.7448
-doc_kind: "dialogue"
-research_lens: "tech_arch"
+doc_kind: "research"
+research_lens: "company_deal"
+origin_domain: "press"
 ---
 
 <a id="digest-46d758fb4fecd9f9"></a>

@@ -16,6 +16,7 @@ primary_topic: "模型与策略架构"
 topic_confidence: 0.9243
 doc_kind: "paper"
 research_lens: "tech_arch"
+origin_domain: "arxiv"
 ---
 
 <a id="digest-c968695cad4dbaed"></a>

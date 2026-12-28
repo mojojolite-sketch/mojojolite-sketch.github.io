@@ -13,8 +13,9 @@ user_comments: ""
 status: "processed"
 primary_topic: "供电、燃机与并网基建"
 topic_confidence: 0.9447
-doc_kind: "research"
+doc_kind: "news"
 research_lens: "sector_macro"
+origin_domain: "other"
 ---
 
 <a id="digest-0c4520de9ca873bb"></a>

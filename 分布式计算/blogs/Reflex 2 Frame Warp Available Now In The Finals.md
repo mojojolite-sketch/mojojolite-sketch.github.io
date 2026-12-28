@@ -15,6 +15,7 @@ primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.8003
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "official_blog"
 ---
 
 <a id="digest-c4843088634b91f4"></a>

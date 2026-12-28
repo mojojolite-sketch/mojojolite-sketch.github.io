@@ -16,6 +16,7 @@ primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9839
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "official_blog"
 stack_claims: [{"layer_id": "silicon_memory_arch", "pattern_id": "custom_asic_tpu", "system": "OpenAI Kernel Opt on Etched", "entity": "OpenAI", "mechanism": "仅输入未出现在训练数据中的 Etched 编程模型与架构文档，结合实测反馈闭环从零生成并自动调优 Gated MLA、Prefill/Decode 与 KDA 算子", "metric_or_tradeoff": "28 小时达 97% Roofline；Prefill +14.21%（30 小时）；Decode C=1/16/256 提速 27%/49%/116%", "source_url": "https://openai.com/index/faster-inference-with-etched"}]
 ---
 

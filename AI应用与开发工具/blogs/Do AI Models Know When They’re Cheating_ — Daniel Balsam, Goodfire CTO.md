@@ -16,6 +16,7 @@ secondary_topics: ["企业交付、评测与FDE治理"]
 topic_confidence: 0.426
 doc_kind: "dialogue"
 research_lens: "tech_arch"
+origin_domain: "other"
 ---
 
 <a id="digest-e09c5cd3bae228f4"></a>

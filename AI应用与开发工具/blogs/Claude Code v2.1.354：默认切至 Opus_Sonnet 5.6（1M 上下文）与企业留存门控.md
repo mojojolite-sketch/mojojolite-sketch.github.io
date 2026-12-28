@@ -16,6 +16,7 @@ primary_topic: "AI编程与多Agent协作"
 topic_confidence: 0.7826
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 ---
 
 <a id="digest-a6b373b5d4e6c952"></a>

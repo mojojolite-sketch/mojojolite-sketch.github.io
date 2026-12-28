@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：—
-- 关联账号与官方入口：—
+- 定位与说明：University of Alberta 教授、Amii 首席科学顾问公开学术网站
+- 关联账号与官方入口：
+  - official\_site（Richard S. Sutton）：[机构／作者主页](http://incompleteideas.net/) · 登记对象 `digest-publisher-6cd5caefadbe6c4f2399ed22` — University of Alberta 教授、Amii 首席科学顾问公开学术网站
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位
@@ -19,7 +20,18 @@
 - → Amii (Alberta Machine Intelligence Institute) · 任职 / 隶属 · Chief Scientific Advisor & Fellow（rule_verified/verified）
 
 
-## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）
+
+### 🖍️ 摘录与批注：《The Bitter Lesson：70 年 AI 史上算力缩放与通用元方法…》（1 条）
+
+关联文章：[《The Bitter Lesson：70 年 AI 史上算力缩放与通用元方法的底层规律》](../../blogs/The%20Bitter%20Lesson%EF%BC%9A70%20%E5%B9%B4%20AI%20%E5%8F%B2%E4%B8%8A%E7%AE%97%E5%8A%9B%E7%BC%A9%E6%94%BE%E4%B8%8E%E9%80%9A%E7%94%A8%E5%85%83%E6%96%B9%E6%B3%95%E7%9A%84%E5%BA%95%E5%B1%82%E8%A7%84%E5%BE%8B.md)
+
+- 作为 Convexity to Model Scaling（押注 AI 放大器、放弃易被算力/搜索绕过的 AI 瓶颈）与 Harness Decay 的底层元法则
+
+> 导读要点：观点：70 年 AI 史中借力算力持续缩放的通用方法长期大幅胜出；手工编码人类先验短期提效，长期触顶并阻碍突破。
+
+
+## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
 ### [@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)
 
@@ -29,8 +41,23 @@
 
 > Ineffable Intelligence, founded by ex-DeepMind scientist David Silver, raised a \$1.1B seed at a \$5.1B valuation to build AI “superlearners.” They are focused on reinforcement learning and systems that learn through trial and error, instead of depending mainly on human data.
 
+### [The Bitter Lesson：70 年 AI 史上算力缩放与通用元方法的底层规律](../../blogs/The%20Bitter%20Lesson%EF%BC%9A70%20%E5%B9%B4%20AI%20%E5%8F%B2%E4%B8%8A%E7%AE%97%E5%8A%9B%E7%BC%A9%E6%94%BE%E4%B8%8E%E9%80%9A%E7%94%A8%E5%85%83%E6%96%B9%E6%B3%95%E7%9A%84%E5%BA%95%E5%B1%82%E8%A7%84%E5%BE%8B.md)
 
-## 3. 研究问题与待核查争议（Questions & Open Debates）
+2019-03-13 · 来源：Rich Sutton · incompleteideas.net · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/The%20Bitter%20Lesson%EF%BC%9A70%20%E5%B9%B4%20AI%20%E5%8F%B2%E4%B8%8A%E7%AE%97%E5%8A%9B%E7%BC%A9%E6%94%BE%E4%B8%8E%E9%80%9A%E7%94%A8%E5%85%83%E6%96%B9%E6%B3%95%E7%9A%84%E5%BA%95%E5%B1%82%E8%A7%84%E5%BE%8B.md) · [微信原件](../../../../raw/00fcfbb531028621d0b24da8d77f05741496be587349a614c5fe7831ffee1613) · 固定版本 `digest-material-00fcfbb531028621d0b24da8d77f05741496be587349a614c5fe7831ffee1613@1`
+
+> and it is instructive to review some of the most prominent.
+
+> play a big role in the 1997 program that first beat a world champion).
+
+关联一手材料：
+
+- The Bitter Lesson（Richard S. Sutton）· [原站](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) · [本地原件](../../../../raw/00fcfbb531028621d0b24da8d77f05741496be587349a614c5fe7831ffee1613) · 版本 `digest-material-00fcfbb531028621d0b24da8d77f05741496be587349a614c5fe7831ffee1613@2`
+  > and it is instructive to review some of the most prominent. — 原文提取
+
+
+## 4. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
@@ -40,3 +67,4 @@
 - `not_disclosed`：Ineffable Intelligence 截至目前未公开任何模型权重、技术论文基准分数、Simulated Universes 仿真器架构规范，以及 Grace Blackwell / Vera Rubin 算力采购卡数与交付时间表。（关联：[《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)）
 
 - [《@wallstengine (Wall St Engine)：Ineffable Intelligence, founded by ex-DeepMind scientist David Silve》](../../blogs/%40wallstengine%20%28Wall%20St%20Engine%29%EF%BC%9AIneffable%20Intelligence%2C%20founded%20by%20ex-DeepMind%20scientist%20David%20Silve.md)：已从二次触发线索 @wallstengine (Wall St Engine) 推文穿透至六项上游一手/权威信源：Ineffable Intelligence 官网宣言与 David Silver 2026-01-15 创始人备忘录、Sequoia Capital 领投官宣（2026-04-27）、英国科学创新与技术部（DSIT）Sovereign AI 与 British Business Bank 联合投资公告（2026-04-27）、Ineffable 与 NVIDIA 联合工程合作公告（2026-05-13）、David Silver 与 Richard S. Sutton《Welcome to the Era of Experience》PDF 全文，以及 TechCrunch 转引 Wired 的交易金额报道。Goodwin 律所稿（403）与英国 Companies House（502）不可直读，已在 gaps 如实记录。
+- [《The Bitter Lesson：70 年 AI 史上算力缩放与通用元方法的底层规律》](../../blogs/The%20Bitter%20Lesson%EF%BC%9A70%20%E5%B9%B4%20AI%20%E5%8F%B2%E4%B8%8A%E7%AE%97%E5%8A%9B%E7%BC%A9%E6%94%BE%E4%B8%8E%E9%80%9A%E7%94%A8%E5%85%83%E6%96%B9%E6%B3%95%E7%9A%84%E5%BA%95%E5%B1%82%E8%A7%84%E5%BE%8B.md)：《The Bitter Lesson》构成两项框架的直接历史公理：1）Convexity to Model Scaling 对应只投资随 search 与 learning 算力上升自动增值的元层（环境、奖励、验证数据），避开试图取代搜索的短期领域先验；2）Harness Decay 解释了为弥补当前模型缺陷而堆砌的厚重提示词补丁与手工状态机为何会在下一代算力跃升时快速贬值并增加迁移阻力。

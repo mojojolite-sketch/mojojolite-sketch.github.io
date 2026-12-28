@@ -16,6 +16,7 @@ primary_topic: "芯片、算子与光互连"
 topic_confidence: 0.9733
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "kernel_inference_serving", "pattern_id": "custom_low_precision_kernel", "system": "deepseek-ai/TileKernels", "entity": "DeepSeek（深度求索）", "mechanism": "用 TileLang 实现 MoE 路由、Engram 门控、FP8/FP4 融合量化与 mHC 算子，运行时自动切换 CUDA（SM90/SM100）与华为 Ascend 950 NPU 后端并保持同一 Python API", "metric_or_tradeoff": "MIT 开源，2.1k Stars / 255 Forks；需 Python>=3.12、CUDA>=13.1 或 CANN>=9.3.0，README 未披露具体基准数据表", "source_url": "https://github.com/deepseek-ai/TileKernels"}]
 ---
 

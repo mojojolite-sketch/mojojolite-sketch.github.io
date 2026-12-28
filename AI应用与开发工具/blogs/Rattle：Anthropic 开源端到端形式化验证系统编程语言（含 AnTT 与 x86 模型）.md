@@ -14,6 +14,7 @@ user_comments: ""
 status: "processed_with_gaps"
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "verification_gate", "pattern_id": "deterministic_ci_test_gate", "system": "Rattle / AnTT / x86-model", "entity": "Anthropic", "mechanism": "在类 Rust 语言的 MIR 中间表示上赋予形式化语义，用 AnTT 书写 requires/ensures 合约并生成机器码语义保持证明，终点落在 Lean/AnTT 的 x86 与 Linux 形式化模型", "metric_or_tradeoff": "目标 Debug 编译快于 Rust 10 倍且增量 <100 ms，初步测试 zlib 解压为 libdeflate 的 1.5 倍；当前仅支持无 glibc 的 x86-64 Linux，不作生产使用", "source_url": "https://github.com/anthropics/rattle"}]
 ---
 

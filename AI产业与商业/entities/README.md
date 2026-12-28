@@ -6,8 +6,8 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 60 | 50 | 45 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 87 | 125 | 100 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 63 | 51 | 46 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 88 | 125 | 101 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 24 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 32 | 36 | 26 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -104,6 +104,7 @@
 | Audrow Nash | [x](https://x.com/audrow) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | Audrow Nash 官方 X 账号。 | [查看档案](people/Audrow%20Nash.md) |
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) +1 | 1 | 2 | 1 | Phys. Rev. Lett. 132, 181901 同源预印本归档 | [查看档案](people/BESIII%20Collaboration.md) |
 | Bill Ackman | [X](https://x.com/BillAckman) | [Elon Musk, Bill Ackman back NVIDIA chief Huan…](https://www.socialnews.xyz/2026/11/08/elon-musk-bill-ackman-back-nvidia-chief-huang-amid-controversy/) | 1 | 1 | 3 | Pershing Square Capital Management 创始人兼 CEO，2026-11-08 在 X 发文声援 Jensen… | [查看档案](people/Bill%20Ackman.md) |
+| Bill Gates | — | 待补 | 1 | 0 | 0 | — | [查看档案](people/Bill%20Gates.md) |
 | Brian McCullough | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Brian%20McCullough.md) |
 | Carl Icahn | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Carl%20Icahn.md) |
 | Carl Pei | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Carl%20Pei.md) |
@@ -121,6 +122,8 @@
 | Jeff Pu | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Jeff%20Pu.md) |
 | Jensen Huang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Jensen%20Huang.md) |
 | Joe Roberts | [作者独立网站](https://josephjcroberts.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • 美国特殊情境投资者，长文合著者。 • 文章提出AI时代Commanding Heights框架。 • 聚焦稀缺节点如何捕获智能扩散收益。 | [查看档案](people/Joe%20Roberts.md) |
+| Joel on Software | [个人专栏站](https://www.joelonsoftware.com/) | [Strategy Letter V](https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/) | 1 | 1 | 0 | 软件商业与产品战略评论站，刊载 Strategy Letter 系列。 | [查看档案](people/Joel%20on%20Software.md) |
+| Joel Spolsky | [作者主页](https://www.joelonsoftware.com/about-me/) | [Strategy Letter V](https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/) | 1 | 1 | 0 | Joel on Software 作者，前微软 Excel 团队成员。 | [查看档案](people/Joel%20Spolsky.md) |
 | John Carmack | [X](https://x.com/ID_AA_Carmack) | [John Carmack (@ID\_AA\_Carmack) post on motivat…](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) | 1 | 1 | 2 | Keen Technologies 创始人，前 Oculus VR CTO、Meta Consulting CTO 及 id Softwar… | [查看档案](people/John%20Carmack.md) |
 | Mark Scott | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Scott%2C+Mark) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Mark%20Scott.md) |
 | Mark Zuckerberg | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Mark%20Zuckerberg.md) |
@@ -207,6 +210,7 @@
 | mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [冷却芯片防翘曲不妨学习Cerebras多打孔](https://mp.weixin.qq.com/s/jZfsSvMumN_gOdLz8ZCpOw) +1 | 2 | 2 | 2 | — | [查看档案](companies/mp.weixin.qq.com.md) |
 | Nature | [Academic Journal](https://www.nature.com/) | [This physicist found incredibly rare ‘gluebal…](https://www.nature.com/articles/d41586-026-03732-6) | 1 | 1 | 1 | Nature 主站 | [查看档案](companies/Nature.md) |
 | Navan | [Official Site](https://navan.com/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) | 1 | 1 | 2 | — | [查看档案](companies/Navan.md) |
+| Netscape | — | 待补 | 1 | 0 | 0 | — | [查看档案](companies/Netscape.md) |
 | NeXT | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/NeXT.md) |
 | Nothing | [Official Site](https://nothing.tech/) | [Taking On Apple & Building a Cult Following \|…](https://www.davidsenra.com/episode/carl-pei) | 2 | 1 | 2 | Nothing 与 CMF 产品发布主入口 | [查看档案](companies/Nothing.md) |
 | Novi Space, Inc. | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Novi%20Space%2C%20Inc..md) |

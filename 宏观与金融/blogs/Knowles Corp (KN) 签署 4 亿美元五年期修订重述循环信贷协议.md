@@ -16,6 +16,7 @@ primary_topic: "其他/独立议题"
 topic_confidence: 0.6922
 doc_kind: "filing"
 research_lens: "company_deal"
+origin_domain: "sec"
 ---
 
 <a id="digest-1e00922fd38c5353"></a>

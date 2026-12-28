@@ -15,6 +15,7 @@ primary_topic: "能力评测与基准缺口"
 topic_confidence: 0.8127
 doc_kind: "engineering"
 research_lens: "tech_arch"
+origin_domain: "github"
 stack_claims: [{"layer_id": "evaluation_contamination", "pattern_id": "occupational_real_bench", "system": "Formal Conjectures", "entity": "Google DeepMind", "mechanism": "在 Lean 4 与 mathlib 生态中仅形式化开放猜想陈述（不含证明），并通过 bench-v{N}-lean4.{X}.{Y} 不可变快照与 AlphaProof 周期性排查错误形式化（misformalization）", "metric_or_tradeoff": "仅覆盖陈述使基准贴近真实数学发现，但缺乏证明检验容易混入细微表述偏差，需人工评审与版本递增（修正进入 v{N+1}）兜底", "source_url": "https://github.com/google-deepmind/formal-conjectures"}]
 ---
 

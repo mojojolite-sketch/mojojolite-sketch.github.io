@@ -15,7 +15,8 @@ status: "processed_with_gaps"
 primary_topic: "其他/独立议题"
 topic_confidence: 0.6804
 doc_kind: "news"
-research_lens: "sector_macro"
+research_lens: "tech_arch"
+origin_domain: "press"
 ---
 
 <a id="digest-5d866c2ee0fff5a3"></a>

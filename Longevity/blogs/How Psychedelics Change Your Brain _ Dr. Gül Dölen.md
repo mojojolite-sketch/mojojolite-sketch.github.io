@@ -15,6 +15,7 @@ primary_topic: "其他/独立议题"
 topic_confidence: 0.9385
 doc_kind: "dialogue"
 research_lens: "framework_bio"
+origin_domain: "podcast"
 ---
 
 <a id="digest-d7312496fef2b3cf"></a>

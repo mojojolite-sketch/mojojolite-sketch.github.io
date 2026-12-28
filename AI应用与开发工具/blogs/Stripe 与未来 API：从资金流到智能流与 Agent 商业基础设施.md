@@ -14,8 +14,9 @@ user_comments: ""
 status: "processed_with_gaps"
 primary_topic: "创始人与产品增长"
 topic_confidence: 0.654
-doc_kind: "research"
+doc_kind: "dialogue"
 research_lens: "company_deal"
+origin_domain: "podcast"
 stack_claims: [{"layer_id": "model_inference_routing", "pattern_id": "api_native_advisor", "system": "Stripe Intelligence Stack", "entity": "Stripe", "mechanism": "以统一 API 聚合 OpenRouter 多模型路由、Metronome 实时 Token 计量、Radar 试用风控与 Stripe Projects 终端开通，为开发者与 Agent 提供工程化确定性", "metric_or_tradeoff": "OpenRouter 约 800 万用户（10 月 Token 环比 +37%）；Radar 检测率从 59% 提至 97%，ElevenLabs 日拦约 2,000 次滥用试用", "source_url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future"}]
 ---
 

@@ -15,6 +15,7 @@ primary_topic: "架构、表征与缩放定律"
 topic_confidence: 0.7946
 doc_kind: "research"
 research_lens: "tech_arch"
+origin_domain: "x"
 ---
 
 <a id="digest-f69c0ab161198992"></a>

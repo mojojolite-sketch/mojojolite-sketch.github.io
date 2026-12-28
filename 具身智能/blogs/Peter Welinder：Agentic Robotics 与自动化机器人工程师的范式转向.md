@@ -16,6 +16,7 @@ primary_topic: "模型与策略架构"
 topic_confidence: 0.9272
 doc_kind: "research"
 research_lens: "tech_arch"
+origin_domain: "x"
 stack_claims: [{"layer_id": "policy_architecture", "pattern_id": "hierarchical_fast_slow", "system": "Agentic Robotics（LLM 现场编写经典控制栈）", "entity": "OpenAI", "mechanism": "LLM 接入机器人相机、传感器与控制接口，将操作任务转为编程问题，现场编写经典计算机视觉算法、运动规划器与底层控制器，并执行观测-调试-迭代循环。", "metric_or_tradeoff": "原帖未披露定量成功率；指出免单任务训练样本，当前三大短板为速度、成本与可靠性。", "source_url": "https://x.com/npew/status/2136595923979604240"}]
 ---
 
