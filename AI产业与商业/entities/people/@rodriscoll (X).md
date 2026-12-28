@@ -9,24 +9,28 @@
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
-### Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards
+### [Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards](../../blogs/Best%20Founder%2C%20Best%20Investor%2C%20Biggest%20Comeback%20%26%20Surprise%20of%20the%20Year%20_%20The%202026%20Startup%20Awards.md)
 
-2026-12-22 · 来源：20VC · 状态：有来源缺口
+2026-12-22 · 来源：20VC (Harry Stebbings, Jason Lemkin, Rory O'Driscoll) · 状态：有来源缺口
 
-原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/watch?v=utTTa5vPlrw) · [本地原件](../../../../raw/c299828c9f99a06ee894d1ed19e99aacd731339d71ff68c018b33bb81148e642) · 固定版本 `digest-material-c299828c9f99a06ee894d1ed19e99aacd731339d71ff68c018b33bb81148e642@1`
+[单篇导读（blogs/）](../../blogs/Best%20Founder%2C%20Best%20Investor%2C%20Biggest%20Comeback%20%26%20Surprise%20of%20the%20Year%20_%20The%202026%20Startup%20Awards.md) · [微信原件](../../../../raw/42c34c766c736f28f13e52e39da218b1f779ada3eae545c191a173ea806d3959) · 固定版本 `digest-material-42c34c766c736f28f13e52e39da218b1f779ada3eae545c191a173ea806d3959@1`
 
-> 【信源巡检核心摘要】 Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more.
+> \[00:00\] Harry: This is 20VC and what a year it has been! We sit down with the godfather of SaaS, Mr. Jason Lemkin, and the one and only Mr. Rory O'Driscoll, to review the year that was 2026.
+
+> \[00:36\] Harry: Boys, we are going to do a show like no other today.
 
 关联一手材料：
 
-- Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards（20VC）· [原站](https://www.youtube.com/watch?v=utTTa5vPlrw) · [本地原件](../../../../raw/c299828c9f99a06ee894d1ed19e99aacd731339d71ff68c018b33bb81148e642) · 版本 `digest-material-c299828c9f99a06ee894d1ed19e99aacd731339d71ff68c018b33bb81148e642@1`
-  > 【信源巡检核心摘要】 Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. — 原文提取
+- Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards（20VC）· [原站](https://www.youtube.com/watch?v=utTTa5vPlrw) · [本地原件](../../../../raw/42c34c766c736f28f13e52e39da218b1f779ada3eae545c191a173ea806d3959) · 版本 `digest-material-42c34c766c736f28f13e52e39da218b1f779ada3eae545c191a173ea806d3959@1`
+  > \[00:00\] Harry: This is 20VC and what a year it has been! We sit down with the godfather of SaaS, Mr. Jason Lemkin, and the one and only Mr. Rory O'Driscoll, to review the year that was 2026. — 原文提取
 
 
 ## 2. 研究问题与待核查争议（Questions & Open Debates）
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
-- `unavailable`：日报收录自动抓取完整正文/播客逐字稿未成功（podcast\_transcript\_unavailable (0 chars; tier2\_youtube\_captions:no\_captions\_available; tier3\_youtube\_audio\_asr:CalledProcessError:Command '\['yt-dlp', '--no-playlist', '-f', 'bestaudio\[filesize\<120M\]/bestaudio',)），当前仅保留 RSS 摘要，待深度处理补抓全文或逐字稿 [线索](https://www.youtube.com/watch?v=utTTa5vPlrw)（关联：《Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards》）
+- `unavailable`：当前缓存逐字稿止于 \[52:38\]「道歉奖」部分，节目后续的 2027 年预测（Predictions for 2027）段落未收录于逐字稿。（关联：[《Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards》](../../blogs/Best%20Founder%2C%20Best%20Investor%2C%20Biggest%20Comeback%20%26%20Surprise%20of%20the%20Year%20_%20The%202026%20Startup%20Awards.md)）
+- `pending_verification`：播客中多处估值、收入与股价波动（如 Higgsfield USD 1.5B vs USD 2B、Nvidia/黄仁勋绯闻致股价下跌 50%、Scale 交易 USD 14B–28B）为嘉宾口头陈述，尚未逐条交叉核验法定披露。（关联：[《Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards》](../../blogs/Best%20Founder%2C%20Best%20Investor%2C%20Biggest%20Comeback%20%26%20Surprise%20of%20the%20Year%20_%20The%202026%20Startup%20Awards.md)）
+- `unverified_claim`：实体关系入库跳过 (Alex Karp --affiliated\_with--\> Palantir)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards》](../../blogs/Best%20Founder%2C%20Best%20Investor%2C%20Biggest%20Comeback%20%26%20Surprise%20of%20the%20Year%20_%20The%202026%20Startup%20Awards.md)）
 
-- 《Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards》：Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Rory O’Driscoll is a General Partner @ Scale where he has led investments in category leaders …
+- [《Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards》](../../blogs/Best%20Founder%2C%20Best%20Investor%2C%20Biggest%20Comeback%20%26%20Surprise%20of%20the%20Year%20_%20The%202026%20Startup%20Awards.md)：基于 24,835 字完整 YouTube 逐字稿精编，还原全部奖项提名、财务/估值数字、反面论据与口头估算边界，并标注逐字稿止于道歉奖、未收录 2027 预测段。

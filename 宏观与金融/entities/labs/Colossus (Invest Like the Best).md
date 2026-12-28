@@ -9,7 +9,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Patrick O'Shaughnessy · 创立（rule_verified/verified）
+- ← [Patrick O'Shaughnessy](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/people/Patrick%20O%27Shaughnessy.md) · 创立（rule_verified/verified）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

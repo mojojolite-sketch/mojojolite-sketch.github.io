@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 63 | 51 | 46 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 88 | 125 | 101 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
-| [💰 基金与投资机构 (Funds)](#funds) | 8 | 24 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 32 | 36 | 26 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [👤 个人与学者 (People)](#people) | 65 | 51 | 47 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 82 | 119 | 96 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 37 | 27 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -18,9 +18,6 @@
 | 主体名称 | 平台与入口 | 档案入口 |
 | --- | --- | --- |
 | @arampell (X) | [X](https://x.com/arampell) | [查看档案](companies/%40arampell%20%28X%29.md) |
-| @AurelionRsch (X) | [X](https://x.com/AurelionRsch) | [查看档案](companies/%40AurelionRsch%20%28X%29.md) |
-| @JackFarley96 (X) | [X](https://x.com/JackFarley96) | [查看档案](companies/%40JackFarley96%20%28X%29.md) |
-| @KevinWSHPod (X) | [X](https://x.com/KevinWSHPod) | [查看档案](companies/%40KevinWSHPod%20%28X%29.md) |
 | a16z (@a16z) | [Simplecast](https://a16z.simplecast.com/) | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | a16z (@a16z) | [X](https://x.com/a16z) | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [查看档案](labs/a16z%20YouTube.md) |
@@ -34,7 +31,6 @@
 | Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | BESIII Collaboration | [arXiv](https://arxiv.org/search/hep-ex?searchtype=author&query=BESIII+Collaboration) | [查看档案](people/BESIII%20Collaboration.md) |
 | Bessemer Venture Partners | [VC Official Site](https://www.bvp.com/) | [查看档案](companies/Bessemer%20Venture%20Partners.md) |
-| Best Partners TV | [youtube](https://www.youtube.com/channel/UCGWYKICLOE8Wxy7q3eYXmPA) | [查看档案](companies/Best%20Partners%20TV.md) |
 | Bureau of Industry and Security | [美国政府官网](https://www.bis.gov/) | [查看档案](companies/Bureau%20of%20Industry%20and%20Security.md) |
 | CISA | [website](https://www.cisa.gov/) | [查看档案](labs/CISA.md) |
 | Cong-Feng Qiao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Qiao%2C+Cong-Feng) | [查看档案](people/Cong-Feng%20Qiao.md) |
@@ -48,7 +44,6 @@
 | Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
 | Instinct | [Official Website](https://instinct.com/) | [查看档案](companies/Instinct.md) |
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
-| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
@@ -73,7 +68,6 @@
 | Stripe | [Official Website](https://stripe.com/) | [查看档案](companies/Stripe.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [查看档案](labs/The%20Midas%20Project.md) |
 | The MisAnthropic Statement | [website](https://misanthropicstatement.com/) | [查看档案](labs/The%20MisAnthropic%20Statement.md) |
-| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [查看档案](companies/The%20Monetary%20Matters%20Network.md) |
 | Will DePue | [website](https://willdepue.net/) | [查看档案](people/Will%20DePue.md) |
 | Will DePue | [x](https://x.com/willdepue) | [查看档案](people/Will%20DePue.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [查看档案](companies/Work%20365.md) |
@@ -81,7 +75,6 @@
 | XVC 官方网站 | [website](https://www.xvc.com/) | [查看档案](companies/XVC%20%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99.md) |
 | XVC 知乎专栏 | [zhihu](https://zhuanlan.zhihu.com/xvcfund) | [查看档案](companies/XVC%20%E7%9F%A5%E4%B9%8E%E4%B8%93%E6%A0%8F.md) |
 | 具身阿尔法 | [wechat](https://mp.weixin.qq.com/) | [查看档案](companies/%E5%85%B7%E8%BA%AB%E9%98%BF%E5%B0%94%E6%B3%95.md) |
-| 白呀白Talk | [youtube](https://www.youtube.com/channel/UCjEqklvNFQYeqUPEmLY30jg) | [查看档案](companies/%E7%99%BD%E5%91%80%E7%99%BDTalk.md) |
 
 <a id="people"></a>
 ## 👤 个人与学者 (People)
@@ -93,9 +86,10 @@
 | @brianmcc (X) | [X](https://x.com/brianmcc) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) | 1 | 1 | 1 | Brian McCullough（《How the Internet Happened》作者） | [查看档案](people/%40brianmcc%20%28X%29.md) |
 | @cdixon (X) | [X](https://x.com/cdixon) | [Replay: How the Internet Happened \| Chris Dix…](https://a16z.simplecast.com/episodes/replay-how-the-internet-happened-chris-dixon-brian-mccullough-2018-k0AHBjvt) +1 | 1 | 2 | 1 | Chris Dixon（a16z General Partner / Managing Partner） | [查看档案](people/%40cdixon%20%28X%29.md) |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) +2 | 3 | 3 | 3 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
-| @harrystebbings (X) | [X](https://x.com/harrystebbings) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 1 | — | [查看档案](people/%40harrystebbings%20%28X%29.md) |
-| @LeoPTrudel (X) | [X](https://x.com/LeoPTrudel) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 1 | — | [查看档案](people/%40LeoPTrudel%20%28X%29.md) |
-| @rodriscoll (X) | [X](https://x.com/rodriscoll) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 1 | — | [查看档案](people/%40rodriscoll%20%28X%29.md) |
+| @harrystebbings (X) | [X](https://x.com/harrystebbings) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 3 | — | [查看档案](people/%40harrystebbings%20%28X%29.md) |
+| @JackFarley96 (X) | [X](https://x.com/JackFarley96) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 2 | — | [查看档案](people/%40JackFarley96%20%28X%29.md) |
+| @LeoPTrudel (X) | [X](https://x.com/LeoPTrudel) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 2 | — | [查看档案](people/%40LeoPTrudel%20%28X%29.md) |
+| @rodriscoll (X) | [X](https://x.com/rodriscoll) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 3 | — | [查看档案](people/%40rodriscoll%20%28X%29.md) |
 | Alex Heath | [podcast](https://sources.news/)、[youtube](https://www.youtube.com/@sourcespod)、[X](https://x.com/alexeheath)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex)、[youtube](https://www.youtube.com/@alexeheath) | [Tobi Lütke on the AI agent revolution and fut…](https://sources.news/p/tobi-lutke-shopify-ai-agents) +16 | 13 | 17 | 23 | 发布完整访谈视频与短视频切片 Silicon Valley 科技记者与 Sources 创始人 | [查看档案](people/Alex%20Heath.md) |
 | Alexandr Wang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Alfred Lin | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Alfred%20Lin.md) |
@@ -118,7 +112,7 @@
 | Egon Durban | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Egon%20Durban.md) |
 | Import AI (Jack Clark) | [website](https://jack-clark.net/) | [Import AI 482: Huawei kernel benchmarks; airb…](https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/) | 1 | 1 | 0 | Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站 | [查看档案](people/Import%20AI%20%28Jack%20Clark%29.md) |
 | Ivan Makarov | [website](https://a16z.com/author/ivan-makarov/) | [Whose Revenue Is It? Tokens, Credits and Reve…](https://www.a16z.news/p/whose-revenue-is-it-tokens-credits) | 1 | 1 | 1 | Partner, Portfolio Finance at a16z | [查看档案](people/Ivan%20Makarov.md) |
-| Jason Lemkin | [X](https://x.com/jasonlk) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 1 | — | [查看档案](people/Jason%20Lemkin.md) |
+| Jason Lemkin | [X](https://x.com/jasonlk) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 3 | — | [查看档案](people/Jason%20Lemkin.md) |
 | Jeff Pu | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Jeff%20Pu.md) |
 | Jensen Huang | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Jensen%20Huang.md) |
 | Joe Roberts | [作者独立网站](https://josephjcroberts.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • 美国特殊情境投资者，长文合著者。 • 文章提出AI时代Commanding Heights框架。 • 聚焦稀缺节点如何捕获智能扩散收益。 | [查看档案](people/Joe%20Roberts.md) |
@@ -135,6 +129,7 @@
 | Nikesh Arora | [x](https://x.com/nikesharora) | [How to Win Deals & Grow a \$250B Business \| Ni…](https://www.davidsenra.com/episode/nikesh-arora) | 1 | 1 | 3 | Palo Alto Networks 董事长兼 CEO 本人公开言论入口 | [查看档案](people/Nikesh%20Arora.md) |
 | Noah Shinn | [X](https://x.com/noahrshinn)、[Official Website](https://noahshinn.com/)、[GitHub](https://github.com/noahshinn) | [The \$10B AI Assistant Challenging Meta, OpenA…](https://www.davidsenra.com/episode/noah-shinn) +1 | 1 | 2 | 3 | 单集页嘉宾关注入口 含教育、Sierra 履历与发表论文列表 Reflexion 等项目仓库 | [查看档案](people/Noah%20Shinn.md) |
 | Olivia Moore | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Moore%2C+Olivia) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) | 2 | 1 | 10 | — | [查看档案](people/Olivia%20Moore.md) |
+| Patrick O'Shaughnessy | — | 待补 | 1 | 0 | 0 | — | [查看档案](people/Patrick%20O%27Shaughnessy.md) |
 | Sabrina Halper | [website](https://www.sabrinahalper.com/)、[youtube](https://www.youtube.com/@SabrinaHalper) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) | 1 | 1 | 5 | 科技投资人与播客主持人 Sabrina Halper Sabrina Halper 播客视频官方发布频道 | [查看档案](people/Sabrina%20Halper.md) |
 | Sam Altman | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Altman%2C+Sam)、[X](https://x.com/sama) | [OpenAI begins testing Private Inference for b…](https://x.com/sama/status/2125638790593274259) | 1 | 1 | 1 | 发布 Private Inference 测试公告的一手账号 | [查看档案](people/Sam%20Altman.md) |
 | Scott Searle | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Searle%2C+Scott) | [Airship AI Announces \$29.0M of Firm Fixed Pri…](https://ir.airship.ai/news-events/press-releases/detail/52/airship-ai-reports-third-quarter-2026-financial-results) | 1 | 1 | 2 | — | [查看档案](people/Scott%20Searle.md) |
@@ -150,7 +145,7 @@
 | Will DePue | [x](https://x.com/willdepue)、[website](https://willdepue.net/) | [Inside the intelligence explosion — Will DePu…](https://podcasts.apple.com/us/podcast/inside-the-intelligence-explosion-will-depue/id1627753991?i=1000804694361) +1 | 1 | 2 | 5 | 前 OpenAI 研究员（Sora、GPT-5 后训练），Macrogrants 发起人 前 OpenAI 研究员，Macrogrants … | [查看档案](people/Will%20DePue.md) |
 | Will Manidis | [作者独立网站](https://willmanidis.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力… | [查看档案](people/Will%20Manidis.md) |
 | Yuguang (YG) Yuan | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Yuguang%20%28YG%29%20Yuan.md) |
-| 海伦子Hellen (@peng\_hellen) | [X](https://x.com/peng_hellen) | [一扇门被打开-星舰16飞精彩回顾](https://www.youtube.com/watch?v=WTL03n9_Cew) | 1 | 1 | 1 | — | [查看档案](people/%E6%B5%B7%E4%BC%A6%E5%AD%90Hellen%20%28%40peng_hellen%29.md) |
+| 海伦子Hellen (@hailunzihellen) | [YouTube](https://www.youtube.com/@hailunzihellen) | [一扇门被打开-星舰16飞精彩回顾](https://www.youtube.com/watch?v=WTL03n9_Cew) | 1 | 1 | 1 | — | [查看档案](people/%E6%B5%B7%E4%BC%A6%E5%AD%90Hellen%20%28%40hailunzihellen%29.md) |
 | 金山（Shan Jin） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%87%91%E5%B1%B1%EF%BC%88Shan%20Jin%EF%BC%89.md) |
 | 黄燕萍（Yanping Huang） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%BB%84%E7%87%95%E8%90%8D%EF%BC%88Yanping%20Huang%EF%BC%89.md) |
 
@@ -162,9 +157,6 @@
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @arampell (X) | [X](https://x.com/arampell) | [REPLAY: The Story of Apple Pay \| Jennifer Bai…](https://a16z.simplecast.com/episodes/replay-the-story-of-apple-pay-jennifer-bailey-2024-0WemB8oE) | 1 | 1 | 1 | — | [查看档案](companies/%40arampell%20%28X%29.md) |
-| @AurelionRsch (X) | [X](https://x.com/AurelionRsch) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 1 | — | [查看档案](companies/%40AurelionRsch%20%28X%29.md) |
-| @JackFarley96 (X) | [X](https://x.com/JackFarley96) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 1 | — | [查看档案](companies/%40JackFarley96%20%28X%29.md) |
-| @KevinWSHPod (X) | [X](https://x.com/KevinWSHPod) | [Arthur Hayes: Crypto Is About to Have One Las…](https://www.youtube.com/watch?v=oh9pv8spCCI) | 1 | 1 | 1 | — | [查看档案](companies/%40KevinWSHPod%20%28X%29.md) |
 | a16z (@a16z) | [Simplecast](https://a16z.simplecast.com/)、[X](https://x.com/a16z) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) +2 | 3 | 3 | 4 | Andreessen Horowitz 官方社交媒体分发账号。 | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | Airship AI | [Official IR](https://ir.airship.ai/)、[Official Site](https://airship.ai/) | [Airship AI Holdings, Inc. Form 10-Q for the Q…](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm) +2 | 1 | 3 | 2 | NASDAQ: AISP官方IR新闻稿发布源 公司主体官网 | [查看档案](companies/Airship%20AI.md) |
 | Airtable | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Airtable.md) |
@@ -178,12 +170,12 @@
 | Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 5 | 前 Open Robotics 工程师、ROS 2 Humble 发布负责人 Audrow Nash 个人播客官方网站。 | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
 | Bending Spoons | [web](https://bendingspoons.com/)、[Official IR](https://bendingspoons.com/investors)、[web](https://investors.bendingspoons.com/) | [Bending Spoons S.p.A. (NASDAQ: BSP) SEC Form …](https://www.sec.gov/edgar/browse/?CIK=0002004711) +7 | 6 | 8 | 14 | SEC CIK 0002004711 / NASDAQ: BSP | [查看档案](companies/Bending%20Spoons.md) |
 | Bessemer Venture Partners | [VC Official Site](https://www.bvp.com/) | [Investing in fal: the generative media compan…](https://www.bvp.com/atlas/investing-in-fal-the-generative-media-company) | 1 | 1 | 2 | 领投 Fal \$1.3B Series F，合伙人 Talia Goldberg 加入 Fal 董事会 | [查看档案](companies/Bessemer%20Venture%20Partners.md) |
-| Best Partners TV | [youtube](https://www.youtube.com/channel/UCGWYKICLOE8Wxy7q3eYXmPA) | [DeepSeek开源分布式文件系统​3FS \| 镇店之宝 \| vnext \| KV Cac…](https://www.youtube.com/watch?v=z96B6WoEELo) | 1 | 1 | 1 | — | [查看档案](companies/Best%20Partners%20TV.md) |
 | BidClub | [Web](https://bidclub.ai/) | [A Conversation with Jensen Huang: Rebuilding …](https://bidclub.ai/dl/conversation-jensen-huang-rebuilding-trust-throu/transcript.md) | 1 | 1 | 1 | 提供完整英文 Markdown 转写文本。 | [查看档案](companies/BidClub.md) |
 | Bureau of Industry and Security | [美国政府官网](https://www.bis.gov/) | [Addressing Remote Access to Advanced Semicond…](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) | 1 | 1 | 3 | — | [查看档案](companies/Bureau%20of%20Industry%20and%20Security.md) |
 | Chronosphere | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Chronosphere.md) |
+| Colossus | — | 待补 | 1 | 0 | 0 | — | [查看档案](companies/Colossus.md) |
 | CyberArk | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/CyberArk.md) |
-| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/)、[GitHub](https://github.com/deepseek-ai) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) +1 | 2 | 2 | 4 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
+| DeepSeek（深度求索） | [Official Website](https://www.deepseek.com/) | [Monolith Management (SEC CIK 0001931557)、中基协 …](https://www.sec.gov/edgar/browse/?CIK=0001931557) | 1 | 1 | 3 | — | [查看档案](companies/DeepSeek%EF%BC%88%E6%B7%B1%E5%BA%A6%E6%B1%82%E7%B4%A2%EF%BC%89.md) |
 | eBay | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/eBay.md) |
 | Einsia AI | [官网](https://einsia.ai/) | [InsightPro: Condensed Domain Knowledge as a F…](https://arxiv.org/abs/2611.40962) | 1 | 1 | 3 | 受访者杨凯森所在实验室 | [查看档案](companies/Einsia%20AI.md) |
 | Elbit Systems | — | 待补 | 1 | 0 | 1 | — | [查看档案](companies/Elbit%20Systems.md) |
@@ -201,7 +193,6 @@
 | IDC | [Official Site](https://www.idc.com/) | [IDC：半年出货 2.5 万台，同比增长432.1%：全球人形机器人商业化探索持续升温](https://www.idc.com/resource-center/blog/%E5%8D%8A%E5%B9%B4%E5%87%BA%E8%B4%A7-2-5-%E4%B8%87%E5%8F%B0%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF432-1%EF%BC%9A%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A/) | 1 | 1 | 2 | 市场研究与咨询机构 | [查看档案](companies/IDC.md) |
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [a16z Podcast: How the Internet Happened (2018…](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/) | 1 | 1 | 1 | — | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
-| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [Why the Best in the World Obsess Over the Det…](https://www.youtube.com/watch?v=RtpUypVOF_I) +1 | 2 | 2 | 2 | — | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [Cloudflare Lands Record \$8.6 Billion AI Deal …](https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/) | 1 | 1 | 0 | — | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
@@ -238,7 +229,6 @@
 | Substack | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Substack.md) |
 | Tempus AI | [website](https://www.tempus.com/) | [Tempus AI, Inc. Form 8-K Exhibit 99.1 (Comple…](https://www.sec.gov/Archives/edgar/data/1717115/000119312526308469/d124162dex991.htm) | 1 | 1 | 5 | — | [查看档案](companies/Tempus%20AI.md) |
 | Tesla | [公司官网](https://www.tesla.com/) | [Tesla, Inc. Form 10-Q (Q3 2026, Period Ended …](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) | 2 | 1 | 10 | 全球电动汽车、自动驾驶（FSD / Robotaxi）与人形机器人（Optimus）公司；2026 年 11 月推出 FSD v15.0.1… | [查看档案](companies/Tesla.md) |
-| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 1 | — | [查看档案](companies/The%20Monetary%20Matters%20Network.md) |
 | The Prompting Company | [Official Website](https://promptingcompany.com/) | [How personal agents choose](https://promptingcompany.com/research/how-personal-agents-choose) | 1 | 1 | 2 | 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。 | [查看档案](companies/The%20Prompting%20Company.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [Aries Global Acquires Work 365](https://www.aries.global/newsroom/aries-global-acquires-work-365) | 1 | 1 | 3 | 面向微软 CSP 经销商与 MSP 的计费及订阅营收平台 | [查看档案](companies/Work%20365.md) |
 | Xometry | [Investor Relations](https://investors.xometry.com/)、[website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html)、[Official Website](https://www.xometry.com/) | [Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2…](https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm) +27 | 28 | 28 | 44 | 发行人官方公告与 SEC 备案入口 | [查看档案](companies/Xometry.md) |
@@ -246,7 +236,6 @@
 | XVC 知乎专栏 | [zhihu](https://zhuanlan.zhihu.com/xvcfund) | [LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会](https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg) | 1 | 1 | 2 | 公众号同源品牌账号 xvcfund | [查看档案](companies/XVC%20%E7%9F%A5%E4%B9%8E%E4%B8%93%E6%A0%8F.md) |
 | Zhihu | [Official Site](https://www.zhihu.com/)、[Investor Relations](https://ir.zhihu.com/) | [Zhihu Inc. (NYSE: ZH / HKEX: 02390) 2026 年 9–…](https://www.sec.gov/edgar/browse/?CIK=0001835724) | 1 | 1 | 3 | — | [查看档案](companies/Zhihu.md) |
 | 具身阿尔法 | [wechat](https://mp.weixin.qq.com/) | [AI 10X acceleration in 2027](https://x.com/eladgil/status/2133665154470683001) | 1 | 1 | 2 | Elad Gil 原帖中译发布渠道 | [查看档案](companies/%E5%85%B7%E8%BA%AB%E9%98%BF%E5%B0%94%E6%B3%95.md) |
-| 白呀白Talk | [youtube](https://www.youtube.com/channel/UCjEqklvNFQYeqUPEmLY30jg) | [美国国会通过最严芯片管制法案！从卡芯片到限算力，应该如何应对？博弈点在哪里？](https://www.youtube.com/watch?v=D-yyq1Bq-do) | 1 | 1 | 1 | — | [查看档案](companies/%E7%99%BD%E5%91%80%E7%99%BDTalk.md) |
 | 苔源 MossCode | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/%E8%8B%94%E6%BA%90%20MossCode.md) |
 | 蔚来 | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/%E8%94%9A%E6%9D%A5.md) |
 
@@ -257,7 +246,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| a16z | [web](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +16 | 14 | 17 | 21 | 发行机构官网 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
+| a16z | [web](https://a16z.com/)、[Podcast](https://a16z.com/podcasts/a16z-podcast/)、[Podcast](https://feeds.simplecast.com/JGE3yC0V) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +14 | 12 | 15 | 19 | 发行机构官网 The a16z Show 播客矩阵入口 | [查看档案](funds/a16z.md) |
 | a16z News | [substack](https://www.a16z.news/) | [Charts of the Week: There is No Gen Z](https://www.a16z.news/p/charts-of-the-week-there-is-no-gen) +3 | 4 | 4 | 13 | — | [查看档案](funds/a16z%20News.md) |
 | Coatue Management | [Official Site](https://www.coatue.com/) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | 本轮逾 2 亿美元 A 轮融资领投机构 | [查看档案](funds/Coatue%20Management.md) |
 | General Catalyst | [Official Site](https://www.generalcatalyst.com/) | [Aries Global Raises \$500 Million from Genera…](https://www.aries.global/newsroom/aries-global-general-catalyst) +1 | 1 | 2 | 3 | 领投方及 Quentin Clark 所属机构 | [查看档案](funds/General%20Catalyst.md) |
@@ -273,8 +262,9 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 20VC | [Podcast](https://twentyminutevc.libsyn.com/) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 1 | — | [查看档案](labs/20VC.md) |
+| 20VC (@20VC) | [YouTube](https://www.youtube.com/@20VC) | [Best Founder, Best Investor, Biggest Comeback…](https://www.youtube.com/watch?v=utTTa5vPlrw) | 1 | 1 | 3 | — | [查看档案](labs/20VC%20%28%4020VC%29.md) |
 | 36氪（36Kr） | [Media](https://36kr.com/) | [《梁文锋攒了一个老乡局：老钱花35.5亿上船，但说不上话》（投中网 / 36氪参考原文）](https://eu.36kr.com/zh/p/4061947637699713) | 1 | 1 | 3 | — | [查看档案](labs/36%E6%B0%AA%EF%BC%8836Kr%EF%BC%89.md) |
+| @AurelionRsch (X) | [X](https://x.com/AurelionRsch) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 2 | — | [查看档案](labs/%40AurelionRsch%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [From Swipe to Scale: How Tinder Became #1](https://a16z.com/podcast/how-tinder-became-1/) | 1 | 1 | 1 | — | [查看档案](labs/a16z%20YouTube.md) |
 | AI Engineer | [YouTube](https://www.youtube.com/@aiDotEngineer) | [AI Agents Will Upend Investing Even More Than…](https://www.youtube.com/watch?v=AYFcmnQrZCg) | 1 | 1 | 2 | AI Engineer 峰会官方 YouTube 频道，首发本场 14 分 04 秒主题演讲录像。 | [查看档案](labs/AI%20Engineer.md) |
 | BESIII Collaboration | [IHEP BESIII](http://bes3.ihep.ac.cn/) | [Lightest 0⁻⁺ Glueball as Dominant Constituent…](https://arxiv.org/abs/2607.20366) | 1 | 1 | 1 | 依托 BEPCII 运行的北京谱仪 III 实验官网 | [查看档案](labs/BESIII%20Collaboration.md) |
@@ -287,6 +277,7 @@
 | Founders Podcast (X) | [X](https://x.com/FoundersPodcast) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +1 | 2 | 2 | 4 | @FoundersPodcast | [查看档案](labs/Founders%20Podcast%20%28X%29.md) |
 | Future of Life Institute | [website](https://futureoflife.org/) | [12/7/26: Secret NSA Plan On AI Encryption, Sa…](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) | 1 | 1 | 5 | Future of Life Institute 官方网站 | [查看档案](labs/Future%20of%20Life%20Institute.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
+| Invest Like The Best | [YouTube](https://www.youtube.com/@Colossus-InvestLikeTheBest) | [Why the Best in the World Obsess Over the Det…](https://www.youtube.com/watch?v=RtpUypVOF_I) | 1 | 1 | 0 | Colossus 旗下 Invest Like The Best 官方 YouTube 频道主页 | [查看档案](labs/Invest%20Like%20The%20Best.md) |
 | Latent Space | [Substack / Web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) | 1 | 1 | 6 | AI News 每日汇总。 | [查看档案](labs/Latent%20Space.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](labs/MacRumors.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
@@ -297,14 +288,14 @@
 | TechCrunch | [web](https://techcrunch.com/) | [AI inference startup fal doubles its valuatio…](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) +1 | 2 | 2 | 5 | — | [查看档案](labs/TechCrunch.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [Nvidia Sockpuppets Spring Into Action (The Mi…](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html) | 1 | 1 | 3 | AI 问责与企业透明度非营利监督机构，2026-11 发布多份 NVIDIA 舆论操弄调查 | [查看档案](labs/The%20Midas%20Project.md) |
 | The MisAnthropic Statement | [website](https://misanthropicstatement.com/) | [The MisAnthropic Statement](https://misanthropicstatement.com/) | 1 | 1 | 5 | 反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网 | [查看档案](labs/The%20MisAnthropic%20Statement.md) |
+| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 2 | — | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
 | The Washington Post | [Official Website](https://www.washingtonpost.com/) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) | 1 | 1 | 3 | 主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件 | [查看档案](labs/The%20Washington%20Post.md) |
-| When Shift Happens | [youtube](https://www.youtube.com/channel/UCKc3w9FKFGdBR9PIkfngzPg) | [Arthur Hayes: Crypto Is About to Have One Las…](https://www.youtube.com/watch?v=oh9pv8spCCI) | 1 | 1 | 1 | — | [查看档案](labs/When%20Shift%20Happens.md) |
 | 中国科学院高能物理研究所（IHEP CAS） | [IHEP CAS](https://english.ihep.cas.cn/) | [BESIII Experiment Identifies X(2370) as a Glu…](https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html) | 1 | 1 | 1 | BEPCII 与 BESIII 实验依托单位官方网站 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80%EF%BC%88IHEP%20CAS%EF%BC%89.md) |
 | 中国科学院（CAS） | [CAS](https://www.cas.cn/) | [中国科学院高能所研究员黄燕萍入选《自然》2026年度十大科学人物](https://www.cas.cn/yw/202612/t20261208_5125840.shtml) | 1 | 1 | 1 | 国家自然科学最高学术机构官方发布平台 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%EF%BC%88CAS%EF%BC%89.md) |
 | 凤凰网科技 | [ifeng](https://tech.ifeng.com/) | [DeepSeek悄悄投了一家机器人新公司](https://tech.ifeng.com/c/8yezQTN7quw) | 1 | 1 | 5 | — | [查看档案](labs/%E5%87%A4%E5%87%B0%E7%BD%91%E7%A7%91%E6%8A%80.md) |
 | 投中网（ChinaVenture） | [Media](https://www.chinaventure.com.cn/) | [《梁文锋攒了一个老乡局：老钱花35.5亿上船，但说不上话》（投中网 / 36氪参考原文）](https://eu.36kr.com/zh/p/4061947637699713) | 1 | 1 | 3 | — | [查看档案](labs/%E6%8A%95%E4%B8%AD%E7%BD%91%EF%BC%88ChinaVenture%EF%BC%89.md) |
 | 晚点LatePost | [官方网站](https://www.latepost.com/) | [芯片管制收紧， 汽车智驾可能成为第一批受害者](https://mp.weixin.qq.com/s/i9-V0wrEAxgcpVyayGKDuQ) | 1 | 1 | 3 | 与库内既有晚点LatePost主体对齐 | [查看档案](labs/%E6%99%9A%E7%82%B9LatePost.md) |
-| 硅谷101 | [YouTube](https://www.youtube.com/@TheValley101) | [实地探访美国数据中心：抗议者到底在反对什么？ 【101 Explain】](https://www.youtube.com/watch?v=QHU1URoa2JQ) | 1 | 1 | 1 | — | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
+| 硅谷101 | [YouTube](https://www.youtube.com/@sv101) | [实地探访美国数据中心：抗议者到底在反对什么？ 【101 Explain】](https://www.youtube.com/watch?v=QHU1URoa2JQ) | 1 | 1 | 0 | 硅谷101 官方 YouTube 频道主页 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
 
 
 待补账号入口：SpaceX、Tesla。

@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 132 | 131 | 83 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 131 | 130 | 82 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 13 | 18 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 25 | 21 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -22,7 +22,6 @@
 | Alberta Market Surveillance Administrator (MSA) | [Official Website](https://www.albertamsa.ca/) | [查看档案](companies/Alberta%20Market%20Surveillance%20Administrator%20%28MSA%29.md) |
 | Asianometry | [YouTube](https://www.youtube.com/@Asianometry) | [查看档案](companies/Asianometry.md) |
 | Bernstein | [website](https://www.bernsteinresearch.com/) | [查看档案](labs/Bernstein.md) |
-| Best Partners TV | [youtube](https://www.youtube.com/channel/UCGWYKICLOE8Wxy7q3eYXmPA) | [查看档案](companies/Best%20Partners%20TV.md) |
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [查看档案](people/Clinton%20Staley.md) |
 | ECOC Exhibition | [conference\_site](https://www.ecocexhibition.com/) | [查看档案](companies/ECOC%20Exhibition.md) |
 | Fermi America | [website](https://investor.fermiamerica.com/) | [查看档案](companies/Fermi%20America.md) |
@@ -138,9 +137,8 @@
 | APR Energy | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/APR%20Energy.md) |
 | Arista Networks | [公司官网](https://www.arista.com/)、[公司IR](https://investors.arista.com/) | [Arista Networks, Inc. (NYSE: ANET) Q3 2026 Fo…](https://www.sec.gov/edgar/browse/?CIK=0001596532) | 1 | 1 | 1 | — | [查看档案](companies/Arista%20Networks.md) |
 | Arm | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Arm.md) |
-| Asianometry | [YouTube](https://www.youtube.com/@Asianometry) | [Looking Back at 2026](https://www.youtube.com/watch?v=so5AeaU7srU) | 1 | 1 | 1 | — | [查看档案](companies/Asianometry.md) |
+| Asianometry | [YouTube](https://www.youtube.com/@Asianometry) | [Looking Back at 2026](https://www.youtube.com/watch?v=so5AeaU7srU) | 1 | 1 | 0 | — | [查看档案](companies/Asianometry.md) |
 | Ayar Labs | [机构官网](https://ayarlabs.com/) | [Wiwynn, Ayar Labs, and GUC Advance Co-Package…](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026) | 1 | 1 | 2 | • 硅光子与光学I/O芯片企业，主研TeraPHY与SuperNova。 • 专注AI算力集群Scale-up域超低功耗高密度光互连。 • … | [查看档案](companies/Ayar%20Labs.md) |
-| Best Partners TV | [youtube](https://www.youtube.com/channel/UCGWYKICLOE8Wxy7q3eYXmPA) | [中国的西德州，内蒙古34GW数据中心市场​ \| 内蒙古数据中心 \| 乌兰察布 \| 和林格尔…](https://www.youtube.com/watch?v=02Z95D7g4M4) | 1 | 1 | 1 | — | [查看档案](companies/Best%20Partners%20TV.md) |
 | Bloom Energy | [机构官网](https://www.bloomenergy.com/) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) | 1 | 1 | 1 | • 固体氧化物燃料电池（SOFC）龙头（NYSE: BE）。 • 获Project Jupiter最高2.45GW微电网订单（签约1.2GW… | [查看档案](companies/Bloom%20Energy.md) |
 | Broadcom | [official\_site](https://www.broadcom.com/) | [Scaling Optical Interconnects for AI: Manufac…](https://www.ecocexhibition.com/wp-content/uploads/ECOC26-Market-Focus-R.Pancholy.pdf) | 1 | 1 | 1 | AI 交换芯片（Tomahawk 系列）、定制 XPU、DSP 与硅光 CPO/OCI 原厂 | [查看档案](companies/Broadcom.md) |
 | Cadence Design Systems | [web](https://www.cadence.com/)、[Official Site](https://community.cadence.com/) | [Scale-Up Ethernet Ecosystem Ramps Up: Cadence…](https://community.cadence.com/cadence_blogs_8/b/ip/posts/scale-up-ethernet-ecosystem-ramps-up-cadence-esun-controller-ip-available) | 1 | 1 | 3 | 硅 IP 与 EDA 厂商官方域名根目录 | [查看档案](companies/Cadence%20Design%20Systems.md) |
@@ -290,7 +288,7 @@
 | Bloomberg | [Official Site](https://www.bloomberg.com/) | [Weekend Listen: Apple’s Former Chief Chip Arc…](https://podcasts.apple.com/gb/podcast/weekend-listen-apples-former-chief-chip-architect-on/id1611767434?i=1000801895131) | 1 | 1 | 3 | Power On / Bloomberg Tech 节目发布方 | [查看档案](labs/Bloomberg.md) |
 | Cushman & Wakefield | [Cushman & Wakefield Official Site](https://www.cushmanwakefield.com/) | [Southeast Asia & US Data Centre Regulatory, G…](https://www.cushmanwakefield.com/en/insights/asia-pacific-data-centre-update) | 1 | 1 | 1 | 全球商业地产与数据中心基础设施容量研究机构。 | [查看档案](labs/Cushman%20%26%20Wakefield.md) |
 | IMDA Singapore | [IMDA Official Site](https://www.imda.gov.sg/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 新加坡数字基础设施与AI算力准入核心监管机构。 | [查看档案](labs/IMDA%20Singapore.md) |
-| Latitude Media | [website](https://www.latitudemedia.com/)、[YouTube](https://www.youtube.com/@LatitudeMediaInc) | [Every renewable energy law needs to be rewrit…](https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/) +1 | 2 | 2 | 1 | 能源与气候科技媒体 Latitude Media 主站 | [查看档案](labs/Latitude%20Media.md) |
+| Latitude Media | [website](https://www.latitudemedia.com/)、[YouTube](https://www.youtube.com/@LatitudeMediaInc) | [Every renewable energy law needs to be rewrit…](https://www.latitudemedia.com/news/every-renewable-energy-law-needs-to-be-rewritten/) +1 | 2 | 2 | 0 | 能源与气候科技媒体 Latitude Media 主站 | [查看档案](labs/Latitude%20Media.md) |
 | Lawrence Berkeley National Laboratory | [机构官网](https://www.lbl.gov/) | [Breaking Through the Network Wall: Petabit-Cl…](https://hoti.org/) | 1 | 1 | 5 | • 美国能源部下属国家实验室，John Shalf 长期从事超算体系结构与互连研究。 • HotI 2026 论文合作方，提供 HPC 互连… | [查看档案](labs/Lawrence%20Berkeley%20National%20Laboratory.md) |
 | NTT Device Technology Laboratories | [机构官网](https://www.rd.ntt/e/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 日本电信电话巨头 NTT 旗下位于神奈川县厚木市的器件技术研究所（NTT Device Technology Laboratories），主… | [查看档案](labs/NTT%20Device%20Technology%20Laboratories.md) |
 | NVIDIA | [Official Site](https://research.nvidia.com/) | [A Code-Agnostic Streaming AI Decoder for Real…](https://research.nvidia.com/publication/2026-12_code-agnostic-streaming-ai-decoder-real-time-quantum-error-correction) | 1 | 1 | 1 | — | [查看档案](labs/NVIDIA.md) |
