@@ -20,7 +20,7 @@ Mike Bostock 为数据可视化工具 D3.js 的作者，撰有《Object Constanc
 
 - 对应工作台交互设计里「反感弹窗打断与点开赛道页面晃动」的空间稳定性（Zero CLS / Object Constancy / Fluid Interfaces）
 
-> 导读要点：观点：过渡动画的工程价值在于利用运动前注意加工降低认知负荷；数据视图切换必须显式传入键函数（key function），缺省按索引绑定会破坏空间语义。
+> 导读要点：观点：过渡动画的工程价值在于利用运动前注意加工降低认知负荷；数据视图切换须显式传入键函数，缺省索引绑定会破坏空间语义。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

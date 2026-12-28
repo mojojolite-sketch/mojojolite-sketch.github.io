@@ -15,7 +15,7 @@
 
 - 关联工作台 Taste/Writing/Thin-Book/Sources Benchmark 的 Criteria Drift（标准漂移）与 Roast-to-Rubric 校准机制
 
-> 导读要点：观点：LLM 评测标准无法在人工判例前先验写死，EvalGen 用边批改边对齐的循环应对 criteria drift；静态规则清单会随输出演化失效。
+> 导读要点：观点：评测标准无法在人工判例前先验写死，EvalGen 靠边批改边对齐应对 criteria drift，静态规则会随输出演化失效。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
@@ -59,7 +59,7 @@
 
 关联文章：[《Chatbot Arena：基于人类偏好的大模型匿名成对评测与 Bradley–Terry 统计框架》](../../blogs/Chatbot%20Arena%EF%BC%9A%E5%9F%BA%E4%BA%8E%E4%BA%BA%E7%B1%BB%E5%81%8F%E5%A5%BD%E7%9A%84%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8C%BF%E5%90%8D%E6%88%90%E5%AF%B9%E8%AF%84%E6%B5%8B%E4%B8%8E%20Bradley%E2%80%93Terry%20%E7%BB%9F%E8%AE%A1%E6%A1%86%E6%9E%B6.md)
 
-> 追查结论摘要：观点：开放域主观排序应采用双盲 pairwise 对比与逆概率加权 Bradley–Terry 估计（替代单点绝对打分），直接产出带置信区间的潜变量排名。
+> 追查结论摘要：观点：开放域主观排序走双盲 pairwise 与 IPW Bradley–Terry 估计，产出带置信区间排名（替代绝对打分）。
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 

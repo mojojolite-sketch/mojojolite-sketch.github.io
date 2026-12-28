@@ -15,7 +15,7 @@
 
 - 关联工作台 Taste/Writing/Thin-Book/Sources Benchmark 的 Criteria Drift（标准漂移）与 Roast-to-Rubric 校准机制
 
-> 导读要点：观点：LLM 评测标准无法在人工判例前先验写死，EvalGen 用边批改边对齐的循环应对 criteria drift；静态规则清单会随输出演化失效。
+> 导读要点：观点：评测标准无法在人工判例前先验写死，EvalGen 靠边批改边对齐应对 criteria drift，静态规则会随输出演化失效。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

@@ -23,7 +23,7 @@ Ben Shneiderman 是马里兰大学（University of Maryland, College Park）计�
 
 - Overview first, zoom and filter, then details-on-demand —— 对应工作台首页气泡图与赛道详情的交互分层设计
 
-> 导读要点：观点：「先总览、再缩放与过滤、按需展开细节」构成交互可视化设计起点，需配合 7 类数据与 7 类任务矩阵方能覆盖真实探索需求。
+> 导读要点：观点：「先总览、再缩放与过滤、按需展开细节」构成交互可视化起点，须配合 7 类数据与 7 类任务矩阵方能覆盖探索需求。
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
