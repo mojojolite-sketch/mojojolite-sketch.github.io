@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：AI News 每日汇总。
+- 定位与说明：AI 工程与产业研究媒体
 - 关联账号与官方入口：
-  - Substack / Web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — AI News 每日汇总。
+  - web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — AI 工程与产业研究媒体
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -14,6 +14,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds](../../blogs/AI%20Media%20in%202026_%20The%20Rise%20of%20AI%20Entertainment%20and%20Interactive%20Worlds.md)
+
+2026-12-28 · 来源：Latent Space · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/AI%20Media%20in%202026_%20The%20Rise%20of%20AI%20Entertainment%20and%20Interactive%20Worlds.md) · [微信原件](../../../../raw/c1f02b46c2300fc3bc29a205a01581f2a60a8cf83d25462f83ea6481377cab6b) · 固定版本 `digest-material-c1f02b46c2300fc3bc29a205a01581f2a60a8cf83d25462f83ea6481377cab6b@1`
+
+> In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.
+
+> One of the viral music hits of 2026 was an AI-generated song. By the third quarter, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated.
+
+关联一手材料：
+
+- AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds（Latent Space · YouTube频道）· [原站](https://latent.space/p/ai-media-2026/) · [本地原件](../../../../raw/c1f02b46c2300fc3bc29a205a01581f2a60a8cf83d25462f83ea6481377cab6b) · 版本 `digest-material-c1f02b46c2300fc3bc29a205a01581f2a60a8cf83d25462f83ea6481377cab6b@1`
+  > In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time. — 原文提取
 
 ### [Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)
 
@@ -42,4 +57,5 @@
 - `unavailable`：HUMAN Security 2026 年 11 月 Agentic Traffic 报告页面在当前环境返回 JS 挑战/空正文，Comet 份额从 47.6% 跌至 0.82% 的具体统计周期与分母口径待二次核验。 [线索](https://www.humansecurity.com/learn/blog/november-2026-agentic-traffic/)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
 - `not_disclosed`：Perplexity 2026 年 12 月 \$35B 估值轮次的具体融资金额、Nvidia 持股比例与优先股条款，以及未经审计 ARR 对应的 GAAP 收入、NDR 与绝对毛利率未公开。（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
 
+- [《AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds》](../../blogs/AI%20Media%20in%202026_%20The%20Rise%20of%20AI%20Entertainment%20and%20Interactive%20Worlds.md)：基于 Latent Space 官方全文完成 V5 导读，覆盖全部量化指标、产品发布节点与并购交易。
 - [《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)：已穿透至 Aravind Srinivas 2026-12-14 X 原帖（PYMNTS 完整嵌引）、2026-11-16 Semafor 现场活动（Latent Space / Dealroom）、Perplexity 官方 Computer 与 Teammates 文档、Get Maine Lobster 官方案例及 Sacra 跟踪记录。Financial Times 2026-04 报道与 HUMAN Security 2026-11 报告正文存在访问拦截/付费墙，已显式登记 unavailable 缺口；所有自报 ARR、毛利与融资数据均标注口径归属。

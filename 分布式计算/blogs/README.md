@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | State clean energy policies leave a loophole for o… | Latitude Media · CATF | 1 | 已整理 | [查看导读](State%20clean%20energy%20policies%20leave%20a%20loophole%20for%20off-grid%20data%20centers.md) |
 | 2026-12-27 | Looking Back at 2026 | Asianometry · YouTube | 1 | 已整理 | [查看导读](Looking%20Back%20at%202026.md) |
 | 2026-12-24 | Every renewable energy law needs to be rewritten | Latitude Media | 1 | 已整理 | [查看导读](Every%20renewable%20energy%20law%20needs%20to%20be%20rewritten.md) |
 | 2026-12-22 | 三星 145 亿美元现金收购 Modexus：AI 数据中心液冷并购潮与增产利润率承压 | I/O Fund | 1 | 已整理 | [查看导读](%E4%B8%89%E6%98%9F%20145%20%E4%BA%BF%E7%BE%8E%E5%85%83%E7%8E%B0%E9%87%91%E6%94%B6%E8%B4%AD%20Modexus%EF%BC%9AAI%20%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E6%B6%B2%E5%86%B7%E5%B9%B6%E8%B4%AD%E6%BD%AE%E4%B8%8E%E5%A2%9E%E4%BA%A7%E5%88%A9%E6%B6%A6%E7%8E%87%E6%89%BF%E5%8E%8B.md) |

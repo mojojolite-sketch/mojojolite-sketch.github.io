@@ -6,6 +6,10 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | Kenon 旗下 OPC 签署 3.8–4.2 GWh 储能交钥匙 EPC 协议，总价 3.2–3.… | Kenon Holdings (SEC Form 6-K) | 1 | 有来源缺口 | [查看导读](Kenon%20Holdings%20Ltd.%20%28KEN%29%20%286-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-28%29.md) |
+| 2026-12-28 | KULR 清仓 1,099 枚 BTC 回笼 8,010 万美元，回归无人机与数据中心储能电池（Q3… | KULR Technology Group (SEC Form 8-K) | 1 | 有来源缺口 | [查看导读](KULR%20Technology%20Group%2C%20Inc.%20%28KULR%29%20%288-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-28%29.md) |
+| 2026-12-28 | Ares 以每股 11.00 美元全现金私有化 XPLR Infrastructure，清理 33 … | XPLR Infrastructure (SEC Form 8-K) | 1 | 有来源缺口 | [查看导读](XPLR%20Infrastructure%2C%20LP%20%28XIFR%29%20%288-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-28%29.md) |
+| 2026-12-28 | AI Media in 2026: The Rise of AI Entertainment and… | Latent Space | 1 | 已整理 | [查看导读](AI%20Media%20in%202026_%20The%20Rise%20of%20AI%20Entertainment%20and%20Interactive%20Worlds.md) |
 | 2026-12-27 | 7 Trades for 2027 Beyond the AI Boom \| Léo-Pierre … | The Monetary Matters Network · Léo-Pierre Trudel (Aurelion Research) | 1 | 有来源缺口 | [查看导读](7%20Trades%20for%202027%20Beyond%20the%20AI%20Boom%20_%20L%C3%A9o-Pierre%20Trudel.md) |
 | 2026-12-25 | 实地探访美国数据中心：抗议者到底在反对什么？ 【101 Explain】 | 硅谷101 · YouTube | 1 | 已整理 | [查看导读](%E5%AE%9E%E5%9C%B0%E6%8E%A2%E8%AE%BF%E7%BE%8E%E5%9B%BD%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%EF%BC%9A%E6%8A%97%E8%AE%AE%E8%80%85%E5%88%B0%E5%BA%95%E5%9C%A8%E5%8F%8D%E5%AF%B9%E4%BB%80%E4%B9%88%EF%BC%9F%20%E3%80%90101%20Explain%E3%80%91.md) |
 | 2026-12-23 | 大芯片液冷防翘曲：Cerebras 四角打孔分布式紧固的力学原理 | 普热喾冷（微信公众号） | 1 | 有来源缺口 | [查看导读](%E5%A4%A7%E8%8A%AF%E7%89%87%E6%B6%B2%E5%86%B7%E9%98%B2%E7%BF%98%E6%9B%B2%EF%BC%9ACerebras%20%E5%9B%9B%E8%A7%92%E6%89%93%E5%AD%94%E5%88%86%E5%B8%83%E5%BC%8F%E7%B4%A7%E5%9B%BA%E7%9A%84%E5%8A%9B%E5%AD%A6%E5%8E%9F%E7%90%86.md) |

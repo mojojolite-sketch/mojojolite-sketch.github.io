@@ -3,10 +3,14 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：能源与气候科技媒体 Latitude Media 主站
+- 定位与说明：能源转型与电网基础设施垂直媒体
 - 关联账号与官方入口：
   - YouTube（Latitude Media · YouTube频道）：[账号主页](https://www.youtube.com/@LatitudeMediaInc) · 登记对象 `digest-publisher-dce255c6c590beff465efff4`
-  - website（Latitude Media）：[机构／作者主页](https://www.latitudemedia.com/) · 登记对象 `digest-publisher-dc10e6840b4aa268158a5380` — 能源与气候科技媒体 Latitude Media 主站
+  - web（Latitude Media）：[机构／作者主页](https://www.latitudemedia.com/) · 登记对象 `digest-publisher-dc10e6840b4aa268158a5380` — 能源转型与电网基础设施垂直媒体
+
+<!-- curated-profile:begin -->
+Latitude Media 是聚焦能源转型、电网基础设施、数据中心供电与气候科技商业化的垂直行业媒体，长期发布电力政策、并网排队、表后发电（BTM）、储能及清洁能源项目投融资报道，并定期刊发来自 Clean Air Task Force (CATF) 等独立研究机构的一线政策分析文章与播客节目。
+<!-- curated-profile:end -->
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
@@ -14,6 +18,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [State clean energy policies leave a loophole for off-grid data centers](../../blogs/State%20clean%20energy%20policies%20leave%20a%20loophole%20for%20off-grid%20data%20centers.md)
+
+2026-12-28 · 来源：Latitude Media · CATF · 状态：已整理
+
+[单篇导读（blogs/）](../../blogs/State%20clean%20energy%20policies%20leave%20a%20loophole%20for%20off-grid%20data%20centers.md) · [微信原件](../../../../raw/55aca40bb063fb98bb86327b9345d5b0ee5696964f5ffdd66bedc8c991426b98) · 固定版本 `digest-material-55aca40bb063fb98bb86327b9345d5b0ee5696964f5ffdd66bedc8c991426b98@1`
+
+> Wilson Ricks is the electricity program manager at CATF; Anna Cerosaletti is an electricity policy intern at CATF.
+
+> The acceleration of data center construction in the U.S. is creating an ever-larger appetite for electricity that service providers are struggling to meet.
+
+关联一手材料：
+
+- State clean energy policies leave a loophole for off-grid data centers（Latitude Media · YouTube频道）· [原站](https://www.latitudemedia.com/news/state-clean-energy-policies-leave-a-loophole-for-off-grid-data-centers/) · [本地原件](../../../../raw/55aca40bb063fb98bb86327b9345d5b0ee5696964f5ffdd66bedc8c991426b98) · 版本 `digest-material-55aca40bb063fb98bb86327b9345d5b0ee5696964f5ffdd66bedc8c991426b98@1`
+  > Wilson Ricks is the electricity program manager at CATF; Anna Cerosaletti is an electricity policy intern at CATF. — 原文提取
 
 ### [Every renewable energy law needs to be rewritten](../../blogs/Every%20renewable%20energy%20law%20needs%20to%20be%20rewritten.md)
 
@@ -50,5 +69,6 @@
 
 ### 📌 归属范围与核验边界
 
+- [《State clean energy policies leave a loophole for off-grid data centers》](../../blogs/State%20clean%20energy%20policies%20leave%20a%20loophole%20for%20off-grid%20data%20centers.md)：基于 Latitude Media 投稿全文完成 V5 导读，补齐 Latitude Media 基础主体档案。
 - [《Every renewable energy law needs to be rewritten》](../../blogs/Every%20renewable%20energy%20law%20needs%20to%20be%20rewritten.md)：基于 Latitude Media 完整原文入库（9,012 字符），核对 GW Ranch、Dominion、AEP Ohio、Google 小时级匹配与 PJM 可靠性折算系数；原记录 publisher 显示误标 YouTube 频道，已修正为 Latitude Media。
 - [《2026 Was a Wild Year for Energy. Will 2027 Be Wilder?》](../../blogs/2026%20Was%20a%20Wild%20Year%20for%20Energy.%20Will%202027%20Be%20Wilder_.md)：Latitude Media《Open Circuit》2026 年终盘点（17,423 字符完整 ASR 逐字稿）：Stephen Lacey、Caroline Golin（NRG）与 Jigar Shah（Deploy Action）复盘 2026 能源关键数字（0 新建煤电、USD 23.1B 涨价申请、18.5% 表前燃机、17% 德州 DR、USD 4.9T Gartner 缺口、USD 3.4T IEA 投资）、PJM 12 月 15 日规则与 2027 年执行/电价冻结/网安预判。

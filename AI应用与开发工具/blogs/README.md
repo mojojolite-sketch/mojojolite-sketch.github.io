@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | The AI Trade in 2027: What Changes Next Year | The Motley Fool | 1 | 已整理 | [查看导读](The%20AI%20Trade%20in%202027_%20What%20Changes%20Next%20Year.md) |
 | 2026-12-26 | Do AI Models Know When They’re Cheating? — Daniel … | Latent Space · Goodfire | 1 | 已整理 | [查看导读](Do%20AI%20Models%20Know%20When%20They%E2%80%99re%20Cheating_%20%E2%80%94%20Daniel%20Balsam%2C%20Goodfire%20CTO.md) |
 | 2026-12-24 | google-deepmind/torax — TORAX: Tokamak transport s… | Google DeepMind | 1 | 已整理 | [查看导读](google-deepmind_torax%20%E2%80%94%20TORAX_%20Tokamak%20transport%20simulation%20in%20JAX.md) |
 | 2026-12-24 | AI:AM: GPT-Ada the Discovery Machine, Anthropic's … | Cognitive Revolution | 1 | 已整理 | [查看导读](AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md) |

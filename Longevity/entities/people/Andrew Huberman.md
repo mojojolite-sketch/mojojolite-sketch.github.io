@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：官方单集及参考资料分发站。
+- 定位与说明：Andrew Huberman 播客与科学工具官网
 - 关联账号与官方入口：
-  - official\_site（Andrew Huberman）：[机构／作者主页](https://www.hubermanlab.com/) · 登记对象 `digest-publisher-725d32a8ff9dfc26f6670662` — 官方单集及参考资料分发站。
+  - web（Andrew Huberman）：[机构／作者主页](https://www.hubermanlab.com/) · 登记对象 `digest-publisher-725d32a8ff9dfc26f6670662` — Andrew Huberman 播客与科学工具官网
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

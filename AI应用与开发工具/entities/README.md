@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 96 | 73 | 61 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 129 | 255 | 103 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 96 | 74 | 62 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 130 | 256 | 104 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 40 | 53 | 36 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 41 | 54 | 37 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -95,6 +95,7 @@
 | Super Rad Company | [Official Site](https://superrad.company/) | [查看档案](companies/Super%20Rad%20Company.md) |
 | Surrogate Models | [Official Website](https://surrogatemodels.com/) | [查看档案](companies/Surrogate%20Models.md) |
 | Team Beef Studios | [Official Site](https://www.teambeefvr.com/) | [查看档案](companies/Team%20Beef%20Studios.md) |
+| The Motley Fool | [youtube](https://www.youtube.com/@motleyfool) | [查看档案](companies/The%20Motley%20Fool.md) |
 | The Pragmatic Engineer | [Substack](https://newsletter.pragmaticengineer.com/) | [查看档案](companies/The%20Pragmatic%20Engineer.md) |
 | Tushar Nayan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Nayan%2C+Tushar) | [查看档案](people/Tushar%20Nayan.md) |
 | Uber | [Official Site](https://www.uber.com/) | [查看档案](companies/Uber.md) |
@@ -145,7 +146,7 @@
 | David Haber | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/David%20Haber.md) |
 | David Heinemeier Hansson (DHH) | [Official Site](https://dhh.dk/) | [Omacom Foundation launches with \$24 million](https://omarchy.org/news/2026/08/omacom-foundation-launches-with-8-million/) | 1 | 1 | 2 | DHH 官方主页 | [查看档案](people/David%20Heinemeier%20Hansson%20%28DHH%29.md) |
 | David Heinemeier Hansson (HEY World) | [Official Site](https://world.hey.com/dhh) | [Over my dead pencil](https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647) +2 | 1 | 3 | 2 | DHH 一手博文 | [查看档案](people/David%20Heinemeier%20Hansson%20%28HEY%20World%29.md) |
-| David Senra | [website](https://www.davidsenra.com/)、[rss](https://feeds.megaphone.fm/david-senra)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +3 | 2 | 4 | 4 | David Senra official website David Senra 节目可自动采集 RSS 源 发布 Why Great Fo… | [查看档案](people/David%20Senra.md) |
+| David Senra | [web\_search\_only](https://www.davidsenra.com/)、[rss](https://feeds.megaphone.fm/david-senra)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [Brian Armstrong, Coinbase - David Senra](https://www.davidsenra.com/episode/brian-armstrong) +4 | 3 | 5 | 5 | David Senra 节目可自动采集 RSS 源 发布 Why Great Founders Obsess Over Every Doll… | [查看档案](people/David%20Senra.md) |
 | Deepak Dhanak | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Deepak%20Dhanak.md) |
 | Diana Hu | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Diana%20Hu.md) |
 | Diogo Almeida | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Diogo%20Almeida.md) |
@@ -336,6 +337,7 @@
 | Surrogate Models | [Official Website](https://surrogatemodels.com/) | [BeyondMath opens Physics Factory to everyone](https://surrogatemodels.com/news/beyondmath-physics-factory) | 1 | 1 | 3 | 非商业化行业跟踪网站，系统编目物理代理模型动态、论文与公开数据集。 | [查看档案](companies/Surrogate%20Models.md) |
 | T3 Code | [Official Site](https://t3.codes/) | [pingdotgg/t3code GitHub Repository & README (…](https://github.com/pingdotgg/t3code) +2 | 1 | 3 | 3 | T3 Code 产品主页 | [查看档案](companies/T3%20Code.md) |
 | Team Beef Studios | [Official Site](https://www.teambeefvr.com/) | [Team Beef - VR Game Ports & Mods](https://www.teambeefvr.com/) | 1 | 1 | 2 | 2019 年创立于 VR 模组社区、2025 年注册为商业游戏移植公司 Team Beef Studios，长期维护 id Tech 开源引… | [查看档案](companies/Team%20Beef%20Studios.md) |
+| The Motley Fool | [youtube](https://www.youtube.com/@motleyfool) | [The AI Trade in 2027: What Changes Next Year](https://www.youtube.com/watch?v=hOBJdME3kPA) | 1 | 1 | 0 | Hidden Gems Investing 节目发布方 | [查看档案](companies/The%20Motley%20Fool.md) |
 | The Pragmatic Engineer | [Substack](https://newsletter.pragmaticengineer.com/) | [How Anthropic builds software in 2026 with Ka…](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in) | 1 | 1 | 3 | Gergely Orosz 创办的软件工程深度通讯与播客平台 | [查看档案](companies/The%20Pragmatic%20Engineer.md) |
 | Tigris Data | [Website](https://www.tigrisdata.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +4 | 1 | 5 | 8 | — | [查看档案](companies/Tigris%20Data.md) |
 | Together AI | [Official Site](https://www.together.ai/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 头部开源大模型推理与训练云平台，2024年12月全资收购 CodeSandbox，将毫秒级 Firecracker MicroVM 内存快照… | [查看档案](companies/Together%20AI.md) |
@@ -373,6 +375,7 @@
 
 | 主体名称 | 平台与入口 | 关注来源 | 收录文章 | 一手材料 | 问题/缺口 | 定位与说明 | 档案入口 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20VC | [Podcast](https://twentyminutevc.libsyn.com/) | [20VC: 2027 Predictions: Biggest Acquisition o…](https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027) | 1 | 1 | 1 | — | [查看档案](labs/20VC.md) |
 | @cogrev\_podcast (X) | [x](https://x.com/cogrev_podcast) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) +1 | 2 | 2 | 0 | Cognitive Revolution 官方发布账号 | [查看档案](labs/%40cogrev_podcast%20%28X%29.md) |
 | a16z YouTube | [YouTube](https://www.youtube.com/@a16z) | [How Spawn Uses Claude to Build Games and Run …](https://www.youtube.com/watch?v=5SLCzk56hb8) | 1 | 1 | 3 | — | [查看档案](labs/a16z%20YouTube.md) |
 | AI + a16z | [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-a16z/id1740178076) | [AI, Design, and the Power of Open Models (AI …](https://a16z.com/podcast/ai-design-and-the-power-of-open-models/) | 1 | 1 | 3 | Andreessen Horowitz 旗下 AI 主题播客 | [查看档案](labs/AI%20%2B%20a16z.md) |
@@ -390,7 +393,7 @@
 | Google Research | [GitHub](https://github.com/google-research)、[Official Site](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) +3 | 2 | 4 | 4 | Google Research 官方 GitHub 组织入口 早期论文代表发布主体入口 | [查看档案](labs/Google%20Research.md) |
 | Hello工控 | [wechat](https://mp.weixin.qq.com/) | [从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？](https://mp.weixin.qq.com/s/qCv7NSjJBxT0xR2vwudzsw) | 1 | 1 | 2 | 工业自动化与工业 AI Agent 原创专栏 | [查看档案](labs/Hello%E5%B7%A5%E6%8E%A7.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
-| Latent Space (@LatentSpacePod) | [YouTube](https://www.youtube.com/@LatentSpacePod)、[Substack / Web](https://latent.space/) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +1 | 2 | 2 | 1 | AI News 每日汇总。 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
+| Latent Space (@LatentSpacePod) | [YouTube](https://www.youtube.com/@LatentSpacePod)、[web](https://latent.space/) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +1 | 2 | 2 | 1 | AI 工程与产业研究媒体 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
 | MIT LAMM | [official\_site](https://lamm.mit.edu/)、[github](https://github.com/lamm-mit) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) +1 | 1 | 2 | 2 | MIT Laboratory for Atomistic and Molecular Mechanics (PI: Markus J. Bu… | [查看档案](labs/MIT%20LAMM.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |
 | Moneycontrol | [web](https://www.moneycontrol.com/) | [Emergent’s \$100 million ARR puzzle: What coun…](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) +1 | 1 | 2 | 3 | 报道 Emergent \$100M ARR 口径拆解与投资方访谈 | [查看档案](labs/Moneycontrol.md) |

@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：AI News 每日汇总。
+- 定位与说明：AI 工程与产业研究媒体
 - 关联账号与官方入口：
-  - Substack / Web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — AI News 每日汇总。
   - YouTube（Latent Space (@LatentSpacePod)）：[账号主页](https://www.youtube.com/@LatentSpacePod) · 登记对象 `digest-publisher-ce098ba1b41a599eba51e288`
+  - web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — AI 工程与产业研究媒体
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 

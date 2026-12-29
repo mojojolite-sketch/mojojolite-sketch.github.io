@@ -39,7 +39,7 @@
 | Benjamin B. Bederson | [official\_site](https://www.cs.umd.edu/~bederson/) | [Pad++: A Zooming Graphical Interface for Expl…](https://www.cs.umd.edu/hcil/pad++/papers/uist-94-pad/uist-94-pad.pdf) | 1 | 1 | 4 | Pad++ 后续迁移至 UMD HCIL 维护归档 | [查看档案](people/Benjamin%20B.%20Bederson.md) |
 | Bill Miller | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bill%20Miller.md) |
 | Christian Tietze | [personal\_blog](https://christiantietze.de/) | [The Collector’s Fallacy](https://zettelkasten.de/posts/collectors-fallacy/) | 1 | 1 | 1 | Author's personal homepage. | [查看档案](people/Christian%20Tietze.md) |
-| David Senra | [website](https://www.davidsenra.com/) | [Reinventing American Banking with Palmer Luck…](https://www.davidsenra.com/episode/jacob-hirshman) +1 | 2 | 2 | 3 | David Senra official website | [查看档案](people/David%20Senra.md) |
+| David Senra | [web\_search\_only](https://www.davidsenra.com/) | [Reinventing American Banking with Palmer Luck…](https://www.davidsenra.com/episode/jacob-hirshman) +1 | 2 | 2 | 3 | — | [查看档案](people/David%20Senra.md) |
 | Fernando C. Pereira | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Fernando%20C.%20Pereira.md) |
 | George D. Gopen | [web](https://georgegopen.com/) | [The Science of Scientific Writing](https://www.usenix.org/sites/default/files/gopen_and_swan_science_of_scientific_writing.pdf) | 1 | 1 | 1 | 原任杜克大学写作项目主任与英语教授。 | [查看档案](people/George%20D.%20Gopen.md) |
 | Laurent Itti | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Laurent%20Itti.md) |

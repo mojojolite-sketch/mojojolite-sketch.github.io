@@ -63,7 +63,7 @@
 | Alex Heath | [podcast](https://sources.news/) | [Kalshi investor responds to sports betting cr…](https://www.youtube.com/shorts/v990kdjcW3M) | 1 | 1 | 0 | — | [查看档案](people/Alex%20Heath.md) |
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
-| David Senra | [website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | David Senra official website 发布 Why Great Founders Obsess Over Every D… | [查看档案](people/David%20Senra.md) |
+| David Senra | [web\_search\_only](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者 | [查看档案](people/David%20Senra.md) |
 | Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
 | Hendrik Bessembinder | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Hendrik%20Bessembinder.md) |
 | Howard Marks | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Howard%20Marks.md) |

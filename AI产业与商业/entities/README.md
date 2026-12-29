@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 65 | 51 | 47 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 82 | 119 | 96 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 85 | 122 | 99 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 37 | 27 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 38 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -45,6 +45,8 @@
 | Instinct | [Official Website](https://instinct.com/) | [查看档案](companies/Instinct.md) |
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
+| Kenon Holdings | [Official Website](https://www.kenon-holdings.com/) | [查看档案](companies/Kenon%20Holdings.md) |
+| KULR Technology Group | [Official Website](https://kulr.ai/) | [查看档案](companies/KULR%20Technology%20Group.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [查看档案](companies/Microsoft.md) |
 | mp.weixin.qq.com | [wechat](https://mp.weixin.qq.com/) | [查看档案](companies/mp.weixin.qq.com.md) |
@@ -107,7 +109,7 @@
 | Cristiano Amon | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Cristiano%20Amon.md) |
 | Dario Amodei | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Dario%20Amodei.md) |
 | David Borecky | [website](https://a16z.com/author/david-borecky/) | [Whose Revenue Is It? Tokens, Credits and Reve…](https://www.a16z.news/p/whose-revenue-is-it-tokens-credits) | 1 | 1 | 1 | Partner, Portfolio Finance at a16z | [查看档案](people/David%20Borecky.md) |
-| David Senra | [website](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[YouTube](https://www.youtube.com/@DavidSenra)、[X](https://x.com/davidsenra)、[rss](https://feeds.megaphone.fm/david-senra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +5 | 6 | 6 | 12 | David Senra official website 发布 Why Great Founders Obsess Over Every D… | [查看档案](people/David%20Senra.md) |
+| David Senra | [web\_search\_only](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[YouTube](https://www.youtube.com/@DavidSenra)、[X](https://x.com/davidsenra)、[rss](https://feeds.megaphone.fm/david-senra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +5 | 6 | 6 | 12 | 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 官方… | [查看档案](people/David%20Senra.md) |
 | David Senra Newsletter | [Substack](https://davidsenra.substack.com/) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | davidsenra.substack.com | [查看档案](people/David%20Senra%20Newsletter.md) |
 | Egon Durban | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Egon%20Durban.md) |
 | Import AI (Jack Clark) | [website](https://jack-clark.net/) | [Import AI 482: Huawei kernel benchmarks; airb…](https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/) | 1 | 1 | 0 | Anthropic 联合创始人兼 Head of Public Benefit Jack Clark 的周报官方主站 | [查看档案](people/Import%20AI%20%28Jack%20Clark%29.md) |
@@ -194,6 +196,8 @@
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [a16z Podcast: How the Internet Happened (2018…](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/) | 1 | 1 | 1 | — | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
+| Kenon Holdings | [Official Website](https://www.kenon-holdings.com/) | [Kenon Holdings Ltd. (KEN) (6-K) — 重大合同/订单披露 (…](https://www.sec.gov/Archives/edgar/data/1611005/000117891326005875/exhibit_99-1.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露渠道，主体归属于发行人官网。 | [查看档案](companies/Kenon%20Holdings.md) |
+| KULR Technology Group | [Official Website](https://kulr.ai/) | [KULR Technology Group, Inc. (KULR) (8-K) — 重大…](https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/tm2632825d1_ex99-1.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露渠道，主体归属于发行人官网。 | [查看档案](companies/KULR%20Technology%20Group.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [Cloudflare Lands Record \$8.6 Billion AI Deal …](https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/) | 1 | 1 | 0 | — | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
@@ -232,6 +236,7 @@
 | The Prompting Company | [Official Website](https://promptingcompany.com/) | [How personal agents choose](https://promptingcompany.com/research/how-personal-agents-choose) | 1 | 1 | 2 | 与 a16z 合作执行 11,307 次个人 Agent 购物测试的数据生产方。 | [查看档案](companies/The%20Prompting%20Company.md) |
 | Work 365 | [Official Site](https://www.work365apps.com/) | [Aries Global Acquires Work 365](https://www.aries.global/newsroom/aries-global-acquires-work-365) | 1 | 1 | 3 | 面向微软 CSP 经销商与 MSP 的计费及订阅营收平台 | [查看档案](companies/Work%20365.md) |
 | Xometry | [Investor Relations](https://investors.xometry.com/)、[website](https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html)、[Official Website](https://www.xometry.com/) | [Xometry Form 8-K (Item 2.02 / Ex. 99.1): Q3 2…](https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm) +27 | 28 | 28 | 44 | 发行人官方公告与 SEC 备案入口 | [查看档案](companies/Xometry.md) |
+| XPLR Infrastructure | [Official Site](https://www.xplrinfrastructure.com/) | [XPLR Infrastructure, LP (XIFR) (8-K) — 重大合同/订…](https://www.sec.gov/Archives/edgar/data/1603145/000110465926140786/tm2632419d1_ex99-2.htm) | 1 | 1 | 1 | 原 NextEra Energy Partners（NYSE: XIFR）。 | [查看档案](companies/XPLR%20Infrastructure.md) |
 | XVC 官方网站 | [website](https://www.xvc.com/) | [LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会](https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg) | 1 | 1 | 2 | 含机构介绍、团队成员及 XVC 观点和思考专栏 | [查看档案](companies/XVC%20%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99.md) |
 | XVC 知乎专栏 | [zhihu](https://zhuanlan.zhihu.com/xvcfund) | [LLM会吞噬一切吗：谈谈我认为被低估的AI投资机会](https://mp.weixin.qq.com/s/mawLmJu5-daArOMoIPyrAg) | 1 | 1 | 2 | 公众号同源品牌账号 xvcfund | [查看档案](companies/XVC%20%E7%9F%A5%E4%B9%8E%E4%B8%93%E6%A0%8F.md) |
 | Zhihu | [Official Site](https://www.zhihu.com/)、[Investor Relations](https://ir.zhihu.com/) | [Zhihu Inc. (NYSE: ZH / HKEX: 02390) 2026 年 9–…](https://www.sec.gov/edgar/browse/?CIK=0001835724) | 1 | 1 | 3 | — | [查看档案](companies/Zhihu.md) |
@@ -278,7 +283,7 @@
 | Future of Life Institute | [website](https://futureoflife.org/) | [12/7/26: Secret NSA Plan On AI Encryption, Sa…](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) | 1 | 1 | 5 | Future of Life Institute 官方网站 | [查看档案](labs/Future%20of%20Life%20Institute.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@Colossus-InvestLikeTheBest) | [Why the Best in the World Obsess Over the Det…](https://www.youtube.com/watch?v=RtpUypVOF_I) | 1 | 1 | 0 | Colossus 旗下 Invest Like The Best 官方 YouTube 频道主页 | [查看档案](labs/Invest%20Like%20The%20Best.md) |
-| Latent Space | [Substack / Web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) | 1 | 1 | 6 | AI News 每日汇总。 | [查看档案](labs/Latent%20Space.md) |
+| Latent Space | [web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +1 | 2 | 2 | 6 | AI 工程与产业研究媒体 | [查看档案](labs/Latent%20Space.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](labs/MacRumors.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
 | No Priors | [YouTube](https://www.youtube.com/@NoPriorsPod) | [A Conversation with Jensen Huang: Rebuilding …](https://bidclub.ai/dl/conversation-jensen-huang-rebuilding-trust-throu/transcript.md) | 1 | 1 | 1 | 本集专访发布来源（原视频 RW2ExRs1U3o）。 | [查看档案](labs/No%20Priors.md) |
