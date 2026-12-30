@@ -6,7 +6,7 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 16 | 10 | 13 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 17 | 11 | 14 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 7 | 10 | 10 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 1 | 3 | 1 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 13 | 10 | 9 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
@@ -39,6 +39,7 @@
 | Benjamin B. Bederson | [official\_site](https://www.cs.umd.edu/~bederson/) | [Pad++: A Zooming Graphical Interface for Expl…](https://www.cs.umd.edu/hcil/pad++/papers/uist-94-pad/uist-94-pad.pdf) | 1 | 1 | 4 | Pad++ 后续迁移至 UMD HCIL 维护归档 | [查看档案](people/Benjamin%20B.%20Bederson.md) |
 | Bill Miller | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Bill%20Miller.md) |
 | Christian Tietze | [personal\_blog](https://christiantietze.de/) | [The Collector’s Fallacy](https://zettelkasten.de/posts/collectors-fallacy/) | 1 | 1 | 1 | Author's personal homepage. | [查看档案](people/Christian%20Tietze.md) |
+| Clay Shirky | [personal\_site](https://shirky.com/) | [Ontology is Overrated: Categories, Links, and…](http://www.shirky.com/writings/ontology_overrated.html) | 1 | 1 | 1 | 原 shirky.com/writings/ 路径现并入 shirky.com/essays/，统一归属 Clay Shirky 主体档案 | [查看档案](people/Clay%20Shirky.md) |
 | David Senra | [web\_search\_only](https://www.davidsenra.com/) | [Reinventing American Banking with Palmer Luck…](https://www.davidsenra.com/episode/jacob-hirshman) +1 | 2 | 2 | 3 | — | [查看档案](people/David%20Senra.md) |
 | Fernando C. Pereira | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Fernando%20C.%20Pereira.md) |
 | George D. Gopen | [web](https://georgegopen.com/) | [The Science of Scientific Writing](https://www.usenix.org/sites/default/files/gopen_and_swan_science_of_scientific_writing.pdf) | 1 | 1 | 1 | 原任杜克大学写作项目主任与英语教授。 | [查看档案](people/George%20D.%20Gopen.md) |
