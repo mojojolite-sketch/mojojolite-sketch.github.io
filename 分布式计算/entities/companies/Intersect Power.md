@@ -17,7 +17,7 @@
 ## 1. 关联实体网络（Verified Entity Ontology）
 
 - ← [Heron Power](../companies/Heron%20Power.md) · 供应 / 服务 [2026-11-12..至今]（rule_verified/verified）
-- ← Alphabet · 并购 / 接盘 · 开发平台及同址园区管线 [2026-03-10..至今]（rule_verified/verified）
+- ← [Alphabet](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Alphabet.md) · 并购 / 接盘 · 开发平台及同址园区管线 [2026-03-10..至今]（rule_verified/verified）
 - ← Sheldon Kimber · 创立 · Founder & CEO [2016-01-01..至今]（rule_verified/verified）
 
 

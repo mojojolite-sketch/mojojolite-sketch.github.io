@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。
+- 定位与说明：商业航天与科技股跟踪频道
 - 关联账号与官方入口：
-  - YouTube（Dave G Investing）：[账号主页](https://www.youtube.com/@daveginvesting) · 登记对象 `digest-publisher-fc835d829cea42f8e2112980` — 库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。
+  - YouTube（Dave G Investing）：[账号主页](https://www.youtube.com/@daveginvesting) · 登记对象 `digest-publisher-fc835d829cea42f8e2112980` — 商业航天与科技股跟踪频道
 
 <!-- curated-profile:begin -->
 ## 背景与核心定位

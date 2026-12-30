@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | 锐捷网络股份有限公司向不特定对象发行可转换公司债券募集说明书（申报稿） | 锐捷网络 (301165) · 可转债募集说明书（申报稿） | 1 | 有来源缺口 | [查看导读](%E9%94%90%E6%8D%B7%E7%BD%91%E7%BB%9C%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%90%91%E4%B8%8D%E7%89%B9%E5%AE%9A%E5%AF%B9%E8%B1%A1%E5%8F%91%E8%A1%8C%E5%8F%AF%E8%BD%AC%E6%8D%A2%E5%85%AC%E5%8F%B8%E5%80%BA%E5%88%B8%E5%8B%9F%E9%9B%86%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E7%94%B3%E6%8A%A5%E7%A8%BF%EF%BC%89.md) |
 | 2026-12-28 | State clean energy policies leave a loophole for o… | Latitude Media · CATF | 1 | 已整理 | [查看导读](State%20clean%20energy%20policies%20leave%20a%20loophole%20for%20off-grid%20data%20centers.md) |
 | 2026-12-27 | Looking Back at 2026 | Asianometry · YouTube | 1 | 已整理 | [查看导读](Looking%20Back%20at%202026.md) |
 | 2026-12-24 | Every renewable energy law needs to be rewritten | Latitude Media | 1 | 已整理 | [查看导读](Every%20renewable%20energy%20law%20needs%20to%20be%20rewritten.md) |

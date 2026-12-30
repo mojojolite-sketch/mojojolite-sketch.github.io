@@ -18,7 +18,7 @@
 - → [SpaceX](../../../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/entities/companies/SpaceX.md) · 投资 / 领投（rule_verified/verified）
 - → [Amazon.com, Inc.](../companies/Amazon.com%2C%20Inc..md) · 投资 / 领投 · Shares + Call (\$306.93M, 6.87%)（rule_verified/verified）
 - → Unity Software · 投资 / 领投 · \$161.94M equity stake（rule_verified/verified）
-- → Alphabet · 投资 / 领投 · Exited 336,300 shares (\$120.18M)（曾任） [已离任/曾任]（rule_verified/verified）
+- → [Alphabet](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Alphabet.md) · 投资 / 领投 · Exited 336,300 shares (\$120.18M)（曾任） [已离任/曾任]（rule_verified/verified）
 
 
 ## 2. 阅读笔记与原文 Highlight（Reading Highlights & Marginalia）

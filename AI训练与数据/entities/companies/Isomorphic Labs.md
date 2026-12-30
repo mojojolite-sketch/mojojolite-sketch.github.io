@@ -16,7 +16,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- → Alphabet · 分拆 / 衍生自（decision1_verified/verified）
+- → [Alphabet](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Alphabet.md) · 分拆 / 衍生自（decision1_verified/verified）
 - ← [Max Jaderberg](../people/Max%20Jaderberg.md) · 任职 / 隶属 · President（decision1_verified/verified）
 
 

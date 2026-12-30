@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 65 | 51 | 47 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 85 | 122 | 99 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 67 | 53 | 49 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 87 | 124 | 101 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 38 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 40 | 30 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -24,6 +24,7 @@
 | Airship AI | [Official Site](https://airship.ai/) | [查看档案](companies/Airship%20AI.md) |
 | Airship AI | [Official IR](https://ir.airship.ai/) | [查看档案](companies/Airship%20AI.md) |
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
+| Alphabet | [official\_site](https://abc.xyz/) | [查看档案](companies/Alphabet.md) |
 | Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [查看档案](companies/Aries%20Global.md) |
@@ -44,6 +45,7 @@
 | Google | [Official Site](https://blog.google/) | [查看档案](companies/Google.md) |
 | Instinct | [Official Website](https://instinct.com/) | [查看档案](companies/Instinct.md) |
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
+| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [查看档案](companies/IS%20Decisions.md) |
 | Kenon Holdings | [Official Website](https://www.kenon-holdings.com/) | [查看档案](companies/Kenon%20Holdings.md) |
 | KULR Technology Group | [Official Website](https://kulr.ai/) | [查看档案](companies/KULR%20Technology%20Group.md) |
@@ -108,6 +110,7 @@
 | Cong-Feng Qiao | [arXiv](https://arxiv.org/search/?searchtype=author&query=Qiao%2C+Cong-Feng) | [Decipher the nature of glueball candidate X(2…](https://arxiv.org/abs/2609.05908) | 1 | 1 | 1 | arXiv:2609.05908 理论研究团队 | [查看档案](people/Cong-Feng%20Qiao.md) |
 | Cristiano Amon | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Cristiano%20Amon.md) |
 | Dario Amodei | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Dario%20Amodei.md) |
+| Dave G Investing | [YouTube](https://www.youtube.com/@daveginvesting) | [Stoke and Relativity Are Closing In on First …](https://www.youtube.com/watch?v=fgIkyUejeCQ) | 1 | 1 | 1 | 商业航天与科技股跟踪频道 | [查看档案](people/Dave%20G%20Investing.md) |
 | David Borecky | [website](https://a16z.com/author/david-borecky/) | [Whose Revenue Is It? Tokens, Credits and Reve…](https://www.a16z.news/p/whose-revenue-is-it-tokens-credits) | 1 | 1 | 1 | Partner, Portfolio Finance at a16z | [查看档案](people/David%20Borecky.md) |
 | David Senra | [web\_search\_only](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[YouTube](https://www.youtube.com/@DavidSenra)、[X](https://x.com/davidsenra)、[rss](https://feeds.megaphone.fm/david-senra)、[apple\_podcasts](https://podcasts.apple.com/us/podcast/david-senra/id1836497887)、[spotify](https://open.spotify.com/show/7jVjHrQJCbgruHkhrFi94A) | [David Senra — Official Podcast Hub & Founders…](https://www.davidsenra.com/) +5 | 6 | 6 | 12 | 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 David Senra 官方… | [查看档案](people/David%20Senra.md) |
 | David Senra Newsletter | [Substack](https://davidsenra.substack.com/) | [Founders Podcast Official Hub & Episode Catal…](https://www.founderspodcast.com/) | 1 | 1 | 2 | davidsenra.substack.com | [查看档案](people/David%20Senra%20Newsletter.md) |
@@ -148,6 +151,7 @@
 | Will Manidis | [作者独立网站](https://willmanidis.com/) | [The Commanding Heights](https://commanding-heights.com/) | 1 | 1 | 2 | • ScienceIO创始人，公司售予大型EMR厂商。 • 参与Chroma、Thatch等早期投资。 • 合著长文，聚焦AI价值分配与权力… | [查看档案](people/Will%20Manidis.md) |
 | Yuguang (YG) Yuan | — | 待补 | 1 | 0 | 5 | — | [查看档案](people/Yuguang%20%28YG%29%20Yuan.md) |
 | 海伦子Hellen (@hailunzihellen) | [YouTube](https://www.youtube.com/@hailunzihellen) | [一扇门被打开-星舰16飞精彩回顾](https://www.youtube.com/watch?v=WTL03n9_Cew) | 1 | 1 | 1 | — | [查看档案](people/%E6%B5%B7%E4%BC%A6%E5%AD%90Hellen%20%28%40hailunzihellen%29.md) |
+| 白呀白Talk | [YouTube](https://www.youtube.com/channel/UCjEqklvNFQYeqUPEmLY30jg) | [中国发布新一代“钻石芯片”：它如何让AI芯片散热提升80%？能否成为下一代芯片突破的关键材…](https://www.youtube.com/watch?v=147O8ncgf8w) | 1 | 1 | 2 | 深圳 BSP 工程师硬科技科普频道 | [查看档案](people/%E7%99%BD%E5%91%80%E7%99%BDTalk.md) |
 | 金山（Shan Jin） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%87%91%E5%B1%B1%EF%BC%88Shan%20Jin%EF%BC%89.md) |
 | 黄燕萍（Yanping Huang） | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/%E9%BB%84%E7%87%95%E8%90%8D%EF%BC%88Yanping%20Huang%EF%BC%89.md) |
 
@@ -162,6 +166,7 @@
 | a16z (@a16z) | [Simplecast](https://a16z.simplecast.com/)、[X](https://x.com/a16z) | [How to Win Bots and Influence Purchases](https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents) +2 | 3 | 3 | 4 | Andreessen Horowitz 官方社交媒体分发账号。 | [查看档案](companies/a16z%20%28%40a16z%29.md) |
 | Airship AI | [Official IR](https://ir.airship.ai/)、[Official Site](https://airship.ai/) | [Airship AI Holdings, Inc. Form 10-Q for the Q…](https://www.sec.gov/Archives/edgar/data/1842566/000165495426009546/airsp_10q.htm) +2 | 1 | 3 | 2 | NASDAQ: AISP官方IR新闻稿发布源 公司主体官网 | [查看档案](companies/Airship%20AI.md) |
 | Airtable | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Airtable.md) |
+| Alphabet | [official\_site](https://abc.xyz/) | [Alphabet Inc. · SEC Form 8-K (2026-12-29)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | 1 | 1 | 1 | Google LLC 母公司，纳斯达克代码 GOOGL / GOOG。 | [查看档案](companies/Alphabet.md) |
 | Android | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Android.md) |
 | Anthropic | [web](https://www.anthropic.com/)、[github](https://github.com/anthropics) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +5 | 7 | 6 | 13 | — | [查看档案](companies/Anthropic.md) |
 | Apple | [Web](https://www.apple.com/) | [Apple celebrates 10 years of Apple Pay](https://www.apple.com/newsroom/2024/10/apple-celebrates-10-years-of-apple-pay/) | 1 | 1 | 1 | — | [查看档案](companies/Apple.md) |
@@ -195,6 +200,7 @@
 | IDC | [Official Site](https://www.idc.com/) | [IDC：半年出货 2.5 万台，同比增长432.1%：全球人形机器人商业化探索持续升温](https://www.idc.com/resource-center/blog/%E5%8D%8A%E5%B9%B4%E5%87%BA%E8%B4%A7-2-5-%E4%B8%87%E5%8F%B0%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF432-1%EF%BC%9A%E5%85%A8%E7%90%83%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%95%86%E4%B8%9A/) | 1 | 1 | 2 | 市场研究与咨询机构 | [查看档案](companies/IDC.md) |
 | Instinct | [Official Website](https://instinct.com/) | [Instinct — Personal Assistant (Spear Street T…](https://instinct.com/) +1 | 1 | 2 | 3 | Spear Street Technology, Inc. | [查看档案](companies/Instinct.md) |
 | Internet History Podcast (Brian McCullough) | [web](https://www.internethistorypodcast.com/) | [a16z Podcast: How the Internet Happened (2018…](https://a16z.com/podcast/a16z-podcast-how-the-internet-happened/) | 1 | 1 | 1 | — | [查看档案](companies/Internet%20History%20Podcast%20%28Brian%20McCullough%29.md) |
+| Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [Max Levchin on the PayPal Mafia, Building Aff…](https://colossus.com/episode/return-on-ideas/) | 1 | 1 | 1 | — | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | IS Decisions | [Official Site](https://www.isdecisions.com/) | [Aries Global Acquires IS Decisions to Expand …](https://www.aries.global/newsroom/aries-global-acquires-is-decisions) | 1 | 1 | 3 | 专注微软 Active Directory 与混合企业访问安全的软件公司 | [查看档案](companies/IS%20Decisions.md) |
 | Kenon Holdings | [Official Website](https://www.kenon-holdings.com/) | [Kenon Holdings Ltd. (KEN) (6-K) — 重大合同/订单披露 (…](https://www.sec.gov/Archives/edgar/data/1611005/000117891326005875/exhibit_99-1.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露渠道，主体归属于发行人官网。 | [查看档案](companies/Kenon%20Holdings.md) |
 | KULR Technology Group | [Official Website](https://kulr.ai/) | [KULR Technology Group, Inc. (KULR) (8-K) — 重大…](https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/tm2632825d1_ex99-1.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露渠道，主体归属于发行人官网。 | [查看档案](companies/KULR%20Technology%20Group.md) |
@@ -283,7 +289,7 @@
 | Future of Life Institute | [website](https://futureoflife.org/) | [12/7/26: Secret NSA Plan On AI Encryption, Sa…](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) | 1 | 1 | 5 | Future of Life Institute 官方网站 | [查看档案](labs/Future%20of%20Life%20Institute.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@Colossus-InvestLikeTheBest) | [Why the Best in the World Obsess Over the Det…](https://www.youtube.com/watch?v=RtpUypVOF_I) | 1 | 1 | 0 | Colossus 旗下 Invest Like The Best 官方 YouTube 频道主页 | [查看档案](labs/Invest%20Like%20The%20Best.md) |
-| Latent Space | [web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +1 | 2 | 2 | 6 | AI 工程与产业研究媒体 | [查看档案](labs/Latent%20Space.md) |
+| Latent Space | [web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +2 | 3 | 3 | 10 | swyx 主理的每日 AI 工程与产业简报 | [查看档案](labs/Latent%20Space.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](labs/MacRumors.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
 | No Priors | [YouTube](https://www.youtube.com/@NoPriorsPod) | [A Conversation with Jensen Huang: Rebuilding …](https://bidclub.ai/dl/conversation-jensen-huang-rebuilding-trust-throu/transcript.md) | 1 | 1 | 1 | 本集专访发布来源（原视频 RW2ExRs1U3o）。 | [查看档案](labs/No%20Priors.md) |
@@ -293,7 +299,7 @@
 | TechCrunch | [web](https://techcrunch.com/) | [AI inference startup fal doubles its valuatio…](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) +1 | 2 | 2 | 5 | — | [查看档案](labs/TechCrunch.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [Nvidia Sockpuppets Spring Into Action (The Mi…](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html) | 1 | 1 | 3 | AI 问责与企业透明度非营利监督机构，2026-11 发布多份 NVIDIA 舆论操弄调查 | [查看档案](labs/The%20Midas%20Project.md) |
 | The MisAnthropic Statement | [website](https://misanthropicstatement.com/) | [The MisAnthropic Statement](https://misanthropicstatement.com/) | 1 | 1 | 5 | 反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网 | [查看档案](labs/The%20MisAnthropic%20Statement.md) |
-| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) | 1 | 1 | 2 | — | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
+| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) +1 | 2 | 2 | 3 | Jack Farley 主持的宏观访谈播客频道 | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
 | The Washington Post | [Official Website](https://www.washingtonpost.com/) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) | 1 | 1 | 3 | 主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件 | [查看档案](labs/The%20Washington%20Post.md) |
 | 中国科学院高能物理研究所（IHEP CAS） | [IHEP CAS](https://english.ihep.cas.cn/) | [BESIII Experiment Identifies X(2370) as a Glu…](https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html) | 1 | 1 | 1 | BEPCII 与 BESIII 实验依托单位官方网站 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80%EF%BC%88IHEP%20CAS%EF%BC%89.md) |
 | 中国科学院（CAS） | [CAS](https://www.cas.cn/) | [中国科学院高能所研究员黄燕萍入选《自然》2026年度十大科学人物](https://www.cas.cn/yw/202612/t20261208_5125840.shtml) | 1 | 1 | 1 | 国家自然科学最高学术机构官方发布平台 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%EF%BC%88CAS%EF%BC%89.md) |

@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | Look Ahead Together, Act Locally: Learning a Share… | NTU & NVIDIA · arXiv:2612.45387v1 | 1 | 有来源缺口 | [查看导读](Look%20Ahead%20Together%2C%20Act%20Locally_%20Learning%20a%20Shared%20Predictive%20Brain%20for%20Multi-Robot%20Manipulation.md) |
 | 2026-12-27 | After GPT Ada: The Model Is No Longer the Bottlene… | SourceMind（York Yang 署名文章） | 1 | 有来源缺口 | [查看导读](After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md) |
 | 2026-12-26 | Peter Welinder：Agentic Robotics 与自动化机器人工程师的范式转向 | Peter Welinder (@npew) · X | 3 | 有来源缺口 | [查看导读](Peter%20Welinder%EF%BC%9AAgentic%20Robotics%20%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%E7%9A%84%E8%8C%83%E5%BC%8F%E8%BD%AC%E5%90%91.md) |
 | 2026-12-24 | Litchi World：将 Coding Agent 下沉至物理求解器的多尺度仿真平台 | Litchi AI 白皮书 | 1 | 有来源缺口 | [查看导读](Litchi%20World%EF%BC%9A%E5%B0%86%20Coding%20Agent%20%E4%B8%8B%E6%B2%89%E8%87%B3%E7%89%A9%E7%90%86%E6%B1%82%E8%A7%A3%E5%99%A8%E7%9A%84%E5%A4%9A%E5%B0%BA%E5%BA%A6%E4%BB%BF%E7%9C%9F%E5%B9%B3%E5%8F%B0.md) |

@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 306 | 186 | 140 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 210 | 357 | 184 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 211 | 358 | 185 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 155 | 108 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -37,6 +37,7 @@
 | Chancharik Mitra | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mitra%2C+Chancharik) | [查看档案](people/Chancharik%20Mitra.md) |
 | Chaoyang Wang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Chaoyang) | [查看档案](people/Chaoyang%20Wang.md) |
 | Charles Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Charles) | [查看档案](people/Charles%20Xu.md) |
+| Chi-Pin Huang | [arxiv](https://look-ahead-together.github.io/) | [查看档案](companies/Chi-Pin%20Huang.md) |
 | Christopher Luey | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Luey%2C+Christopher) | [查看档案](people/Christopher%20Luey.md) |
 | Core Matter | [Official Site](https://corematter.com/) | [查看档案](companies/Core%20Matter.md) |
 | Core Matter | [Substack](https://read.corematter.com/) | [查看档案](companies/Core%20Matter.md) |
@@ -556,6 +557,7 @@
 | By Crux | [Web](https://bycrux.com/) | [Robotics Data is a Broken Business & Robot Tr…](https://bycrux.com/insights/robotics-data-is-a-broken-business) +1 | 2 | 2 | 3 | — | [查看档案](companies/By%20Crux.md) |
 | Cadence Design Systems | [web](https://www.cadence.com/) | [Data Movement Enabling Physical AI](https://semiiphub.com/pulse/expert-perspectives/data-movement-enabling-physical-ai) | 1 | 1 | 2 | 硅 IP 与 EDA 厂商官方域名根目录 | [查看档案](companies/Cadence%20Design%20Systems.md) |
 | Caper AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Caper%20AI.md) |
+| Chi-Pin Huang | [arxiv](https://look-ahead-together.github.io/) | [Look Ahead Together, Act Locally: Learning a …](https://arxiv.org/abs/2612.45387v1) | 1 | 1 | 1 | NTU 通讯工程研究所与 NVIDIA 联合团队。 | [查看档案](companies/Chi-Pin%20Huang.md) |
 | Core Matter | [Official Site](https://corematter.com/)、[Report Microsite](https://stateofphysical.ai/)、[Substack](https://read.corematter.com/) | [State of Physical AI 2026 \| Core Matter](https://stateofphysical.ai/) +2 | 1 | 3 | 3 | State of Physical AI 2026 报告出品主体 承载 56 页幻灯片浏览器与行业分节索引的官方报告门户 发布 Michel… | [查看档案](companies/Core%20Matter.md) |
 | Cylingo (心言集团) | [Hugging Face](https://huggingface.co/Cylingo) | [Cylingo/Xinyuan-LLM-14B-0428 模型卡](https://huggingface.co/Cylingo/Xinyuan-LLM-14B-0428) +1 | 1 | 2 | 2 | — | [查看档案](companies/Cylingo%20%28%E5%BF%83%E8%A8%80%E9%9B%86%E5%9B%A2%29.md) |
 | Dealroom | [web](https://dealroom.co/) | [Microagi seeks \$100M+ at \$1.1B valuation mont…](https://dealroom.co/news/180431-microagi-seeks-100m-at-1-1b-valuation-months-after-record-seed/) | 1 | 1 | 5 | Venture capital intelligence and news platform | [查看档案](companies/Dealroom.md) |

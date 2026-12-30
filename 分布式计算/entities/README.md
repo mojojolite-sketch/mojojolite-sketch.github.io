@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 131 | 130 | 82 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 132 | 131 | 83 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 13 | 18 | 15 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 26 | 22 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -73,7 +73,7 @@
 | Charlie Weise | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Charlie%20Weise.md) |
 | Chris Lattner | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Lattner%2C+Chris) | [Matrix Multiplication on Blackwell & Structur…](https://www.modular.com/blog/matrix-multiplication-on-blackwell-part-1) | 1 | 1 | 0 | — | [查看档案](people/Chris%20Lattner.md) |
 | Clinton Staley | [arXiv](https://arxiv.org/search/?searchtype=author&query=Staley%2C+Clinton) | [Reduced-Mass Orbital AI Inference via Integra…](https://arxiv.org/abs/2604.07760) | 1 | 1 | 2 | University of Austin (UATX) 科学学院院长兼计算机科学教授，arXiv:2604.07760 共同作者。 | [查看档案](people/Clinton%20Staley.md) |
-| Dave G Investing | [YouTube](https://www.youtube.com/@daveginvesting) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 库内 podcast-source-discovery 候选清单已记录之已追踪股票与航天分析频道。 | [查看档案](people/Dave%20G%20Investing.md) |
+| Dave G Investing | [YouTube](https://www.youtube.com/@daveginvesting) | [Rocket Lab Q3 2026 Earnings Summary (SEC Form…](https://www.orbitalpha.cloud/results/rklb-q3-2026) | 1 | 1 | 2 | 商业航天与科技股跟踪频道 | [查看档案](people/Dave%20G%20Investing.md) |
 | Devvrit Khatri | [arxiv](https://arxiv.org/search/?searchtype=author&query=Khatri%2C+Devvrit) | [The Art of Scaling Reinforcement Learning Com…](https://arxiv.org/abs/2510.13786) | 1 | 1 | 2 | UT Austin / Meta；ScaleRL (arXiv:2510.13786) 第一作者 | [查看档案](people/Devvrit%20Khatri.md) |
 | Dwarkesh Patel | [Substack](https://www.dwarkesh.com/) | [SpaceX StarMind (AI1) Orbital AI Data Center …](https://x.com/elonmusk/status/2013676764099199156) | 2 | 1 | 4 | — | [查看档案](people/Dwarkesh%20Patel.md) |
 | Elon Musk | [X](https://x.com/elonmusk) | [ING Groep \$500M Data Center Loan Portfolio BW…](https://www.reuters.com/markets/rates-bonds/ing-puts-500-million-data-center-loan-portfolio-up-sale-2026-11-05/) +3 | 4 | 4 | 8 | — | [查看档案](people/Elon%20Musk.md) |
@@ -254,6 +254,7 @@
 | 广发证券（GF Securities） | [Official Site](https://www.gfgroup.com.hk/) | [GF SECURITIES Lowers Forecast for DRAM Price …](https://longbridge.com/en/news/306912924) | 2 | 1 | 3 | 广发证券香港机构主页 | [查看档案](companies/%E5%B9%BF%E5%8F%91%E8%AF%81%E5%88%B8%EF%BC%88GF%20Securities%EF%BC%89.md) |
 | 纬颖科技 | [机构官网](https://www.wiwynn.com/) | [Wiwynn, Ayar Labs, and GUC Advance Co-Package…](https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026) | 1 | 1 | 2 | • 云端IT基础设施与服务器ODM厂商，纬创集团旗下。 • 提供超大规模数据中心机架级计算、存储与液冷系统。 • 台湾上市公司（2382.T… | [查看档案](companies/%E7%BA%AC%E9%A2%96%E7%A7%91%E6%8A%80.md) |
 | 蓝箭航天 | [机构官网](https://www.landspace.com/) | [朱雀二号改进型遥四运载火箭一箭十星任务取得圆满成功](https://www.landspace.com/news-detail.html?itemid=78) | 1 | 1 | 3 | • 国内民营运载火箭企业，主研液氧甲烷火箭。 • 研制朱雀二号、朱雀三号，提供常态商业发射。 • 估值/市值未披露。 | [查看档案](companies/%E8%93%9D%E7%AE%AD%E8%88%AA%E5%A4%A9.md) |
+| 锐捷网络 (Ruijie Networks) | [official\_site](https://www.ruijie.com.cn/) | [锐捷网络股份有限公司向不特定对象发行可转换公司债券募集说明书（申报稿）](http://static.cninfo.com.cn/finalpage/2026-12-29/1225753420.PDF) | 1 | 1 | 2 | 股票代码 301165，控股股东为星网锐捷。 | [查看档案](companies/%E9%94%90%E6%8D%B7%E7%BD%91%E7%BB%9C%20%28Ruijie%20Networks%29.md) |
 
 <a id="funds"></a>
 ## 💰 基金与投资机构 (Funds)

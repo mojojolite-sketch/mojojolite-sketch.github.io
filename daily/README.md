@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2026-12-30 | AI应用与开发工具 · AI产业与商业 · 分布式计算 · 具身智能 · 宏观与金融（17 篇一手研究更新：Latent Space、The Monetary Matters Network · Pictet Asset Management、Dave G Investing · YouTube、Latent Space · AINews、锐捷网络 (301165) · 可转债募集说明书（申报稿）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-30.html) · [Markdown](2026-12-30.md) |
 | 2026-12-29 | AI产业与商业 · 宏观与金融 · Longevity · AI应用与开发工具 · 分布式计算（13 篇一手研究更新：Latent Space、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、Huberman Lab (Show Notes)、MacRumors、The a16z Show (a16z Podcast)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-29.html) · [Markdown](2026-12-29.md) |
 | 2026-12-28 | BookList · AI应用与开发工具 · AI训练与数据 · AI产业与商业 · 分布式计算 · Longevity（15 篇主动收录 · 10 篇信源推荐：Bellcore · University of New Mexico · ACM UIST 1994、University of Maryland HCIL · IEEE VL 1996、Andy Matuschak · Working Notes、Penn State Engineering Communication / ASME IMECE 2004、American Scientist (Vol. 78, No. 6, USENIX Mirror)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-28.html) · [Markdown](2026-12-28.md) |
 | 2026-12-27 | 具身智能 · AI产业与商业 · AI训练与数据 · AI应用与开发工具 · 分布式计算（6 篇主动收录 · 8 篇信源推荐：Peter Welinder (@npew) · X、Founder Park（9 位一线研究者圆桌/访谈）、arXiv:2610.39302 · LeCun & Balestriero、Perplexity · Aravind Srinivas · PYMNTS · Latent Space · Sacra、SourceMind（York Yang 署名文章）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-27.html) · [Markdown](2026-12-27.md) |

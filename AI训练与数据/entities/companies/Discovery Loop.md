@@ -22,7 +22,7 @@
 - ← Khosla Ventures · 投资 / 领投 · Co-lead · \$1.2B (co-lead) · Seed [2026-12-02..至今]（rule_verified/verified）
 - ← [Quoc Le](../people/Quoc%20Le.md) · 创立 · Co-Founder [2026-08-05..至今]（rule_verified/verified）
 - ← Kleiner Perkins · 投资 / 领投 · Participant · Seed [2026-12-02..至今]（rule_verified/verified）
-- ← Alphabet · 投资 / 领投 · Strategic participant · Seed [2026-12-02..至今]（rule_verified/verified）
+- ← [Alphabet](../../../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/entities/companies/Alphabet.md) · 投资 / 领投 · Strategic participant · Seed [2026-12-02..至今]（rule_verified/verified）
 - ← [Sanjay Ghemawat](../people/Sanjay%20Ghemawat.md) · 创立 · Co-Founder [2026-08-05..至今]（rule_verified/verified）
 - ← Doerr Capital · 投资 / 领投 · Participant · Seed [2026-12-02..至今]（rule_verified/verified）
 - ← Geoffrey Hinton · 投资 / 领投 · Individual angel investor · Seed [2026-12-02..至今]（rule_verified/verified）

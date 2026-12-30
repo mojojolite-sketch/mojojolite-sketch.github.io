@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 96 | 74 | 62 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 130 | 256 | 104 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 132 | 258 | 106 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 41 | 54 | 37 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 41 | 55 | 38 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -38,6 +38,7 @@
 | Chroma | [Official Site](https://www.trychroma.com/) | [查看档案](companies/Chroma.md) |
 | Cognizant | [Official Site](https://www.cognizant.com/) | [查看档案](companies/Cognizant.md) |
 | Cosign | [website](https://cosign.co/) | [查看档案](companies/Cosign.md) |
+| Deepgram | [web](https://deepgram.com/) | [查看档案](companies/Deepgram.md) |
 | Engineering at Meta | [website](https://engineering.fb.com/) | [查看档案](companies/Engineering%20at%20Meta.md) |
 | Flow Engineering | [Official Docs](https://docs.flowengineering.com/) | [查看档案](companies/Flow%20Engineering.md) |
 | Flow Engineering | [Official Website](https://www.flowengineering.com/) | [查看档案](companies/Flow%20Engineering.md) |
@@ -68,6 +69,7 @@
 | Hyperagent | [机构官网](https://hyperagent.com/) | [查看档案](companies/Hyperagent.md) |
 | IDEA研究院 (International Digital Economy Academy) | [arXiv](https://arxiv.org/search/?query=Heung-Yeung+Shum&searchtype=author) | [查看档案](people/IDEA%E7%A0%94%E7%A9%B6%E9%99%A2%20%28International%20Digital%20Economy%20Academy%29.md) |
 | Ideogram | [Hugging Face](https://huggingface.co/ideogram-ai) | [查看档案](companies/Ideogram.md) |
+| Interconnects | [web](https://www.interconnects.ai/) | [查看档案](companies/Interconnects.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | Jason Liu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Liu%2C+Jason) | [查看档案](people/Jason%20Liu.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
@@ -255,6 +257,7 @@
 | Databricks | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Databricks.md) |
 | Daytona | [Official Site](https://www.daytona.io/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 专注亚百毫秒级（\<100ms）AI Agent 专用代码执行沙盒基础设施，2026年10月完成 FirstMark 领投的 6,000 万… | [查看档案](companies/Daytona.md) |
 | DCVC | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/DCVC.md) |
+| Deepgram | [web](https://deepgram.com/) | [The Future of Computing Is a Conversation — K…](https://latent.space/p/dailygram/) | 1 | 1 | 3 | 收购 Daily 并将 Pipecat 纳入开源生态 | [查看档案](companies/Deepgram.md) |
 | Dropbox | [Official Site](https://www.dropbox.com/) | [Dropbox \$350M Acquisition of Tigris Data, DBX…](https://www.tigrisdata.com/blog/dropbox-acquires-tigris/) +5 | 5 | 6 | 8 | — | [查看档案](companies/Dropbox.md) |
 | E2B | [Official Site](https://e2b.dev/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 5 | 开源 AI Agent 云端代码执行沙盒标准制定者（基于 AWS Firecracker 实现 150ms 极速启动完整 Linux Mic… | [查看档案](companies/E2B.md) |
 | Emmi AI | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/Emmi%20AI.md) |
@@ -279,6 +282,7 @@
 | Horizon Team | [github](https://github.com/horizon-rust) | [Horizon: Minecraft 26.3 rewritten in Rust](https://github.com/horizon-rust/horizon) | 1 | 1 | 3 | 由 Ludovic Marie 发起的 Rust 重写 Minecraft 26.3 项目团队 | [查看档案](companies/Horizon%20Team.md) |
 | Hyperagent | [机构官网](https://hyperagent.com/) | [Hyperagent Official Site: Agents that ship re…](https://hyperagent.com/) | 1 | 1 | 2 | Hyperagent 官方产品与平台主页 | [查看档案](companies/Hyperagent.md) |
 | Ideogram | [Website](https://ideogram.ai/)、[GitHub](https://github.com/ideogram-oss)、[Hugging Face](https://huggingface.co/ideogram-ai) | [Ideogram 4.0 Technical Details: Open model at…](https://ideogram.ai/blog/ideogram-4.0/) +3 | 1 | 4 | 3 | 含订阅制、按量积分与 REST API 单价 Apache 2.0 推理代码仓库 托管 ideogram-4-nf4 与 ideogram-… | [查看档案](companies/Ideogram.md) |
+| Interconnects | [web](https://www.interconnects.ai/) | [2026 Interconnects year in review](https://www.interconnects.ai/p/2026-interconnects-year-in-review) | 1 | 1 | 2 | 聚焦开源模型、后训练与 AI 政策的技术通讯 | [查看档案](companies/Interconnects.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@ILTB_Podcast) | [The Race to Patch the World — Invest Like the…](https://colossus.com/episode/the-race-to-patch-the-world) | 1 | 1 | 2 | — | [查看档案](companies/Invest%20Like%20The%20Best.md) |
 | Jack & Jill | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Jack%20%26%20Jill.md) |
 | Jane Street | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Jane%20Street.md) |
@@ -393,7 +397,7 @@
 | Google Research | [GitHub](https://github.com/google-research)、[Official Site](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) +3 | 2 | 4 | 4 | Google Research 官方 GitHub 组织入口 早期论文代表发布主体入口 | [查看档案](labs/Google%20Research.md) |
 | Hello工控 | [wechat](https://mp.weixin.qq.com/) | [从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？](https://mp.weixin.qq.com/s/qCv7NSjJBxT0xR2vwudzsw) | 1 | 1 | 2 | 工业自动化与工业 AI Agent 原创专栏 | [查看档案](labs/Hello%E5%B7%A5%E6%8E%A7.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
-| Latent Space (@LatentSpacePod) | [YouTube](https://www.youtube.com/@LatentSpacePod)、[web](https://latent.space/) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +1 | 2 | 2 | 1 | AI 工程与产业研究媒体 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
+| Latent Space (@LatentSpacePod) | [YouTube](https://www.youtube.com/@LatentSpacePod)、[web](https://latent.space/) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +2 | 3 | 3 | 4 | swyx 主理的每日 AI 工程与产业简报 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
 | MIT LAMM | [official\_site](https://lamm.mit.edu/)、[github](https://github.com/lamm-mit) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) +1 | 1 | 2 | 2 | MIT Laboratory for Atomistic and Molecular Mechanics (PI: Markus J. Bu… | [查看档案](labs/MIT%20LAMM.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |
 | Moneycontrol | [web](https://www.moneycontrol.com/) | [Emergent’s \$100 million ARR puzzle: What coun…](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) +1 | 1 | 2 | 3 | 报道 Emergent \$100M ARR 口径拆解与投资方访谈 | [查看档案](labs/Moneycontrol.md) |
