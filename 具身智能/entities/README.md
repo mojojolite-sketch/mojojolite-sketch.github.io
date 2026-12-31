@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 306 | 186 | 140 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 211 | 358 | 185 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 211 | 361 | 186 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 155 | 108 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 156 | 109 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -629,7 +629,7 @@
 | Noematrix (穹彻智能) | [Official Website](https://www.noematrix.ai/) | [UniFlowWAM: A Unified World-Action Model with…](https://arxiv.org/abs/2610.30991) +8 | 2 | 9 | 5 | 2023 年 11 月由非夕科技战略孵化，创始人卢策吾，总部位于上海。 | [查看档案](companies/Noematrix%20%28%E7%A9%B9%E5%BD%BB%E6%99%BA%E8%83%BD%29.md) |
 | Noitom Robotics | [Official Website](https://noitomrobotics.com/) | [Episode 2. The World Compiler: A Noitom Robot…](https://noitomrobotics.com/world-compiler/) +3 | 1 | 4 | 2 | Noitom Robotics官网主域入口。 | [查看档案](companies/Noitom%20Robotics.md) |
 | Nua AI, Inc. | [official\_blog](https://usenua.com/) | [Artificer by Nua: Frontier robotics task eval…](https://usenua.com/blog/artificer) | 1 | 1 | 3 | 此次补充提取了完整基准对比明细表共3,185字符 | [查看档案](companies/Nua%20AI%2C%20Inc..md) |
-| NVIDIA | [website](https://www.nvidia.com/)、[Official Research](https://www.nvidia.com/en-us/research/)、[GitHub](https://github.com/NVIDIA)、[GitHub (robota-ai)](https://github.com/robota-ai)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/)、[Hugging Face](https://huggingface.co/nvidia) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +13 | 18 | 14 | 46 | NVIDIA 官方网站 NVIDIA Research 统一机构入口 母体研发代码主页 Robota-RSI 项目代码与开源演示组织主页 N… | [查看档案](companies/NVIDIA.md) |
+| NVIDIA | [Official Website](https://www.nvidia.com/)、[Official Research](https://www.nvidia.com/en-us/research/)、[GitHub](https://github.com/NVIDIA)、[GitHub (robota-ai)](https://github.com/robota-ai)、[Official Robotics Blog](https://blogs.nvidia.com/blog/category/robotics/)、[Hugging Face](https://huggingface.co/nvidia) | [EgoScale: Scaling Dexterous Manipulation with…](https://arxiv.org/abs/2602.16710) +16 | 19 | 17 | 49 | 论文主导研究机构官网。 NVIDIA Research 统一机构入口 母体研发代码主页 Robota-RSI 项目代码与开源演示组织主页 N… | [查看档案](companies/NVIDIA.md) |
 | NVIDIA Official Blog | [Official Blog](https://blogs.nvidia.com/) | [Practice Makes Precise: At CoRL, NVIDIA and P…](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/) | 1 | 1 | 2 | 同主体 NVIDIA 官网新闻发布入口。 | [查看档案](companies/NVIDIA%20Official%20Blog.md) |
 | octo-models | [GitHub](https://github.com/octo-models) | [Octo: An Open-Source Generalist Robot Policy](https://arxiv.org/abs/2405.12213) | 1 | 1 | 1 | 发布 Octo-Small 27M 与 Octo-Base 93M 权重 | [查看档案](companies/octo-models.md) |
 | OlloBot | [prnewswire](https://www.prnewswire.com/news/ollobot/) | [From IFA Berlin to CES 2027: OlloBot Continue…](https://www.prnewswire.com/news-releases/from-ifa-berlin-to-ces-2027-ollobot-continues-its-journey-in-emotional-companionship-302925063.html) | 1 | 1 | 3 | SourceMind参考链接\[4\]原件 | [查看档案](companies/OlloBot.md) |
@@ -889,7 +889,7 @@
 | 新浪科技 (TechWeb) | [web](https://finance.sina.com.cn/) | [瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) +1 | 2 | 2 | 7 | — | [查看档案](labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) |
 | 晚点LatePost | [官方网站](https://www.latepost.com/) | [对话千寻高阳：GPT-6 之后，具身公司还有独立存在的必要吗？](https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ) | 1 | 1 | 4 | 与库内既有晚点LatePost主体对齐 | [查看档案](labs/%E6%99%9A%E7%82%B9LatePost.md) |
 | 界面新闻 | [Official Website](https://www.jiemian.com/) | [费莫一科技完成近亿美元种子轮融资](https://www.jiemian.com/article/15072607.html) | 1 | 1 | 2 | 刊发 PHYMI 近亿美元种子轮融资快讯 | [查看档案](labs/%E7%95%8C%E9%9D%A2%E6%96%B0%E9%97%BB.md) |
-| 硅谷101 | [YouTube](https://www.youtube.com/@TheValley101) | [“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大…](https://www.youtube.com/watch?v=YRm4UuK-_tY) | 1 | 1 | 2 | — | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
+| 硅谷101 | [YouTube](https://www.youtube.com/@TheValley101) | [“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大…](https://www.youtube.com/watch?v=YRm4UuK-_tY) +1 | 2 | 2 | 6 | 科技与商业视频播客频道（101对话）。 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
 | 西湖大学 | [official\_website](https://www.westlake.edu.cn/) | [三年前布局，今年爆火丨西湖大学成立新中心](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) | 1 | 1 | 3 | 西湖世界模型研究中心主办高校官方发布源 | [查看档案](labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) |
 | 证券之星 | [web](https://www.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 5 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F.md) |
 | 证券之星 (Stockstar) | [Official Site](https://wap.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 5 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F%20%28Stockstar%29.md) |

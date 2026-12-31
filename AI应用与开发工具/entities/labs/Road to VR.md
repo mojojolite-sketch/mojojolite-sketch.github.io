@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。
+- 定位与说明：—
 - 关联账号与官方入口：
-  - News Media（Road to VR）：[机构／作者主页](https://roadtovr.com/) · 登记对象 `digest-publisher-721db58df2a8c30f6be0d079` — 跟进报道 John Carmack 重申 \$1M 担保及 id Software 开源引擎与版权资产分离的商业约束。
+  - News Media（Road to VR）：[机构／作者主页](https://roadtovr.com/) · 登记对象 `digest-publisher-721db58df2a8c30f6be0d079`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

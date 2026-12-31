@@ -3,14 +3,14 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：NVIDIA 官方网站 NVIDIA Research 统一机构入口 母体研发代码主页 Robota-RSI 项目代码与开源演示组织主页 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
+- 定位与说明：论文主导研究机构官网。 NVIDIA Research 统一机构入口 母体研发代码主页 Robota-RSI 项目代码与开源演示组织主页 NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
 - 关联账号与官方入口：
   - GitHub（NVIDIA）：[账号主页](https://github.com/NVIDIA) · 登记对象 `digest-publisher-65ef5c23b84176ec543431db` — 母体研发代码主页
   - GitHub (robota-ai)（NVIDIA）：[账号主页](https://github.com/robota-ai) · 登记对象 `digest-publisher-2a4d697b338a6be2e38f92a0` — Robota-RSI 项目代码与开源演示组织主页
   - Hugging Face（NVIDIA）：[账号主页](https://huggingface.co/nvidia) · 登记对象 `digest-publisher-33b65f9e9c613e549accf638`
   - Official Research（NVIDIA）：[机构／作者主页](https://www.nvidia.com/en-us/research/) · 登记对象 `digest-publisher-06bf3aa080c58962a981a138` — NVIDIA Research 统一机构入口
   - Official Robotics Blog（NVIDIA）：[机构／作者主页](https://blogs.nvidia.com/blog/category/robotics/) · 登记对象 `digest-publisher-b580468712a3eaca824463c8` — NVIDIA 官方 Robotics 博客专栏与 RSS 入口（blogs.nvidia.com/blog/category/robotics/feed/）。
-  - website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0` — NVIDIA 官方网站
+  - Official Website（NVIDIA）：[机构／作者主页](https://www.nvidia.com/) · 登记对象 `digest-publisher-479f42ca565a93f3c71cd2a0` — 论文主导研究机构官网。
 
 <!-- curated-profile:begin -->
 ## 0. 机器人与物理 AI 组织架构与信源矩阵（2025–2026 核实层级）
@@ -108,6 +108,25 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation](../../blogs/Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md)
+
+2026-12-29 · 来源：arXiv:2612.46308v1 · NVIDIA (Peiran Wu 等) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md) · [微信原件](../../../../raw/5c72c3c51b6b9ca43b290676107e64ed6ae6a7f76e106c104f5e49f80dab2fd9) · 固定版本 `digest-material-5c72c3c51b6b9ca43b290676107e64ed6ae6a7f76e106c104f5e49f80dab2fd9@1`
+
+> Abstract:Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive.
+
+> arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+
+关联一手材料：
+
+- Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation（Yecheng Wu）· [原站](https://arxiv.org/abs/2612.46308v1) · [本地原件](../../../../raw/5c72c3c51b6b9ca43b290676107e64ed6ae6a7f76e106c104f5e49f80dab2fd9) · 版本 `digest-material-5c72c3c51b6b9ca43b290676107e64ed6ae6a7f76e106c104f5e49f80dab2fd9@1`
+  > Abstract:Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. — 原文提取
+- Robota-PD (HTML full text)（arXiv HTML）· [原站](https://arxiv.org/html/2612.46308v1) · [本地原件](../../../../raw/e3b8826f6ac04a48f00c9b30a231f642bc0c7483285377d90e5f00ed3331e795) · 版本 `digest-material-e3b8826f6ac04a48f00c9b30a231f642bc0c7483285377d90e5f00ed3331e795@1`
+  > Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. — 原文提取
+- Robota-PD Project Page（NVIDIA Robota AI）· [原站](https://robota-ai.github.io/robota-pd/) · [本地原件](../../../../raw/b3bd0f8fbdaf2ef2b4712ef6da5bcccfa87023ff3700fe648ea0d8f51aa5d6d0) · 版本 `digest-material-b3bd0f8fbdaf2ef2b4712ef6da5bcccfa87023ff3700fe648ea0d8f51aa5d6d0@1`
+  > Teacher and student attempt the same task from the same start. When only one of them succeeds, the student gets something extra to learn from. When the outcomes agree, only the usual rewards apply. — 原文提取
 
 ### [NVIDIA Robota-RSI：面向 Robot-Use Agents 的统一 Harness 预训练、整合与后训练](../../blogs/NVIDIA%20Robota-RSI%EF%BC%9ARobot-Use%20Agents%E7%9A%84%E7%BB%9F%E4%B8%80%20Harness%20%E9%A2%84%E8%AE%AD%E7%BB%83%E3%80%81%E6%95%B4%E5%90%88%E4%B8%8E%E5%90%8E%E8%AE%AD%E7%BB%83.md)
 
@@ -384,6 +403,9 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：论文实验全在仿真（LIBERO、RoboDojo）与静态真图（BOP YCB-Video 500 对）完成，未报告真机闭环机械臂抓取成功率与端到端实测延迟。 [线索](https://arxiv.org/html/2612.46308v1)（关联：[《Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation》](../../blogs/Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md)）
+- `not_disclosed`：基线权重依赖外部 Qwen3.8-27B 与 PEAR LIBERO-only checkpoint；论文亦未验证跨不同 VLM 家族蒸馏或接触密集型操作场景。 [线索](https://arxiv.org/html/2612.46308v1)（关联：[《Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation》](../../blogs/Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md)）
+- `unverified_claim`：实体关系入库跳过 (NVIDIA --develops--\> Robota-PD)：受控谓词拒绝: 'develops' -\> 'develops'（关联：[《Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation》](../../blogs/Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md)）
 - `not_disclosed`：GitHub 仓库 github.com/robota-ai/robota 当前仅公开 README 与展示素材，明确标注完整代码将在两周后释放；双臂 YAM 真机任务（Mahjong Kong 与 Logo Assembly）仅展示定性演示，未披露真机试次数、成功率分母及连续运行 MTBF。 [线索](https://github.com/robota-ai/robota)（关联：[《NVIDIA Robota-RSI：面向 Robot-Use Agents 的统一 Harness 预训练、整合与后训练》](../../blogs/NVIDIA%20Robota-RSI%EF%BC%9ARobot-Use%20Agents%E7%9A%84%E7%BB%9F%E4%B8%80%20Harness%20%E9%A2%84%E8%AE%AD%E7%BB%83%E3%80%81%E6%95%B4%E5%90%88%E4%B8%8E%E5%90%8E%E8%AE%AD%E7%BB%83.md)）
 - `pending_verification`：RoboDojo 评测经物理审查从 42 项剔除 15 项后余 27 项/34 配置，Opus 5.5 49.4% 成功率属开发集布局口径；RoboWild 十项 Mobile ALOHA 任务在最终独立测试集上原生成功率仅 6/40（15.0%），10 项中有 7 项测试原生成功率为 0/4。 [线索](https://arxiv.org/abs/2612.13193)（关联：[《NVIDIA Robota-RSI：面向 Robot-Use Agents 的统一 Harness 预训练、整合与后训练》](../../blogs/NVIDIA%20Robota-RSI%EF%BC%9ARobot-Use%20Agents%E7%9A%84%E7%BB%9F%E4%B8%80%20Harness%20%E9%A2%84%E8%AE%AD%E7%BB%83%E3%80%81%E6%95%B4%E5%90%88%E4%B8%8E%E5%90%8E%E8%AE%AD%E7%BB%83.md)）
 - `not_disclosed`：NeDO 开源仓库当前仅释出简化推理代码（infer.py）与预训练权重，完整的无监督训练脚本、数据集预处理管线及可配置历史窗口长度（k\_his）支持尚未公开。 [线索](https://github.com/zhojyu/nedo)（关联：[《NeDO 神经可变形体优化器：零穿模柔体仿真架构与实测边界》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%A0%94%E7%A9%B6%E5%91%98%E8%AF%B4%E2%80%9C%E4%BB%BF%E7%9C%9F%E5%B7%B2%E8%A7%A3%E5%86%B3%E2%80%9D%EF%BC%9A%E6%9F%94%E4%BD%93%E4%BB%BF%E7%9C%9F%E8%B7%91%E8%BF%9B%E6%89%8B%E6%9C%BA%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%8C%E5%85%B7%E8%BA%AB%E8%AE%AD%E7%BB%83%E5%8D%A1%E7%82%B9%E6%9D%BE%E5%8A%A8%E4%BA%86%EF%BC%9F.md)）
@@ -430,6 +452,7 @@
 - `not_disclosed`：模型权重虽已公开于 Hugging Face，但受 NVIDIA One-Way Noncommercial License (NSCLv1) 约束严禁用于商业场景，商用需另行向 cosmos-license@nvidia.com 申请定制授权。 [线索](https://huggingface.co/nvidia/Cosmos-Policy-ALOHA-Predict2-2B)（关联：[《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)）
 - `pending_verification`：ALOHA 真机 101 次评估全部在静态桌面双臂 25 Hz 节拍下执行（每次动作块 2 秒对应 0.95 秒停顿推理，规划模式需 8 张 H100 并行 4.9 秒搜索），且论文中 Cosmos Policy 未跨入多指灵巧手（如 20-DoF）或高速动态接抛/移动全身控制测试；端侧 Jetson 量化延迟与真实 OOD 分布下对 π0.5 的泛化短板（89.3 vs 92.5）有待后续 2.5 代骨干与端侧版本检验。 [线索](https://arxiv.org/html/2601.16163v1)（关联：[《Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning》](../../blogs/Cosmos%20Policy_%20Fine-Tuning%20Video%20Models%20for%20Visuomotor%20Control%20and%20Planning.md)）
 
+- [《Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation》](../../blogs/Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md)：已从 arXiv HTML 原文完整提取正文与全部 4 张核心评测表（Table 1–4），重点对照 PEAR 基线拆解双分支特权蒸馏与显式几何感知框架。
 - [《NVIDIA Robota-RSI：面向 Robot-Use Agents 的统一 Harness 预训练、整合与后训练》](../../blogs/NVIDIA%20Robota-RSI%EF%BC%9ARobot-Use%20Agents%E7%9A%84%E7%BB%9F%E4%B8%80%20Harness%20%E9%A2%84%E8%AE%AD%E7%BB%83%E3%80%81%E6%95%B4%E5%90%88%E4%B8%8E%E5%90%8E%E8%AE%AD%E7%BB%83.md)：已穿透核验 NVIDIA 一手技术论文 arXiv:2612.13193v1（2026-12-08 提交）HTML 全文、官方项目页及研究博客（robota-ai.github.io/robota-rsi/）与 GitHub 仓库（github.com/robota-ai/robota），完成 RoboDojo 42 选 27 物理审校明细、Consolidation 成本公式与 Token 账本、跨 Backbone 与 LIBERO 迁移、RoboWild 开发/测试落差及双臂 YAM 真机披露边界核查；触发微信编译稿退居 trigger\_source。
 - [《NeDO 神经可变形体优化器：零穿模柔体仿真架构与实测边界》](../../blogs/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%A0%94%E7%A9%B6%E5%91%98%E8%AF%B4%E2%80%9C%E4%BB%BF%E7%9C%9F%E5%B7%B2%E8%A7%A3%E5%86%B3%E2%80%9D%EF%BC%9A%E6%9F%94%E4%BD%93%E4%BB%BF%E7%9C%9F%E8%B7%91%E8%BF%9B%E6%89%8B%E6%9C%BA%E6%B5%8F%E8%A7%88%E5%99%A8%EF%BC%8C%E5%85%B7%E8%BA%AB%E8%AE%AD%E7%BB%83%E5%8D%A1%E7%82%B9%E6%9D%BE%E5%8A%A8%E4%BA%86%EF%BC%9F.md)：已穿透定位至上游一手项目主页（zhoujingyu.com/nedo/）、一手技术论文全文（zhoujingyu.com/nedo.pdf）、GitHub 开源推理仓库（github.com/zhojyu/nedo）及通讯作者 Anka He Chen 在 X 平台的公开宣发帖，核对完成核心数值、耗时拆解与宣传口径边界；完整训练脚本尚未开源及第三方真机闭环复现缺口已计入 gaps。
 - [《2026 年机器人学习 arXiv 论文计量与高引 Top 50 拆解》](../../blogs/2026%20%E5%B9%B4%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E5%BC%95%E7%94%A8%E9%87%8F%E6%9C%80%E9%AB%98%E7%9A%84%2050%20%E7%AF%87%E8%AE%BA%E6%96%87.md)：已穿透定位上游项目 Top 10 in Robot Learning 2026（Jiafei Duan 维护），拉取 README.md 方法论与 papers.json 全量 10,308 篇原始记录校验 Top 50、国别/机构分布、Citations/day 及 GitHub Stars，并核查前 3 名高引论文 arXiv 原文摘要；微信触发稿（human five）退居 trigger\_source。

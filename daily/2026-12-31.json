@@ -1,0 +1,4970 @@
+{
+  "date": "2026-12-31",
+  "weekday": "周四",
+  "generated_at": "2026-12-31T00:50:53+00:00",
+  "headline": "具身智能 · AI应用与开发工具 · 分布式计算 · 宏观与金融 · AI产业与商业（17 篇一手研究更新：硅谷101 · 李瑞（纬钛机器人）、Latent Space、ChipMOS TECHNOLOGIES INC. · SEC Form 6-K Ex-99.1 (2026-12-30)、The Motley Fool · YouTube频道、Latent Space (AINews)）",
+  "focus_pulse": {
+    "schema_version": 1,
+    "ref_date": "2026-12-31",
+    "active_window": "24h",
+    "lit_count": 3,
+    "quiet_count": 17,
+    "recent_total_events": 7,
+    "total_90d_events": 186,
+    "clusters": {
+      "power_turbine_fuelcell": {
+        "label": "表后供电 · 燃机与燃料电池",
+        "theses": [
+          "分布式计算:T2"
+        ]
+      },
+      "ai_storage_memory": {
+        "label": "AI 存储 · NAND 与近线 HAMR",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ]
+      },
+      "ai_compute_interconnect": {
+        "label": "算力芯片 · CPO 光互连与边缘网络",
+        "theses": [
+          "分布式计算:T1",
+          "分布式计算:T3"
+        ]
+      },
+      "cn_compute_networking": {
+        "label": "国产交换机与算力底座",
+        "theses": [
+          "分布式计算:T3"
+        ]
+      },
+      "software_rollup_ai": {
+        "label": "Agent 状态层 · 并购与决策底座",
+        "theses": [
+          "AI产业与商业:T2",
+          "AI应用与开发工具:T2",
+          "AI应用与开发工具:T3"
+        ]
+      },
+      "space_physical_ai": {
+        "label": "商业航天 · 轨道算力与物理传感",
+        "theses": [
+          "分布式计算:T4",
+          "具身智能:T1"
+        ]
+      },
+      "industrial_power_automation": {
+        "label": "电网自动化与工业数字孪生",
+        "theses": [
+          "分布式计算:T2",
+          "AI应用与开发工具:T4"
+        ]
+      },
+      "macro_crypto_liquidity": {
+        "label": "美元流动性 · 美债与稳定币储备",
+        "theses": [
+          "宏观与金融:T3"
+        ]
+      }
+    },
+    "symbols": [
+      {
+        "symbol": "034020",
+        "market": "KRX",
+        "name": "Doosan Enerbility Co Ltd",
+        "cn_alias": "斗山能源",
+        "entity_id": "doosan-enerbility",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Doosan%20Enerbility.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-05",
+        "days_since": 56,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "285A",
+        "market": "TSE",
+        "name": "Kioxia Holdings Corp",
+        "cn_alias": "铠侠",
+        "entity_id": "entity-company-kioxia-1dfe7d",
+        "cluster": "ai_storage_memory",
+        "cluster_short": "存储芯片",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "AVGO",
+        "market": "NASDAQ",
+        "name": "Broadcom Inc",
+        "cn_alias": "博通",
+        "entity_id": "entity-company-broadcom-373ac0",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T3",
+          "分布式计算:T1"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Broadcom.md",
+        "pulse_24h": {
+          "direct": 1,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 1,
+          "ripple": 1
+        },
+        "last_date": "2026-12-30",
+        "days_since": 1,
+        "has_kill_hit": false,
+        "rollup_90d": "1 笔未披露金额协议 · 涟漪 6 条",
+        "count_90d": 10,
+        "timeline": [
+          {
+            "id": "cat-1a4c9d5481b877cd",
+            "d": "12-30",
+            "hit": "direct",
+            "sub": "监管/宏观",
+            "t": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+            "bu": ""
+          },
+          {
+            "id": "cat-9a4aa1b098aeca94",
+            "d": "12-24",
+            "hit": "ripple",
+            "sub": "产品首发",
+            "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+            "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
+          },
+          {
+            "id": "cat-16dabf893d66db93",
+            "d": "12-09",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Broadcom Inc. · SEC Form 8-K (2026-12-09)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-f502c00b823220c6",
+            "d": "12-07",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "+$11.6B",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          },
+          {
+            "id": "cat-3d0155c22a0bf967",
+            "d": "12-04",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101对话】",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
+            "bu": ""
+          },
+          {
+            "id": "cat-dfb9b18405a6d2ff",
+            "d": "11-20",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to pur",
+            "rp": "",
+            "dl": "未披露金额协议",
+            "th": "分布式计算:T3",
+            "u": "https://www.anthropic.com/news/ipo-close",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 1,
+        "lit_ripple": 0,
+        "is_lit": true
+      },
+      {
+        "symbol": "BE",
+        "market": "NYSE",
+        "name": "Bloom Energy Corp",
+        "cn_alias": "Bloom Energy",
+        "entity_id": "entity-company-bloomenergy-4de96c",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Bloom%20Energy.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-15",
+        "days_since": 46,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 2 条",
+        "count_90d": 3,
+        "timeline": [
+          {
+            "id": "cat-a3bb5b526501dba5",
+            "d": "11-15",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "分布式计算:T2",
+            "u": "https://fal.ai/blog/the-work-and-the-people-behind-the-build",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          },
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          },
+          {
+            "id": "cat-fdbdcf3421d680aa",
+            "d": "10-22",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bloom Energy Corp · SEC Form 8-K (2026-10-22)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066890/be-20261022.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BSP",
+        "market": "PRIVATE",
+        "name": "Bending Spoons SpA",
+        "cn_alias": "Bending Spoons",
+        "entity_id": "entity-company-bendingspoons-367c14",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI产业与商业:T2"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Bending%20Spoons.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-07",
+        "days_since": 24,
+        "has_kill_hit": false,
+        "rollup_90d": "+$6.23B (3单) · 涟漪 1 条",
+        "count_90d": 12,
+        "timeline": [
+          {
+            "id": "cat-c1fe1fcc1b7386b0",
+            "d": "12-07",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "Bending Spoons S.p.A. Form 6-K (Private Placement Closing)",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000030/bsp-20261207x6k.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Bending%20Spoons%20S.p.A.%20Form%206-K%20%28Private%20Placement%20Closing%29.md"
+          },
+          {
+            "id": "cat-cbf8fc8c8d851c0e",
+            "d": "12-02",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-12-02) — FORM 6-K REPORT",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000029/bsp-20261202x6k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-d57bdb17b1f8ebe5",
+            "d": "11-28",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry S-3 & Form 8-K: $225M Public Offering of Class A Common Stock",
+            "rp": "J.P. Morgan --[合作 / 联合研发]--> BSP, SIE",
+            "dl": "+$225M",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md"
+          },
+          {
+            "id": "cat-fc05147a578dfb49",
+            "d": "11-19",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "INTUIT INC. · SEC Form 8-K: FY2026 10-K Segment Reporting Recast (2026-11-19)（Intuit 2026财年分部重述8-K公告）",
+            "rp": "",
+            "dl": "+$641M · +$3.68B",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000047/intu-20261119.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=INTUIT%20INC.%20%C2%B7%20SEC%20Form%208-K%20%282026-11-19%29.md"
+          },
+          {
+            "id": "cat-76ca52d2182f5783",
+            "d": "11-19",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "Bending Spoons S.p.A. Form 6-K: $1.30B Private Placement of 32.5M Ordinary Shares",
+            "rp": "",
+            "dl": "+$1.3B",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000025/bsp-20261119x6k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-b937427e397c0b31",
+            "d": "11-19",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Bending Spoons S.p.A. · SEC Form 6-K (2026-11-19) — FORM 6-K",
+            "rp": "",
+            "dl": "",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000027/bsp-20260930x6k.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "BTC/USDT",
+        "market": "CRYPTO",
+        "name": "Bitcoin / Tether",
+        "cn_alias": "比特币 / Tether",
+        "entity_id": "entity-company-tether-3dc708",
+        "cluster": "macro_crypto_liquidity",
+        "cluster_short": "美元/BTC",
+        "theses": [
+          "宏观与金融:T3"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "CBRS",
+        "market": "PRIVATE",
+        "name": "Cerebras Systems Inc",
+        "cn_alias": "Cerebras",
+        "entity_id": "entity-company-cerebras-systems",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Cerebras%20Systems%20Inc..md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 1
+        },
+        "last_date": "2026-12-24",
+        "days_since": 7,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 4 条",
+        "count_90d": 4,
+        "timeline": [
+          {
+            "id": "cat-9a4aa1b098aeca94",
+            "d": "12-24",
+            "hit": "ripple",
+            "sub": "产品首发",
+            "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+            "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
+          },
+          {
+            "id": "cat-9b36c2169fa4f2f6",
+            "d": "12-09",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "NVIDIA CORP · SEC Form 8-K (2026-12-09)",
+            "rp": "NVIDIA --[竞争 / 对标]--> CBRS",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-1866a693801e8f04",
+            "d": "11-17",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "NVIDIA CORP · SEC Form 8-K (2026-11-17)",
+            "rp": "NVIDIA --[竞争 / 对标]--> CBRS",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-a3bb5b526501dba5",
+            "d": "11-15",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "AI Inference Startup Fal Raises $1.3B Series F ($1.65B Combined) at $16B Valuation",
+            "rp": "Oracle --[供应 / 服务]--> BE, CBRS",
+            "dl": "+$1.3B · +$1.65B",
+            "th": "分布式计算:T2",
+            "u": "https://fal.ai/blog/the-work-and-the-people-behind-the-build",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=AI%20Inference%20Startup%20Fal%20Raises%20%241.3B%20Series%20F%20%28%241.65B%20Combined%29%20at%20%2416B%20Valuation.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "DBX",
+        "market": "NASDAQ",
+        "name": "Dropbox Inc",
+        "cn_alias": "Dropbox",
+        "entity_id": "entity-company-dropbox-751705",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI应用与开发工具:T2"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Dropbox.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-16",
+        "days_since": 15,
+        "has_kill_hit": false,
+        "rollup_90d": "+$350M (1单)",
+        "count_90d": 5,
+        "timeline": [
+          {
+            "id": "cat-d45f0f8721deaa96",
+            "d": "12-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "DROPBOX, INC. · SEC Form 8-K (2026-12-16)",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/dbx-20261210.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-fb22818b19f8387c",
+            "d": "11-17",
+            "hit": "direct",
+            "sub": "并购/重组",
+            "t": "Dropbox plans to acquire Tigris (Acquisition Completed Nov 17, 2026)",
+            "rp": "",
+            "dl": "+$350M",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.tigrisdata.com/blog/dropbox-plans-acquire-tigris/",
+            "bu": ""
+          },
+          {
+            "id": "cat-84bbf37647751781",
+            "d": "11-12",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "DROPBOX, INC. · SEC Form 8-K (2026-11-12) — FORM 8-K",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1467623/000110465926126351/tm2629657d1_8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-ce521b9439259b6c",
+            "d": "11-05",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "DROPBOX, INC. · SEC Form 8-K (2026-11-05)",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000058/dbx-20261105.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-209f6e3d96420529",
+            "d": "10-28",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "DROPBOX, INC. · SEC Form 8-K (2026-10-28)",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000052/dbx-20261028.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "FCEL",
+        "market": "NASDAQ",
+        "name": "FuelCell Energy Inc",
+        "cn_alias": "FuelCell Energy",
+        "entity_id": "entity-company-fuelcellenergy-fac1a3",
+        "cluster": "power_turbine_fuelcell",
+        "cluster_short": "表后供电",
+        "theses": [
+          "分布式计算:T2"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/FuelCell%20Energy.md",
+        "pulse_24h": {
+          "direct": 1,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 1,
+          "ripple": 0
+        },
+        "last_date": "2026-12-30",
+        "days_since": 1,
+        "has_kill_hit": false,
+        "rollup_90d": "+$4.03B (1单) · 涟漪 1 条",
+        "count_90d": 6,
+        "timeline": [
+          {
+            "id": "cat-278db8cc989f5842",
+            "d": "12-30",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FUELCELL ENERGY INC · SEC Form 8-K (2026-12-30) — FORM 8-K",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926141724/tm2632691d1_8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-c12ace1be8e70c77",
+            "d": "12-17",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FuelCell Energy (FCEL) FY26 Q4：积压升至 40.3 亿美元，报价 97% 面向数据中心",
+            "rp": "",
+            "dl": "+$4.03B · +$2.85B",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d2.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=FuelCell%20Energy%20%28FCEL%29%20FY26%20Q4%EF%BC%9A%E7%A7%AF%E5%8E%8B%E5%8D%87%E8%87%B3%2040.3%20%E4%BA%BF%E7%BE%8E%E5%85%83%EF%BC%8C%E6%8A%A5%E4%BB%B7%2097%25%20%E9%9D%A2%E5%90%91%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83.md"
+          },
+          {
+            "id": "cat-ab67efa474840270",
+            "d": "11-23",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FUELCELL ENERGY INC · SEC Form 8-K (2026-11-23)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926131179/fcel-20261117x8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          },
+          {
+            "id": "cat-134485076813c339",
+            "d": "10-28",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FUELCELL ENERGY INC · SEC Form 8-K (2026-10-28)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926119362/fcel-20261026x8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-67a12fcd6ea16800",
+            "d": "10-07",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "FUELCELL ENERGY INC · SEC Form 8-K (2026-10-07) — FORM 8-K",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/886128/000110465926114207/tm2627140d2_8k.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 1,
+        "lit_ripple": 0,
+        "is_lit": true
+      },
+      {
+        "symbol": "GOOGL",
+        "market": "NASDAQ",
+        "name": "Alphabet Inc Class A",
+        "cn_alias": "Alphabet / Google",
+        "entity_id": "entity-company-alphabet-4dd4f3",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1",
+          "分布式计算:T2"
+        ],
+        "entity_url": "../AI%E8%AE%AD%E7%BB%83%E4%B8%8E%E6%95%B0%E6%8D%AE/index.html#entity=companies/Google%20Cloud.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 1,
+          "ripple": 0
+        },
+        "last_date": "2026-12-29",
+        "days_since": 2,
+        "has_kill_hit": false,
+        "rollup_90d": "法定披露 4 条",
+        "count_90d": 4,
+        "timeline": [
+          {
+            "id": "cat-3ed9e354a0648137",
+            "d": "12-29",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Alphabet Inc. · SEC Form 8-K (2026-12-29)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Alphabet%20Inc.%20%C2%B7%20SEC%20Form%208-K%20%282026-12-29%29.md"
+          },
+          {
+            "id": "cat-3d6bf61795e16a0a",
+            "d": "11-24",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Alphabet Inc. · SEC Form 8-K (2026-11-24)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-364e8a6b295e9748",
+            "d": "11-05",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Alphabet Inc. · SEC Form 8-K (2026-11-05)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-a8ac3023ad788a5f",
+            "d": "10-28",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Alphabet Inc. · SEC Form 8-K (2026-10-28)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/goog-20261028.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "INTC",
+        "market": "NASDAQ",
+        "name": "Intel Corp",
+        "cn_alias": "英特尔",
+        "entity_id": "entity-company-intel-96eebb",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "分布式计算:T1"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-10-29",
+        "days_since": 63,
+        "has_kill_hit": false,
+        "rollup_90d": "法定披露 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-cea60324be510a49",
+            "d": "10-29",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "INTEL CORP · SEC Form 8-K (2026-10-29)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "NET",
+        "market": "NYSE",
+        "name": "Cloudflare Inc",
+        "cn_alias": "Cloudflare",
+        "entity_id": "cloudflare",
+        "cluster": "ai_compute_interconnect",
+        "cluster_short": "算力光互连",
+        "theses": [
+          "AI应用与开发工具:T2",
+          "分布式计算:T1"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Cloudflare.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-14",
+        "days_since": 17,
+        "has_kill_hit": false,
+        "rollup_90d": "法定披露 2 条",
+        "count_90d": 2,
+        "timeline": [
+          {
+            "id": "cat-51279f5943d98b67",
+            "d": "12-14",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Cloudflare, Inc. · SEC Form 8-K (2026-12-14)",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-ebd7dd14cf74b973",
+            "d": "11-05",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Cloudflare, Inc. · SEC Form 8-K (2026-11-05)",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000060/cloud-20261105.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "OUST",
+        "market": "NYSE",
+        "name": "Ouster Inc",
+        "cn_alias": "Ouster",
+        "entity_id": "entity-company-ouster",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "具身智能:T1"
+        ],
+        "entity_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#entity=companies/Ouster%20IR.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-06",
+        "days_since": 55,
+        "has_kill_hit": false,
+        "rollup_90d": "+$480.33M (2单)",
+        "count_90d": 3,
+        "timeline": [
+          {
+            "id": "cat-bde1959d0efe4b74",
+            "d": "11-06",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster 2026 Q3 财报：营收增 50% 至 5933 万美元，非车规多模态传感守住 47% 毛利",
+            "rp": "",
+            "dl": "+$59.33M · +$3M",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001816581",
+            "bu": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Q3%202026%20Form%2010-Q_%20Revenue%20%2B50%25%20YoY%20to%20%2459.33M%2C%20_27%2C000%20Physical%20AI%20LiDAR%20%26%20Stereolabs%20Camera%20Sensors%20S.md"
+          },
+          {
+            "id": "cat-6127e82d6d03042b",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster Announces Results for Third Quarter 2026 (SEC Form 8-K Exhibit 99.1)",
+            "rp": "",
+            "dl": "+$59.33M · +$3.39M",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/exhibit991-9302026.htm",
+            "bu": "../%E8%A7%86%E9%A2%91%E4%B8%8E%E4%BC%A0%E6%84%9F%E5%99%A8%E5%88%86%E6%9E%90/index.html#blog=Ouster%20Announces%20Results%20for%20Third%20Quarter%202026%20%28SEC%20Form%208-K%20Exhibit%2099.1%29.md"
+          },
+          {
+            "id": "cat-4ee2e42fced0a889",
+            "d": "11-03",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Ouster, Inc. · SEC Form 8-K (2026-11-03)",
+            "rp": "",
+            "dl": "",
+            "th": "具身智能:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1816581/000162828026069487/oust-20261103.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "PLTR",
+        "market": "NASDAQ",
+        "name": "Palantir Technologies Inc",
+        "cn_alias": "Palantir",
+        "entity_id": "entity-company-palantir-c21b96",
+        "cluster": "software_rollup_ai",
+        "cluster_short": "Agent软件",
+        "theses": [
+          "AI应用与开发工具:T3",
+          "AI产业与商业:T2"
+        ],
+        "entity_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#entity=companies/Palantir.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-02",
+        "days_since": 59,
+        "has_kill_hit": false,
+        "rollup_90d": "法定披露 1 条",
+        "count_90d": 1,
+        "timeline": [
+          {
+            "id": "cat-f321334502b93e2e",
+            "d": "11-02",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Palantir Technologies Inc. · SEC Form 8-K (2026-11-02)",
+            "rp": "",
+            "dl": "",
+            "th": "AI应用与开发工具:T3",
+            "u": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "RKLB",
+        "market": "NASDAQ",
+        "name": "Rocket Lab Corp",
+        "cn_alias": "Rocket Lab",
+        "entity_id": "entity-company-rocketlab-c5333e",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "分布式计算:T4"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/Rocket%20Lab%20%28X%29.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-12-17",
+        "days_since": 14,
+        "has_kill_hit": false,
+        "rollup_90d": "法定披露 4 条",
+        "count_90d": 4,
+        "timeline": [
+          {
+            "id": "cat-d15b9a29b803a950",
+            "d": "12-17",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Rocket Lab Corp · SEC Form 8-K (2026-12-17)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-8f1f6d7a28ee94cb",
+            "d": "12-15",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Rocket Lab Corp · SEC Form 8-K (2026-12-15)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-4c343a38fb5bb503",
+            "d": "11-09",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Rocket Lab Corp · SEC Form 8-K (2026-11-09)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-8bdd6e1918fd347b",
+            "d": "10-14",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Rocket Lab Corp · SEC Form 8-K (2026-10-14)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000067/rklb-20261014.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "SIE",
+        "market": "XETRA",
+        "name": "Siemens AG",
+        "cn_alias": "西门子",
+        "entity_id": "entity-company-siemens",
+        "cluster": "industrial_power_automation",
+        "cluster_short": "电网工业",
+        "theses": [
+          "分布式计算:T2",
+          "AI应用与开发工具:T4"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-28",
+        "days_since": 33,
+        "has_kill_hit": false,
+        "rollup_90d": "涟漪 6 条",
+        "count_90d": 6,
+        "timeline": [
+          {
+            "id": "cat-d57bdb17b1f8ebe5",
+            "d": "11-28",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry S-3 & Form 8-K: $225M Public Offering of Class A Common Stock",
+            "rp": "J.P. Morgan --[合作 / 联合研发]--> BSP, SIE",
+            "dl": "+$225M",
+            "th": "AI产业与商业:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md"
+          },
+          {
+            "id": "cat-13b7a8cca1729b0a",
+            "d": "11-27",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$85M",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526445554/xmtr-20260930.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md"
+          },
+          {
+            "id": "cat-bb7b3bdd3e8c00fa",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Xometry, Inc. Form 8-K (Item 8.01): Notice of Redemption for $85.0M 1.00% Convertible Senior Notes due 2027",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$85M",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526449980/xmtr-20261105.htm",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%2C%20Inc.%20Form%208-K%20%28Item%208.01%29_%20Notice%20of%20Redemption%20for%20%2485.0M%201.00%25%20Convertible%20Senior%20Notes%20due%202027.md"
+          },
+          {
+            "id": "cat-1fba13581a5095c0",
+            "d": "11-05",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Solaris 与 FTAI 2026 Q3 财报审计：表后发电重资产租赁与航改燃机轻资本对决",
+            "rp": "FTAI Aviation Ltd. --[表后离网供电与燃机/SOFC排产瓶颈 · binary_pivot]--> BE, 034020, FCEL, SIE",
+            "dl": "",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/edgar/browse/?CIK=0001697500",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Solaris%20Energy%20Infrastructure%20%26%20FTAI%20Aviation%20Q3%202026%20Form%2010-Q%20Audit_%20Solaris%20Power%20%24284.2M%20%28~1%20GW%20Fleet%2C%20_%241.md"
+          },
+          {
+            "id": "cat-a7961e1499ebd053",
+            "d": "11-03",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry 2026 Q3 8-K：年化营收破 10 亿美元并首次单季营业盈利，现金流与 Q4 增速指引承压",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$1B",
+            "th": "分布式计算:T2",
+            "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526444354/xmtr-ex99_1.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Xometry%20Form%208-K%20%28Item%202.02%20_%20Ex.%2099.1%29_%20Q3%202026%20Financial%20Results.md"
+          },
+          {
+            "id": "cat-0e40ed3ebdf6fb62",
+            "d": "11-03",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Xometry Reports Record Third Quarter 2026 Results",
+            "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE",
+            "dl": "+$252M · +$1B",
+            "th": "分布式计算:T2",
+            "u": "https://investors.xometry.com/news-releases/news-release-details/xometry-reports-record-third-quarter-2026-results",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "SPCX",
+        "market": "PRIVATE",
+        "name": "Space Exploration Technologies Corp",
+        "cn_alias": "SpaceX",
+        "entity_id": "entity-company-spacex-e78bde",
+        "cluster": "space_physical_ai",
+        "cluster_short": "航天传感",
+        "theses": [
+          "分布式计算:T4"
+        ],
+        "entity_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/SpaceX.md",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 1
+        },
+        "last_date": "2026-12-24",
+        "days_since": 7,
+        "has_kill_hit": false,
+        "rollup_90d": "+$100.00B (1单) · 涟漪 8 条",
+        "count_90d": 9,
+        "timeline": [
+          {
+            "id": "cat-9a4aa1b098aeca94",
+            "d": "12-24",
+            "hit": "ripple",
+            "sub": "产品首发",
+            "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO, CBRS",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+            "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
+          },
+          {
+            "id": "cat-457ffd835e1b7e1c",
+            "d": "12-10",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "20VC: Jensen Huang Grilled By Senate: Can He Come Back? | OpenAI Spends $45BN with Flat Revenue | Cognition Ra",
+            "rp": "",
+            "dl": "+$45B · +$3B",
+            "th": "分布式计算:T4",
+            "u": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown",
+            "bu": ""
+          },
+          {
+            "id": "cat-f502c00b823220c6",
+            "d": "12-07",
+            "hit": "ripple",
+            "sub": "订单/Backlog",
+            "t": "Akamai Technologies, Inc. Form 8-K (Anthropic Master Services Agreement Project Plans)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "+$11.6B",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/1086222/000119312526401048/d288154d8k.htm",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Akamai%20Technologies%2C%20Inc.%20Form%208-K%20%28Anthropic%20Master%20Services%20Agreement%20Project%20Plans%29.md"
+          },
+          {
+            "id": "cat-3d0155c22a0bf967",
+            "d": "12-04",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101对话】",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.youtube.com/watch?v=M9jLT8Q0dXM",
+            "bu": ""
+          },
+          {
+            "id": "cat-a9c95e92c57fdf09",
+            "d": "11-25",
+            "hit": "ripple",
+            "sub": "8-K/6-K",
+            "t": "Anthropic, PBC · SEC Form 8-K (2026-11-25)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-8049b7e1e425afef",
+            "d": "11-17",
+            "hit": "ripple",
+            "sub": "融资/S-1",
+            "t": "Anthropic, PBC · SEC Form S-1/A (2026-11-17)",
+            "rp": "Anthropic, PBC --[供应 / 服务]--> SPCX, AVGO",
+            "dl": "",
+            "th": "分布式计算:T4",
+            "u": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+            "bu": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#blog=Anthropic%2C%20PBC%20%C2%B7%20SEC%20Form%20S-1_A%20%282026-11-17%29.md"
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "STX",
+        "market": "NASDAQ",
+        "name": "Seagate Technology Holdings PLC",
+        "cn_alias": "希捷",
+        "entity_id": "entity-company-seagate-40a8db",
+        "cluster": "ai_storage_memory",
+        "cluster_short": "存储芯片",
+        "theses": [
+          "分布式计算:T1",
+          "宏观与金融:T2"
+        ],
+        "entity_url": "",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "2026-11-16",
+        "days_since": 45,
+        "has_kill_hit": false,
+        "rollup_90d": "+$4.47B (1单)",
+        "count_90d": 4,
+        "timeline": [
+          {
+            "id": "cat-ca4bf01a9c291ddd",
+            "d": "11-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Duquesne Family Office LLC Q3 2026 Form 13F Holdings Report",
+            "rp": "",
+            "dl": "+$4.471B",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000002/0001536411-26-000002-index.html",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Q3%202026%20Form%2013F%20Holdings%20Report.md"
+          },
+          {
+            "id": "cat-b6e685122a290ee2",
+            "d": "11-16",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Duquesne Family Office 2026 Q3 13F 拆解：组合缩表 14.2%、大举加仓 STX 至第二大重仓与削减台积电",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011.txt",
+            "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Duquesne%20Family%20Office%20LLC%20Form%2013F-HR%20%28Q3%202026%2C%20Period%20Ended%202026-09-30%29.md"
+          },
+          {
+            "id": "cat-9b0b8708385e5df7",
+            "d": "10-28",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Seagate Technology Holdings plc · SEC Form 8-K (2026-10-28)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000305/stx-20261024.htm",
+            "bu": ""
+          },
+          {
+            "id": "cat-f9770e997757e211",
+            "d": "10-27",
+            "hit": "direct",
+            "sub": "8-K/6-K",
+            "t": "Seagate Technology Holdings plc · SEC Form 8-K (2026-10-27)",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T1",
+            "u": "https://www.sec.gov/Archives/edgar/data/1137789/000113778926000300/stx-20261027.htm",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "000063",
+        "market": "SZSE",
+        "name": "ZTE Corporation",
+        "cn_alias": "中兴通讯",
+        "entity_id": "zte",
+        "cluster": "cn_compute_networking",
+        "cluster_short": "国产网络",
+        "theses": [
+          "分布式计算:T3"
+        ],
+        "entity_url": "../%E9%80%9A%E4%BF%A1%E8%AE%BE%E5%A4%87/zte/refs/index.html",
+        "pulse_24h": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 0,
+          "ripple": 0
+        },
+        "last_date": "",
+        "days_since": null,
+        "has_kill_hit": false,
+        "rollup_90d": "近 90d 静默",
+        "count_90d": 0,
+        "timeline": [],
+        "lit_direct": 0,
+        "lit_ripple": 0,
+        "is_lit": false
+      },
+      {
+        "symbol": "301165",
+        "market": "SZSE",
+        "name": "Ruijie Networks Co., Ltd.",
+        "cn_alias": "锐捷网络",
+        "entity_id": "entity-company-ruijie-networks",
+        "cluster": "cn_compute_networking",
+        "cluster_short": "国产网络",
+        "theses": [
+          "分布式计算:T3"
+        ],
+        "entity_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#entity=companies/%E9%94%90%E6%8D%B7%E7%BD%91%E7%BB%9C%20%28Ruijie%20Networks%29.md",
+        "pulse_24h": {
+          "direct": 2,
+          "ripple": 0
+        },
+        "pulse_7d": {
+          "direct": 3,
+          "ripple": 0
+        },
+        "last_date": "2026-12-30",
+        "days_since": 1,
+        "has_kill_hit": false,
+        "rollup_90d": "+$361.11M (1单)",
+        "count_90d": 4,
+        "timeline": [
+          {
+            "id": "cat-0b0746d689b22e52",
+            "d": "12-30",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "[301165 锐捷网络] 关于向不特定对象发行可转换公司债券申请获得深圳证券交易所受理的公告",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "http://static.cninfo.com.cn/finalpage/2026-12-29/1225753419.PDF",
+            "bu": ""
+          },
+          {
+            "id": "cat-5b239b11ccab6200",
+            "d": "12-30",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "中信证券股份有限公司关于锐捷网络股份有限公司向不特定对象发行可转换公司债券之上市保荐书",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "http://static.cninfo.com.cn/finalpage/2026-12-29/1225753422.PDF",
+            "bu": ""
+          },
+          {
+            "id": "cat-2c6eba9b7039e138",
+            "d": "12-29",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "锐捷网络股份有限公司向不特定对象发行可转换公司债券募集说明书（申报稿）",
+            "rp": "",
+            "dl": "+¥26亿 · 1.6T",
+            "th": "分布式计算:T3",
+            "u": "http://static.cninfo.com.cn/finalpage/2026-12-29/1225753420.PDF",
+            "bu": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=%E9%94%90%E6%8D%B7%E7%BD%91%E7%BB%9C%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%90%91%E4%B8%8D%E7%89%B9%E5%AE%9A%E5%AF%B9%E8%B1%A1%E5%8F%91%E8%A1%8C%E5%8F%AF%E8%BD%AC%E6%8D%A2%E5%85%AC%E5%8F%B8%E5%80%BA%E5%88%B8%E5%8B%9F%E9%9B%86%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%88%E7%94%B3%E6%8A%A5%E7%A8%BF%EF%BC%89.md"
+          },
+          {
+            "id": "cat-57ce3d710e046d5a",
+            "d": "12-16",
+            "hit": "direct",
+            "sub": "融资/S-1",
+            "t": "[301165 锐捷网络] 关于向不特定对象发行可转换公司债券事项取得福建省人民政府国有资产监督管理委员会批复的公告",
+            "rp": "",
+            "dl": "",
+            "th": "分布式计算:T3",
+            "u": "http://static.cninfo.com.cn/finalpage/2026-12-16/1225730131.PDF",
+            "bu": ""
+          }
+        ],
+        "lit_direct": 2,
+        "lit_ripple": 0,
+        "is_lit": true
+      }
+    ]
+  },
+  "watchlist_extrapolations": [],
+  "counts": {
+    "discovered_total": 18,
+    "approved_updates": 18,
+    "direct_updates": 0,
+    "total_updates": 17,
+    "pending_tg": 0,
+    "skipped_tg": 0,
+    "transcript_deferred": 1,
+    "approved_sources": 223,
+    "probation_sources": 331,
+    "recommended_sources": 6,
+    "open_questions": 292,
+    "casualties_30d": 0,
+    "casualties_total": 7,
+    "radar_updates": 17
+  },
+  "direct_signals": [],
+  "top_signals": [
+    {
+      "id": "d0679",
+      "item_id": "48859c535ce29ee35257e81c6447f5c0413ce049951961755e0f1356a39e4f2d",
+      "card_id": "d0679",
+      "entity_ref": "digest-publisher-a51ef20adc599bec7adee41b",
+      "source_track": "narrative",
+      "daily_pillar": "smart_people",
+      "media_kind": "podcast",
+      "youtube_subscribed": false,
+      "quota_exempt": "podcast",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": {
+        "mode": "validate_thesis",
+        "thesis_id": "T2",
+        "thesis_title": "千万小时重在信息密度与 I/O，真机触觉补齐视频缺口",
+        "focus_symbol": "",
+        "focus_hop": null,
+        "overlap_score": 6,
+        "label": "验证判断 T2 · 千万小时重在信息密度与 I/O…",
+        "target_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#sec-overview"
+      },
+      "blog_file": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？｜与李瑞聊：从MIT到纬钛机器人的十年【101对话】.md",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？｜与李瑞聊：从MIT到纬钛机器人的十年【101对话】",
+      "source": "硅谷101 · 李瑞（纬钛机器人）",
+      "origin_url": "https://www.youtube.com/watch?v=963LmxDKOQQ",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%90%8EAstra%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%A7%86%E8%A7%A6%E8%A7%89%E5%A6%82%E4%BD%95%E6%92%AC%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E7%9A%84%E4%B8%8B%E4%B8%AA%E5%8D%83%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%9F%EF%BD%9C%E4%B8%8E%E6%9D%8E%E7%91%9E%E8%81%8A%EF%BC%9A%E4%BB%8EMIT%E5%88%B0%E7%BA%AC%E9%92%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%8D%81%E5%B9%B4%E3%80%90101%E5%AF%B9%E8%AF%9D%E3%80%91.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "2026年年底，OpenAI与Physical Intelligence的接连突破，让机器人基础模型的路线之争再次成为行业焦点。无论是将通用智能延伸至物理世界，还是在预训练阶段就融入物理交互，两条技术路线都面临一个共同的问题：机器人究竟需要什么样的训练数据，才能真正学会在物理世界中干活？ 本期《硅谷101》视频播客，我们对话纬钛机器人创始人、机器人视触觉技术的重要开创者之一李瑞。2015年，他在MIT的博士论文中提出了将视触觉传感器缩小至指尖大小的设想…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.94,
+      "provenance": {
+        "trust_score": 0.38,
+        "t_graph": 0.2334,
+        "trust_band": "review_queue",
+        "seed_id": "entity-company-prismax-4c13a1",
+        "seed_symbol": "",
+        "seed_name": "PrismaX",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 41 篇模型与策略架构",
+        "seed_sector": "具身智能",
+        "seed_entity_rel": "companies/PrismaX.md",
+        "target_name": "硅谷101",
+        "target_display": "硅谷101",
+        "hops": 1,
+        "corroborating_seeds": 0,
+        "steps": [
+          {
+            "from_id": "entity-company-prismax-4c13a1",
+            "from_name": "PrismaX",
+            "predicate": "co_featured_with",
+            "direction": "rev",
+            "dir_verb": "co_featured_with",
+            "label_zh": "同篇报道关联",
+            "certification": "derived",
+            "status": "active",
+            "to_id": "digest-publisher-a51ef20adc599bec7adee41b",
+            "to_name": "硅谷101"
+          }
+        ],
+        "breadcrumb_text": "[PrismaX · Approved] --co_featured_with--> [硅谷101, 1-hop, Trust=0.38]",
+        "causal_sentence_zh": "因你长期精读 PrismaX（Approved · 已读 41 篇模型与策略架构），顺着同篇报道关联 1 跳扩展至硅谷101 · Trust 0.38"
+      }
+    },
+    {
+      "id": "d0683",
+      "item_id": "794114712a25d9d2c4657acf552a1e2dbc77deb54f99893c5bb7fa45ba84f93a",
+      "card_id": "d0683",
+      "entity_ref": "account-youtube-latentspacepod",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "How AI Agents are Transforming Healthcare _ Dhruv Parthasarathy, Commure.md",
+      "origin_group": "radar",
+      "sector": "AI应用与开发工具",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "source": "Latent Space",
+      "origin_url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=How%20AI%20Agents%20are%20Transforming%20Healthcare%20_%20Dhruv%20Parthasarathy%2C%20Commure.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "Open video on YouTube ↗ Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Co…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.8,
+      "provenance": null
+    },
+    {
+      "id": "d0671",
+      "item_id": "aba8bb8ef72650fc3a648411c20f84dd5ada597be5878ebe924cf43676427a63",
+      "card_id": "d0671",
+      "entity_ref": "ent-sec-us-equipment-contracts",
+      "source_track": "catalyst",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "CHIPMOS TECHNOLOGIES INC (IMOS) (6-K) — 重大合同_订单披露 (2026-12-30).md",
+      "origin_group": "radar",
+      "sector": "分布式计算",
+      "title": "CHIPMOS TECHNOLOGIES INC (IMOS) (6-K) — 重大合同/订单披露 (2026-12-30)",
+      "source": "ChipMOS TECHNOLOGIES INC. · SEC Form 6-K Ex-99.1 (2026-12-30)",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/1123134/000119312526513910/imos-ex99_1.htm",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=CHIPMOS%20TECHNOLOGIES%20INC%20%28IMOS%29%20%286-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-30%29.md",
+      "has_blog": true,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "SEC 6-K (Items: N/A, SIC: 3674) | ... nounced that it has secured a seven-year, NT$24.0 billion (approximately US$729 million, based on the exchange rate of NT$32.92 to US$1.00 as of November 30, 2026) syndicated credit facility (…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.76,
+      "provenance": null
+    },
+    {
+      "id": "d0680",
+      "item_id": "c70bbe61b2f526d61fdadb6c01641c0229cbc92b5d14bf535eda4b20dd2e47aa",
+      "card_id": "d0680",
+      "entity_ref": "account-youtube-motleyfool",
+      "source_track": "narrative",
+      "daily_pillar": "smart_people",
+      "media_kind": "podcast",
+      "youtube_subscribed": false,
+      "quota_exempt": "podcast",
+      "focus_symbols": [
+        "NET"
+      ],
+      "focus_hop": 0,
+      "research_validation": {
+        "mode": "update_dossier",
+        "thesis_id": "",
+        "thesis_title": "",
+        "focus_symbol": "NET",
+        "focus_hop": 0,
+        "overlap_score": 0,
+        "label": "更新关注档案 · NET",
+        "target_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Cloudflare.md"
+      },
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "宏观与金融",
+      "title": "4 Growth Stocks Wall Street Is Getting Wrong Heading Into 2027",
+      "source": "The Motley Fool · YouTube频道",
+      "origin_url": "https://www.youtube.com/watch?v=X20S24GfbQk",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+      "takeaway": "Podcast: Looking for the best stocks to buy and hold in 2027? Neil Rozen and Rachel Warren break down Uber (UBER), Cloudflare (NET), Nu Holdings (N…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.75,
+      "provenance": {
+        "trust_score": 0.75,
+        "trust_band": "review_queue",
+        "seed_name": "",
+        "seed_sector": "",
+        "seed_entity_rel": "",
+        "target_name": "The Motley Fool · YouTube频道",
+        "target_display": "The Motley Fool · YouTube频道",
+        "hops": 0,
+        "steps": [],
+        "is_probation_fallback": true,
+        "breadcrumb_text": "[Probation Trial] --radar_trial--> [The Motley Fool · YouTube频道, Trust=0.75]",
+        "causal_sentence_zh": "因该源处于试用观察期（已具备活跃采集通道与实体关系网验证），待转正复核 · Trust 0.75"
+      }
+    },
+    {
+      "id": "d0684",
+      "item_id": "447c955e72f6b7a61e7f5d9e0fe043ea5c6690f45d756048588f1578d1d62580",
+      "card_id": "d0684",
+      "entity_ref": "account-youtube-latentspacepod",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "[AINews] AI Engineer Europe_ the Major Themes of 2027.md",
+      "origin_group": "radar",
+      "sector": "AI应用与开发工具",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "source": "Latent Space (AINews)",
+      "origin_url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%5BAINews%5D%20AI%20Engineer%20Europe_%20the%20Major%20Themes%20of%202027.md",
+      "has_blog": true,
+      "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+      "takeaway": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” t…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.65,
+      "provenance": null
+    },
+    {
+      "id": "d0688",
+      "item_id": "0bfea0cea1453389bbe1503a5ac64368d107c25fbd3c41f37c7a6a45f0d49e8b",
+      "card_id": "d0688",
+      "entity_ref": "account-youtube-latitudemediainc",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "Five numbers that sum up energy in 2026, courtesy of Catalyst.md",
+      "origin_group": "radar",
+      "sector": "分布式计算",
+      "title": "Five numbers that sum up energy in 2026, courtesy of Catalyst",
+      "source": "Latitude Media",
+      "origin_url": "https://www.latitudemedia.com/news/five-huge-numbers-for-energy-in-2026-courtesy-of-catalyst/",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Five%20numbers%20that%20sum%20up%20energy%20in%202026%2C%20courtesy%20of%20Catalyst.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "In 2026, Catalyst covered dozens of the trends and technologies that shaped and defined the market this year: everything from the shifting geopolitics of the nuclear fuel supply and off-planet data centers, to the rise of autonomo…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.61,
+      "provenance": {
+        "trust_score": 0.61,
+        "trust_band": "review_queue",
+        "seed_name": "",
+        "seed_sector": "",
+        "seed_entity_rel": "",
+        "target_name": "Latitude Media · YouTube频道",
+        "target_display": "Latitude Media · YouTube频道",
+        "hops": 0,
+        "steps": [],
+        "is_probation_fallback": true,
+        "breadcrumb_text": "[Probation Trial] --radar_trial--> [Latitude Media · YouTube频道, Trust=0.61]",
+        "causal_sentence_zh": "因该源处于试用观察期（已具备活跃采集通道与实体关系网验证），待转正复核 · Trust 0.61"
+      }
+    },
+    {
+      "id": "d0677",
+      "item_id": "6b66796e614aabacf9e7aab452c7c8ce2a19578d0d1138016da7fb69769699d6",
+      "card_id": "d0677",
+      "entity_ref": "account-podcast-a16z-show",
+      "source_track": "narrative",
+      "daily_pillar": "smart_people",
+      "media_kind": "podcast",
+      "youtube_subscribed": false,
+      "quota_exempt": "podcast",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "@a16z (a16z)：Arthur Mensch of Mistral on the next decade of AI, and why true grow",
+      "source": "The a16z Show (a16z Podcast)",
+      "origin_url": "https://x.com/a16z/status/2136872122962374941",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "【作者简介 @a16z (a16z)】：It's time to build. Posts are not investment advice or an advertisement for investment services. See ） Arthur Mensch of Mistral on the next decade of AI, and why true growth …",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.59,
+      "provenance": null
+    },
+    {
+      "id": "d0678",
+      "item_id": "32a6f10cfa976f283e33b502ef3dbdcfcc92458aa2616d40fd342f9f72a71935",
+      "card_id": "d0678",
+      "entity_ref": "account-podcast-a16z-show",
+      "source_track": "narrative",
+      "daily_pillar": "smart_people",
+      "media_kind": "podcast",
+      "youtube_subscribed": false,
+      "quota_exempt": "podcast",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "@a16z (a16z)：Sam Altman on how a year without a job spent exploring his interests",
+      "source": "The a16z Show (a16z Podcast)",
+      "origin_url": "https://x.com/a16z/status/2137663198383964610",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "【作者简介 @a16z (a16z)】：It's time to build. Posts are not investment advice or an advertisement for investment services. See ） Sam Altman on how a year without a job spent exploring his interests tu…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.59,
+      "provenance": null
+    },
+    {
+      "id": "d0685",
+      "item_id": "1ff851b65adfbb69230d3bcf763880e9f6c9d4acc79b19561e0dc0d5bb6aa6e7",
+      "card_id": "d0685",
+      "entity_ref": "digest-publisher-31e7e37e0ab469eb71f17bac",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "industry",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "What Is Liquid Cooling and How Does It Work in AI Data Centers_.md",
+      "origin_group": "radar",
+      "sector": "分布式计算",
+      "title": "What Is Liquid Cooling and How Does It Work in AI Data Centers?",
+      "source": "I/O Fund",
+      "origin_url": "https://io-fund.com/ai-stocks/liquid-cooling-ai-data-centers",
+      "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=What%20Is%20Liquid%20Cooling%20and%20How%20Does%20It%20Work%20in%20AI%20Data%20Centers_.md",
+      "has_blog": true,
+      "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+      "takeaway": "Liquid cooling removes heat from AI chips in data centers by circulating coolant through metal plates attached to the processors. This article explores how liquid cooling works, why Nvidia's 120 kW GB200 NVL72 racks need it, and h…",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.57,
+      "provenance": {
+        "trust_score": 0.322,
+        "t_graph": 0.1561,
+        "trust_band": "low_trust",
+        "seed_id": "amazon",
+        "seed_symbol": "",
+        "seed_name": "Amazon.com, Inc.",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 3 篇宏观配置与13F持仓",
+        "seed_sector": "宏观与金融",
+        "seed_entity_rel": "companies/Amazon.com, Inc..md",
+        "target_name": "I/O Fund",
+        "target_display": "I/O Fund",
+        "hops": 1,
+        "corroborating_seeds": 0,
+        "steps": [
+          {
+            "from_id": "amazon",
+            "from_name": "Amazon.com, Inc.",
+            "predicate": "references_primary",
+            "direction": "rev",
+            "dir_verb": "cited_by",
+            "label_zh": "引文作者",
+            "certification": "derived",
+            "status": "active",
+            "to_id": "digest-publisher-31e7e37e0ab469eb71f17bac",
+            "to_name": "I/O Fund"
+          }
+        ],
+        "breadcrumb_text": "[Amazon.com, Inc. · Approved] --cited_by--> [I/O Fund, 1-hop, Trust=0.32]",
+        "causal_sentence_zh": "因你长期精读 Amazon.com, Inc.（Approved · 已读 3 篇宏观配置与13F持仓），顺着引文作者 1 跳扩展至I/O Fund · Trust 0.32"
+      }
+    },
+    {
+      "id": "d0675",
+      "item_id": "50396422500e4757c3413c990172ad45116dee979bbe5a1aaf1b33a1ef3f4855",
+      "card_id": "d0675",
+      "entity_ref": "digest-publisher-c427a035b19d102d64c91e60",
+      "source_track": "catalyst",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "industry",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [
+        "AVGO"
+      ],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA",
+      "origin_url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog mlove Dec 30, 2026 Release Date December 30, 2026 Description CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evid…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.54,
+      "provenance": null
+    },
+    {
+      "id": "d0682",
+      "item_id": "3e4f561a8c3b2a29724a2ac26ed0d80158d5f148577fff6621d1fa44959b08d7",
+      "card_id": "d0682",
+      "entity_ref": "digest-publisher-2d2937a3b119e0148668c2c3",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "industry",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+      "source": "MacRumors",
+      "origin_url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th anniversary of the iPhone, so Apple has something special planned. We're also expecting…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.54,
+      "provenance": {
+        "trust_score": 0.1188,
+        "t_graph": 0.2334,
+        "trust_band": "low_trust",
+        "seed_id": "entity-person-jeffpu-17c4e1",
+        "seed_symbol": "",
+        "seed_name": "Jeff Pu 蒲得宇",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 7 篇模型经济学与护城河",
+        "seed_sector": "AI产业与商业",
+        "seed_entity_rel": "",
+        "target_name": "MacRumors",
+        "target_display": "MacRumors",
+        "hops": 1,
+        "corroborating_seeds": 0,
+        "steps": [
+          {
+            "from_id": "entity-person-jeffpu-17c4e1",
+            "from_name": "Jeff Pu 蒲得宇",
+            "predicate": "co_featured_with",
+            "direction": "rev",
+            "dir_verb": "co_featured_with",
+            "label_zh": "同篇报道关联",
+            "certification": "derived",
+            "status": "active",
+            "to_id": "digest-publisher-2d2937a3b119e0148668c2c3",
+            "to_name": "MacRumors"
+          }
+        ],
+        "breadcrumb_text": "[Jeff Pu 蒲得宇 · Approved] --co_featured_with--> [MacRumors, 1-hop, Trust=0.12]",
+        "causal_sentence_zh": "因你长期精读 Jeff Pu 蒲得宇（Approved · 已读 7 篇模型经济学与护城河），顺着同篇报道关联 1 跳扩展至MacRumors · Trust 0.12"
+      }
+    },
+    {
+      "id": "d0686",
+      "item_id": "892bd6e4f701fbbc02caa84a1d43b5c6a0d3364ee5d5a6210c7057813ef73466",
+      "card_id": "d0686",
+      "entity_ref": "digest-publisher-721db58df2a8c30f6be0d079",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "industry",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "Steam Reveals the Most-played PC VR Games of 2026",
+      "source": "Road to VR",
+      "origin_url": "https://roadtovr.com/steam-most-played-vr-games-2026-sale-discounts/",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "As the year wraps up, Steam has again revealed its most-played games of the year. And a majority of them are currently on sale too. Steam randomizes games to avoid declaring overall chart toppers, so you’ll find them in alphabetic…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.54,
+      "provenance": {
+        "trust_score": 0.2211,
+        "t_graph": 0.2211,
+        "trust_band": "low_trust",
+        "seed_id": "entity-person-johncarmack-5ce203",
+        "seed_symbol": "",
+        "seed_name": "John Carmack",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 7 篇模型经济学与护城河",
+        "seed_sector": "AI产业与商业",
+        "seed_entity_rel": "people/John Carmack.md",
+        "target_name": "Road to VR",
+        "target_display": "Road to VR",
+        "hops": 1,
+        "corroborating_seeds": 0,
+        "steps": [
+          {
+            "from_id": "entity-person-johncarmack-5ce203",
+            "from_name": "John Carmack",
+            "predicate": "references_primary",
+            "direction": "fwd",
+            "dir_verb": "cites_primary",
+            "label_zh": "一手引文信源",
+            "certification": "derived",
+            "status": "active",
+            "to_id": "digest-publisher-721db58df2a8c30f6be0d079",
+            "to_name": "Road to VR"
+          }
+        ],
+        "breadcrumb_text": "[John Carmack · Approved] --cites_primary--> [Road to VR, 1-hop, Trust=0.22]",
+        "causal_sentence_zh": "因你长期精读 John Carmack（Approved · 已读 7 篇模型经济学与护城河），顺着一手引文信源 1 跳扩展至Road to VR · Trust 0.22"
+      }
+    },
+    {
+      "id": "d0676",
+      "item_id": "f26d62829d5ebece4edf6508d675ca217576c97e76cf7816f275da63992fc25a",
+      "card_id": "d0676",
+      "entity_ref": "entity-company-fuelcellenergy-fac1a3",
+      "source_track": "catalyst",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [
+        "FCEL"
+      ],
+      "focus_hop": null,
+      "research_validation": {
+        "mode": "update_dossier",
+        "thesis_id": "",
+        "thesis_title": "",
+        "focus_symbol": "FCEL",
+        "focus_hop": 0,
+        "overlap_score": 0,
+        "label": "更新关注档案 · FCEL",
+        "target_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#entity=companies/FuelCell%20Energy.md"
+      },
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "FUELCELL ENERGY INC · SEC Form 8-K (2026-12-30) — FORM 8-K",
+      "source": "FuelCell Energy",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926141724/tm2632691d1_8k.htm",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "法定披露主体：FUELCELL ENERGY INC (CIK 0000886128)；表格：8-K；披露日期：2026-12-30。 8-K 事项代码：5.02,9.01",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.5,
+      "provenance": null
+    },
+    {
+      "id": "d0687",
+      "item_id": "5c72c3c51b6b9ca43b290676107e64ed6ae6a7f76e106c104f5e49f80dab2fd9",
+      "card_id": "d0687",
+      "entity_ref": "digest-publisher-20a4241c0c9a4f2c0bb3dd46",
+      "source_track": "narrative",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "Robota-PD_ Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation.md",
+      "origin_group": "radar",
+      "sector": "具身智能",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "source": "arXiv:2612.46308v1 · NVIDIA (Peiran Wu 等)",
+      "origin_url": "https://arxiv.org/abs/2612.46308v1",
+      "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md",
+      "has_blog": true,
+      "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+      "takeaway": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that …",
+      "action_label": "Site 导读 + W 档案",
+      "triage_score": 0.5,
+      "provenance": {
+        "trust_score": 0.3117,
+        "t_graph": 0.3117,
+        "trust_band": "low_trust",
+        "seed_id": "entity-organization-nvidiagearlab-6994fd",
+        "seed_symbol": "",
+        "seed_name": "NVIDIA GEAR Lab",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 41 篇模型与策略架构",
+        "seed_sector": "具身智能",
+        "seed_entity_rel": "labs/NVIDIA GEAR Lab.md",
+        "target_name": "Yecheng Wu",
+        "target_display": "Yecheng Wu",
+        "hops": 2,
+        "corroborating_seeds": 4,
+        "steps": [
+          {
+            "from_id": "entity-organization-nvidiagearlab-6994fd",
+            "from_name": "NVIDIA GEAR Lab",
+            "predicate": "partners_with",
+            "direction": "fwd",
+            "dir_verb": "partners_with",
+            "label_zh": "合作 / 联合研发",
+            "certification": "rule_verified",
+            "status": "active",
+            "to_id": "entity-organization-mit-78198e",
+            "to_name": "MIT"
+          },
+          {
+            "from_id": "entity-organization-mit-78198e",
+            "from_name": "MIT",
+            "predicate": "affiliated_with",
+            "direction": "rev",
+            "dir_verb": "affiliated_member",
+            "label_zh": "核心高管/研究员履历",
+            "certification": "rule_verified",
+            "status": "active",
+            "to_id": "entity-person-yechengwu-241062",
+            "to_name": "Yecheng Wu"
+          }
+        ],
+        "breadcrumb_text": "[NVIDIA GEAR Lab · Approved] --partners_with--> [MIT] --affiliated_member--> [Yecheng Wu, 2-hop, Trust=0.31 +4 seeds]",
+        "causal_sentence_zh": "因你长期精读 NVIDIA GEAR Lab（Approved · 已读 41 篇模型与策略架构），顺着合作 / 联合研发 MIT → 核心高管/研究员履历 2 跳扩展至Yecheng Wu（+4 锚点印证） · Trust 0.31"
+      }
+    },
+    {
+      "id": "d0672",
+      "item_id": "bd87e5aacc9d98f2048331b5f75d6ac9a90e409aca748f27a94e20ffea2e381f",
+      "card_id": "d0672",
+      "entity_ref": "ent-sec-us-equipment-contracts",
+      "source_track": "catalyst",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "Nuburu, Inc. (BURU, BURUW) (8-K/A) — 重大合同/订单披露 (2026-12-30)",
+      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526515434/buru-ex99_1.htm",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "SEC 8-K/A (Items: 9.01, SIC: 3690) | EX-99.1 3 buru-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 TEKNE S.p.A. AND SUBSIDIARIES Consolidated Financial Statements As of December 31, 2025 and 2024 and for the years then ended (with Indepe…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.48,
+      "provenance": null
+    },
+    {
+      "id": "d0673",
+      "item_id": "f836f18b4d9107d52d36565af66577cfafa4c1ed8d68f8b085debcb63ea633cd",
+      "card_id": "d0673",
+      "entity_ref": "ent-sec-us-equipment-contracts",
+      "source_track": "catalyst",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "Genasys Inc. (GNSS) (8-K) — 重大合同/订单披露 (2026-12-29)",
+      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526513650/gnss-ex10_1.htm",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "SEC 8-K (Items: 1.01, 2.03, 3.02, 7.01, 9.01, SIC: 3651) | EX-10.1 3 gnss-ex10_1.htm EX-10.1 EX-10.1 Exhibit 10.1 FOURTH AMENDMENT TO TERM LOAN AND SECURITY AGREEMENT AND LIMITED WAIVER FOURTH AMENDMENT TO TERM LOAN AND SECURITY A…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.48,
+      "provenance": null
+    },
+    {
+      "id": "d0674",
+      "item_id": "57decd7627b1cba356ea8fa6d73d58622a62a1e9eb8a7db32cb96f24a5b9b1f0",
+      "card_id": "d0674",
+      "entity_ref": "ent-sec-us-equipment-contracts",
+      "source_track": "catalyst",
+      "daily_pillar": "enterprise_watch",
+      "media_kind": "company_release",
+      "youtube_subscribed": false,
+      "quota_exempt": "",
+      "focus_symbols": [],
+      "focus_hop": null,
+      "research_validation": null,
+      "blog_file": "",
+      "origin_group": "radar",
+      "sector": "AI产业与商业",
+      "title": "GEOSPACE TECHNOLOGIES CORP (GEOS) (8-K) — 重大合同/订单披露 (2026-12-30)",
+      "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+      "origin_url": "https://www.sec.gov/Archives/edgar/data/1001115/000143774926040871/ex_1062980.htm",
+      "blog_rel_url": "",
+      "has_blog": false,
+      "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+      "takeaway": "SEC 8-K (Items: 1.01, 9.01, SIC: 3829) | EX-10.3 4 ex_1062980.htm EXHIBIT 10.3 ex_1062980.htm Exhibit 10.3 EMPLOYMENT AGREEMENT THIS EMPLOYMENT AGREEMENT (this “ Agreement ”) is made effective as of January 1, 2027 (the “ Effectiv…",
+      "action_label": "W 档案沉淀",
+      "triage_score": 0.48,
+      "provenance": null
+    }
+  ],
+  "pending_cards": [],
+  "quant_observations": [
+    {
+      "sector": "AI应用与开发工具",
+      "source": "Latent Space",
+      "metric_text": "Open video on YouTube ↗ Commure ’s AI agents now write and send 70% of insurance appeals.",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "ChipMOS TECHNOLOGIES INC. · SEC Form 6-K Ex-99.1 (2026-12-30)",
+      "metric_text": "nounced that it has secured a seven-year, NT$24.0 billion (approximately US$729 million, based on the exchange rate of NT$32.92…",
+      "url": "https://www.sec.gov/Archives/edgar/data/1123134/000119312526513910/imos-ex99_1.htm"
+    },
+    {
+      "sector": "分布式计算",
+      "source": "I/O Fund",
+      "metric_text": "This article explores how liquid cooling works, why Nvidia's 120 kW GB200 NVL72 racks need it, and h…",
+      "url": "https://io-fund.com/ai-stocks/liquid-cooling-ai-data-centers"
+    }
+  ],
+  "sector_increments": {
+    "具身智能": [
+      {
+        "id": "d0679",
+        "item_id": "48859c535ce29ee35257e81c6447f5c0413ce049951961755e0f1356a39e4f2d",
+        "card_id": "d0679",
+        "entity_ref": "digest-publisher-a51ef20adc599bec7adee41b",
+        "source_track": "narrative",
+        "daily_pillar": "smart_people",
+        "media_kind": "podcast",
+        "youtube_subscribed": false,
+        "quota_exempt": "podcast",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": {
+          "mode": "validate_thesis",
+          "thesis_id": "T2",
+          "thesis_title": "千万小时重在信息密度与 I/O，真机触觉补齐视频缺口",
+          "focus_symbol": "",
+          "focus_hop": null,
+          "overlap_score": 6,
+          "label": "验证判断 T2 · 千万小时重在信息密度与 I/O…",
+          "target_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#sec-overview"
+        },
+        "blog_file": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？｜与李瑞聊：从MIT到纬钛机器人的十年【101对话】.md",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？｜与李瑞聊：从MIT到纬钛机器人的十年【101对话】",
+        "source": "硅谷101 · 李瑞（纬钛机器人）",
+        "origin_url": "https://www.youtube.com/watch?v=963LmxDKOQQ",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=%E5%90%8EAstra%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%A7%86%E8%A7%A6%E8%A7%89%E5%A6%82%E4%BD%95%E6%92%AC%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E7%9A%84%E4%B8%8B%E4%B8%AA%E5%8D%83%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%9F%EF%BD%9C%E4%B8%8E%E6%9D%8E%E7%91%9E%E8%81%8A%EF%BC%9A%E4%BB%8EMIT%E5%88%B0%E7%BA%AC%E9%92%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%8D%81%E5%B9%B4%E3%80%90101%E5%AF%B9%E8%AF%9D%E3%80%91.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "2026年年底，OpenAI与Physical Intelligence的接连突破，让机器人基础模型的路线之争再次成为行业焦点。无论是将通用智能延伸至物理世界，还是在预训练阶段就融入物理交互，两条技术路线都面临一个共同的问题：机器人究竟需要什么样的训练数据，才能真正学会在物理世界中干活？ 本期《硅谷101》视频播客，我们对话纬钛机器人创始人、机器人视触觉技术的重要开创者之一李瑞。2015年，他在MIT的博士论文中提出了将视触觉传感器缩小至指尖大小的设想…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.94,
+        "provenance": {
+          "trust_score": 0.38,
+          "t_graph": 0.2334,
+          "trust_band": "review_queue",
+          "seed_id": "entity-company-prismax-4c13a1",
+          "seed_symbol": "",
+          "seed_name": "PrismaX",
+          "seed_kind": "approved_lens",
+          "seed_tier_label": "Approved",
+          "seed_reason": "Approved · 已读 41 篇模型与策略架构",
+          "seed_sector": "具身智能",
+          "seed_entity_rel": "companies/PrismaX.md",
+          "target_name": "硅谷101",
+          "target_display": "硅谷101",
+          "hops": 1,
+          "corroborating_seeds": 0,
+          "steps": [
+            {
+              "from_id": "entity-company-prismax-4c13a1",
+              "from_name": "PrismaX",
+              "predicate": "co_featured_with",
+              "direction": "rev",
+              "dir_verb": "co_featured_with",
+              "label_zh": "同篇报道关联",
+              "certification": "derived",
+              "status": "active",
+              "to_id": "digest-publisher-a51ef20adc599bec7adee41b",
+              "to_name": "硅谷101"
+            }
+          ],
+          "breadcrumb_text": "[PrismaX · Approved] --co_featured_with--> [硅谷101, 1-hop, Trust=0.38]",
+          "causal_sentence_zh": "因你长期精读 PrismaX（Approved · 已读 41 篇模型与策略架构），顺着同篇报道关联 1 跳扩展至硅谷101 · Trust 0.38"
+        }
+      },
+      {
+        "id": "d0682",
+        "item_id": "3e4f561a8c3b2a29724a2ac26ed0d80158d5f148577fff6621d1fa44959b08d7",
+        "card_id": "d0682",
+        "entity_ref": "digest-publisher-2d2937a3b119e0148668c2c3",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "industry",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+        "source": "MacRumors",
+        "origin_url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th anniversary of the iPhone, so Apple has something special planned. We're also expecting…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.54,
+        "provenance": {
+          "trust_score": 0.1188,
+          "t_graph": 0.2334,
+          "trust_band": "low_trust",
+          "seed_id": "entity-person-jeffpu-17c4e1",
+          "seed_symbol": "",
+          "seed_name": "Jeff Pu 蒲得宇",
+          "seed_kind": "approved_lens",
+          "seed_tier_label": "Approved",
+          "seed_reason": "Approved · 已读 7 篇模型经济学与护城河",
+          "seed_sector": "AI产业与商业",
+          "seed_entity_rel": "",
+          "target_name": "MacRumors",
+          "target_display": "MacRumors",
+          "hops": 1,
+          "corroborating_seeds": 0,
+          "steps": [
+            {
+              "from_id": "entity-person-jeffpu-17c4e1",
+              "from_name": "Jeff Pu 蒲得宇",
+              "predicate": "co_featured_with",
+              "direction": "rev",
+              "dir_verb": "co_featured_with",
+              "label_zh": "同篇报道关联",
+              "certification": "derived",
+              "status": "active",
+              "to_id": "digest-publisher-2d2937a3b119e0148668c2c3",
+              "to_name": "MacRumors"
+            }
+          ],
+          "breadcrumb_text": "[Jeff Pu 蒲得宇 · Approved] --co_featured_with--> [MacRumors, 1-hop, Trust=0.12]",
+          "causal_sentence_zh": "因你长期精读 Jeff Pu 蒲得宇（Approved · 已读 7 篇模型经济学与护城河），顺着同篇报道关联 1 跳扩展至MacRumors · Trust 0.12"
+        }
+      },
+      {
+        "id": "d0687",
+        "item_id": "5c72c3c51b6b9ca43b290676107e64ed6ae6a7f76e106c104f5e49f80dab2fd9",
+        "card_id": "d0687",
+        "entity_ref": "digest-publisher-20a4241c0c9a4f2c0bb3dd46",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "Robota-PD_ Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation.md",
+        "origin_group": "radar",
+        "sector": "具身智能",
+        "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+        "source": "arXiv:2612.46308v1 · NVIDIA (Peiran Wu 等)",
+        "origin_url": "https://arxiv.org/abs/2612.46308v1",
+        "blog_rel_url": "../%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/index.html#blog=Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md",
+        "has_blog": true,
+        "hub_impact": "S1: 人类第一视角/遥操作数据向真机策略的跨形态迁移效率 (X-Adapt / Ego4WAM)",
+        "takeaway": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that …",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.5,
+        "provenance": {
+          "trust_score": 0.3117,
+          "t_graph": 0.3117,
+          "trust_band": "low_trust",
+          "seed_id": "entity-organization-nvidiagearlab-6994fd",
+          "seed_symbol": "",
+          "seed_name": "NVIDIA GEAR Lab",
+          "seed_kind": "approved_lens",
+          "seed_tier_label": "Approved",
+          "seed_reason": "Approved · 已读 41 篇模型与策略架构",
+          "seed_sector": "具身智能",
+          "seed_entity_rel": "labs/NVIDIA GEAR Lab.md",
+          "target_name": "Yecheng Wu",
+          "target_display": "Yecheng Wu",
+          "hops": 2,
+          "corroborating_seeds": 4,
+          "steps": [
+            {
+              "from_id": "entity-organization-nvidiagearlab-6994fd",
+              "from_name": "NVIDIA GEAR Lab",
+              "predicate": "partners_with",
+              "direction": "fwd",
+              "dir_verb": "partners_with",
+              "label_zh": "合作 / 联合研发",
+              "certification": "rule_verified",
+              "status": "active",
+              "to_id": "entity-organization-mit-78198e",
+              "to_name": "MIT"
+            },
+            {
+              "from_id": "entity-organization-mit-78198e",
+              "from_name": "MIT",
+              "predicate": "affiliated_with",
+              "direction": "rev",
+              "dir_verb": "affiliated_member",
+              "label_zh": "核心高管/研究员履历",
+              "certification": "rule_verified",
+              "status": "active",
+              "to_id": "entity-person-yechengwu-241062",
+              "to_name": "Yecheng Wu"
+            }
+          ],
+          "breadcrumb_text": "[NVIDIA GEAR Lab · Approved] --partners_with--> [MIT] --affiliated_member--> [Yecheng Wu, 2-hop, Trust=0.31 +4 seeds]",
+          "causal_sentence_zh": "因你长期精读 NVIDIA GEAR Lab（Approved · 已读 41 篇模型与策略架构），顺着合作 / 联合研发 MIT → 核心高管/研究员履历 2 跳扩展至Yecheng Wu（+4 锚点印证） · Trust 0.31"
+        }
+      }
+    ],
+    "AI应用与开发工具": [
+      {
+        "id": "d0683",
+        "item_id": "794114712a25d9d2c4657acf552a1e2dbc77deb54f99893c5bb7fa45ba84f93a",
+        "card_id": "d0683",
+        "entity_ref": "account-youtube-latentspacepod",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "How AI Agents are Transforming Healthcare _ Dhruv Parthasarathy, Commure.md",
+        "origin_group": "radar",
+        "sector": "AI应用与开发工具",
+        "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "source": "Latent Space",
+        "origin_url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=How%20AI%20Agents%20are%20Transforming%20Healthcare%20_%20Dhruv%20Parthasarathy%2C%20Commure.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "Open video on YouTube ↗ Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Co…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.8,
+        "provenance": null
+      },
+      {
+        "id": "d0684",
+        "item_id": "447c955e72f6b7a61e7f5d9e0fe043ea5c6690f45d756048588f1578d1d62580",
+        "card_id": "d0684",
+        "entity_ref": "account-youtube-latentspacepod",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "[AINews] AI Engineer Europe_ the Major Themes of 2027.md",
+        "origin_group": "radar",
+        "sector": "AI应用与开发工具",
+        "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+        "source": "Latent Space (AINews)",
+        "origin_url": "https://latent.space/p/ainews-gemini-4-breach/",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%5BAINews%5D%20AI%20Engineer%20Europe_%20the%20Major%20Themes%20of%202027.md",
+        "has_blog": true,
+        "hub_impact": "S1: 生成式媒体/Agent 推理基础设施的单位经济模型（纯 GPU 转售毛利上限 vs 后训练/存储壁垒）",
+        "takeaway": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” t…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.65,
+        "provenance": null
+      }
+    ],
+    "分布式计算": [
+      {
+        "id": "d0671",
+        "item_id": "aba8bb8ef72650fc3a648411c20f84dd5ada597be5878ebe924cf43676427a63",
+        "card_id": "d0671",
+        "entity_ref": "ent-sec-us-equipment-contracts",
+        "source_track": "catalyst",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "CHIPMOS TECHNOLOGIES INC (IMOS) (6-K) — 重大合同_订单披露 (2026-12-30).md",
+        "origin_group": "radar",
+        "sector": "分布式计算",
+        "title": "CHIPMOS TECHNOLOGIES INC (IMOS) (6-K) — 重大合同/订单披露 (2026-12-30)",
+        "source": "ChipMOS TECHNOLOGIES INC. · SEC Form 6-K Ex-99.1 (2026-12-30)",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/1123134/000119312526513910/imos-ex99_1.htm",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=CHIPMOS%20TECHNOLOGIES%20INC%20%28IMOS%29%20%286-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-30%29.md",
+        "has_blog": true,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "SEC 6-K (Items: N/A, SIC: 3674) | ... nounced that it has secured a seven-year, NT$24.0 billion (approximately US$729 million, based on the exchange rate of NT$32.92 to US$1.00 as of November 30, 2026) syndicated credit facility (…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.76,
+        "provenance": null
+      },
+      {
+        "id": "d0688",
+        "item_id": "0bfea0cea1453389bbe1503a5ac64368d107c25fbd3c41f37c7a6a45f0d49e8b",
+        "card_id": "d0688",
+        "entity_ref": "account-youtube-latitudemediainc",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "Five numbers that sum up energy in 2026, courtesy of Catalyst.md",
+        "origin_group": "radar",
+        "sector": "分布式计算",
+        "title": "Five numbers that sum up energy in 2026, courtesy of Catalyst",
+        "source": "Latitude Media",
+        "origin_url": "https://www.latitudemedia.com/news/five-huge-numbers-for-energy-in-2026-courtesy-of-catalyst/",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=Five%20numbers%20that%20sum%20up%20energy%20in%202026%2C%20courtesy%20of%20Catalyst.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "In 2026, Catalyst covered dozens of the trends and technologies that shaped and defined the market this year: everything from the shifting geopolitics of the nuclear fuel supply and off-planet data centers, to the rise of autonomo…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.61,
+        "provenance": {
+          "trust_score": 0.61,
+          "trust_band": "review_queue",
+          "seed_name": "",
+          "seed_sector": "",
+          "seed_entity_rel": "",
+          "target_name": "Latitude Media · YouTube频道",
+          "target_display": "Latitude Media · YouTube频道",
+          "hops": 0,
+          "steps": [],
+          "is_probation_fallback": true,
+          "breadcrumb_text": "[Probation Trial] --radar_trial--> [Latitude Media · YouTube频道, Trust=0.61]",
+          "causal_sentence_zh": "因该源处于试用观察期（已具备活跃采集通道与实体关系网验证），待转正复核 · Trust 0.61"
+        }
+      },
+      {
+        "id": "d0685",
+        "item_id": "1ff851b65adfbb69230d3bcf763880e9f6c9d4acc79b19561e0dc0d5bb6aa6e7",
+        "card_id": "d0685",
+        "entity_ref": "digest-publisher-31e7e37e0ab469eb71f17bac",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "industry",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "What Is Liquid Cooling and How Does It Work in AI Data Centers_.md",
+        "origin_group": "radar",
+        "sector": "分布式计算",
+        "title": "What Is Liquid Cooling and How Does It Work in AI Data Centers?",
+        "source": "I/O Fund",
+        "origin_url": "https://io-fund.com/ai-stocks/liquid-cooling-ai-data-centers",
+        "blog_rel_url": "../%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%A1%E7%AE%97/index.html#blog=What%20Is%20Liquid%20Cooling%20and%20How%20Does%20It%20Work%20in%20AI%20Data%20Centers_.md",
+        "has_blog": true,
+        "hub_impact": "S1: 10万卡至百万卡集群的网络墙（高基数交换机 / CPO / 光互连）与通信收敛比",
+        "takeaway": "Liquid cooling removes heat from AI chips in data centers by circulating coolant through metal plates attached to the processors. This article explores how liquid cooling works, why Nvidia's 120 kW GB200 NVL72 racks need it, and h…",
+        "action_label": "Site 导读 + W 档案",
+        "triage_score": 0.57,
+        "provenance": {
+          "trust_score": 0.322,
+          "t_graph": 0.1561,
+          "trust_band": "low_trust",
+          "seed_id": "amazon",
+          "seed_symbol": "",
+          "seed_name": "Amazon.com, Inc.",
+          "seed_kind": "approved_lens",
+          "seed_tier_label": "Approved",
+          "seed_reason": "Approved · 已读 3 篇宏观配置与13F持仓",
+          "seed_sector": "宏观与金融",
+          "seed_entity_rel": "companies/Amazon.com, Inc..md",
+          "target_name": "I/O Fund",
+          "target_display": "I/O Fund",
+          "hops": 1,
+          "corroborating_seeds": 0,
+          "steps": [
+            {
+              "from_id": "amazon",
+              "from_name": "Amazon.com, Inc.",
+              "predicate": "references_primary",
+              "direction": "rev",
+              "dir_verb": "cited_by",
+              "label_zh": "引文作者",
+              "certification": "derived",
+              "status": "active",
+              "to_id": "digest-publisher-31e7e37e0ab469eb71f17bac",
+              "to_name": "I/O Fund"
+            }
+          ],
+          "breadcrumb_text": "[Amazon.com, Inc. · Approved] --cited_by--> [I/O Fund, 1-hop, Trust=0.32]",
+          "causal_sentence_zh": "因你长期精读 Amazon.com, Inc.（Approved · 已读 3 篇宏观配置与13F持仓），顺着引文作者 1 跳扩展至I/O Fund · Trust 0.32"
+        }
+      }
+    ],
+    "AI产业与商业": [
+      {
+        "id": "d0677",
+        "item_id": "6b66796e614aabacf9e7aab452c7c8ce2a19578d0d1138016da7fb69769699d6",
+        "card_id": "d0677",
+        "entity_ref": "account-podcast-a16z-show",
+        "source_track": "narrative",
+        "daily_pillar": "smart_people",
+        "media_kind": "podcast",
+        "youtube_subscribed": false,
+        "quota_exempt": "podcast",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "@a16z (a16z)：Arthur Mensch of Mistral on the next decade of AI, and why true grow",
+        "source": "The a16z Show (a16z Podcast)",
+        "origin_url": "https://x.com/a16z/status/2136872122962374941",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "【作者简介 @a16z (a16z)】：It's time to build. Posts are not investment advice or an advertisement for investment services. See ） Arthur Mensch of Mistral on the next decade of AI, and why true growth …",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.59,
+        "provenance": null
+      },
+      {
+        "id": "d0678",
+        "item_id": "32a6f10cfa976f283e33b502ef3dbdcfcc92458aa2616d40fd342f9f72a71935",
+        "card_id": "d0678",
+        "entity_ref": "account-podcast-a16z-show",
+        "source_track": "narrative",
+        "daily_pillar": "smart_people",
+        "media_kind": "podcast",
+        "youtube_subscribed": false,
+        "quota_exempt": "podcast",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "@a16z (a16z)：Sam Altman on how a year without a job spent exploring his interests",
+        "source": "The a16z Show (a16z Podcast)",
+        "origin_url": "https://x.com/a16z/status/2137663198383964610",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "【作者简介 @a16z (a16z)】：It's time to build. Posts are not investment advice or an advertisement for investment services. See ） Sam Altman on how a year without a job spent exploring his interests tu…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.59,
+        "provenance": null
+      },
+      {
+        "id": "d0675",
+        "item_id": "50396422500e4757c3413c990172ad45116dee979bbe5a1aaf1b33a1ef3f4855",
+        "card_id": "d0675",
+        "entity_ref": "digest-publisher-c427a035b19d102d64c91e60",
+        "source_track": "catalyst",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "industry",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [
+          "AVGO"
+        ],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "source": "CISA",
+        "origin_url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog mlove Dec 30, 2026 Release Date December 30, 2026 Description CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evid…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.54,
+        "provenance": null
+      },
+      {
+        "id": "d0686",
+        "item_id": "892bd6e4f701fbbc02caa84a1d43b5c6a0d3364ee5d5a6210c7057813ef73466",
+        "card_id": "d0686",
+        "entity_ref": "digest-publisher-721db58df2a8c30f6be0d079",
+        "source_track": "narrative",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "industry",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "Steam Reveals the Most-played PC VR Games of 2026",
+        "source": "Road to VR",
+        "origin_url": "https://roadtovr.com/steam-most-played-vr-games-2026-sale-discounts/",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "As the year wraps up, Steam has again revealed its most-played games of the year. And a majority of them are currently on sale too. Steam randomizes games to avoid declaring overall chart toppers, so you’ll find them in alphabetic…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.54,
+        "provenance": {
+          "trust_score": 0.2211,
+          "t_graph": 0.2211,
+          "trust_band": "low_trust",
+          "seed_id": "entity-person-johncarmack-5ce203",
+          "seed_symbol": "",
+          "seed_name": "John Carmack",
+          "seed_kind": "approved_lens",
+          "seed_tier_label": "Approved",
+          "seed_reason": "Approved · 已读 7 篇模型经济学与护城河",
+          "seed_sector": "AI产业与商业",
+          "seed_entity_rel": "people/John Carmack.md",
+          "target_name": "Road to VR",
+          "target_display": "Road to VR",
+          "hops": 1,
+          "corroborating_seeds": 0,
+          "steps": [
+            {
+              "from_id": "entity-person-johncarmack-5ce203",
+              "from_name": "John Carmack",
+              "predicate": "references_primary",
+              "direction": "fwd",
+              "dir_verb": "cites_primary",
+              "label_zh": "一手引文信源",
+              "certification": "derived",
+              "status": "active",
+              "to_id": "digest-publisher-721db58df2a8c30f6be0d079",
+              "to_name": "Road to VR"
+            }
+          ],
+          "breadcrumb_text": "[John Carmack · Approved] --cites_primary--> [Road to VR, 1-hop, Trust=0.22]",
+          "causal_sentence_zh": "因你长期精读 John Carmack（Approved · 已读 7 篇模型经济学与护城河），顺着一手引文信源 1 跳扩展至Road to VR · Trust 0.22"
+        }
+      },
+      {
+        "id": "d0676",
+        "item_id": "f26d62829d5ebece4edf6508d675ca217576c97e76cf7816f275da63992fc25a",
+        "card_id": "d0676",
+        "entity_ref": "entity-company-fuelcellenergy-fac1a3",
+        "source_track": "catalyst",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [
+          "FCEL"
+        ],
+        "focus_hop": null,
+        "research_validation": {
+          "mode": "update_dossier",
+          "thesis_id": "",
+          "thesis_title": "",
+          "focus_symbol": "FCEL",
+          "focus_hop": 0,
+          "overlap_score": 0,
+          "label": "更新关注档案 · FCEL",
+          "target_rel_url": "../AI%E4%BA%A7%E4%B8%9A%E4%B8%8E%E5%95%86%E4%B8%9A/index.html#entity=companies/FuelCell%20Energy.md"
+        },
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "FUELCELL ENERGY INC · SEC Form 8-K (2026-12-30) — FORM 8-K",
+        "source": "FuelCell Energy",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926141724/tm2632691d1_8k.htm",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "法定披露主体：FUELCELL ENERGY INC (CIK 0000886128)；表格：8-K；披露日期：2026-12-30。 8-K 事项代码：5.02,9.01",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.5,
+        "provenance": null
+      },
+      {
+        "id": "d0672",
+        "item_id": "bd87e5aacc9d98f2048331b5f75d6ac9a90e409aca748f27a94e20ffea2e381f",
+        "card_id": "d0672",
+        "entity_ref": "ent-sec-us-equipment-contracts",
+        "source_track": "catalyst",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "Nuburu, Inc. (BURU, BURUW) (8-K/A) — 重大合同/订单披露 (2026-12-30)",
+        "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526515434/buru-ex99_1.htm",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "SEC 8-K/A (Items: 9.01, SIC: 3690) | EX-99.1 3 buru-ex99_1.htm EX-99.1 EX-99.1 Exhibit 99.1 TEKNE S.p.A. AND SUBSIDIARIES Consolidated Financial Statements As of December 31, 2025 and 2024 and for the years then ended (with Indepe…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.48,
+        "provenance": null
+      },
+      {
+        "id": "d0673",
+        "item_id": "f836f18b4d9107d52d36565af66577cfafa4c1ed8d68f8b085debcb63ea633cd",
+        "card_id": "d0673",
+        "entity_ref": "ent-sec-us-equipment-contracts",
+        "source_track": "catalyst",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "Genasys Inc. (GNSS) (8-K) — 重大合同/订单披露 (2026-12-29)",
+        "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/924383/000119312526513650/gnss-ex10_1.htm",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "SEC 8-K (Items: 1.01, 2.03, 3.02, 7.01, 9.01, SIC: 3651) | EX-10.1 3 gnss-ex10_1.htm EX-10.1 EX-10.1 Exhibit 10.1 FOURTH AMENDMENT TO TERM LOAN AND SECURITY AGREEMENT AND LIMITED WAIVER FOURTH AMENDMENT TO TERM LOAN AND SECURITY A…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.48,
+        "provenance": null
+      },
+      {
+        "id": "d0674",
+        "item_id": "57decd7627b1cba356ea8fa6d73d58622a62a1e9eb8a7db32cb96f24a5b9b1f0",
+        "card_id": "d0674",
+        "entity_ref": "ent-sec-us-equipment-contracts",
+        "source_track": "catalyst",
+        "daily_pillar": "enterprise_watch",
+        "media_kind": "company_release",
+        "youtube_subscribed": false,
+        "quota_exempt": "",
+        "focus_symbols": [],
+        "focus_hop": null,
+        "research_validation": null,
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "AI产业与商业",
+        "title": "GEOSPACE TECHNOLOGIES CORP (GEOS) (8-K) — 重大合同/订单披露 (2026-12-30)",
+        "source": "SEC EDGAR 美股设备与硬科技大额合同公告（8-K",
+        "origin_url": "https://www.sec.gov/Archives/edgar/data/1001115/000143774926040871/ex_1062980.htm",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: 基础模型商品化背景下的产业价值捕获（模型层 vs 部署/数据/基础设施层）",
+        "takeaway": "SEC 8-K (Items: 1.01, 9.01, SIC: 3829) | EX-10.3 4 ex_1062980.htm EXHIBIT 10.3 ex_1062980.htm Exhibit 10.3 EMPLOYMENT AGREEMENT THIS EMPLOYMENT AGREEMENT (this “ Agreement ”) is made effective as of January 1, 2027 (the “ Effectiv…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.48,
+        "provenance": null
+      }
+    ],
+    "宏观与金融": [
+      {
+        "id": "d0680",
+        "item_id": "c70bbe61b2f526d61fdadb6c01641c0229cbc92b5d14bf535eda4b20dd2e47aa",
+        "card_id": "d0680",
+        "entity_ref": "account-youtube-motleyfool",
+        "source_track": "narrative",
+        "daily_pillar": "smart_people",
+        "media_kind": "podcast",
+        "youtube_subscribed": false,
+        "quota_exempt": "podcast",
+        "focus_symbols": [
+          "NET"
+        ],
+        "focus_hop": 0,
+        "research_validation": {
+          "mode": "update_dossier",
+          "thesis_id": "",
+          "thesis_title": "",
+          "focus_symbol": "NET",
+          "focus_hop": 0,
+          "overlap_score": 0,
+          "label": "更新关注档案 · NET",
+          "target_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#entity=companies/Cloudflare.md"
+        },
+        "blog_file": "",
+        "origin_group": "radar",
+        "sector": "宏观与金融",
+        "title": "4 Growth Stocks Wall Street Is Getting Wrong Heading Into 2027",
+        "source": "The Motley Fool · YouTube频道",
+        "origin_url": "https://www.youtube.com/watch?v=X20S24GfbQk",
+        "blog_rel_url": "",
+        "has_blog": false,
+        "hub_impact": "S1: AI 超大规模数据中心债务融资结构（Project Finance / BWIC 折价 / CDS 定价）",
+        "takeaway": "Podcast: Looking for the best stocks to buy and hold in 2027? Neil Rozen and Rachel Warren break down Uber (UBER), Cloudflare (NET), Nu Holdings (N…",
+        "action_label": "W 档案沉淀",
+        "triage_score": 0.75,
+        "provenance": {
+          "trust_score": 0.75,
+          "trust_band": "review_queue",
+          "seed_name": "",
+          "seed_sector": "",
+          "seed_entity_rel": "",
+          "target_name": "The Motley Fool · YouTube频道",
+          "target_display": "The Motley Fool · YouTube频道",
+          "hops": 0,
+          "steps": [],
+          "is_probation_fallback": true,
+          "breadcrumb_text": "[Probation Trial] --radar_trial--> [The Motley Fool · YouTube频道, Trust=0.75]",
+          "causal_sentence_zh": "因该源处于试用观察期（已具备活跃采集通道与实体关系网验证），待转正复核 · Trust 0.75"
+        }
+      }
+    ]
+  },
+  "source_recommendations": [
+    {
+      "entity_ref": "digest-publisher-162f20845c74d315eca063c9",
+      "source_id": "src-digest-publisher-162f20845c74d315eca063c9",
+      "name": "Xometry",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "AI应用与开发工具",
+      "channels": [
+        {
+          "label": "SEC CIK:0001657573",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0001657573",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (investors.xometry.com)",
+          "url": "https://investors.xometry.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (xometry.com)",
+          "url": "https://www.xometry.com/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0001657573",
+      "provenance_path": "因你重点追踪 Siemens AG（已读 20 篇AI编程与多Agent协作），顺着投资 / 领投 1 跳扩展至Xometry, Inc. (NASDAQ: XMTR)（+8 锚点印证） · Trust 0.81",
+      "trust_score": 0.8122,
+      "provenance": {
+        "trust_score": 0.8122,
+        "t_graph": 0.7234,
+        "trust_band": "probation_ready",
+        "seed_id": "entity-company-siemens",
+        "seed_symbol": "SIE",
+        "seed_name": "Siemens AG",
+        "seed_kind": "focus_watchlist",
+        "seed_tier_label": "Watchlist",
+        "seed_reason": "已读 20 篇AI编程与多Agent协作",
+        "seed_sector": "AI应用与开发工具",
+        "seed_entity_rel": "companies/Siemens.md",
+        "target_name": "Xometry, Inc. (NASDAQ: XMTR)",
+        "target_display": "Xometry, Inc. (NASDAQ: XMTR)",
+        "hops": 1,
+        "corroborating_seeds": 8,
+        "steps": [
+          {
+            "from_id": "entity-company-siemens",
+            "from_name": "Siemens AG",
+            "predicate": "invested_in",
+            "direction": "fwd",
+            "dir_verb": "invested_in",
+            "label_zh": "投资 / 领投",
+            "certification": "human_certified",
+            "status": "active",
+            "to_id": "entity-company-xometry",
+            "to_name": "Xometry, Inc. (NASDAQ: XMTR)"
+          }
+        ],
+        "breadcrumb_text": "[Siemens AG · Watchlist] --invested_in--> [Xometry, Inc. (NASDAQ: XMTR), 1-hop, Trust=0.81 +8 seeds]",
+        "causal_sentence_zh": "因你重点追踪 Siemens AG（已读 20 篇AI编程与多Agent协作），顺着投资 / 领投 1 跳扩展至Xometry, Inc. (NASDAQ: XMTR)（+8 锚点印证） · Trust 0.81"
+      },
+      "hub_hit": "AI应用与开发工具 · T4 垂直物理工作流价值在源头定价与线下履约闭环",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Xometry Reports Record Third Quarter 2026 Results, Siemens $50M Stra",
+        "url": "https://www.globenewswire.com/news-release/2026/11/03/3190820/0/en/Xometry-Reports-Record-Third-Quarter-2026-Results.html",
+        "principles_str": "1.7/1.0/1.0"
+      },
+      "rec_score": 0.9038,
+      "graph_prior": 0.81,
+      "best_posterior": 0.8,
+      "n_items": 48,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.80",
+      "entity_edge_count": 42,
+      "entity_edge_neighbors": 41,
+      "entity_edge_predicates": [
+        "acquired",
+        "affiliated_with",
+        "competes_with",
+        "founded",
+        "invested_in",
+        "other_relation",
+        "partners_with",
+        "produces",
+        "supplies",
+        "uses_artifact"
+      ]
+    },
+    {
+      "entity_ref": "entity-person-elonmusk-58cc83",
+      "source_id": "src-entity-person-elonmusk-58cc83",
+      "name": "Elon Musk",
+      "entity_kind": "个人",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "分布式计算",
+      "channels": [
+        {
+          "label": "X @elonmusk",
+          "url": "https://x.com/elonmusk",
+          "type": "x_account"
+        }
+      ],
+      "channel_tier": "主动巡检",
+      "channel_score": 0.9,
+      "primary_url": "https://x.com/elonmusk",
+      "provenance_path": "因你重点追踪 SPCX SpaceX（已读 7 篇模型经济学与护城河），顺着创始人履历 1 跳扩展至Elon Musk（+7 锚点印证） · Trust 0.84",
+      "trust_score": 0.84,
+      "provenance": {
+        "trust_score": 0.84,
+        "t_graph": 0.8429,
+        "trust_band": "probation_ready",
+        "seed_id": "entity-company-spacex-e78bde",
+        "seed_symbol": "SPCX",
+        "seed_name": "SPCX SpaceX",
+        "seed_kind": "focus_watchlist",
+        "seed_tier_label": "Watchlist",
+        "seed_reason": "已读 7 篇模型经济学与护城河",
+        "seed_sector": "AI产业与商业",
+        "seed_entity_rel": "companies/SpaceX.md",
+        "target_name": "Elon Musk",
+        "target_display": "Elon Musk",
+        "hops": 1,
+        "corroborating_seeds": 7,
+        "steps": [
+          {
+            "from_id": "entity-company-spacex-e78bde",
+            "from_name": "SPCX SpaceX",
+            "predicate": "founded",
+            "direction": "rev",
+            "dir_verb": "founded_by",
+            "label_zh": "创始人履历",
+            "certification": "human_certified",
+            "status": "active",
+            "to_id": "entity-person-elonmusk-58cc83",
+            "to_name": "Elon Musk"
+          }
+        ],
+        "breadcrumb_text": "[SPCX SpaceX · Watchlist] --founded_by--> [Elon Musk, 1-hop, Trust=0.84 +7 seeds]",
+        "causal_sentence_zh": "因你重点追踪 SPCX SpaceX（已读 7 篇模型经济学与护城河），顺着创始人履历 1 跳扩展至Elon Musk（+7 锚点印证） · Trust 0.84"
+      },
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "33rd Annual Baron Investment Conference: Elon Musk & Ron Baron Fires",
+        "url": "https://www.baroncapitalgroup.com/",
+        "principles_str": "1.8/1.4/1.5"
+      },
+      "rec_score": 0.7934,
+      "graph_prior": 0.84,
+      "best_posterior": 0.8,
+      "n_items": 6,
+      "incentive_flags": [],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "身份待核验，收缩品味 0.80，试用由结果说话",
+      "entity_edge_count": 4,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded"
+      ]
+    },
+    {
+      "entity_ref": "entity-company-google-bbdefa",
+      "source_id": "src-entity-company-google-bbdefa",
+      "name": "Google",
+      "entity_kind": "公司",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI产业与商业",
+      "channels": [
+        {
+          "label": "GitHub @googlecolab",
+          "url": "https://github.com/googlecolab",
+          "type": "github_release"
+        },
+        {
+          "label": "GitHub @googleworkspace",
+          "url": "https://github.com/googleworkspace",
+          "type": "github_release"
+        },
+        {
+          "label": "GitHub @google",
+          "url": "https://github.com/google",
+          "type": "github_release"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/googlecolab",
+      "provenance_path": "因你长期精读 Anthropic（Pin-S · 已读 3 篇宏观配置与13F持仓），顺着上游供应链 1 跳扩展至Google（+33 锚点印证） · Trust 0.82",
+      "trust_score": 0.8204,
+      "provenance": {
+        "trust_score": 0.8204,
+        "t_graph": 0.8204,
+        "trust_band": "probation_ready",
+        "seed_id": "entity-company-anthropic-c70eca",
+        "seed_symbol": "",
+        "seed_name": "Anthropic",
+        "seed_kind": "pin_s",
+        "seed_tier_label": "Pin-S",
+        "seed_reason": "Pin-S · 已读 3 篇宏观配置与13F持仓",
+        "seed_sector": "宏观与金融",
+        "seed_entity_rel": "",
+        "target_name": "Google",
+        "target_display": "Google",
+        "hops": 1,
+        "corroborating_seeds": 33,
+        "steps": [
+          {
+            "from_id": "entity-company-anthropic-c70eca",
+            "from_name": "Anthropic",
+            "predicate": "supplies",
+            "direction": "rev",
+            "dir_verb": "supplied_by",
+            "label_zh": "上游供应链",
+            "certification": "rule_verified",
+            "status": "active",
+            "to_id": "entity-company-google-bbdefa",
+            "to_name": "Google"
+          }
+        ],
+        "breadcrumb_text": "[Anthropic · Pin-S] --supplied_by--> [Google, 1-hop, Trust=0.82 +33 seeds]",
+        "causal_sentence_zh": "因你长期精读 Anthropic（Pin-S · 已读 3 篇宏观配置与13F持仓），顺着上游供应链 1 跳扩展至Google（+33 锚点印证） · Trust 0.82"
+      },
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Proactive AI for Superintelligent Agents",
+        "url": "https://research.google/pubs/proactive-ai-for-superintelligent-agents/",
+        "principles_str": "1.0/1.2/1.0"
+      },
+      "rec_score": 0.7895,
+      "graph_prior": 0.82,
+      "best_posterior": 0.75,
+      "n_items": 26,
+      "incentive_flags": [
+        "厂商"
+      ],
+      "suggested_action": "建议接入试用",
+      "suggested_code": "try",
+      "why_reason": "身份待核验，收缩品味 0.75，试用由结果说话",
+      "entity_edge_count": 39,
+      "entity_edge_neighbors": 37,
+      "entity_edge_predicates": [
+        "acquired",
+        "affiliated_with",
+        "invested_in",
+        "partners_with",
+        "produces",
+        "spun_out_of",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "org-situational-awareness-lp",
+      "source_id": "src-org-situational-awareness-lp",
+      "name": "Situational Awareness LP",
+      "entity_kind": "机构",
+      "role": "data",
+      "role_label": "原料型",
+      "status": "candidate",
+      "track": "frontier",
+      "track_label": "血缘拓荒",
+      "sector": "AI产业与商业",
+      "channels": [
+        {
+          "label": "SEC CIK:0002045724",
+          "url": "https://www.sec.gov/edgar/browse/?CIK=0002045724",
+          "type": "sec_edgar"
+        },
+        {
+          "label": "官网 (situationalawarenesslp.com)",
+          "url": "https://situationalawarenesslp.com/",
+          "type": "web_search_only"
+        },
+        {
+          "label": "官网 (situational-awareness.ai)",
+          "url": "https://situational-awareness.ai/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.sec.gov/edgar/browse/?CIK=0002045724",
+      "provenance_path": "因你长期精读 Physical Intelligence（Pin-S · 已读 41 篇模型与策略架构），顺着背后出资方 1 跳扩展至Situational Awareness LP（+12 锚点印证） · Trust 0.79",
+      "trust_score": 0.7854,
+      "provenance": {
+        "trust_score": 0.7854,
+        "t_graph": 0.7623,
+        "trust_band": "probation_ready",
+        "seed_id": "entity-5059296bb042fe637a5772a3",
+        "seed_symbol": "",
+        "seed_name": "Physical Intelligence",
+        "seed_kind": "pin_s",
+        "seed_tier_label": "Pin-S",
+        "seed_reason": "Pin-S · 已读 41 篇模型与策略架构",
+        "seed_sector": "具身智能",
+        "seed_entity_rel": "companies/Physical Intelligence.md",
+        "target_name": "Situational Awareness LP",
+        "target_display": "Situational Awareness LP",
+        "hops": 1,
+        "corroborating_seeds": 12,
+        "steps": [
+          {
+            "from_id": "entity-5059296bb042fe637a5772a3",
+            "from_name": "Physical Intelligence",
+            "predicate": "invested_in",
+            "direction": "rev",
+            "dir_verb": "funded_by",
+            "label_zh": "背后出资方",
+            "certification": "rule_verified",
+            "status": "active",
+            "to_id": "org-situational-awareness-lp",
+            "to_name": "Situational Awareness LP"
+          }
+        ],
+        "breadcrumb_text": "[Physical Intelligence · Pin-S] --funded_by--> [Situational Awareness LP, 1-hop, Trust=0.79 +12 seeds]",
+        "causal_sentence_zh": "因你长期精读 Physical Intelligence（Pin-S · 已读 41 篇模型与策略架构），顺着背后出资方 1 跳扩展至Situational Awareness LP（+12 锚点印证） · Trust 0.79"
+      },
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Situational Awareness LP · Letter 5 (Q3 2026, Nov 24, 2026)",
+        "url": "https://situational-awareness.ai/",
+        "principles_str": "1.3/1.5/1.0"
+      },
+      "rec_score": 0.7806,
+      "graph_prior": 0.79,
+      "best_posterior": 0.77,
+      "n_items": 4,
+      "incentive_flags": [],
+      "suggested_action": "建议直接接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.77",
+      "entity_edge_count": 16,
+      "entity_edge_neighbors": 15,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded",
+        "invested_in",
+        "other_relation",
+        "supplies"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-99de8f7225e0e6bd78831fc7",
+      "source_id": "src-digest-publisher-99de8f7225e0e6bd78831fc7",
+      "name": "Pulkit Agrawal",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "具身智能",
+      "channels": [
+        {
+          "label": "YouTube RSS",
+          "url": "https://www.youtube.com/watch?v=42TLt69ajes",
+          "type": "youtube_rss"
+        },
+        {
+          "label": "官网 (people.csail.mit.edu)",
+          "url": "https://people.csail.mit.edu/pulkitag/",
+          "type": "web_search_only"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://www.youtube.com/watch?v=42TLt69ajes",
+      "provenance_path": "因你长期精读 Eka Robotics（Approved · 已读 41 篇模型与策略架构），顺着创始人履历 1 跳扩展至Pulkit Agrawal（+2 锚点印证） · Trust 0.67",
+      "trust_score": 0.6693,
+      "provenance": {
+        "trust_score": 0.6693,
+        "t_graph": 0.6693,
+        "trust_band": "probation_ready",
+        "seed_id": "entity-company-ekarobotics-37466e",
+        "seed_symbol": "",
+        "seed_name": "Eka Robotics",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 41 篇模型与策略架构",
+        "seed_sector": "具身智能",
+        "seed_entity_rel": "companies/Eka Robotics.md",
+        "target_name": "Pulkit Agrawal",
+        "target_display": "Pulkit Agrawal",
+        "hops": 1,
+        "corroborating_seeds": 2,
+        "steps": [
+          {
+            "from_id": "entity-company-ekarobotics-37466e",
+            "from_name": "Eka Robotics",
+            "predicate": "founded",
+            "direction": "rev",
+            "dir_verb": "founded_by",
+            "label_zh": "创始人履历",
+            "certification": "decision1_verified",
+            "status": "active",
+            "to_id": "entity-person-pulkitagrawal-b116c2",
+            "to_name": "Pulkit Agrawal"
+          }
+        ],
+        "breadcrumb_text": "[Eka Robotics · Approved] --founded_by--> [Pulkit Agrawal, 1-hop, Trust=0.67 +2 seeds]",
+        "causal_sentence_zh": "因你长期精读 Eka Robotics（Approved · 已读 41 篇模型与策略架构），顺着创始人履历 1 跳扩展至Pulkit Agrawal（+2 锚点印证） · Trust 0.67"
+      },
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Actuate 26 | Force Intelligence: A Path to General Dexterity by Pulk",
+        "url": "https://www.youtube.com/watch?v=42TLt69ajes",
+        "principles_str": "1.7/1.0/0.0"
+      },
+      "rec_score": 0.7729,
+      "graph_prior": 0.67,
+      "best_posterior": 0.78,
+      "n_items": 1,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.78",
+      "entity_edge_count": 5,
+      "entity_edge_neighbors": 4,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "founded"
+      ]
+    },
+    {
+      "entity_ref": "digest-publisher-d4d07700eb2d869306643fab",
+      "source_id": "src-digest-publisher-d4d07700eb2d869306643fab",
+      "name": "Xingang Guo",
+      "entity_kind": "专栏/账号",
+      "role": "lens",
+      "role_label": "视角型",
+      "status": "probation",
+      "track": "graduate",
+      "track_label": "试用转正",
+      "sector": "AI训练与数据",
+      "channels": [
+        {
+          "label": "GitHub @xingang2",
+          "url": "https://github.com/xingang2",
+          "type": "github_release"
+        }
+      ],
+      "channel_tier": "自动Feed",
+      "channel_score": 1.0,
+      "primary_url": "https://github.com/xingang2",
+      "provenance_path": "因你长期精读 Scale AI Labs（Approved · 已读 20 篇AI编程与多Agent协作），顺着核心高管/研究员履历 1 跳扩展至Xingang Guo（+7 锚点印证） · Trust 0.66",
+      "trust_score": 0.6585,
+      "provenance": {
+        "trust_score": 0.6585,
+        "t_graph": 0.6047,
+        "trust_band": "probation_ready",
+        "seed_id": "entity-organization-scaleailabs-6da3ce",
+        "seed_symbol": "",
+        "seed_name": "Scale AI Labs",
+        "seed_kind": "approved_lens",
+        "seed_tier_label": "Approved",
+        "seed_reason": "Approved · 已读 20 篇AI编程与多Agent协作",
+        "seed_sector": "AI应用与开发工具",
+        "seed_entity_rel": "",
+        "target_name": "Xingang Guo",
+        "target_display": "Xingang Guo",
+        "hops": 1,
+        "corroborating_seeds": 7,
+        "steps": [
+          {
+            "from_id": "entity-organization-scaleailabs-6da3ce",
+            "from_name": "Scale AI Labs",
+            "predicate": "affiliated_with",
+            "direction": "rev",
+            "dir_verb": "affiliated_member",
+            "label_zh": "核心高管/研究员履历",
+            "certification": "rule_verified",
+            "status": "active",
+            "to_id": "entity-person-xingangguo-0d30ea",
+            "to_name": "Xingang Guo"
+          }
+        ],
+        "breadcrumb_text": "[Scale AI Labs · Approved] --affiliated_member--> [Xingang Guo, 1-hop, Trust=0.66 +7 seeds]",
+        "causal_sentence_zh": "因你长期精读 Scale AI Labs（Approved · 已读 20 篇AI编程与多Agent协作），顺着核心高管/研究员履历 1 跳扩展至Xingang Guo（+7 锚点印证） · Trust 0.66"
+      },
+      "hub_hit": "",
+      "fresh_exposed": false,
+      "top_work": {
+        "title": "Humanity's Sixth Sense (HSS): Benchmarking Intuitive Visual and Temp",
+        "url": "https://arxiv.org/abs/2610.08966",
+        "principles_str": "1.3/1.5/0.0"
+      },
+      "rec_score": 0.7681,
+      "graph_prior": 0.66,
+      "best_posterior": 0.78,
+      "n_items": 2,
+      "incentive_flags": [],
+      "suggested_action": "建议转正接入",
+      "suggested_code": "acc",
+      "why_reason": "收缩品味 0.78",
+      "entity_edge_count": 3,
+      "entity_edge_neighbors": 3,
+      "entity_edge_predicates": [
+        "affiliated_with",
+        "produces"
+      ]
+    }
+  ],
+  "source_rec_formula": "0.35·图谱先验 + 0.30·贝叶斯品味 + 0.20·通道可采性 + 0.15·中枢/鲜度 - SNR惩罚（关系网 entity-edge >= 3 · 同主体去重 + 赛道均衡）",
+  "low_snr_alerts": [
+    {
+      "entity_ref": "account-youtube-hailunzihellen",
+      "source_id": "src-account-youtube-hailunzihellen",
+      "name": "海伦子Hellen · YouTube频道",
+      "status": "approved",
+      "hits_30d": 0,
+      "skips_30d": 54,
+      "empirical_snr": 0.018
+    }
+  ],
+  "bubble_watch": {
+    "total_cases": 7,
+    "cases_last_30d": 0,
+    "cases_last_90d": 2,
+    "total_funding_burned_usd": 3195200000.0,
+    "total_funding_burned_label": "$3.2B",
+    "recent_30d_funding_usd": 0,
+    "recent_30d_funding_label": "$0",
+    "cases": [
+      {
+        "id": "rocket_2026_11",
+        "company": "Rocket (Rocket.new / DhiWise)",
+        "sector": "AI应用与开发工具",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2026-11-29",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "约 $60M 实收估值（曾按 $500M 洽谈 B 轮）",
+        "total_funding_usd": 25200000.0,
+        "total_funding_label": "$25.2M",
+        "lead_investors": [
+          "Salesforce Ventures",
+          "Accel",
+          "Together Fund"
+        ],
+        "exit_outcome": "2026-11-29 宣布停购续费并进入有序清算，2026-12-05 停用 AI 构建消耗，2026-12-31 永久关服",
+        "failure_mechanism": "冲刺 $40M-$50M B 轮时安永财务尽调被曝 ARR 虚高与营销账款不一致（9 月底叠加 CEO 心脏急症致融资取消、现金余 1-2 个月）",
+        "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "blog_id": "055e1c2aaa4c0f9e9694374d6a3ea9557041b6d431a9852e1d1d2cb410669f93",
+        "blog_rel_url": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=%E5%8F%88%E4%B8%80%E5%AE%B6%E9%AB%98%E4%BC%B0%E5%80%BCAI%E6%98%8E%E6%98%9F%E6%9A%B4%E9%9B%B7%EF%BC%9A%E8%9E%8D%E8%B5%842500%E4%B8%87%E7%BE%8E%E9%87%91%E3%80%81%E5%8F%AB%E6%9D%BFLovable%EF%BC%8C%E6%9C%88%E5%BA%95%E5%85%B3%E6%9C%8D%E6%B8%85%E7%AE%97%EF%BC%8CVibe%20Coding%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%A4%9A%E7%B1%B3%E8%AF%BA%E9%AA%A8%E7%89%8C%E5%80%92%E4%B8%8B%E4%BA%86.md"
+      },
+      {
+        "id": "character_ai_2026_10",
+        "company": "Character.AI",
+        "sector": "AI产业与商业",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2026-10-13",
+        "peak_valuation_usd": 2700000000.0,
+        "peak_valuation_label": "$2.7B（2024 Google 交易口径；2022 独角兽）",
+        "total_funding_usd": 150000000.0,
+        "total_funding_label": "$150M+ 股权融资",
+        "lead_investors": [],
+        "exit_outcome": "2026-10-13 申请 Chapter 11 破产保护（资产与负债均报 $50M-$100M），部分资产及非独占技术授权以 $20M 售予 Disney",
+        "failure_mechanism": "核心创始人 2024 年 8 月回归 Google 后留守主体亏损扩增，高时长 C 端对话推高推理算力成本，叠加未成年人安全诉讼与合规重压",
+        "primary_url": "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "builder_ai_2025_05",
+        "company": "Builder.ai (Engineer.ai)",
+        "sector": "AI应用与开发工具",
+        "status": "bankruptcy",
+        "status_label": "破产重整",
+        "event_date": "2025-05-20",
+        "peak_valuation_usd": 1500000000.0,
+        "peak_valuation_label": "逾 $1B（约 $1.5B）",
+        "total_funding_usd": 450000000.0,
+        "total_funding_label": "逾 $450M",
+        "lead_investors": [
+          "Qatar Investment Authority",
+          "Microsoft",
+          "Insight Partners"
+        ],
+        "exit_outcome": "2025-05-20 确认启动破产托管程序（Insolvency），债权人冻结账户、英美核心账户几近归零",
+        "failure_mechanism": "多年期营收预测持续虚报并屡次大幅下调，且所宣传的 AI 自动化应用构建高度依赖印度人工外包团队手工交付",
+        "primary_url": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "humane_2025_02",
+        "company": "Humane",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2025-02-18",
+        "peak_valuation_usd": null,
+        "peak_valuation_label": "未公开披露",
+        "total_funding_usd": 230000000.0,
+        "total_funding_label": "逾 $230M",
+        "lead_investors": [
+          "Sam Altman",
+          "Tiger Global",
+          "SoftBank"
+        ],
+        "exit_outcome": "2025-02-18 大部分资产与 CosmOS 以 $116M 折价售予 HP（设立 HP IQ），$499 AI Pin 于 2025-02-28 全面断网停服",
+        "failure_mechanism": "无屏硬件响应与电池品控失灵、退货率承压且未能建立刚性日常替代场景，最终资产变现额不足累计融资一半",
+        "primary_url": "https://techcrunch.com/2025/02/18/humanes-ai-pin-is-dead-as-hp-buys-startups-assets-for-116m/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "forward_health_2024_11",
+        "company": "Forward (Forward Health)",
+        "sector": "AI医药",
+        "status": "shutdown_liquidation",
+        "status_label": "关服清算",
+        "event_date": "2024-11-13",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "$1B",
+        "total_funding_usd": 400000000.0,
+        "total_funding_label": "逾 $400M（报道口径约 $657M）",
+        "lead_investors": [
+          "Khosla Ventures",
+          "Founders Fund",
+          "SoftBank"
+        ],
+        "exit_outcome": "2024-11-13 突然宣布停业并关闭全美实体诊所与 CarePods 无人医疗舱，停用 App 并裁员近 200 人",
+        "failure_mechanism": "脱离医保体系的会员制诊所叠加自建 CarePods 无人硬件重资产推高烧钱率，终端用户采纳率与收入远不足以覆盖运维成本",
+        "primary_url": "https://www.fiercehealthcare.com/health-tech/primary-care-player-forward-shutters-after-raising-400m-rolling-out-carepods",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "adept_ai_2024_06",
+        "company": "Adept AI",
+        "sector": "AI应用与开发工具",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-06-28",
+        "peak_valuation_usd": 1000000000.0,
+        "peak_valuation_label": "约 $1B",
+        "total_funding_usd": 415000000.0,
+        "total_funding_label": "逾 $415M",
+        "lead_investors": [
+          "NVIDIA",
+          "Microsoft",
+          "Atlassian",
+          "Workday"
+        ],
+        "exit_outcome": "2024-06-28 联创 CEO David Luan 及多位联创与核心研究团队打包加入 Amazon 并授权技术，原主体缩编转型",
+        "failure_mechanism": "同时负担前沿多模态动作大模型训练算力与企业 Agent 商业化落地的高额融资消耗，无法持续独立跟进万卡训练竞赛",
+        "primary_url": "https://techcrunch.com/2024/06/28/amazon-hires-founders-away-from-ai-startup-adept/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      },
+      {
+        "id": "inflection_ai_2024_03",
+        "company": "Inflection AI",
+        "sector": "AI产业与商业",
+        "status": "fire_sale_acqhired",
+        "status_label": "折价出售/人才并购",
+        "event_date": "2024-03-21",
+        "peak_valuation_usd": 4000000000.0,
+        "peak_valuation_label": "约 $4B",
+        "total_funding_usd": 1525000000.0,
+        "total_funding_label": "约 $1.525B",
+        "lead_investors": [
+          "Microsoft",
+          "Reid Hoffman",
+          "Greylock"
+        ],
+        "exit_outcome": "2024-03-21 Microsoft 以约 $650M 授权与和解包揽 Mustafa Suleyman 等核心团队成立 Microsoft AI，原主体缩编转型企业工作室",
+        "failure_mechanism": "面向 C 端的 Pi 对话模型难以独立形成高毛利付费闭环来覆盖万卡训练开支，通过反向人才并购向早期股东返还 1.1x-1.5x 本金",
+        "primary_url": "https://techcrunch.com/2024/03/21/microsoft-inflection-ai-investors-reid-hoffman-bill-gates/",
+        "blog_id": null,
+        "blog_rel_url": ""
+      }
+    ]
+  },
+  "health": {
+    "active_sources": 554,
+    "healthy": 370,
+    "failing": 134,
+    "unchecked": 50,
+    "failing_list": [
+      {
+        "source_id": "src-digest-publisher-2b3bfddb6ab82a83142c031d",
+        "name": "Zhiding Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-27T00:41:35+00:00",
+        "consecutive_failures": 4,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-350bf020b3671ac159d15bdb",
+        "name": "Siemens",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-18T05:59:43+00:00",
+        "consecutive_failures": 14,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-3bdd3eb53277825b1e794d32",
+        "name": "Oracle",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-5316fa81aa066a717740d400",
+        "name": "Kevin Black",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-691ec8cd04cf53a08a13eb2c",
+        "name": "Jim Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-99dc431c9db69ad1a374119c",
+        "name": "Ruijie Zheng",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 14
+      },
+      {
+        "source_id": "src-digest-publisher-9fcd5f0ef28b7db316fd7459",
+        "name": "Ovais Tariq (@ovaistariq)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-c6c29db02bfae93628d2d6ec",
+        "name": "Yu-Cheng Chou",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-ccefce2a9b95eebedaf6b0bc",
+        "name": "Joao Pedro Araujo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T00:59:25+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-d8194bae8af2e06e777d4230",
+        "name": "Tong Zhang",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:40:47+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": 26
+      },
+      {
+        "source_id": "src-digest-publisher-f1179d2ba56d960557974221",
+        "name": "Lawrence Berkeley National Laboratory",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 36,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4157a09baf5cc55ea9a8684",
+        "name": "Yoko Li",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 36,
+        "hits_30d": 2
+      },
+      {
+        "source_id": "src-veolia",
+        "name": "Veolia Environnement S.A. (EPA: VIE)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-11-17T05:28:42+00:00",
+        "consecutive_failures": 33,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-5b56bd4a1fb2eb8311cbf607",
+        "name": "Dantong Niu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-6b1354e1d40079a47ee664e3",
+        "name": "Yuvan Sharma",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-digest-publisher-7529dc0d95d403ca7ad95e03",
+        "name": "Chelsea Finn",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-28T00:41:54+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-913103314c0416d45a3785d7",
+        "name": "Zuxuan Wu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-aea538a5072419423e99fc06",
+        "name": "Yuke Zhu",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 7
+      },
+      {
+        "source_id": "src-digest-publisher-af43bbad1597cb609db15ac8",
+        "name": "Roei Herzig",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-cf2eb9a47bb9def636e9fe47",
+        "name": "Yichen Lin",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T00:59:43+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cfc6f0de62a38e7255f1c21a",
+        "name": "Sergey Levine",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T00:59:53+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-peter-toth",
+        "name": "Peter Toth",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:42:38+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-585d192b75f0ee95ccf4b7f2",
+        "name": "Bertie Vidgen",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 10
+      },
+      {
+        "source_id": "src-digest-publisher-98f6f9ff2c3af0eca83cb297",
+        "name": "John Carmack",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 3
+      },
+      {
+        "source_id": "src-digest-publisher-aebe53b69ae9932a310e8d35",
+        "name": "UC Santa Cruz",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 20,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-ca0ecfad66f3582cfcba348b",
+        "name": "Seonghyeon Ye",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 5
+      },
+      {
+        "source_id": "src-digest-publisher-ee0aabf292f7d59a043d60f4",
+        "name": "Yunhao Ge",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:40:51+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": 13
+      },
+      {
+        "source_id": "src-digest-publisher-f634486a2e6cadc48bebc363",
+        "name": "Brendan Foody",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-23T00:40:59+00:00",
+        "consecutive_failures": 8,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-digest-publisher-cfacb57643f589f8d29f8085",
+        "name": "Tola Capital",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-09T00:48:15+00:00",
+        "consecutive_failures": 27,
+        "hits_30d": 8
+      },
+      {
+        "source_id": "src-digest-publisher-7a8fe156fc1407c2910e69e4",
+        "name": "Deepak Pathak",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 9
+      },
+      {
+        "source_id": "src-digest-publisher-7aa1e856b7cbdffff912f205",
+        "name": "Deepu Talla",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 36,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-98efb7a56c5dad073e9a7da9",
+        "name": "Pieter Abbeel",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-b0dcc20744db44cb4a834e78",
+        "name": "Yunfan Jiang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-24T09:00:32+00:00",
+        "consecutive_failures": 7,
+        "hits_30d": 6
+      },
+      {
+        "source_id": "src-entity-person-ankur-handa",
+        "name": "Ankur Handa",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 33,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-person-dieter-fox",
+        "name": "Dieter Fox",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 33,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-77f3aa79073f75a2a7aca14f",
+        "name": "John Schulman",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 36,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-010c7650e60569c274056df2",
+        "name": "Journal of the Academy of Nutrition and Dietetics",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-05ba904aeec745be2054276f",
+        "name": "Journal of the American College of Cardiology (JACC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-065719a2c8a377a02d542382",
+        "name": "Citizen Science Foundation",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-117f004e2a897e1206b378af",
+        "name": "Gastroenterology",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-28a45ad2234d9ba6f8324062",
+        "name": "The Washington Post",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-2b6329e8b3e33b213f6a9d82",
+        "name": "Xirui Jiang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-28T00:41:54+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-2ed4b5c57c5e68ed2d81174f",
+        "name": "Zhiyuan Zhou",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-32d0b165ca61011beac878ea",
+        "name": "Xuanchang Zhang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-32f218a365e6f4241133b318",
+        "name": "Sangwon Jang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-387665e79922e6fba5f9f662",
+        "name": "Tianli Ding",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-3af006987941c5a93f192dab",
+        "name": "Zeqing Wang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-26T00:41:28+00:00",
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-3e65b9bca3c846e450288f82",
+        "name": "Yipeng Gao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-3f089d08e6f7b3d86128f7bd",
+        "name": "Yuzhang Shang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-42d8aff0abfd9ef4d3c96f4e",
+        "name": "Chaoyang Wang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-47882f42e6f4195100801255",
+        "name": "John Galeotti",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-52e17ddbafc3e47b3971762b",
+        "name": "Feng Luo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-5470c003340360337051f841",
+        "name": "@eriktorenberg (X)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-27T00:41:35+00:00",
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-570daba4db0904bdae35fc68",
+        "name": "@JayRughani (X)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-27T00:41:35+00:00",
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-5723052bd717ce757111167f",
+        "name": "Jianyi Liu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-577548986eb4b231170b300e",
+        "name": "Wenrui Bao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-58938ce3a0430e419405c871",
+        "name": "Moo Jin Kim",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-596d5f8ba4114e6c6c07da9e",
+        "name": "Tesla",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-5dff33579a28f850466d6793",
+        "name": "FTC Solar, Inc.",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6007817ed8cee6369b3e4562",
+        "name": "Hao Bai",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-604c9f0deb90aa182161cbf4",
+        "name": "Gautam Rajendrakumar Gare",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-663ce1448d8fc66f5aa3a982",
+        "name": "Zhiqiu Lin",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-66747e4eda7a4490e67bb823",
+        "name": "Aviral Kumar",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6a8a7644caf3b46439516188",
+        "name": "American Heart Association (AHA)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6af0196ad710c1406b40677b",
+        "name": "Justine Moore",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-27T00:41:35+00:00",
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-6ee904356e45c3178615c11a",
+        "name": "Alec Flowers",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7364a9cfbe7e5d3fe54adf54",
+        "name": "Cochrane Library",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-752d08051e48fb1f2b62fb96",
+        "name": "Shuang Wu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7635867063c51f40d026e854",
+        "name": "Chenlu Ye",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7c355c52365679f7197939c8",
+        "name": "UT Austin",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7f6030d89c1ddd5908c90746",
+        "name": "Ziyao Zeng",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-7f64998e57aa273bd138b2f1",
+        "name": "Tesla AI",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-8350957b8a2262a2ada17bcb",
+        "name": "The Journal of Sexual Medicine",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-871d18eeb19c2810b1d6d6ec",
+        "name": "Yitao Xu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-88fdb71341114b2f6406049c",
+        "name": "Suneel Belkhale",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-902cfab85ab28de347e47190",
+        "name": "Jia Shi",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-93268088a49a05d53aa53e0f",
+        "name": "Jiahui Yang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-940ec5d542c30ebd7c3d6cf1",
+        "name": "Sam Altman",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-944843dee8dd2e56d603a2f5",
+        "name": "Jing Wang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-972be63720c9c440c0a85632",
+        "name": "Xiatao Sun",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-99ddc7c075acd3430ca74af2",
+        "name": "Yu Tian",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9c00b2596b2d6ba1621caab2",
+        "name": "Bingxin Xu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9c2debc4f963ad69ea4eedf4",
+        "name": "Jaehyeong Jo",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9cf8f5eddf227d5e97e36e6b",
+        "name": "Metabolic Syndrome and Related Disorders",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-9fc56f3cf3f2b9153668fb16",
+        "name": "Deakin University IPAN",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-a85352f8a2705f4676afa1da",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-aa46665b58f7a886848759b1",
+        "name": "Qiuyang Mang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-af734c5f12b82c90d3464e40",
+        "name": "Laurent Itti",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-bbdb84ac44cc83ab04a32338",
+        "name": "Ru Zhang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-c12718f1c7ed69e789d0cc18",
+        "name": "Sicheng Gao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-c3ca7888d3d4125c3f24e7a5",
+        "name": "Rui Yang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-c6d60af62f907d12d4f32c17",
+        "name": "Yuze Zhu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cd4517abae7ad3e3e6f3d494",
+        "name": "Deming Li",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-cd6bf3d051686a2291576b31",
+        "name": "Quon Vuong",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-d25af8d8a4b73113e53d08c8",
+        "name": "American Physiological Society",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-d2d1b0ac0f280cf36b839f48",
+        "name": "University of Otago",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-db4b5c41b4c5995203856117",
+        "name": "Mark Zhao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-db8ca8aea54fd2c4774c8108",
+        "name": "U.S. Energy Information Administration (EIA)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 8,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e0a298b4da684487620c491a",
+        "name": "Charles Xu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 4,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e30233a3999f194ce47d6376",
+        "name": "Huan Zhang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-e3c1bc527a28eb4e6f37ce84",
+        "name": "Hongyuan Yuan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-eaeb385d7554d34778c396bf",
+        "name": "Jiarui Yao",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-eb5bd2bdd40a187319fa7ac0",
+        "name": "Xinlei Yu",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f0208bc343641928d2cc7c57",
+        "name": "American College of Sports Medicine (ACSM)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 8,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f0b1d1c2203d41380f34e898",
+        "name": "Mohammad Norouzi",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f4da1d1e76a6c43d702cc78f",
+        "name": "Xianzhe Fan",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f5b4f5039f267beccbb369f3",
+        "name": "Sasa Docca",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f5ec6ad151e63ef00b1f2e3c",
+        "name": "Fu-En Yang",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-f77a0f6613ad3a1c826e802b",
+        "name": "UPenn GRASP Lab",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-29T00:41:55+00:00",
+        "consecutive_failures": 2,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-fa46cf84fa36220b7d885abe",
+        "name": "Pierre Sermanet",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-publisher-fca45a2d5a26b080bfbb0a26",
+        "name": "Yilun Du",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 7,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-7212230d752fbe47e33c6eae",
+        "name": "Federal Energy Regulatory Commission (FERC)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-9e0aaece3fe2332cabb4c076",
+        "name": "U.S. Energy Information Administration (EIA)",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-digest-source-e2c5076c1ce98f685918b1f0",
+        "name": "Robinhood Markets, Inc.",
+        "status": "approved",
+        "role": "data",
+        "last_success_at": null,
+        "consecutive_failures": 9,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-entity-x-karpathy",
+        "name": "Andrej Karpathy (@karpathy)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-gdb",
+        "name": "Greg Brockman (@gdb)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-figure_robot",
+        "name": "Figure (@Figure_robot)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-swyx",
+        "name": "swyx (@swyx)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-natolambert",
+        "name": "Nathan Lambert (@natolambert)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-demishassabis",
+        "name": "Demis Hassabis (@demishassabis)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-jeffdean",
+        "name": "Jeff Dean (@JeffDean)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-ilyasut",
+        "name": "Ilya Sutskever (@ilyasut)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-clementdelangue",
+        "name": "Clement Delangue (@clementdelangue)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-ggerganov",
+        "name": "Georgi Gerganov (@ggerganov)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-tri_dao",
+        "name": "Tri Dao (@tri_dao)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-aravsrinivas",
+        "name": "Aravind Srinivas (@AravSrinivas)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-xai",
+        "name": "xAI (@xai)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-mistralai",
+        "name": "Mistral AI (@MistralAI)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-qwenlm",
+        "name": "Qwen (@QwenLM)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-brettadcock",
+        "name": "Brett Adcock (@brettadcock)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-berntbornich",
+        "name": "Bernt Bornich (@BerntBornich)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-chelseabfinn",
+        "name": "Chelsea Finn (@chelseabfinn)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-28T00:41:55+00:00",
+        "consecutive_failures": 3,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-entity-x-svlevine",
+        "name": "Sergey Levine (@svlevine)",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": null,
+        "consecutive_failures": 5,
+        "hits_30d": 0
+      }
+    ],
+    "healthy_sample": [
+      {
+        "source_id": "src-account-youtube-a16z",
+        "name": "a16z · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 2
+      },
+      {
+        "source_id": "src-account-youtube-acquiredfm",
+        "name": "Acquired · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-asianometry",
+        "name": "Asianometry · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-bg2pod",
+        "name": "Bg2 Pod · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-daveginvesting",
+        "name": "Dave G Investing · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-hailunzihellen",
+        "name": "海伦子Hellen · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": 0
+      },
+      {
+        "source_id": "src-account-youtube-iltb_podcast",
+        "name": "Invest Like The Best · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-interconnects",
+        "name": "Interconnects AI · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-latentspacepod",
+        "name": "Latent Space · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-latitudemediainc",
+        "name": "Latitude Media · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-lexfridman",
+        "name": "Lex Fridman · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-machinelearningstreettalk",
+        "name": "Machine Learning Street Talk · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-monetary-matters",
+        "name": "The Monetary Matters Network · YouTube频道",
+        "status": "approved",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-motleyfool",
+        "name": "The Motley Fool · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      },
+      {
+        "source_id": "src-account-youtube-nopriorspodcast",
+        "name": "No Priors: AI, Machine Learning, Tech, & Startups · YouTube频道",
+        "status": "probation",
+        "role": "lens",
+        "last_success_at": "2026-12-31T00:43:10+00:00",
+        "consecutive_failures": 0,
+        "hits_30d": null
+      }
+    ]
+  }
+}
