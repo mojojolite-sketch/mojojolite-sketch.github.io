@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 67 | 53 | 49 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 87 | 124 | 101 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 40 | 30 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 41 | 31 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -289,7 +289,7 @@
 | Future of Life Institute | [website](https://futureoflife.org/) | [12/7/26: Secret NSA Plan On AI Encryption, Sa…](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) | 1 | 1 | 5 | Future of Life Institute 官方网站 | [查看档案](labs/Future%20of%20Life%20Institute.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@Colossus-InvestLikeTheBest) | [Why the Best in the World Obsess Over the Det…](https://www.youtube.com/watch?v=RtpUypVOF_I) | 1 | 1 | 0 | Colossus 旗下 Invest Like The Best 官方 YouTube 频道主页 | [查看档案](labs/Invest%20Like%20The%20Best.md) |
-| Latent Space | [web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +2 | 3 | 3 | 10 | swyx 主理的 AI 工程研究媒体与每日简报 | [查看档案](labs/Latent%20Space.md) |
+| Latent Space | [web](https://www.latent.space/)、[web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +3 | 4 | 4 | 12 | swyx.ai 运营的 AI 工程师日报与播客 swyx 主理的 AI 工程研究媒体与每日简报 | [查看档案](labs/Latent%20Space.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](labs/MacRumors.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
 | No Priors | [YouTube](https://www.youtube.com/@NoPriorsPod) | [A Conversation with Jensen Huang: Rebuilding …](https://bidclub.ai/dl/conversation-jensen-huang-rebuilding-trust-throu/transcript.md) | 1 | 1 | 1 | 本集专访发布来源（原视频 RW2ExRs1U3o）。 | [查看档案](labs/No%20Priors.md) |
@@ -299,7 +299,7 @@
 | TechCrunch | [web](https://techcrunch.com/) | [AI inference startup fal doubles its valuatio…](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) +1 | 2 | 2 | 5 | — | [查看档案](labs/TechCrunch.md) |
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [Nvidia Sockpuppets Spring Into Action (The Mi…](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html) | 1 | 1 | 3 | AI 问责与企业透明度非营利监督机构，2026-11 发布多份 NVIDIA 舆论操弄调查 | [查看档案](labs/The%20Midas%20Project.md) |
 | The MisAnthropic Statement | [website](https://misanthropicstatement.com/) | [The MisAnthropic Statement](https://misanthropicstatement.com/) | 1 | 1 | 5 | 反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网 | [查看档案](labs/The%20MisAnthropic%20Statement.md) |
-| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) +1 | 2 | 2 | 3 | Jack Farley 主持的宏观访谈播客频道 | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
+| The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) +1 | 2 | 2 | 3 | — | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
 | The Washington Post | [Official Website](https://www.washingtonpost.com/) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) | 1 | 1 | 3 | 主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件 | [查看档案](labs/The%20Washington%20Post.md) |
 | 中国科学院高能物理研究所（IHEP CAS） | [IHEP CAS](https://english.ihep.cas.cn/) | [BESIII Experiment Identifies X(2370) as a Glu…](https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html) | 1 | 1 | 1 | BEPCII 与 BESIII 实验依托单位官方网站 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80%EF%BC%88IHEP%20CAS%EF%BC%89.md) |
 | 中国科学院（CAS） | [CAS](https://www.cas.cn/) | [中国科学院高能所研究员黄燕萍入选《自然》2026年度十大科学人物](https://www.cas.cn/yw/202612/t20261208_5125840.shtml) | 1 | 1 | 1 | 国家自然科学最高学术机构官方发布平台 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%EF%BC%88CAS%EF%BC%89.md) |

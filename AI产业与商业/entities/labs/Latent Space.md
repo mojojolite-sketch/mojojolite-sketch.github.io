@@ -3,8 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：swyx 主理的 AI 工程研究媒体与每日简报
+- 定位与说明：swyx.ai 运营的 AI 工程师日报与播客 swyx 主理的 AI 工程研究媒体与每日简报
 - 关联账号与官方入口：
+  - web（Latent Space）：[机构／作者主页](https://www.latent.space/) · 登记对象 `digest-publisher-01ba738e0fcbb8e831491245` — swyx.ai 运营的 AI 工程师日报与播客
   - web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — swyx 主理的 AI 工程研究媒体与每日简报
 
 ## 1. 关联实体网络（Verified Entity Ontology）
@@ -14,6 +15,21 @@
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [\[AINews\] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open](../../blogs/%5BAINews%5D%20Alibaba%20ships%20the%20%233%20Image%20model%20%28and%20the%20%231%20TTS%20model%29_%20Qwen%20Image%203.5%20and%20Qwen%20Audio%204...%20but%20no%20lo.md)
+
+2026-12-31 · 来源：Latent Space (AINews) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%5BAINews%5D%20Alibaba%20ships%20the%20%233%20Image%20model%20%28and%20the%20%231%20TTS%20model%29_%20Qwen%20Image%203.5%20and%20Qwen%20Audio%204...%20but%20no%20lo.md) · [微信原件](../../../../raw/5a71848c4887005770f91271512ebe73c3cf0d2fff99e1a75f442eb948cd6eff) · 固定版本 `digest-material-5a71848c4887005770f91271512ebe73c3cf0d2fff99e1a75f442eb948cd6eff@1`
+
+> Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period.
+
+> Audio (tweet, which AA ranks the #1 TTS model in the world, above Mistral Voxtral, Fish Audio, and ElevenLabs v4!!)
+
+关联一手材料：
+
+- \[AINews\] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open（Latent Space · YouTube频道）· [原站](https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/) · [本地原件](../../../../raw/5a71848c4887005770f91271512ebe73c3cf0d2fff99e1a75f442eb948cd6eff) · 版本 `digest-material-5a71848c4887005770f91271512ebe73c3cf0d2fff99e1a75f442eb948cd6eff@1`
+  > Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. — 原文提取
 
 ### [\[AINews\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as \$ANT passes \$2 Trillion](../../blogs/%5BAINews%5D%20%23DeClaude%20%E2%80%94%20Developer%20sentiment%20toward%20Anthropic%20hits%20a%20new%20low...%20as%20%24ANT%20passes%20%242%20Trillion.md)
 
@@ -65,6 +81,8 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：阿里 Qwen-Image-3.5 与 Qwen-Audio-4-TTS 未披露训练细节与默认开放权重。（关联：[《\[AINews\] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open》](../../blogs/%5BAINews%5D%20Alibaba%20ships%20the%20%233%20Image%20model%20%28and%20the%20%231%20TTS%20model%29_%20Qwen%20Image%203.5%20and%20Qwen%20Audio%204...%20but%20no%20lo.md)）
+- `pending_verification`：Anthropic 指纹采集（Sift / Glistening Summit / Umber Finch）、Opus 5.6 ZDR 变更及 Gemini 4 代码外泄在 AINews 中主要引自 X/Reddit 与二手报道，缺少独立抓包与官方完整技术报告。（关联：[《\[AINews\] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open》](../../blogs/%5BAINews%5D%20Alibaba%20ships%20the%20%233%20Image%20model%20%28and%20the%20%231%20TTS%20model%29_%20Qwen%20Image%203.5%20and%20Qwen%20Audio%204...%20but%20no%20lo.md)）
 - `pending_verification`：首尔大学教授 Martin Steinegger 指控 Anthropic 员工邮件与其未公开研究重叠（Foldseek 专利争议），尚属单方指控，待进一步独立核实。（关联：[《\[AINews\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as \$ANT passes \$2 Trillion》](../../blogs/%5BAINews%5D%20%23DeClaude%20%E2%80%94%20Developer%20sentiment%20toward%20Anthropic%20hits%20a%20new%20low...%20as%20%24ANT%20passes%20%242%20Trillion.md)）
 - `pending_verification`：Grok 4.8（1.8T/3.6T）与 GPT-6.3 Sol 发布传闻在原文中标注为未证实泄露。（关联：[《\[AINews\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as \$ANT passes \$2 Trillion》](../../blogs/%5BAINews%5D%20%23DeClaude%20%E2%80%94%20Developer%20sentiment%20toward%20Anthropic%20hits%20a%20new%20low...%20as%20%24ANT%20passes%20%242%20Trillion.md)）
 - `unavailable`：文中引用的 LiteLoaderCC GitHub 报告、Fortune 专栏存档与部分 X 推文原帖未逐一独立拉取，数据沿用 AINews 汇编口径。（关联：[《\[AINews\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as \$ANT passes \$2 Trillion》](../../blogs/%5BAINews%5D%20%23DeClaude%20%E2%80%94%20Developer%20sentiment%20toward%20Anthropic%20hits%20a%20new%20low...%20as%20%24ANT%20passes%20%242%20Trillion.md)）
@@ -76,6 +94,7 @@
 - `unavailable`：HUMAN Security 2026 年 11 月 Agentic Traffic 报告页面在当前环境返回 JS 挑战/空正文，Comet 份额从 47.6% 跌至 0.82% 的具体统计周期与分母口径待二次核验。 [线索](https://www.humansecurity.com/learn/blog/november-2026-agentic-traffic/)（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
 - `not_disclosed`：Perplexity 2026 年 12 月 \$35B 估值轮次的具体融资金额、Nvidia 持股比例与优先股条款，以及未经审计 ARR 对应的 GAAP 收入、NDR 与绝对毛利率未公开。（关联：[《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)）
 
+- [《\[AINews\] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open》](../../blogs/%5BAINews%5D%20Alibaba%20ships%20the%20%233%20Image%20model%20%28and%20the%20%231%20TTS%20model%29_%20Qwen%20Image%203.5%20and%20Qwen%20Audio%204...%20but%20no%20lo.md)：已完成 Latent Space 53,168 字全文核读，保留全部关键产品定价、基准测试、安全事件与工程指标，并在交叉核查节明确二手爆料口径边界。
 - [《\[AINews\] #DeClaude — Developer sentiment toward Anthropic hits a new low... as \$ANT passes \$2 Trillion》](../../blogs/%5BAINews%5D%20%23DeClaude%20%E2%80%94%20Developer%20sentiment%20toward%20Anthropic%20hits%20a%20new%20low...%20as%20%24ANT%20passes%20%242%20Trillion.md)：基于 Latent Space AINews 2026-12-28 全文（40,323 字符）完成 V5 详实保留导读，重点核查 \$ANT 市值口径、Umber Finch 遥测字段与官方回应、Foldseek 专利争议、开源监管法案与端侧推理基准。
 - [《AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds》](../../blogs/AI%20Media%20in%202026_%20The%20Rise%20of%20AI%20Entertainment%20and%20Interactive%20Worlds.md)：基于 Latent Space 官方全文完成 V5 导读，覆盖全部量化指标、产品发布节点与并购交易。
 - [《Perplexity 转型企业级 Agent：ARR 破 10 亿美元、估值 350 亿美元与模型中立边界》](../../blogs/Perplexity%20%E8%BD%AC%E5%9E%8B%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%EF%BC%9AARR%20%E7%A0%B4%2010%20%E4%BA%BF%E7%BE%8E%E5%85%83%E3%80%81%E4%BC%B0%E5%80%BC%20350%20%E4%BA%BF%E7%BE%8E%E5%85%83%E4%B8%8E%E6%A8%A1%E5%9E%8B%E4%B8%AD%E7%AB%8B%E8%BE%B9%E7%95%8C.md)：已穿透至 Aravind Srinivas 2026-12-14 X 原帖（PYMNTS 完整嵌引）、2026-11-16 Semafor 现场活动（Latent Space / Dealroom）、Perplexity 官方 Computer 与 Teammates 文档、Get Maine Lobster 官方案例及 Sacra 跟踪记录。Financial Times 2026-04 报道与 HUMAN Security 2026-11 报告正文存在访问拦截/付费墙，已显式登记 unavailable 缺口；所有自报 ARR、毛利与融资数据均标注口径归属。

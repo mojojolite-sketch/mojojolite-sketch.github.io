@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | \[AINews\] Alibaba ships the #3 Image model (and the… | Latent Space (AINews) | 1 | 有来源缺口 | [查看导读](%5BAINews%5D%20Alibaba%20ships%20the%20%233%20Image%20model%20%28and%20the%20%231%20TTS%20model%29_%20Qwen%20Image%203.5%20and%20Qwen%20Audio%204...%20but%20no%20lo.md) |
 | 2026-12-29 | 中国发布新一代“钻石芯片”：它如何让AI芯片散热提升80%？能否成为下一代芯片突破的关键材料？ | 白呀白Talk · YouTube | 1 | 有来源缺口 | [查看导读](%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3%E2%80%9C%E9%92%BB%E7%9F%B3%E8%8A%AF%E7%89%87%E2%80%9D%EF%BC%9A%E5%AE%83%E5%A6%82%E4%BD%95%E8%AE%A9AI%E8%8A%AF%E7%89%87%E6%95%A3%E7%83%AD%E6%8F%90%E5%8D%8780%25%EF%BC%9F%E8%83%BD%E5%90%A6%E6%88%90%E4%B8%BA%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%8A%AF%E7%89%87%E7%AA%81%E7%A0%B4%E7%9A%84%E5%85%B3%E9%94%AE%E6%9D%90%E6%96%99%EF%BC%9F.md) |
 | 2026-12-29 | The AI Boom Will End in Tears (Just Not in 2027) \|… | The Monetary Matters Network · Pictet Asset Management | 1 | 有来源缺口 | [查看导读](The%20AI%20Boom%20Will%20End%20in%20Tears%20%28Just%20Not%20in%202027%29%20_%20Luca%20Paolini%20_%20Pictet%20Asset%20Management.md) |
 | 2026-12-29 | Stoke and Relativity Are Closing In on First Fligh… | Dave G Investing · YouTube | 1 | 有来源缺口 | [查看导读](Stoke%20and%20Relativity%20Are%20Closing%20In%20on%20First%20Flight%21.md) |

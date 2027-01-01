@@ -16,6 +16,19 @@
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）
 
+### Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)
+
+2026-12-31 · 来源：Latent Space · YouTube频道 · 状态：有来源缺口
+
+原文留档（待 V4/V3 导读） · [一手原站](https://www.youtube.com/watch?v=yqnEXp6Zsi0) · [本地原件](../../../../raw/b7169cf5b2529cb4948cd282b21ce3cf3102d0e9d81ed1416ddebca367718068) · 固定版本 `digest-material-b7169cf5b2529cb4948cd282b21ce3cf3102d0e9d81ed1416ddebca367718068@1`
+
+> 【信源巡检核心摘要】 The last pod of 2026 comes in two parts! 1. Gergely Orosz (@GergelyOrosz) turned the tables on me for The Pragmatic Engineer pod.
+
+关联一手材料：
+
+- Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)（Latent Space · YouTube频道）· [原站](https://www.youtube.com/watch?v=yqnEXp6Zsi0) · [本地原件](../../../../raw/b7169cf5b2529cb4948cd282b21ce3cf3102d0e9d81ed1416ddebca367718068) · 版本 `digest-material-b7169cf5b2529cb4948cd282b21ce3cf3102d0e9d81ed1416ddebca367718068@1`
+  > 【信源巡检核心摘要】 The last pod of 2026 comes in two parts! 1. Gergely Orosz (@GergelyOrosz) turned the tables on me for The Pragmatic Engineer pod. — 原文提取
+
 ### [\[AINews\] AI Engineer Europe: the Major Themes of 2027](../../blogs/%5BAINews%5D%20AI%20Engineer%20Europe_%20the%20Major%20Themes%20of%202027.md)
 
 2026-12-30 · 来源：Latent Space (AINews) · 状态：有来源缺口
@@ -94,12 +107,14 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `unavailable`：日报收录自动抓取完整正文/播客逐字稿未成功（podcast\_transcript\_unavailable (0 chars; tier2\_youtube\_captions:no\_captions\_available; tier3\_audio\_asr:RuntimeError:gemini\_audio\_asr\_failed:http\_503\_attempt\_2)），当前仅保留 RSS 摘要，待深度处理补抓全文或逐字稿 [线索](https://www.youtube.com/watch?v=yqnEXp6Zsi0)（关联：《Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)》）
 - `unavailable`：本文为 AINews 聚合综述，文中引用的 Alphabet Form 8-K 原件、LiteLoaderCC Umber Finch 逆向报告、Baseten Nibbling 技术报告与匿名 18M 行 Lean 仓库未随本篇同步抓取（关联：[《\[AINews\] AI Engineer Europe: the Major Themes of 2027》](../../blogs/%5BAINews%5D%20AI%20Engineer%20Europe_%20the%20Major%20Themes%20of%202027.md)）
 - `not_disclosed`：Deepgram 收购 Daily 的交易对价、股权结构与交割细节未在节目中披露。（关联：[《The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram》](../../blogs/The%20Future%20of%20Computing%20Is%20a%20Conversation%20%E2%80%94%20Kwindla%20Hultman%20Kramer%2C%20Deepgram.md)）
 - `not_disclosed`：Pipecat Foundation 技术指导委员会具体席位与治理章程尚在筹建中。（关联：[《The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram》](../../blogs/The%20Future%20of%20Computing%20Is%20a%20Conversation%20%E2%80%94%20Kwindla%20Hultman%20Kramer%2C%20Deepgram.md)）
 - `unverified_claim`：实体关系入库跳过 (Kwindla Hultman Kramer --affiliated\_with--\> Deepgram)：谓词 'affiliated\_with' 不允许 from 实体类型 'company'（仅允许 \['person', 'organization'\]）（关联：[《The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram》](../../blogs/The%20Future%20of%20Computing%20Is%20a%20Conversation%20%E2%80%94%20Kwindla%20Hultman%20Kramer%2C%20Deepgram.md)）
 - `unavailable`：日报收录自动抓取完整正文/播客逐字稿未成功（podcast\_transcript\_unavailable (0 chars; tier2\_youtube\_captions:no\_captions\_available)），当前仅保留 RSS 摘要，待深度处理补抓全文或逐字稿 [线索](https://www.youtube.com/watch?v=otiXuaf4XoA)（关联：《Finetuning with Sampling: Can SFT Learn Without Forgetting? | Paper Club》）
 
+- 《Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)》：The last pod of 2026 comes in two parts! 1. Gergely Orosz (@GergelyOrosz) turned the tables on me for The Pragmatic Engineer pod. We get into the four kinds of luck, why I spent \$40K on ai.engineer and what the first AI Engineer Summit borrowed from game devel…
 - [《\[AINews\] AI Engineer Europe: the Major Themes of 2027》](../../blogs/%5BAINews%5D%20AI%20Engineer%20Europe_%20the%20Major%20Themes%20of%202027.md)：已读完全部 56,785 字原文，核查 URL slug 与标题偏差，并单列口径边界区分 DeepMind 代码泄露与权重传闻。
 - [《How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure》](../../blogs/How%20AI%20Agents%20are%20Transforming%20Healthcare%20_%20Dhruv%20Parthasarathy%2C%20Commure.md)：已获取并读完全部 120,533 字官方逐字稿，按 Narrative V5 完整保留医疗账单博弈、合并复盘、Summa Health 与工程组织演变。
 - [《The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram》](../../blogs/The%20Future%20of%20Computing%20Is%20a%20Conversation%20%E2%80%94%20Kwindla%20Hultman%20Kramer%2C%20Deepgram.md)：基于 Latent Space 官方页面完整 76 分钟逐字稿（92,864 字符）完成 V5 详实保留导读，记录 Daily 并入 Deepgram、Pipecat 独立基金会、GPT-4.1 生产主导、RCS 上下文标准、统一内存调度与三条语音模型路线。

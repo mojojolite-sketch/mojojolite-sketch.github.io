@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 4 | 1 | 3 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 6 | 15 | 7 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 7 | 16 | 8 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 0 | 0 | 0 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 4 | 4 | 3 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -46,6 +46,7 @@
 | Ouster IR | [Company IR](https://investors.ouster.com/) | [Ouster Q3 2026 Form 10-Q: Revenue +50% YoY to…](https://www.sec.gov/edgar/browse/?CIK=0001816581) +1 | 2 | 2 | 3 | Ouster IR 官方入口 | [查看档案](companies/Ouster%20IR.md) |
 | Ouster, Inc. | [Official Website](https://ouster.com/) | [Ouster BlueCity with REV8 Selected for Second…](https://investors.ouster.com/news-releases/news-release-details/ouster-bluecity-rev8-selected-second-multimillion-dollar-traffic) +4 | 2 | 5 | 3 | Ouster, Inc. 官方主体入口 | [查看档案](companies/Ouster%2C%20Inc..md) |
 | Silynxcom Ltd. | [Official Site](https://silynxcom.com/) | [Silynxcom Ltd. Form 6-K Exhibit 99.1 (Follow-…](https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm) +5 | 1 | 6 | 1 | Silynxcom Ltd. 公司官网 | [查看档案](companies/Silynxcom%20Ltd..md) |
+| 禾赛科技官网 | [Official Site](https://www.hesaitech.com/) | [Hesai Becomes World’s First to Surpass 5 Mill…](https://www.hesaitech.com/hesai-becomes-worlds-first-to-surpass-5-million-lidar-deliveries/) | 1 | 1 | 0 | 全球车载与机器人激光雷达厂商 | [查看档案](companies/%E7%A6%BE%E8%B5%9B%E7%A7%91%E6%8A%80%E5%AE%98%E7%BD%91.md) |
 
 <a id="funds"></a>
 ## 💰 基金与投资机构 (Funds)

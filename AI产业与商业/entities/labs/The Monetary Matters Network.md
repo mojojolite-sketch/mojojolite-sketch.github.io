@@ -3,9 +3,9 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：Jack Farley 主持的宏观访谈播客频道
+- 定位与说明：—
 - 关联账号与官方入口：
-  - YouTube（The Monetary Matters Network · YouTube频道）：[账号主页](https://www.youtube.com/@Monetary-Matters) · 登记对象 `digest-publisher-0f77a4e82cbac8b51bbc7b9c` — Jack Farley 主持的宏观访谈播客频道
+  - YouTube（The Monetary Matters Network · YouTube频道）：[账号主页](https://www.youtube.com/@Monetary-Matters) · 登记对象 `digest-publisher-0f77a4e82cbac8b51bbc7b9c`
 
 ## 1. 收录文章与一手材料（Ingested Articles & Primary Sources）
 

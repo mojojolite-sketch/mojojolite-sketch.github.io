@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 96 | 74 | 62 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 132 | 258 | 106 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 99 | 75 | 63 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 133 | 259 | 107 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 26 | 19 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 41 | 57 | 40 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 41 | 58 | 41 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -75,6 +75,7 @@
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | LangChain | [youtube](https://www.youtube.com/@LangChain) | [查看档案](companies/LangChain.md) |
 | Lee Marom | [arxiv](https://arxiv.org/search/cs?searchtype=author&query=Marom%2C+L) | [查看档案](people/Lee%20Marom.md) |
+| Lex Fridman | [YouTube](https://www.youtube.com/@lexfridman) | [查看档案](companies/Lex%20Fridman.md) |
 | Markus J. Buehler | [arxiv](https://arxiv.org/search/cs?searchtype=author&query=Buehler%2C+M+J) | [查看档案](people/Markus%20J.%20Buehler.md) |
 | Microsoft | [机构官网](https://www.microsoft.com/en-us/research/) | [查看档案](companies/Microsoft.md) |
 | Mohammad Norouzi | [X](https://x.com/mo_norouzi) | [查看档案](people/Mohammad%20Norouzi.md) |
@@ -121,11 +122,13 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @eriktorenberg (X) | [X](https://x.com/eriktorenberg) | [Why AI Has DHH Working 16-Hour Days](https://www.youtube.com/watch?v=TtOoLanFzGw) +3 | 4 | 4 | 2 | — | [查看档案](people/%40eriktorenberg%20%28X%29.md) |
 | @joshelman (X) | [X](https://x.com/joshelman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40joshelman%20%28X%29.md) |
+| @karpathy (X) | [X](https://x.com/karpathy) | [Creating Luck and Latent Space ft @pragmatice…](https://www.youtube.com/watch?v=yqnEXp6Zsi0) | 1 | 1 | 1 | — | [查看档案](people/%40karpathy%20%28X%29.md) |
 | @labenz (X) | [X](https://x.com/labenz) | [AI:AM: GPT-Ada the Discovery Machine, Anthrop…](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | 1 | 1 | 0 | — | [查看档案](people/%40labenz%20%28X%29.md) |
 | @melvinjohnsonp (X) | [X](https://x.com/melvinjohnsonp) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40melvinjohnsonp%20%28X%29.md) |
 | @OfficialLoganK (X) | [X](https://x.com/OfficialLoganK) | [Gemini Is at the Frontier. Now Comes the Prod…](https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g) | 1 | 1 | 0 | — | [查看档案](people/%40OfficialLoganK%20%28X%29.md) |
 | @reidhoffman (X) | [X](https://x.com/reidhoffman) | [Reid Hoffman on How AI Will Reach the Rest of…](https://www.youtube.com/watch?v=-UcrbIE1Mu0) | 1 | 1 | 0 | — | [查看档案](people/%40reidhoffman%20%28X%29.md) |
 | @steph\_zhang (X) | [X](https://x.com/steph_zhang) | [Where 11 a16z Investors See the Biggest Oppor…](https://www.youtube.com/watch?v=GYrXuzZLoP4) | 1 | 1 | 0 | — | [查看档案](people/%40steph_zhang%20%28X%29.md) |
+| @swyx (X) | [X](https://x.com/swyx) | [Creating Luck and Latent Space ft @pragmatice…](https://www.youtube.com/watch?v=yqnEXp6Zsi0) | 1 | 1 | 1 | — | [查看档案](people/%40swyx%20%28X%29.md) |
 | Alec Flowers | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Flowers%2C+Alec) | [Run Any Inference Engine in Its Own Container…](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/) | 1 | 1 | 0 | — | [查看档案](people/Alec%20Flowers.md) |
 | Alex Heath | [podcast](https://sources.news/)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex)、[youtube](https://www.youtube.com/@sourcespod) | [We are so early](https://sources.news/p/we-are-so-early) +7 | 8 | 8 | 11 | 发布完整访谈视频与短视频切片 | [查看档案](people/Alex%20Heath.md) |
 | Ali Ghodsi | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Ali%20Ghodsi.md) |
@@ -205,6 +208,7 @@
 | SolidBoris | [Official Site](https://solidboris.com/) | [Dassault Systèmes Will Charge for AI by Usage…](https://solidboris.com/our-blog/tpost/solidworks-ai-pricing) | 1 | 1 | 2 | • CADChain 联合创始人运营的 SOLIDWORKS 许可与数据治理商业博客。 • 追踪达索系统 Blue Tokens、3DEXP… | [查看档案](people/SolidBoris.md) |
 | Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [AI CEO says agents can do the work of 10 extr…](https://www.youtube.com/shorts/vHfFV46xFJQ) | 1 | 1 | 0 | — | [查看档案](people/Sources%20Podcast.md) |
 | Steven Sinofsky | — | 待补 | 1 | 0 | 0 | — | [查看档案](people/Steven%20Sinofsky.md) |
+| swyxio | [GitHub](https://github.com/swyxio) | [Creating Luck and Latent Space ft @pragmatice…](https://www.youtube.com/watch?v=yqnEXp6Zsi0) | 1 | 1 | 1 | — | [查看档案](people/swyxio.md) |
 | Sydney Runkle | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Sydney%20Runkle.md) |
 | Tuhin Srivastava | — | 待补 | 1 | 0 | 1 | — | [查看档案](people/Tuhin%20Srivastava.md) |
 | Tushar Nayan | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Nayan%2C+Tushar) | [Detecting and Mitigating Query-Based System P…](https://arxiv.org/abs/2610.36295v1) | 1 | 1 | 0 | — | [查看档案](people/Tushar%20Nayan.md) |
@@ -289,6 +293,7 @@
 | Joby Aviation | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Joby%20Aviation.md) |
 | KeyBanc Capital Markets | [website](https://www.key.com/businesses-institutions/industry-expertise/library-saas-resources.html) | [AI-Native Software Companies Lead on Growth, …](https://www.prnewswire.com/news-releases/ai-native-software-companies-lead-on-growth-but-stronger-economics-have-not-yet-followed-302939303.html) | 1 | 1 | 3 | KeyCorp 旗下企业及投资银行部门，连续 17 年发布年度软件基准调研。 | [查看档案](companies/KeyBanc%20Capital%20Markets.md) |
 | LangChain | [youtube](https://www.youtube.com/@LangChain)、[web](https://www.langchain.com/) | [Building a Harness with Jev](https://www.langchain.com/blog/building-a-harness-with-jev) +3 | 1 | 4 | 3 | LangChain 官方 YouTube 频道 LangChain 官网 | [查看档案](companies/LangChain.md) |
+| Lex Fridman | [YouTube](https://www.youtube.com/@lexfridman) | [AI Breaking Cryptography, Encryption, Securit…](https://www.youtube.com/watch?v=NljjYWP_4g0) | 1 | 1 | 1 | — | [查看档案](companies/Lex%20Fridman.md) |
 | Linear | [website](https://linear.app/) | [Why is quality so rare?](https://linear.app/now/why-is-quality-so-rare) +1 | 1 | 2 | 3 | — | [查看档案](companies/Linear.md) |
 | Mercor | [Hugging Face](https://huggingface.co/mercor) | [The AI Consumer Index (ACE, arXiv:2512.04921)…](https://arxiv.org/abs/2512.04921) +1 | 1 | 2 | 6 | Mercor 官方 Hugging Face 开源基准与数据集组织入口。 | [查看档案](companies/Mercor.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +2 | 2 | 3 | 11 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
@@ -397,7 +402,7 @@
 | Google Research | [GitHub](https://github.com/google-research)、[Official Site](https://research.google/) | [Proactive AI for Superintelligent Agents](https://research.google/pubs/proactive-ai-for-superintelligent-agents/) +3 | 2 | 4 | 4 | Google Research 官方 GitHub 组织入口 早期论文代表发布主体入口 | [查看档案](labs/Google%20Research.md) |
 | Hello工控 | [wechat](https://mp.weixin.qq.com/) | [从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？](https://mp.weixin.qq.com/s/qCv7NSjJBxT0xR2vwudzsw) | 1 | 1 | 2 | 工业自动化与工业 AI Agent 原创专栏 | [查看档案](labs/Hello%E5%B7%A5%E6%8E%A7.md) |
 | IDEA-XL | [GitHub](https://github.com/IDEA-XL) | [BioKinema: Physically Grounded Generative Mod…](https://github.com/IDEA-XL/BioKinema) | 1 | 1 | 3 | 托管 BioKinema 推理代码与基准脚本。 | [查看档案](labs/IDEA-XL.md) |
-| Latent Space (@LatentSpacePod) | [web](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +4 | 5 | 5 | 5 | swyx 主理的 AI 工程研究媒体与每日简报 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
+| Latent Space (@LatentSpacePod) | [web](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [Finetuning with Sampling: Can SFT Learn Witho…](https://www.youtube.com/watch?v=otiXuaf4XoA) +5 | 6 | 6 | 6 | swyx 主理的 AI 工程研究媒体与每日简报 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
 | MIT LAMM | [official\_site](https://lamm.mit.edu/)、[github](https://github.com/lamm-mit) | [FormalGen: Agentic formalization and verifica…](https://arxiv.org/abs/2611.41809) +1 | 1 | 2 | 2 | MIT Laboratory for Atomistic and Molecular Mechanics (PI: Markus J. Bu… | [查看档案](labs/MIT%20LAMM.md) |
 | MLQ.ai | [Financial News](https://mlq.ai/) | [Cognition is in talks to raise at a \$75 billi…](https://mlq.ai/news/cognition-is-in-talks-to-raise-at-a-75-billion-valuation-two-months-after-its-48-billion-round/) +1 | 1 | 2 | 3 | — | [查看档案](labs/MLQ.ai.md) |
 | Moneycontrol | [web](https://www.moneycontrol.com/) | [Emergent’s \$100 million ARR puzzle: What coun…](https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html) +1 | 1 | 2 | 3 | 报道 Emergent \$100M ARR 口径拆解与投资方访谈 | [查看档案](labs/Moneycontrol.md) |

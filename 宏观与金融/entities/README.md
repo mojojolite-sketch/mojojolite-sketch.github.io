@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 20 | 10 | 14 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 50 | 56 | 33 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 21 | 11 | 15 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 52 | 57 | 34 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 10 | 19 | 10 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 21 | 31 | 18 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 22 | 33 | 20 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -42,7 +42,9 @@
 | Robinhood Markets, Inc. | [Official Site](https://investors.robinhood.com/) | [查看档案](companies/Robinhood%20Markets%2C%20Inc..md) |
 | Saxo Bank | [website](https://www.home.saxo/) | [查看档案](companies/Saxo%20Bank.md) |
 | Sources Podcast | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Podcast%2C+Sources) | [查看档案](people/Sources%20Podcast.md) |
+| The Convexity Maven | [Web](https://www.convexitymaven.com/) | [查看档案](companies/The%20Convexity%20Maven.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
+| Tier One Alpha | [Web](https://www.tier1alpha.com/) | [查看档案](companies/Tier%20One%20Alpha.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | Vulcan Materials Company | [Official Website / Investor Relations](https://www.vulcanmaterials.com/) | [查看档案](companies/Vulcan%20Materials%20Company.md) |
@@ -63,6 +65,7 @@
 | Alex Heath | [podcast](https://sources.news/) | [Kalshi investor responds to sports betting cr…](https://www.youtube.com/shorts/v990kdjcW3M) | 1 | 1 | 0 | — | [查看档案](people/Alex%20Heath.md) |
 | Baiju Bhatt | — | 待补 | 1 | 0 | 3 | — | [查看档案](people/Baiju%20Bhatt.md) |
 | Brad Gerstner | [x](https://x.com/altcap) | [Brad Gerstner: Why Anthropic's IPO Is 10x Ove…](https://bidclub.ai/e/brad-gerstner-why-anthropic-s-ipo-is-10x-oversub) | 1 | 1 | 3 | Brad Gerstner (@altcap) | [查看档案](people/Brad%20Gerstner.md) |
+| contrarianunicus | [Substack](https://contrarianunicus.substack.com/) | [How Redemptions Hollow Out a Private Credit F…](https://www.youtube.com/watch?v=_ixhgW6rHiA) | 1 | 1 | 0 | The Unicus Investor Substack，专注法务会计与私人信贷贷款簿拆解 | [查看档案](people/contrarianunicus.md) |
 | David Senra | [web\_search\_only](https://www.davidsenra.com/)、[YouTube](https://www.youtube.com/@davidsenra)、[X](https://x.com/davidsenra) | [What It Means to Be a “Real” Entrepreneur \| M…](https://www.davidsenra.com/episode/michael-rubin) +2 | 3 | 3 | 5 | 发布 Why Great Founders Obsess Over Every Dollar 短视频的账号入口 主持人兼作者 | [查看档案](people/David%20Senra.md) |
 | Gautam Chhugani | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/Gautam%20Chhugani.md) |
 | Hendrik Bessembinder | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Hendrik%20Bessembinder.md) |
@@ -125,7 +128,9 @@
 | Solaris Energy Infrastructure | [Official Website](https://www.solaris-energy.com/) | [Solaris Energy Infrastructure, Inc. Form 10-Q…](https://www.sec.gov/Archives/edgar/data/1697500/000162828026071604/sei-20260930.htm) | 1 | 1 | 1 | — | [查看档案](companies/Solaris%20Energy%20Infrastructure.md) |
 | Strategy | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Strategy.md) |
 | Tempus AI | [website](https://investors.tempus.com/) | [Tempus AI, Inc. Form 8-K: Entry into Senior S…](https://www.sec.gov/Archives/edgar/data/1717115/000119312526478564/d51820d8k.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露管道不生成主体，归属 Tempus AI | [查看档案](companies/Tempus%20AI.md) |
+| The Convexity Maven | [Web](https://www.convexitymaven.com/) | [Stocks Won’t Fall Until Unemployment Hits 5% …](https://www.youtube.com/watch?v=yYDYEuHj1FI) | 1 | 1 | 0 | 发布年度 Stocking Stuffers 与利率/波动率评论 | [查看档案](companies/The%20Convexity%20Maven.md) |
 | The Diary Of A CEO | [Apple Podcasts](https://podcasts.apple.com/au/podcast/the-diary-of-a-ceo-with-steven-bartlett/id1291423644) | [Financial Crash Expert: Biggest Money Mistake…](https://podcasts.apple.com/au/podcast/financial-crash-expert-biggest-money-mistake-youll/id1291423644?i=1000803534789) | 1 | 1 | 1 | 官方音频播客主页 | [查看档案](companies/The%20Diary%20Of%20A%20CEO.md) |
+| Tier One Alpha | [Web](https://www.tier1alpha.com/) | [Stocks Won’t Fall Until Unemployment Hits 5% …](https://www.youtube.com/watch?v=yYDYEuHj1FI) | 1 | 1 | 0 | Mike Green 所在机构，筹备被动资金流主题 ETF | [查看档案](companies/Tier%20One%20Alpha.md) |
 | Tokyo Shoko Research | [Official Site](https://www.tsr-net.co.jp/) | [年度上半期の「人手不足」倒産 過去最多の240件 深刻な“賃上げ疲れ”、『賃上げ倒産』が1…](https://www.tsr-net.co.jp/data/detail/1203295_1527.html) | 1 | 1 | 2 | 日本主要企业信用调查与倒产统计一手机构（TSR） | [查看档案](companies/Tokyo%20Shoko%20Research.md) |
 | Trade\[XYZ\] | [Official Site](https://trade.xyz/) | [Stanley Druckenmiller (@standuquesne) & ICE S…](https://hyperliquid.xyz/) | 1 | 1 | 2 | Trade\[XYZ\] perpetuals platform | [查看档案](companies/Trade%5BXYZ%5D.md) |
 | Vulcan Materials Company | [Official Website / Investor Relations](https://www.vulcanmaterials.com/) | [Vulcan Materials Company FY2025 Form 10-K (Pe…](https://www.sec.gov/Archives/edgar/data/1396009/000162828026009546/vmc-20251231.htm) +1 | 1 | 2 | 2 | 美国最大建筑骨料生产商 (NYSE: VMC) | [查看档案](companies/Vulcan%20Materials%20Company.md) |
@@ -178,6 +183,7 @@
 | PostQuantum | [website](https://postquantum.com/) | [Bitcoin Security Consortium Launches \$15 Mill…](https://postquantum.com/security-pqc/bitcoin-security-consortium-quantum/) | 1 | 1 | 4 | 佐证 Bitcoin Security Consortium 九机构名单与治理运作方式 | [查看档案](labs/PostQuantum.md) |
 | The Diary Of A CEO | [YouTube](https://www.youtube.com/@TheDiaryOfACEO) | [Financial Crash Expert: Biggest Money Mistake…](https://www.youtube.com/watch?v=GegpGb8a6Pw) +1 | 1 | 2 | 1 | The Diary Of A CEO 官方 YouTube 频道 | [查看档案](labs/The%20Diary%20Of%20A%20CEO.md) |
 | The Guardian | [Official Site](https://www.theguardian.com/) | [Who really controls the Williams F1 team? A b…](https://www.theguardian.com/sport/2026/may/28/who-really-owns-the-williams-f1-team-legal-battle-special-report) | 1 | 1 | 2 | 2003-01-03 首发《The Luck Factor》出版日专访 | [查看档案](labs/The%20Guardian.md) |
+| The Monetary Matters Network | [YouTube](https://www.youtube.com/@MonetaryMatters) | [Stocks Won’t Fall Until Unemployment Hits 5% …](https://www.youtube.com/watch?v=yYDYEuHj1FI) +1 | 2 | 2 | 0 | Monetary Matters 栏目所属 YouTube 频道 | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
 | U.S. House Committee on Financial Services | [Official Site](https://financialservices.house.gov/) | [Game Stopped: How the Meme Stock Market Event…](https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf) | 1 | 1 | 3 | 美国众议院金融服务委员会官网 | [查看档案](labs/U.S.%20House%20Committee%20on%20Financial%20Services.md) |
 | 公益社団法人 中部圏不動産流通機構（中部レインズ） | [Official Site](https://www.chubu-reins.or.jp/) | [中部圏市場動向－＜静岡県＞（統計資料 2026年12月14日更新）](https://www.chubu-reins.or.jp/pref_report?key=shizuoka) | 1 | 1 | 0 | — | [查看档案](labs/%E5%85%AC%E7%9B%8A%E7%A4%BE%E5%9B%A3%E6%B3%95%E4%BA%BA%20%E4%B8%AD%E9%83%A8%E5%9C%8F%E4%B8%8D%E5%8B%95%E7%94%A3%E6%B5%81%E9%80%9A%E6%A9%9F%E6%A7%8B%EF%BC%88%E4%B8%AD%E9%83%A8%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%BA%EF%BC%89.md) |
 | 出入国在留管理庁 (Immigration Services Agency of Japan) | [Official Site](https://www.moj.go.jp/) | [永住許可に関するガイドライン（令和８年１０月１日改定）｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/guide/nyukokukanri07_00037.html) | 1 | 1 | 0 | — | [查看档案](labs/%E5%87%BA%E5%85%A5%E5%9B%BD%E5%9C%A8%E7%95%99%E7%AE%A1%E7%90%86%E5%BA%81%20%28Immigration%20Services%20Agency%20of%20Japan%29.md) |

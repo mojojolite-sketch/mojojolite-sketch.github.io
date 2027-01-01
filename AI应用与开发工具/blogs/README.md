@@ -7,6 +7,7 @@
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-30 | \[AINews\] AI Engineer Europe: the Major Themes of 2… | Latent Space (AINews) | 1 | 有来源缺口 | [查看导读](%5BAINews%5D%20AI%20Engineer%20Europe_%20the%20Major%20Themes%20of%202027.md) |
+| 2026-12-30 | Prefix-Conditioned Acoustic Shortlist Reranking fo… | arXiv:2612.48071v1 (天津大学 & 斑马网络) | 2 | 有来源缺口 | [查看导读](Prefix-Conditioned%20Acoustic%20Shortlist%20Reranking%20for%20Speculative%20ASR.md) |
 | 2026-12-30 | How AI Agents are Transforming Healthcare \| Dhruv … | Latent Space | 1 | 已整理 | [查看导读](How%20AI%20Agents%20are%20Transforming%20Healthcare%20_%20Dhruv%20Parthasarathy%2C%20Commure.md) |
 | 2026-12-29 | The Future of Computing Is a Conversation — Kwindl… | Latent Space | 1 | 有来源缺口 | [查看导读](The%20Future%20of%20Computing%20Is%20a%20Conversation%20%E2%80%94%20Kwindla%20Hultman%20Kramer%2C%20Deepgram.md) |
 | 2026-12-29 | 2026 Interconnects year in review | Interconnects | 1 | 有来源缺口 | [查看导读](2026%20Interconnects%20year%20in%20review.md) |

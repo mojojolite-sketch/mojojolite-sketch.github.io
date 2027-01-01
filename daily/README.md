@@ -2,6 +2,7 @@
 
 | 日期 | 覆盖赛道与信源 | 链接 |
 |---|---|---|
+| 2027-01-01 | AI产业与商业 · 宏观与金融 · 分布式计算 · 视频与传感器分析 · AI应用与开发工具（13 篇一手研究更新：Latent Space (AINews)、The Monetary Matters Network、The Motley Fool · YouTube频道、David Senra） | [HTML](https://mojojolite-sketch.github.io/daily/2027-01-01.html) · [Markdown](2027-01-01.md) |
 | 2026-12-31 | 具身智能 · AI应用与开发工具 · 分布式计算 · 宏观与金融 · AI产业与商业（17 篇一手研究更新：硅谷101 · 李瑞（纬钛机器人）、Latent Space、ChipMOS TECHNOLOGIES INC. · SEC Form 6-K Ex-99.1 (2026-12-30)、The Motley Fool · YouTube频道、Latent Space (AINews)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-31.html) · [Markdown](2026-12-31.md) |
 | 2026-12-30 | AI应用与开发工具 · AI产业与商业 · 分布式计算 · 具身智能 · 宏观与金融（17 篇一手研究更新：Latent Space、The Monetary Matters Network · Pictet Asset Management、Dave G Investing · YouTube、Latent Space · AINews、锐捷网络 (301165) · 可转债募集说明书（申报稿）） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-30.html) · [Markdown](2026-12-30.md) |
 | 2026-12-29 | AI产业与商业 · 宏观与金融 · Longevity · AI应用与开发工具 · 分布式计算（13 篇一手研究更新：Latent Space、SEC EDGAR 美股设备与硬科技大额合同公告（8-K、Huberman Lab (Show Notes)、MacRumors、The a16z Show (a16z Podcast)） | [HTML](https://mojojolite-sketch.github.io/daily/2026-12-29.html) · [Markdown](2026-12-29.md) |

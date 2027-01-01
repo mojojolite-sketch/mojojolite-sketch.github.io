@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：👤 个人与学者 (People)
-- 定位与说明：共同一作 一作官方主页 代码仓库维护者
+- 定位与说明：共同一作 代码仓库维护者
 - 关联账号与官方入口：
   - GitHub（Yifan Li）：[账号主页](https://github.com/JackYFL) · 登记对象 `digest-publisher-ea5e49847780f875f0b1ac2e` — 代码仓库维护者
-  - Official Site（Yifan Li）：[机构／作者主页](https://jackyfl.github.io/) · 登记对象 `digest-publisher-172968f3c481e2181aa880c6` — 一作官方主页
+  - Official Site（Yifan Li）：[机构／作者主页](https://jackyfl.github.io/) · 登记对象 `digest-publisher-172968f3c481e2181aa880c6`
   - arXiv Author Index（Yifan Li）：[作者索引](https://arxiv.org/search/?searchtype=author&query=Li%2C+Yifan) · 登记对象 `digest-publisher-56e934461ee7f3cc088e6c57` — 共同一作
 
 <!-- curated-profile:begin -->
