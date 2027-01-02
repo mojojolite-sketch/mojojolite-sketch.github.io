@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 306 | 186 | 140 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [👤 个人与学者 (People)](#people) | 306 | 187 | 141 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 211 | 361 | 186 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 17 | 22 | 22 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 112 | 156 | 109 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 113 | 158 | 110 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -107,7 +107,7 @@
 | MakerMods | [official\_website](https://www.makermods.ai/) | [查看档案](companies/MakerMods.md) |
 | Max Simchowitz | [arXiv](https://arxiv.org/search/?searchtype=author&query=Simchowitz%2C+Max) | [查看档案](people/Max%20Simchowitz.md) |
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [查看档案](companies/MetaCircle%20AI.md) |
-| microagi | [web](https://www.microagi.ai/) | [查看档案](companies/microagi.md) |
+| MicroAGI | [web](https://www.microagi.ai/) | [查看档案](companies/MicroAGI.md) |
 | Mohan Kumar Srirama | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Srirama%2C+Mohan) | [查看档案](people/Mohan%20Kumar%20Srirama.md) |
 | Montreal Robotics | [Official Site](https://montrealrobotics.ca/) | [查看档案](labs/Montreal%20Robotics.md) |
 | Moo Jin Kim | [arXiv](https://arxiv.org/search/?searchtype=author&query=Kim%2C+Moo) | [查看档案](people/Moo%20Jin%20Kim.md) |
@@ -254,7 +254,7 @@
 | Chancharik Mitra | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Mitra%2C+Chancharik) | [Targeted Adaptation of World-Action Models vi…](https://arxiv.org/pdf/2611.33963v1) | 1 | 1 | 5 | Chancharik Mitra arXiv 作者索引 | [查看档案](people/Chancharik%20Mitra.md) |
 | Chaoyang Wang | [arXiv](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Chaoyang) | [VLA-Thinker: Boosting Vision-Language-Action …](https://arxiv.org/html/2603.14523v1) | 1 | 1 | 2 | VLA-Thinker 第一作者 | [查看档案](people/Chaoyang%20Wang.md) |
 | Charles Xu | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Xu%2C+Charles) | [Robotic Data Inoculation (arXiv:2610.39054v1)](https://arxiv.org/pdf/2610.39054) | 1 | 1 | 1 | UC Berkeley RAIL Lab / BAIR 研究员 | [查看档案](people/Charles%20Xu.md) |
-| Chelsea Finn | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Finn%2C+Chelsea) | [π0.5 (pi0.5): A Vision-Language-Action Model …](https://arxiv.org/abs/2504.16054) +1 | 2 | 2 | 0 | — | [查看档案](people/Chelsea%20Finn.md) |
+| Chelsea Finn | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Finn%2C+Chelsea)、[Personal Site](https://cbfinn.github.io/) | [π0.5 (pi0.5): A Vision-Language-Action Model …](https://arxiv.org/abs/2504.16054) +2 | 3 | 3 | 2 | Stanford University 教授。 | [查看档案](people/Chelsea%20Finn.md) |
 | Chen Change Loy | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Chen%20Change%20Loy.md) |
 | Cheng Chi | [X](https://x.com/chichengcc) | [Cheng Chi (@chichengcc): Full-stack roboticis…](https://x.com/chichengcc/status/2128564074443321830) | 2 | 1 | 7 | CTO 一手工程与全栈观点发布账号 | [查看档案](people/Cheng%20Chi.md) |
 | Chenwei Dong | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Dong%2C+Chenwei) | [Audio-Visual Rearrangement](https://arxiv.org/abs/2611.30171v1) | 1 | 1 | 0 | — | [查看档案](people/Chenwei%20Dong.md) |
@@ -549,7 +549,7 @@
 | Ambi Robotics | — | 待补 | 1 | 0 | 6 | — | [查看档案](companies/Ambi%20Robotics.md) |
 | AMD | [官方网站](https://ir.amd.com/)、[web](https://www.amd.com/) | [AMD Definitive Agreement to Acquire World Lab…](https://ir.amd.com/news-events/press-releases) +2 | 3 | 3 | 10 | 完成收购 World Labs 的上市公司官方披露入口 | [查看档案](companies/AMD.md) |
 | AMD Newsroom | [web](https://newsroom.amd.com/) | [AMD Acquires Robotec.ai to Advance Physical A…](https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/) | 1 | 1 | 3 | — | [查看档案](companies/AMD%20Newsroom.md) |
-| Anthropic | [web](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) +1 | 2 | 2 | 12 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [网站](https://www.anthropic.com/) | [Claude Plays Robotics: How Claude performs on…](https://www.anthropic.com/research/claude-plays-robotics) +1 | 2 | 2 | 12 | 与库内既有 Anthropic 主体一致 | [查看档案](companies/Anthropic.md) |
 | Archon Robotics | [Official](https://www.archon.tech/) | [Anchor 1: Precise and Stable Humanoid Control…](https://www.archon.tech/research/anchor1) +1 | 1 | 2 | 2 | 源策未来官网。 | [查看档案](companies/Archon%20Robotics.md) |
 | ARISE Initiative | [GitHub](https://github.com/ARISE-Initiative) | [ARISE-Initiative/simscale — Simulation Infras…](https://github.com/ARISE-Initiative/simscale) | 1 | 1 | 6 | 托管 simscale 仿真基础设施仓库 | [查看档案](companies/ARISE%20Initiative.md) |
 | Audrow Nash Podcast | [web](https://audrownashpodcast.com/) | [Two Million Hours of Human Data for Robots: M…](https://audrownashpodcast.com/episodes/maxinsights-yg-yuan-2q8qap) | 1 | 1 | 2 | 前 Open Robotics 工程师、ROS 2 Humble 发布负责人 Audrow Nash 个人播客官方网站。 | [查看档案](companies/Audrow%20Nash%20Podcast.md) |
@@ -616,7 +616,7 @@
 | MetaCircle AI | [GitHub](https://github.com/MetaCircleAI) | [How Much Better Can World Models Get by Chang…](https://metacircleai.github.io/better-world-models/) +1 | 1 | 2 | 2 | 官方代码托管组织入口 | [查看档案](companies/MetaCircle%20AI.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | — | [查看档案](companies/micro1.md) |
 | micro1 YouTube | [YouTube](https://www.youtube.com/@micro1_ai) | [Dual-Arm Sim Benchmark](https://www.micro1.ai/benchmark/dual-arm-sim) | 1 | 1 | 2 | micro1 官方视频与评测演示发布频道。 | [查看档案](companies/micro1%20YouTube.md) |
-| microagi | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/microagi.md) |
+| MicroAGI | [web](https://www.microagi.ai/) | [Introducing Atlas](https://www.microagi.ai/articles/introducing-atlas) +4 | 1 | 5 | 5 | Primary corporate site for MicroAGI | [查看档案](companies/MicroAGI.md) |
 | mimic robotics | — | 待补 | 1 | 0 | 5 | — | [查看档案](companies/mimic%20robotics.md) |
 | Mind Robotics | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Mind%20Robotics.md) |
 | MiniMax | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/MiniMax.md) |
@@ -793,7 +793,7 @@
 | BerkeleyAutomation | [GitHub](https://github.com/BerkeleyAutomation) | [VABAR Project Website & Open-Source Benchmark…](https://berkeleyautomation.github.io/vabar-website/) +1 | 2 | 2 | 4 | — | [查看档案](labs/BerkeleyAutomation.md) |
 | BigGo Finance | [Official Site](https://finance.biggo.com/) | [Zipline CEO Keller Cliffton: 150 Million Auto…](https://finance.biggo.com/news/630b298aba9e4a82) | 1 | 1 | 5 | 已登记新闻媒体机构 | [查看档案](labs/BigGo%20Finance.md) |
 | Business Insider Deutschland | [新闻媒体官网](https://www.businessinsider.de/) | [Tesla-Einstieg bei deutschem Maschinenbauer? …](https://www.businessinsider.de/wirtschaft/tesla-einstieg-bei-deutschem-maschinenbauer-diese-indizien-sprechen-dafuer/dcm5mew/) | 1 | 1 | 2 | Axel Springer 旗下德国商业财经媒体 | [查看档案](labs/Business%20Insider%20Deutschland.md) |
-| Carnegie Mellon University (CMU) | [official](https://www.cmu.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +4 | 5 | 5 | 9 | Cléo 联合发布高校之一 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
+| Carnegie Mellon University (CMU) | [Official Website](https://www.cmu.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +4 | 5 | 5 | 9 | 支撑作者与机构归属。 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
 | Case Western Reserve University | [高校官网](https://case.edu/) | [Robot Wizards \| Think magazine \| Case Western…](https://case.edu/think/fall2021/robot-wizards.html) | 1 | 1 | 2 | Path Robotics创始团队学术孵化基地（Sears think\[box\]）。 | [查看档案](labs/Case%20Western%20Reserve%20University.md) |
 | CASIA | [Official Site](http://www.ia.cas.cn/) | [DynVLA: Learning World Dynamics for Action Re…](https://arxiv.org/abs/2603.11041) | 1 | 1 | 8 | NLPR 实验室为 DynVLA 第一署名学术机构 | [查看档案](labs/CASIA.md) |
 | CMU Pathak Research Group | [web](https://www.ri.cmu.edu/robotics-groups/pathak-research-group/) | [COWBOY: A Scalable Sim-to-Real Framework for …](https://arxiv.org/abs/2610.28948v1) | 1 | 1 | 2 | 原巡检来源入口 | [查看档案](labs/CMU%20Pathak%20Research%20Group.md) |
@@ -858,6 +858,7 @@
 | Shanghai AI Lab (上海人工智能实验室) | [Official Website](https://www.shlab.org.cn/) | [BEVFormer: Learning Bird's-Eye-View Represent…](https://arxiv.org/abs/2203.17270) +1 | 2 | 2 | 11 | 机构主页 | [查看档案](labs/Shanghai%20AI%20Lab%20%28%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4%29.md) |
 | SiliconANGLE | [website](https://siliconangle.com/) | [TerraFirma raises \$290M at a \$2.9B valuation …](https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/) | 1 | 1 | 3 | Enterprise and robotics news outlet | [查看档案](labs/SiliconANGLE.md) |
 | Specialist AI | [GitHub](https://github.com/specialist-ai)、[Website](https://specialist-ai.github.io/) | [specialist-ai/specialist: 6DoF tracking of gr…](https://github.com/specialist-ai/specialist) +5 | 1 | 6 | 2 | insta360\_driver 所属官方组织 Specialist 评测与硬件参数官方数据来源 | [查看档案](labs/Specialist%20AI.md) |
+| Stanford AI Lab | [Official Website](https://ai.stanford.edu/) | [MEMI: Reverse-Engineering What Robots Should …](https://arxiv.org/abs/2612.48606v1) +1 | 1 | 2 | 2 | 支撑方法与实验复核。 | [查看档案](labs/Stanford%20AI%20Lab.md) |
 | Stanford ILIAD Lab (Dorsa Sadigh) | [Official Website](https://iliad.stanford.edu/) | [Re-Mix: Optimizing Data Mixtures for Large Sc…](https://arxiv.org/abs/2408.14037) +1 | 2 | 2 | 5 | Stanford 具身操控与人机纠偏核心学术小组。 | [查看档案](labs/Stanford%20ILIAD%20Lab%20%28Dorsa%20Sadigh%29.md) |
 | Stanford University | [Official Website](https://www.stanford.edu/) | [Beyond Validation Loss: Coverage and Reliabil…](https://arxiv.org/abs/2611.01565) +7 | 5 | 8 | 19 | Stanford University 具身学习研究主体 | [查看档案](labs/Stanford%20University.md) |
 | Stuttgarter Zeitung | [新闻媒体官网](https://www.stuttgarter-zeitung.de/) | [Übernahme beim Kartellamt beantragt: Nun ist …](https://www.stuttgarter-zeitung.de/lokales/goeppingen/uebernahme-beim-kartellamt-beantragt-nun-ist-es-offiziell-tesla-uebernimmt-salacher-emag-79790858.html) | 1 | 1 | 2 | 覆盖 Göppingen 与 Salach 工业带本地报道 | [查看档案](labs/Stuttgarter%20Zeitung.md) |
@@ -889,7 +890,7 @@
 | 新浪科技 (TechWeb) | [web](https://finance.sina.com.cn/) | [瞬恒智能人形机器人SynDexy C1完成首次小批量交付，将进入精密装配产线](https://finance.sina.com.cn/tech/roll/2026-10-30/doc-iniwyncz8280939.shtml) +1 | 2 | 2 | 7 | — | [查看档案](labs/%E6%96%B0%E6%B5%AA%E7%A7%91%E6%8A%80%20%28TechWeb%29.md) |
 | 晚点LatePost | [官方网站](https://www.latepost.com/) | [对话千寻高阳：GPT-6 之后，具身公司还有独立存在的必要吗？](https://mp.weixin.qq.com/s/hnJnSWly6I9YPOGa8qXgVQ) | 1 | 1 | 4 | 与库内既有晚点LatePost主体对齐 | [查看档案](labs/%E6%99%9A%E7%82%B9LatePost.md) |
 | 界面新闻 | [Official Website](https://www.jiemian.com/) | [费莫一科技完成近亿美元种子轮融资](https://www.jiemian.com/article/15072607.html) | 1 | 1 | 2 | 刊发 PHYMI 近亿美元种子轮融资快讯 | [查看档案](labs/%E7%95%8C%E9%9D%A2%E6%96%B0%E9%97%BB.md) |
-| 硅谷101 | [YouTube](https://www.youtube.com/@TheValley101) | [“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大…](https://www.youtube.com/watch?v=YRm4UuK-_tY) +1 | 2 | 2 | 6 | 科技与商业视频播客频道（101对话）。 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
+| 硅谷101 | [YouTube](https://www.youtube.com/@TheValley101) | [“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大…](https://www.youtube.com/watch?v=YRm4UuK-_tY) +1 | 2 | 2 | 6 | — | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
 | 西湖大学 | [official\_website](https://www.westlake.edu.cn/) | [三年前布局，今年爆火丨西湖大学成立新中心](https://www.westlake.edu.cn/news_events/westlakenews/News/202610/t20261031_70866.html) | 1 | 1 | 3 | 西湖世界模型研究中心主办高校官方发布源 | [查看档案](labs/%E8%A5%BF%E6%B9%96%E5%A4%A7%E5%AD%A6.md) |
 | 证券之星 | [web](https://www.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 5 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F.md) |
 | 证券之星 (Stockstar) | [Official Site](https://wap.stockstar.com/) | [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道](https://wap.stockstar.com/detail/IG2026121000016301) | 1 | 1 | 5 | — | [查看档案](labs/%E8%AF%81%E5%88%B8%E4%B9%8B%E6%98%9F%20%28Stockstar%29.md) |

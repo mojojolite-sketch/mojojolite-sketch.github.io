@@ -3,10 +3,10 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏛️ 实验室、高校与机构平台 (Labs & Institutions)
-- 定位与说明：swyx.ai 运营的 AI 工程师日报与播客 swyx 主理的 AI 工程研究媒体与每日简报
+- 定位与说明：swyx.ai 运营的 AI 工程师日报与播客 swyx .ai 主办的 AI 工程研究媒体
 - 关联账号与官方入口：
   - web（Latent Space）：[机构／作者主页](https://www.latent.space/) · 登记对象 `digest-publisher-01ba738e0fcbb8e831491245` — swyx.ai 运营的 AI 工程师日报与播客
-  - web（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — swyx 主理的 AI 工程研究媒体与每日简报
+  - 网站（Latent Space）：[机构／作者主页](https://latent.space/) · 登记对象 `digest-publisher-a4df7cd9a9c0760a6cfa35d5` — swyx .ai 主办的 AI 工程研究媒体
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 

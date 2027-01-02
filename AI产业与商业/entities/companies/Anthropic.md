@@ -3,10 +3,11 @@
 [返回主体档案库](../README.md) · [返回赛道总览](../../赛道总览.md) · [单篇导读索引](../../blogs/README.md)
 
 - 主体类别：🏢 公司与产业主体 (Companies)
-- 定位与说明：—
+- 定位与说明：与库内既有 Anthropic 主体一致 同一主体社交入口
 - 关联账号与官方入口：
+  - X（Anthropic (@AnthropicAI)）：[账号主页](https://x.com/AnthropicAI) · 登记对象 `digest-publisher-678887aa55a33adfb537e68f` — 同一主体社交入口
   - github（Anthropic）：[账号主页](https://github.com/anthropics) · 登记对象 `digest-publisher-16b75b3c5a167b2854dd47d1`
-  - web（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2`
+  - 网站（Anthropic）：[机构／作者主页](https://www.anthropic.com/) · 登记对象 `digest-publisher-afe2508ac4caf5ee1733a2f2` — 与库内既有 Anthropic 主体一致
 
 <!-- curated-profile:begin -->
 ## 0. 法定发行主体与核心财务画像（SEC Form S-1/A · 2026-11-10）
@@ -82,6 +83,21 @@
 
 
 ## 3. 收录文章与一手材料（Ingested Articles & Primary Sources）
+
+### [Anthropic 工程主管 Rahul Patil 就两起隐私事件公开致歉并启动四项审计整改](../../blogs/%40AnthropicAI%20%28Anthropic%29%EF%BC%9AHi%2C%20I%20am%20Rahul%20Patil%20and%20I%20lead%20engineering%20here%20at%20Anthropic.%20I%E2%80%99ve.md)
+
+2027-01-01 · 来源：Anthropic (@AnthropicAI) · 状态：有来源缺口
+
+[单篇导读（blogs/）](../../blogs/%40AnthropicAI%20%28Anthropic%29%EF%BC%9AHi%2C%20I%20am%20Rahul%20Patil%20and%20I%20lead%20engineering%20here%20at%20Anthropic.%20I%E2%80%99ve.md) · [微信原件](../../../../raw/aebdedbac13822fe740d681fcbc917c9f640ff65856e148491d5fe9ac86bef5d) · 固定版本 `digest-material-aebdedbac13822fe740d681fcbc917c9f640ff65856e148491d5fe9ac86bef5d@1`
+
+> Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days.
+
+> My personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that.
+
+关联一手材料：
+
+- @AnthropicAI (Anthropic)：Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve（Anthropic, PBC）· [原站](https://x.com/AnthropicAI/status/2138823724597948788) · [本地原件](../../../../raw/aebdedbac13822fe740d681fcbc917c9f640ff65856e148491d5fe9ac86bef5d) · 版本 `digest-material-aebdedbac13822fe740d681fcbc917c9f640ff65856e148491d5fe9ac86bef5d@1`
+  > Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. — 原文提取
 
 ### anthropics/FlashProve — A research prototype for zero-knowledge proofs of AI inference. Not maintained.
 
@@ -201,6 +217,7 @@
 
 ### 🔍 待核查缺口与证据边界（Open Gaps）
 
+- `not_disclosed`：声明未点名具体两起事件名称，未披露受影响账户精确人数、隐私原则发布日期、供应商审计报告交付时间及已外传存量日志的销毁证明。（关联：[《Anthropic 工程主管 Rahul Patil 就两起隐私事件公开致歉并启动四项审计整改》](../../blogs/%40AnthropicAI%20%28Anthropic%29%EF%BC%9AHi%2C%20I%20am%20Rahul%20Patil%20and%20I%20lead%20engineering%20here%20at%20Anthropic.%20I%E2%80%99ve.md)）
 - `not_disclosed`：a16z 原文未具名公开受访的多家头部会计师事务所（top accounting firms）与被投企业财务负责人名单，也未披露文中用以说明相同现金流下年营收相差 2x、3x 至 10x（\$10M vs \$100M）的脱敏公司样本、抽成比例或毛利率实证区间。 [线索](https://www.a16z.news/p/whose-revenue-is-it-tokens-credits)（关联：[《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》](../../blogs/Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md)）
 - `unavailable`：Axios 报道（https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning 与 https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears）及 NSA 官网新闻稿单页（https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/）返回 HTTP 403 反爬拦截，未取回全文；其中 NSA 与美国政府官方定性已通过 CISA/ONCD/NSA 2026-12-02 联合公告与 Anthropic/OpenAI 2026-12-05 联合声明交叉补全。 [线索](https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning)（关联：[《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
 - `not_disclosed`：Max Tegmark 在访谈中引述的「不到 5% 美国人支持造神竞赛」「旧金山有效利他主义社群仅 6% 有孩子」、匿名竞争对手 CEO 关于 Anthropic 员工出现「AI 妄想」的私下转述，以及主持人所称「NSA、FBI、CIA 遭入侵」与 AI 破密之间的因果取证，均无公开样本量、机构名称或官方事件审计报告支持。 [线索](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414)（关联：[《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)）
@@ -214,6 +231,7 @@
 - `unavailable`：触发文章引用Bloomberg Law报道称OpenAI 2026年9月年化收入达700亿美元；公开财经报道后续澄清OpenAI标准净会计年化运行率约500亿美元，700亿美元对应年末预测或总计费标准化口径。因Bloomberg Law付费报道原文未完整抓回，OpenAI精确季度净/总计费拆解待补。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场天花板与渗透斜率：Gartner 预算底座与 Anthropic S-1/A 实证》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
 - `not_disclosed`：InvestRockRoll原文假设2026年全球A/B/C/D四象限底座成本池合计13.3万亿美元，并自行设定2035年渗透率与20%-30%模型层留存率以推导1.479万亿美元闭源模型收入，原文未披露该13.3万亿分项的底层劳工统计与外包口径校准表。 [线索](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion)（关联：[《前沿闭源模型的市场天花板与渗透斜率：Gartner 预算底座与 Anthropic S-1/A 实证》](../../blogs/%E5%89%8D%E6%B2%BF%E9%97%AD%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%B8%82%E5%9C%BA%E8%83%BD%E6%9C%89%E5%A4%9A%E5%A4%A7%E3%80%81%E6%B8%97%E9%80%8F%E8%83%BD%E6%9C%89%E5%A4%9A%E5%BF%AB.md)）
 
+- [《Anthropic 工程主管 Rahul Patil 就两起隐私事件公开致歉并启动四项审计整改》](../../blogs/%40AnthropicAI%20%28Anthropic%29%EF%BC%9AHi%2C%20I%20am%20Rahul%20Patil%20and%20I%20lead%20engineering%20here%20at%20Anthropic.%20I%E2%80%99ve.md)：基于 @AnthropicAI 官方 X 推文 1,939 字全文完成 Catalyst V5 因果流导读，并结合公开报道核查声明未点名的两起事件（Umber Finch 与 Sift Science）。
 - 《anthropics/FlashProve — A research prototype for zero-knowledge proofs of AI inference. Not maintained.》：GitHub 仓库更新：A research prototype for zero-knowledge proofs of AI inference. Not maintained. (Stars: 1338, Language: Lean)
 - [《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》](../../blogs/Whose%20Revenue%20Is%20It_%20Tokens%2C%20Credits%20and%20Revenue%20Recognition%20in%20the%20Age%20of%20AI.md)：Andreessen Horowitz (a16z) 早期投后财务合伙人 Ivan Makarov 与 David Borecky 于 2026-12-09 在 a16z News 发布《Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI》，基于与多家头部会计师事务所收入专家及被投公司财务负责人的访谈，给出 AI 原生公司在 ASC 606 与 IFRS 15 框架下界定委托人/代理人（Gross vs Net）、Token 与 Credit 会计处理、确认时点与董事会分拆口径的四步框架，并引用 Anthropic S-1 第 F-21 页云市场收入确认政策作为实证锚点。
 - [《Breaking Points 专访 Max Tegmark：前沿模型古典加密弱点、2027 PQC 迁移与 AI 治理分岔》](../../blogs/MIT%20%E7%89%A9%E7%90%86%E6%95%99%E6%8E%88%EF%BC%9AAnthropic%20%E7%9C%9F%E7%9A%84%E6%83%B3%E3%80%8C%E9%80%A0%E7%A5%9E%E3%80%8D%EF%BC%8C2027%20%E5%B0%86%E6%98%AF%E4%BA%BA%E7%B1%BB%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%99%AB%E7%9A%84%E4%B8%80%E5%B9%B4%EF%BC%8C20%20%E7%BE%8E%E9%87%91%E5%B0%B1%E8%83%BD%E4%B9%B0%E5%88%B0%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%BC%BA%E7%9A%84%E7%BD%91%E7%BB%9C%E8%BF%9B%E6%94%BB%E6%AD%A6%E5%99%A8.md)：已穿透定位至 2026-12-07 Breaking Points 完整英文官方逐字稿（34,938 字符，Omny Studio 音频转写文本 + Apple Podcasts 单集 + YouTube 视频 ZePfANV39h4），并同步核验五份上游一手披露文件：Anthropic 与 OpenAI 于 2026-12-05 发布的密码学联合声明、九家科技巨头于 2026-12-02 发布的后量子加密联合声明、CISA/ONCD/NSA 于 2026-12-02 发布的联合公告、OpenAI 于 2026-11-30 发布的《People must remain in control of the future》及 Max Tegmark 联署的《The MisAnthropic Statement》。微信公众号「前排InFront」退居 trigger\_source；Axios 两篇 NSA 报道及 NSA 官网原文因 403 反爬拦截已登记 unavailable 缺口并经 CISA 与两家实验室联合声明交叉补全。

@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | 2026，AI超过了人类｜硅谷101视频年终回顾 | 硅谷101 · 2026 视频年终回顾 | 1 | 有来源缺口 | [查看导读](2026%EF%BC%8CAI%E8%B6%85%E8%BF%87%E4%BA%86%E4%BA%BA%E7%B1%BB%EF%BD%9C%E7%A1%85%E8%B0%B7101%E8%A7%86%E9%A2%91%E5%B9%B4%E7%BB%88%E5%9B%9E%E9%A1%BE.md) |
 | 2026-12-30 | What Is Liquid Cooling and How Does It Work in AI … | I/O Fund | 1 | 已整理 | [查看导读](What%20Is%20Liquid%20Cooling%20and%20How%20Does%20It%20Work%20in%20AI%20Data%20Centers_.md) |
 | 2026-12-30 | Five numbers that sum up energy in 2026, courtesy … | Latitude Media | 1 | 已整理 | [查看导读](Five%20numbers%20that%20sum%20up%20energy%20in%202026%2C%20courtesy%20of%20Catalyst.md) |
 | 2026-12-30 | CHIPMOS TECHNOLOGIES INC (IMOS) (6-K) — 重大合同/订单披露 … | ChipMOS TECHNOLOGIES INC. · SEC Form 6-K Ex-99.1 (2026-12-30) | 1 | 有来源缺口 | [查看导读](CHIPMOS%20TECHNOLOGIES%20INC%20%28IMOS%29%20%286-K%29%20%E2%80%94%20%E9%87%8D%E5%A4%A7%E5%90%88%E5%90%8C_%E8%AE%A2%E5%8D%95%E6%8A%AB%E9%9C%B2%20%282026-12-30%29.md) |

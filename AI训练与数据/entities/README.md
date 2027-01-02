@@ -6,10 +6,10 @@
 
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
-| [👤 个人与学者 (People)](#people) | 76 | 39 | 40 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 47 | 69 | 40 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [👤 个人与学者 (People)](#people) | 78 | 43 | 42 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 48 | 70 | 41 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 5 | 8 | 7 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 33 | 26 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 26 | 35 | 28 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -77,12 +77,13 @@
 | Alexandr Wang | [x](https://x.com/alexandr_wang) | [Alexandr Wang post quoting Forbes scoop on Go…](https://x.com/alexandr_wang/status/2131616741126193171) +1 | 1 | 2 | 4 | — | [查看档案](people/Alexandr%20Wang.md) |
 | Ali Ansari | [x](https://x.com/aliansarinik) | [Ali Ansari response to Brendan Foody on expor…](https://x.com/aliansarinik/status/2127985140710473853) | 1 | 1 | 4 | — | [查看档案](people/Ali%20Ansari.md) |
 | Ari Spiesberger | [GitHub](https://github.com/AriSpiesberger)、[arXiv](https://arxiv.org/search/?searchtype=author&query=Spiesberger%2C+Ari) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | arXiv:2602.12413 并列第一作者 Ari Spiesberger 公开代码账号（托管 SDTD 污染扫描与微调复现脚本） ar… | [查看档案](people/Ari%20Spiesberger.md) |
-| Aviral Kumar | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kumar%2C+Aviral) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Aviral%20Kumar.md) |
+| Aviral Kumar | [Personal Site](https://aviralkumar2907.github.io/)、[arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Kumar%2C+Aviral) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) +1 | 2 | 2 | 2 | Carnegie Mellon University 助理教授。 | [查看档案](people/Aviral%20Kumar.md) |
 | Bertie Vidgen | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Vidgen%2C+Bertie) | [OWE-Bench: A long-horizon benchmark for measu…](https://arxiv.org/abs/2611.30017v1) | 1 | 1 | 0 | — | [查看档案](people/Bertie%20Vidgen.md) |
 | Brendan Foody | [x](https://x.com/BrendanFoody) | [Brendan Foody on Mercor anti-distillation pol…](https://x.com/BrendanFoody/status/2127960806012981252) | 1 | 1 | 4 | — | [查看档案](people/Brendan%20Foody.md) |
 | Charlie O'Neill | [Official Website](https://charlesponeill.com/)、[GitHub](https://github.com/charlieoneill11) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +4 | 3 | 5 | 6 | Baseten 联合研发负责人、Base Labs 主理人、Parsed 联合创始人 公开研究代码与实验仓库。 | [查看档案](people/Charlie%20O%27Neill.md) |
 | Charlie O'Neill (arXiv) | [arXiv](https://arxiv.org/search/?query=Charles+O%27Neill&searchtype=author) | [Trying to actually define continual learning](https://charlesponeill.com/posts/defining-continual-learning/) +2 | 1 | 3 | 2 | Base Labs / Parsed KV Cache 压缩核心预印本。 | [查看档案](people/Charlie%20O%27Neill%20%28arXiv%29.md) |
 | Charlie O'Neill (X) | [X](https://x.com/oneill_c) | [Trying to actually define continual learning](https://charlesponeill.com/posts/defining-continual-learning/) | 1 | 1 | 2 | 公开发表开源模型经济性、RL 与持续学习观点。 | [查看档案](people/Charlie%20O%27Neill%20%28X%29.md) |
+| Chelsea Finn | [Personal Site](https://cbfinn.github.io/) | [Meta-Rubrics: Learning to Discover Rubrics at…](https://arxiv.org/abs/2612.49083v1) | 1 | 1 | 1 | Stanford University 教授。 | [查看档案](people/Chelsea%20Finn.md) |
 | Chenlu Ye | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Ye%2C+Chenlu) | [Regularized Score Centering (arXiv:2611.21791…](https://arxiv.org/pdf/2611.21791v1) | 1 | 1 | 1 | — | [查看档案](people/Chenlu%20Ye.md) |
 | Christina Qi | [Official Website](https://www.christinaqi.com/)、[X](https://x.com/christinaqi) | [Databento raises \$100M Series C at a \$1.1B va…](https://databento.com/blog/databento-raises-100m-series-c-at-a-1-1b-valuation) | 1 | 1 | 3 | Databento 联合创始人兼 CEO（MIT 本科期间曾联合创立高频对冲基金 Domeyard LP，日均交易额峰值约 70 亿美元）。… | [查看档案](people/Christina%20Qi.md) |
 | David Silver | — | 待补 | 1 | 0 | 4 | — | [查看档案](people/David%20Silver.md) |
@@ -119,6 +120,7 @@
 | Pengcheng Wang | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Wang%2C+Pengcheng) | [Game2Player: Scaling Gameplay Experience for …](https://arxiv.org/abs/2611.24154v1) +1 | 2 | 2 | 4 | — | [查看档案](people/Pengcheng%20Wang.md) |
 | Percy Liang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Liang%2C+Percy) | [Rewriting Scaling Laws for Synthetic Data wit…](https://arxiv.org/abs/2610.31867) | 1 | 1 | 2 | Stanford University / CRFM（arXiv 作者索引） | [查看档案](people/Percy%20Liang.md) |
 | Peter Holderrieth | [arXiv](https://arxiv.org/search/?searchtype=author&query=Holderrieth%2C+Peter) | [An Introduction to Flow Matching and Diffusio…](https://arxiv.org/abs/2506.02070) +1 | 1 | 2 | 2 | MIT CSAIL 研究者，MIT 6.S184 课程讲义与 Generator Matching 第一作者。 | [查看档案](people/Peter%20Holderrieth.md) |
+| Phillip Isola | [MIT CSAIL](https://web.mit.edu/phillipi/) | [The Platonic Representation Hypothesis (Huh e…](https://arxiv.org/abs/2405.07987) +2 | 1 | 3 | 1 | MIT 教授 Phillip Isola 官方主页。 | [查看档案](people/Phillip%20Isola.md) |
 | Qiuyang Mang | [arxiv](https://arxiv.org/search/?searchtype=author&query=Mang%2C+Qiuyang) | [FrontierCS 2: A Benchmark for Computer Scienc…](https://arxiv.org/abs/2610.29932) | 1 | 1 | 1 | UC Berkeley 一作作者检索 | [查看档案](people/Qiuyang%20Mang.md) |
 | Quoc Le | — | 待补 | 1 | 0 | 2 | — | [查看档案](people/Quoc%20Le.md) |
 | Richard S. Sutton | [official\_site](http://incompleteideas.net/) | [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) | 2 | 1 | 4 | University of Alberta 教授、Amii 首席科学顾问公开学术网站 | [查看档案](people/Richard%20S.%20Sutton.md) |
@@ -157,7 +159,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | @smc90 (X) | [X](https://x.com/smc90) | [The Five Worlds of Computing \| Tim Roughgarde…](https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU) | 1 | 1 | 1 | — | [查看档案](companies/%40smc90%20%28X%29.md) |
 | AMI Labs | [official\_site](https://amilabs.xyz/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 与 arXiv:2610.39302 作者署名机构一致。 | [查看档案](companies/AMI%20Labs.md) |
-| Anthropic | [web](https://www.anthropic.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [网站](https://www.anthropic.com/) | [Chain of Thought Monitorability: A New and Fr…](https://arxiv.org/abs/2507.11473) +1 | 2 | 2 | 2 | 与库内既有 Anthropic 主体一致 | [查看档案](companies/Anthropic.md) |
 | AutoPILOT | [GitHub Pages](https://autopilot-harness.github.io/) | [AutoPILOT: A Visual Agent Harness for Real-Ti…](https://arxiv.org/abs/2611.28202v2) | 1 | 1 | 2 | AutoPILOT 与 AFK-Bench 项目主页 | [查看档案](companies/AutoPILOT.md) |
 | Baseten | [Official Website](https://www.baseten.co/)、[GitHub](https://github.com/basetenlabs) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) +5 | 3 | 6 | 6 | 开源模型推理、后训练与智能体执行基础设施平台 开源 Truss 等部署工具链 | [查看档案](companies/Baseten.md) |
 | Baseten (X) | [X](https://x.com/baseten) | [The Michael Scott Paper Company of AI](https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/) | 2 | 1 | 4 | 发布推理引擎、RL 训练及开放模型基准动态。 | [查看档案](companies/Baseten%20%28X%29.md) |
@@ -184,6 +186,7 @@
 | Mercor | [Hugging Face](https://huggingface.co/mercor)、[web](https://mercor.com/)、[Official Site](https://www.mercor.com/) | [Organizing human intelligence for the entire …](https://www.mercor.com/blog/organizing-human-intelligence-for-the-entire-economy) +2 | 3 | 3 | 5 | Mercor 官方 Hugging Face 开源基准与数据集组织入口。 Mercor 主站入口 | [查看档案](companies/Mercor.md) |
 | Mercor Intelligence | [GitHub](https://github.com/Mercor-Intelligence) | [Introducing OWE-Bench for Long-Horizon Engine…](https://www.mercor.com/blog/introducing-owe-bench/) | 1 | 1 | 1 | GitHub 官方组织入口 | [查看档案](companies/Mercor%20Intelligence.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [A benchmark map of the US economy \| Mercor](https://www.mercor.com/research/labor-index/benchmark-map/) +2 | 3 | 3 | 1 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
+| Meta | [Official Website](https://ai.meta.com/) | [Meta-Rubrics: Learning to Discover Rubrics at…](https://arxiv.org/abs/2612.49083v1) | 1 | 1 | 1 | 一作 Anikait Singh 与通讯/资深作者 Rémi Munos 归属 Meta Superintelligence Labs。 | [查看档案](companies/Meta.md) |
 | micro1 | [web](https://www.micro1.ai/) | [Protecting the American data moat](https://www.micro1.ai/blog/protecting-the-american-data-moat) +1 | 1 | 2 | 4 | — | [查看档案](companies/micro1.md) |
 | Modal | [Official Site](https://modal.com/) | [Modal-Bench: measuring coding agent performan…](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) | 1 | 1 | 1 | — | [查看档案](companies/Modal.md) |
 | Muchen AI（沐晨科技） | [Official Site](https://muchenai.com/)、[Product Portal](https://data.muchenai.com/)、[Product Portal](https://cooperation.muchenai.com/) | [沐晨科技官网与公司简介（重庆沐晨人工智能科技有限公司）](https://muchenai.com/) +2 | 1 | 3 | 2 | 企业官网主站入口 公开数据集子站，聚合于母体 Muchen AI（沐晨科技） 数据合作子站，聚合于母体 Muchen AI（沐晨科技） | [查看档案](companies/Muchen%20AI%EF%BC%88%E6%B2%90%E6%99%A8%E7%A7%91%E6%8A%80%EF%BC%89.md) |
@@ -227,14 +230,14 @@
 | Arb Research | [Official Site](https://arbresearch.com/) | [Soft Contamination Means Benchmarks Test Shal…](https://arxiv.org/abs/2602.12413) | 1 | 1 | 2 | 独立机器学习泛化与 AI 评估研究机构（Gavin Leech、Tomáš Gavenčiak、Juan Vazquez 联合主导），arX… | [查看档案](labs/Arb%20Research.md) |
 | BAIR (Berkeley AI Research) | [Official Research Lab](https://bair.berkeley.edu/) | [Delete the Paper, Beat the Authors: Introduci…](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | 1 | 1 | 1 | 同主体统一归入 BAIR 实体。 | [查看档案](labs/BAIR%20%28Berkeley%20AI%20Research%29.md) |
 | Brown University Computer Science | [official\_site](https://cs.brown.edu/) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 与 arXiv:2610.39302 署名机构一致。 | [查看档案](labs/Brown%20University%20Computer%20Science.md) |
-| Carnegie Mellon University (CMU) | [official](https://www.cmu.edu/) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) | 1 | 1 | 0 | Cléo 联合发布高校之一 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
+| Carnegie Mellon University (CMU) | [Official Website](https://www.cmu.edu/) | [Attributes Should Come from Images, Not Class…](https://arxiv.org/abs/2607.18695v2) +1 | 2 | 2 | 1 | 支撑作者与机构归属。 | [查看档案](labs/Carnegie%20Mellon%20University%20%28CMU%29.md) |
 | Forbes Australia | [web](https://www.forbes.com.au/) | [Mercor and Micro1 billionaire CEOs clash over…](https://www.forbes.com.au/news/innovation/mercor-and-micro1-billionaire-ceos-clash-over-selling-ai-training-data-to-china/) | 1 | 1 | 4 | — | [查看档案](labs/Forbes%20Australia.md) |
 | GalilAI Group | [github](https://github.com/galilai-group) | [Proving and Improving the Platonic Representa…](https://arxiv.org/abs/2610.39302) | 2 | 1 | 5 | 托管论文复现代码与 runs.csv 实验登记表。 | [查看档案](labs/GalilAI%20Group.md) |
 | Google DeepMind | [website](https://deepmind.google/)、[github](https://github.com/google-deepmind) | [Stop Regressing: Training Value Functions via…](https://arxiv.org/abs/2403.03950v1) +4 | 5 | 5 | 7 | Google DeepMind 官方主站 Google DeepMind 官方 GitHub 组织入口 | [查看档案](labs/Google%20DeepMind.md) |
 | Griffith University | [机构官网](https://www.griffith.edu.au/) | [Just Ask Jev: Reinforcement Learning for Cali…](https://arxiv.org/abs/2609.29429) | 1 | 1 | 1 | • 澳大利亚格里菲斯大学（Griffith University），Ruoqi Guo 与 Yi Liu 等人发表 RLCDAlignBen… | [查看档案](labs/Griffith%20University.md) |
 | Handshake-AI-Research | [GitHub](https://github.com/Handshake-AI-Research) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +1 | 1 | 2 | 2 | 含 VIALS 开源仓库。 | [查看档案](labs/Handshake-AI-Research.md) |
 | Hazy Research | [Web](https://hazyresearch.stanford.edu/) | [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 1 | 1 | 2 | 一手研究博文发布机构官网 | [查看档案](labs/Hazy%20Research.md) |
-| Latent Space (@LatentSpacePod) | [web](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +2 | 2 | 3 | 5 | swyx 主理的 AI 工程研究媒体与每日简报 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
+| Latent Space (@LatentSpacePod) | [网站](https://latent.space/)、[YouTube](https://www.youtube.com/@LatentSpacePod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) +3 | 3 | 4 | 8 | swyx .ai 主办的 AI 工程研究媒体 同一主体多入口归并 | [查看档案](labs/Latent%20Space%20%28%40LatentSpacePod%29.md) |
 | Latent Space (X) | [X](https://x.com/latentspacepod) | [What Frontier Labs Buy: A Data Deep Dive with…](https://latent.space/p/handshake/) | 1 | 1 | 2 | 播客更新、Newsletter 与 AI Engineer 大会官方社媒入口。 | [查看档案](labs/Latent%20Space%20%28X%29.md) |
 | LMSYS Org | [official\_site](https://lmsys.org/) | [Chatbot Arena: An Open Platform for Evaluatin…](https://arxiv.org/abs/2403.04132) | 1 | 1 | 4 | Large Model Systems Organization 官方入口 | [查看档案](labs/LMSYS%20Org.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |

@@ -7,9 +7,9 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 67 | 53 | 49 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 87 | 124 | 101 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 87 | 125 | 102 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 34 | 41 | 31 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 42 | 32 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -26,6 +26,7 @@
 | Alex Heath | [arXiv Author Index](https://arxiv.org/search/?searchtype=author&query=Heath%2C+Alex) | [查看档案](people/Alex%20Heath.md) |
 | Alphabet | [official\_site](https://abc.xyz/) | [查看档案](companies/Alphabet.md) |
 | Anthropic | [github](https://github.com/anthropics) | [查看档案](companies/Anthropic.md) |
+| Anthropic | [X](https://x.com/AnthropicAI) | [查看档案](companies/Anthropic.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [查看档案](companies/AppXite.md) |
 | Aries Global | [Official Site](https://www.aries.global/) | [查看档案](companies/Aries%20Global.md) |
 | Atea | [Official Site](https://www.atea.com/) | [查看档案](companies/Atea.md) |
@@ -168,7 +169,7 @@
 | Airtable | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Airtable.md) |
 | Alphabet | [official\_site](https://abc.xyz/) | [Alphabet Inc. · SEC Form 8-K (2026-12-29)](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | 1 | 1 | 1 | Google LLC 母公司，纳斯达克代码 GOOGL / GOOG。 | [查看档案](companies/Alphabet.md) |
 | Android | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/Android.md) |
-| Anthropic | [web](https://www.anthropic.com/)、[github](https://github.com/anthropics) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +5 | 7 | 6 | 13 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [网站](https://www.anthropic.com/)、[github](https://github.com/anthropics)、[X](https://x.com/AnthropicAI) | [Anthropic, PBC IPO Investor Roadshow Presenta…](https://www.sec.gov/edgar/browse/?CIK=0002130357) +6 | 8 | 7 | 14 | 与库内既有 Anthropic 主体一致 同一主体社交入口 | [查看档案](companies/Anthropic.md) |
 | Apple | [Web](https://www.apple.com/) | [Apple celebrates 10 years of Apple Pay](https://www.apple.com/newsroom/2024/10/apple-celebrates-10-years-of-apple-pay/) | 1 | 1 | 1 | — | [查看档案](companies/Apple.md) |
 | Applied Compute | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Applied%20Compute.md) |
 | AppXite | [Official Site](https://www.appxite.com/) | [Aries Global Acquires AppXite to Accelerate t…](https://www.aries.global/newsroom/aries-global-acquires-appxite-modern-channel-commerce) | 1 | 1 | 3 | 多层级 IT 渠道市场管理、CPQ 与订阅/用量计费 SaaS 平台 | [查看档案](companies/AppXite.md) |
@@ -289,7 +290,7 @@
 | Future of Life Institute | [website](https://futureoflife.org/) | [12/7/26: Secret NSA Plan On AI Encryption, Sa…](https://podcasts.apple.com/us/podcast/12-7-26-secret-nsa-plan-on-ai-encryption-sam-altman/id1570045623?i=1000806205414) | 1 | 1 | 5 | Future of Life Institute 官方网站 | [查看档案](labs/Future%20of%20Life%20Institute.md) |
 | Gartner | [机构官网](https://www.gartner.com/en/newsroom) | [Gartner Forecasts Worldwide IT Spending to Gr…](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion) | 1 | 1 | 2 | • IT研究与顾问机构，发布市场预测。 • 文章估2026全球IT支出\$6.37万亿，增14.2%。 • 面向企业技术与投资决策者。 | [查看档案](labs/Gartner.md) |
 | Invest Like The Best | [YouTube](https://www.youtube.com/@Colossus-InvestLikeTheBest) | [Why the Best in the World Obsess Over the Det…](https://www.youtube.com/watch?v=RtpUypVOF_I) | 1 | 1 | 0 | Colossus 旗下 Invest Like The Best 官方 YouTube 频道主页 | [查看档案](labs/Invest%20Like%20The%20Best.md) |
-| Latent Space | [web](https://www.latent.space/)、[web](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +3 | 4 | 4 | 12 | swyx.ai 运营的 AI 工程师日报与播客 swyx 主理的 AI 工程研究媒体与每日简报 | [查看档案](labs/Latent%20Space.md) |
+| Latent Space | [web](https://www.latent.space/)、[网站](https://latent.space/) | [Perplexity hits a \$1B revenue run rate, up 4x…](https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/) +3 | 4 | 4 | 12 | swyx.ai 运营的 AI 工程师日报与播客 swyx .ai 主办的 AI 工程研究媒体 | [查看档案](labs/Latent%20Space.md) |
 | MacRumors | [web](https://www.macrumors.com/) | [Jeff Pu (GF Securities) Apple iPhone 18 Pro &…](https://www.macrumors.com/guide/jeff-pu/) +3 | 1 | 4 | 5 | — | [查看档案](labs/MacRumors.md) |
 | METR | [Website](https://metr.org/) | [Independent Assessment of AI R&D Acceleration…](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | 1 | 1 | 2 | — | [查看档案](labs/METR.md) |
 | No Priors | [YouTube](https://www.youtube.com/@NoPriorsPod) | [A Conversation with Jensen Huang: Rebuilding …](https://bidclub.ai/dl/conversation-jensen-huang-rebuilding-trust-throu/transcript.md) | 1 | 1 | 1 | 本集专访发布来源（原视频 RW2ExRs1U3o）。 | [查看档案](labs/No%20Priors.md) |
@@ -300,13 +301,14 @@
 | The Midas Project | [Official Website](https://www.themidasproject.com/) | [Nvidia Sockpuppets Spring Into Action (The Mi…](https://reallyducksoup.blogspot.com/2026/11/nvidia-sockpuppets-spring-into-action.html) | 1 | 1 | 3 | AI 问责与企业透明度非营利监督机构，2026-11 发布多份 NVIDIA 舆论操弄调查 | [查看档案](labs/The%20Midas%20Project.md) |
 | The MisAnthropic Statement | [website](https://misanthropicstatement.com/) | [The MisAnthropic Statement](https://misanthropicstatement.com/) | 1 | 1 | 5 | 反对 Anthropic 以安全品牌包装加速递归自进化竞赛的学者与业界联署官网 | [查看档案](labs/The%20MisAnthropic%20Statement.md) |
 | The Monetary Matters Network | [YouTube](https://www.youtube.com/@Monetary-Matters) | [7 Trades for 2027 Beyond the AI Boom \| Léo-Pi…](https://www.youtube.com/watch?v=IiUeL7bry88) +1 | 2 | 2 | 3 | — | [查看档案](labs/The%20Monetary%20Matters%20Network.md) |
+| The Motley Fool | [YouTube](https://www.youtube.com/@MotleyFool) | [The Thorn in Micron’s Side](https://www.youtube.com/watch?v=Elq94zFCSUw) | 1 | 1 | 2 | Hidden Gems Investing 播客发布主体 | [查看档案](labs/The%20Motley%20Fool.md) |
 | The Washington Post | [Official Website](https://www.washingtonpost.com/) | [Shaun Maguire X Commentary Defending Nvidia C…](https://www.washingtonpost.com/technology/2026/11/12/elon-musk-bill-ackman-online-bots-defend-jensen-huang-online/) | 1 | 1 | 3 | 主流财经科技媒体，报道 2026-11-12 硅谷声援与伪装账号事件 | [查看档案](labs/The%20Washington%20Post.md) |
 | 中国科学院高能物理研究所（IHEP CAS） | [IHEP CAS](https://english.ihep.cas.cn/) | [BESIII Experiment Identifies X(2370) as a Glu…](https://english.ihep.cas.cn/nw/han/y26/202608/t20260804_1186878.html) | 1 | 1 | 1 | BEPCII 与 BESIII 实验依托单位官方网站 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E9%AB%98%E8%83%BD%E7%89%A9%E7%90%86%E7%A0%94%E7%A9%B6%E6%89%80%EF%BC%88IHEP%20CAS%EF%BC%89.md) |
 | 中国科学院（CAS） | [CAS](https://www.cas.cn/) | [中国科学院高能所研究员黄燕萍入选《自然》2026年度十大科学人物](https://www.cas.cn/yw/202612/t20261208_5125840.shtml) | 1 | 1 | 1 | 国家自然科学最高学术机构官方发布平台 | [查看档案](labs/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%EF%BC%88CAS%EF%BC%89.md) |
 | 凤凰网科技 | [ifeng](https://tech.ifeng.com/) | [DeepSeek悄悄投了一家机器人新公司](https://tech.ifeng.com/c/8yezQTN7quw) | 1 | 1 | 5 | — | [查看档案](labs/%E5%87%A4%E5%87%B0%E7%BD%91%E7%A7%91%E6%8A%80.md) |
 | 投中网（ChinaVenture） | [Media](https://www.chinaventure.com.cn/) | [《梁文锋攒了一个老乡局：老钱花35.5亿上船，但说不上话》（投中网 / 36氪参考原文）](https://eu.36kr.com/zh/p/4061947637699713) | 1 | 1 | 3 | — | [查看档案](labs/%E6%8A%95%E4%B8%AD%E7%BD%91%EF%BC%88ChinaVenture%EF%BC%89.md) |
 | 晚点LatePost | [官方网站](https://www.latepost.com/) | [芯片管制收紧， 汽车智驾可能成为第一批受害者](https://mp.weixin.qq.com/s/i9-V0wrEAxgcpVyayGKDuQ) | 1 | 1 | 3 | 与库内既有晚点LatePost主体对齐 | [查看档案](labs/%E6%99%9A%E7%82%B9LatePost.md) |
-| 硅谷101 | [YouTube](https://www.youtube.com/@sv101) | [实地探访美国数据中心：抗议者到底在反对什么？ 【101 Explain】](https://www.youtube.com/watch?v=QHU1URoa2JQ) | 1 | 1 | 0 | 硅谷101 官方 YouTube 频道主页 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
+| 硅谷101 | [YouTube](https://www.youtube.com/@sv101) | [实地探访美国数据中心：抗议者到底在反对什么？ 【101 Explain】](https://www.youtube.com/watch?v=QHU1URoa2JQ) | 1 | 1 | 0 | 硅谷101 官方 YouTube 频道主页。 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
 
 
 待补账号入口：SpaceX、Tesla。

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "ref_date": "2027-01-01",
-  "active_window": "24h",
-  "lit_count": 1,
-  "quiet_count": 19,
-  "recent_total_events": 2,
+  "ref_date": "2027-01-02",
+  "active_window": "7d",
+  "lit_count": 5,
+  "quiet_count": 15,
+  "recent_total_events": 18,
   "total_90d_events": 185,
   "clusters": {
     "power_turbine_fuelcell": {
@@ -84,7 +84,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-05",
-      "days_since": 57,
+      "days_since": 58,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 1 条",
       "count_90d": 1,
@@ -159,7 +159,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-30",
-      "days_since": 2,
+      "days_since": 3,
       "has_kill_hit": false,
       "rollup_90d": "1 笔未披露金额协议 · 涟漪 6 条",
       "count_90d": 10,
@@ -182,9 +182,9 @@
           "hit": "ripple",
           "sub": "产品首发",
           "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, CBRS, SPCX",
+          "rp": "OpenAI --[供应 / 服务]--> CBRS, AVGO, SPCX",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T1",
           "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
           "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
         },
@@ -285,9 +285,9 @@
           "bu": ""
         }
       ],
-      "lit_direct": 0,
+      "lit_direct": 1,
       "lit_ripple": 0,
-      "is_lit": false
+      "is_lit": true
     },
     {
       "symbol": "BE",
@@ -310,7 +310,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-15",
-      "days_since": 47,
+      "days_since": 48,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 2 条",
       "count_90d": 3,
@@ -377,7 +377,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-07",
-      "days_since": 25,
+      "days_since": 26,
       "has_kill_hit": false,
       "rollup_90d": "+$4.98B (2单) · 涟漪 1 条",
       "count_90d": 11,
@@ -412,9 +412,9 @@
           "hit": "ripple",
           "sub": "8-K/6-K",
           "t": "Xometry S-3 & Form 8-K: $225M Public Offering of Class A Common Stock",
-          "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE, BSP",
+          "rp": "J.P. Morgan --[合作 / 联合研发]--> BSP, SIE",
           "dl": "+$225M",
-          "th": "分布式计算:T2",
+          "th": "AI产业与商业:T2",
           "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm",
           "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md"
         },
@@ -570,7 +570,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-24",
-      "days_since": 8,
+      "days_since": 9,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 4 条",
       "count_90d": 4,
@@ -581,9 +581,9 @@
           "hit": "ripple",
           "sub": "产品首发",
           "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, CBRS, SPCX",
+          "rp": "OpenAI --[供应 / 服务]--> CBRS, AVGO, SPCX",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T1",
           "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
           "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
         },
@@ -649,7 +649,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-16",
-      "days_since": 16,
+      "days_since": 17,
       "has_kill_hit": false,
       "rollup_90d": "+$350M (1单)",
       "count_90d": 5,
@@ -740,7 +740,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-30",
-      "days_since": 2,
+      "days_since": 3,
       "has_kill_hit": false,
       "rollup_90d": "+$4.03B (1单) · 涟漪 1 条",
       "count_90d": 6,
@@ -818,9 +818,9 @@
           "bu": ""
         }
       ],
-      "lit_direct": 0,
+      "lit_direct": 1,
       "lit_ripple": 0,
-      "is_lit": false
+      "is_lit": true
     },
     {
       "symbol": "GOOGL",
@@ -844,7 +844,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-29",
-      "days_since": 3,
+      "days_since": 4,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 4 条",
       "count_90d": 4,
@@ -898,9 +898,9 @@
           "bu": ""
         }
       ],
-      "lit_direct": 0,
+      "lit_direct": 1,
       "lit_ripple": 0,
-      "is_lit": false
+      "is_lit": true
     },
     {
       "symbol": "INTC",
@@ -915,7 +915,7 @@
       ],
       "entity_url": "",
       "pulse_24h": {
-        "direct": 1,
+        "direct": 0,
         "ripple": 0
       },
       "pulse_7d": {
@@ -923,7 +923,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-31",
-      "days_since": 1,
+      "days_since": 2,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 2 条",
       "count_90d": 2,
@@ -979,7 +979,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-14",
-      "days_since": 18,
+      "days_since": 19,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 2 条",
       "count_90d": 2,
@@ -1034,7 +1034,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-06",
-      "days_since": 56,
+      "days_since": 57,
       "has_kill_hit": false,
       "rollup_90d": "+$480.33M (2单)",
       "count_90d": 3,
@@ -1102,7 +1102,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-02",
-      "days_since": 60,
+      "days_since": 61,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 1 条",
       "count_90d": 1,
@@ -1145,7 +1145,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-17",
-      "days_since": 15,
+      "days_since": 16,
       "has_kill_hit": false,
       "rollup_90d": "法定披露 4 条",
       "count_90d": 4,
@@ -1225,7 +1225,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-28",
-      "days_since": 34,
+      "days_since": 35,
       "has_kill_hit": false,
       "rollup_90d": "涟漪 6 条",
       "count_90d": 6,
@@ -1236,9 +1236,9 @@
           "hit": "ripple",
           "sub": "8-K/6-K",
           "t": "Xometry S-3 & Form 8-K: $225M Public Offering of Class A Common Stock",
-          "rp": "Xometry, Inc. --[合作 / 联合研发]--> SIE, BSP",
+          "rp": "J.P. Morgan --[合作 / 联合研发]--> BSP, SIE",
           "dl": "+$225M",
-          "th": "分布式计算:T2",
+          "th": "AI产业与商业:T2",
           "u": "https://www.sec.gov/Archives/edgar/data/1657573/000119312526253902/d137218d424b5.htm",
           "bu": "../%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blog=Xometry%20S-3%20%26%20Form%208-K_%20%24225M%20Public%20Offering%20of%20Class%20A%20Common%20Stock.md"
         },
@@ -1328,7 +1328,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-24",
-      "days_since": 8,
+      "days_since": 9,
       "has_kill_hit": false,
       "rollup_90d": "+$100.00B (1单) · 涟漪 8 条",
       "count_90d": 9,
@@ -1339,9 +1339,9 @@
           "hit": "ripple",
           "sub": "产品首发",
           "t": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
-          "rp": "Anthropic --[供应 / 服务]--> AVGO, CBRS, SPCX",
+          "rp": "OpenAI --[供应 / 服务]--> CBRS, AVGO, SPCX",
           "dl": "",
-          "th": "分布式计算:T3",
+          "th": "分布式计算:T1",
           "u": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
           "bu": "../AI%E5%BA%94%E7%94%A8%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/index.html#blog=AI_AM_%20GPT-Ada%20the%20Discovery%20Machine%2C%20Anthropic%27s%20Slide%20Into%20RSI%20%26%20Rep.%20Liccardo%20Wants%20Pacing%20Ideas.md"
         },
@@ -1468,7 +1468,7 @@
         "ripple": 0
       },
       "last_date": "2026-11-16",
-      "days_since": 46,
+      "days_since": 47,
       "has_kill_hit": false,
       "rollup_90d": "+$4.47B (1单)",
       "count_90d": 4,
@@ -1577,7 +1577,7 @@
         "ripple": 0
       },
       "last_date": "2026-12-30",
-      "days_since": 2,
+      "days_since": 3,
       "has_kill_hit": false,
       "rollup_90d": "+$361.11M (1单)",
       "count_90d": 4,
@@ -1631,9 +1631,9 @@
           "bu": ""
         }
       ],
-      "lit_direct": 0,
+      "lit_direct": 3,
       "lit_ripple": 0,
-      "is_lit": false
+      "is_lit": true
     }
   ]
 }

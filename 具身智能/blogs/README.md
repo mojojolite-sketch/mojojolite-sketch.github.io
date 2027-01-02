@@ -7,6 +7,7 @@
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-31 | 后Astra时代，视触觉如何撬动机器人数据的下个千万小时？｜与李瑞聊：从MIT到纬钛机器人的十年【1… | 硅谷101 · 李瑞（纬钛机器人） | 1 | 有来源缺口 | [查看导读](%E5%90%8EAstra%E6%97%B6%E4%BB%A3%EF%BC%8C%E8%A7%86%E8%A7%A6%E8%A7%89%E5%A6%82%E4%BD%95%E6%92%AC%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B0%E6%8D%AE%E7%9A%84%E4%B8%8B%E4%B8%AA%E5%8D%83%E4%B8%87%E5%B0%8F%E6%97%B6%EF%BC%9F%EF%BD%9C%E4%B8%8E%E6%9D%8E%E7%91%9E%E8%81%8A%EF%BC%9A%E4%BB%8EMIT%E5%88%B0%E7%BA%AC%E9%92%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E5%8D%81%E5%B9%B4%E3%80%90101%E5%AF%B9%E8%AF%9D%E3%80%91.md) |
+| 2026-12-30 | MEMI: Reverse-Engineering What Robots Should Remem… | Stanford AI Lab · arXiv:2612.48606v1 | 2 | 有来源缺口 | [查看导读](MEMI_%20Reverse-Engineering%20What%20Robots%20Should%20Remember.md) |
 | 2026-12-29 | Robota-PD: Compressing Reasoning and Accelerating … | arXiv:2612.46308v1 · NVIDIA (Peiran Wu 等) | 3 | 有来源缺口 | [查看导读](Robota-PD_%20Compressing%20Reasoning%20and%20Accelerating%20Training%20in%20Robot-Use%20Agents%20via%20Privileged%20Distillation.md) |
 | 2026-12-28 | Look Ahead Together, Act Locally: Learning a Share… | NTU & NVIDIA · arXiv:2612.45387v1 | 1 | 有来源缺口 | [查看导读](Look%20Ahead%20Together%2C%20Act%20Locally_%20Learning%20a%20Shared%20Predictive%20Brain%20for%20Multi-Robot%20Manipulation.md) |
 | 2026-12-27 | After GPT Ada: The Model Is No Longer the Bottlene… | SourceMind（York Yang 署名文章） | 1 | 有来源缺口 | [查看导读](After%20GPT%20Ada_%20The%20Model%20Is%20No%20Longer%20the%20Bottleneck%2C%20Deployment%20Is%20the%20Moat.md) |

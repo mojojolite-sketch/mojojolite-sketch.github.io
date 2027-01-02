@@ -9,7 +9,7 @@
 | [👤 个人与学者 (People)](#people) | 52 | 33 | 36 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
 | [🏢 公司与产业主体 (Companies)](#companies) | 133 | 132 | 84 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 13 | 19 | 16 | 风险投资机构、产业基金与二级市场投资载体档案。 |
-| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 23 | 27 | 23 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
+| [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 24 | 28 | 24 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
 ## ⚠️ 未分组待审（Unassigned Audit Bucket）
 
@@ -132,7 +132,7 @@
 | Amazon.com, Inc. | [website](https://ir.aboutamazon.com/)、[website](https://www.aboutamazon.com/) | [Amazon.com, Inc. (NASDAQ: AMZN) Q3 2026 Form …](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) +3 | 3 | 4 | 5 | Amazon.com, Inc. 官方定价公告 Amazon 企业官方新闻中心 | [查看档案](companies/Amazon.com%2C%20Inc..md) |
 | AMD | [web](https://www.amd.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | — | [查看档案](companies/AMD.md) |
 | AMEC | — | 待补 | 1 | 0 | 4 | — | [查看档案](companies/AMEC.md) |
-| Anthropic | [web](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | — | [查看档案](companies/Anthropic.md) |
+| Anthropic | [网站](https://www.anthropic.com/) | [Anthropic \$3.4B / 1.7GW OnePWR-Caterpillar Sl…](https://www.sec.gov/) +2 | 3 | 3 | 7 | 与库内既有 Anthropic 主体一致 | [查看档案](companies/Anthropic.md) |
 | Apple | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Apple.md) |
 | APR Energy | — | 待补 | 1 | 0 | 2 | — | [查看档案](companies/APR%20Energy.md) |
 | Arista Networks | [公司官网](https://www.arista.com/)、[公司IR](https://investors.arista.com/) | [Arista Networks, Inc. (NYSE: ANET) Q3 2026 Fo…](https://www.sec.gov/edgar/browse/?CIK=0001596532) | 1 | 1 | 1 | — | [查看档案](companies/Arista%20Networks.md) |
@@ -184,7 +184,7 @@
 | King Environmental Services (KES) | [Official Website](https://www.kingenvironmental.co.uk/) | [2026Q3 数据中心液冷与流体管理季报对账：Modine 斩获 \$4B 长期产能协议（含…](https://investors.modine.com/news-releases/2026-11-q2-fy27-results) | 1 | 1 | 1 | — | [查看档案](companies/King%20Environmental%20Services%20%28KES%29.md) |
 | MediaTek | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/MediaTek.md) |
 | Mercor Research | [Official Site](https://www.mercor.com/research/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) | 1 | 1 | 0 | Mercor 研究主页 | [查看档案](companies/Mercor%20Research.md) |
-| Meta | [Official Site](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | Meta AI 部门与 Superintelligence Labs（由首席 AI 官 Alexandr Wang 与产品负责人 Nat F… | [查看档案](companies/Meta.md) |
+| Meta | [Official Website](https://ai.meta.com/) | [Meta Acquisition of Conductor (Melty Labs), M…](https://conductor.build/) +1 | 2 | 2 | 2 | 一作 Anikait Singh 与通讯/资深作者 Rémi Munos 归属 Meta Superintelligence Labs。 | [查看档案](companies/Meta.md) |
 | Micron | [website](https://investors.micron.com/) | [Micron Technology, Inc. Reports Record Fiscal…](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/) +1 | 1 | 2 | 1 | CIK 0000723125 官方投资者页面 | [查看档案](companies/Micron.md) |
 | MiniMax | [web](https://www.minimax.io/) | [MiniMax M4: The Intelligence Frontier Under C…](https://www.minimax.io/blog/m4) | 1 | 1 | 4 | — | [查看档案](companies/MiniMax.md) |
 | MiniMax-AI | [github](https://github.com/MiniMax-AI) | [MiniMax-AI/MFlashKV: Accelerator-driven 4 KiB…](https://github.com/MiniMax-AI/MFlashKV) +2 | 2 | 3 | 7 | MiniMax 官方 GitHub 开源组织账号 | [查看档案](companies/MiniMax-AI.md) |
@@ -308,6 +308,7 @@
 | University of Tokyo (Nakajima Lab) | [高校官方主页](https://www.u-tokyo.ac.jp/en/) | [Scalable physical deep learning using optical…](https://doi.org/10.1038/s43588-026-01075-w) | 1 | 1 | 3 | 东京大学（The University of Tokyo）信息理工学系研究科中嶋浩平（Kohei Nakajima）副教授与国吉康夫（Yas… | [查看档案](labs/University%20of%20Tokyo%20%28Nakajima%20Lab%29.md) |
 | Uppsala University | [高校官方主页](https://www.uu.se/en) | [Who Needs DRAM? We Have Fiber](https://arxiv.org/abs/2607.08407) | 1 | 1 | 3 | 瑞典顶尖研究型大学（1477 年创立），其计算机体系结构团队于 2026 年 7 月提出利用 1,000 km 级联多芯光纤（MCF）+ C… | [查看档案](labs/Uppsala%20University.md) |
 | World Economic Forum | [WEF Official Site](https://www.weforum.org/) | [Singapore Green Data Centre Roadmap & BCA-IMD…](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/factsheets/2024/singapore-green-data-centre-roadmap) | 1 | 1 | 1 | 国际经济与可持续发展研究平台。 | [查看档案](labs/World%20Economic%20Forum.md) |
+| 硅谷101 | [YouTube](https://www.youtube.com/@sv101) | [2026，AI超过了人类｜硅谷101视频年终回顾](https://www.youtube.com/watch?v=KY4A6v7QQ58) | 1 | 1 | 1 | 硅谷101 官方 YouTube 频道主页。 | [查看档案](labs/%E7%A1%85%E8%B0%B7101.md) |
 
 
 待补账号入口：Federal Energy Regulatory Commission (FERC)、TileLang。

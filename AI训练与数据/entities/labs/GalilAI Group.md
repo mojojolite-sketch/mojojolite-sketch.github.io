@@ -9,7 +9,7 @@
 
 ## 1. 关联实体网络（Verified Entity Ontology）
 
-- ← Phillip Isola · MIT 表征学习与世界模型研究（human_certified/pending）
+- ← [Phillip Isola](../people/Phillip%20Isola.md) · MIT 表征学习与世界模型研究（human_certified/pending）
 
 
 ## 2. 收录文章与一手材料（Ingested Articles & Primary Sources）

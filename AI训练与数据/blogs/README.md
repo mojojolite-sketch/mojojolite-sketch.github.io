@@ -6,6 +6,9 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | Why Vision and Language Models Converge on One Rea… | Machine Learning Street Talk · MIT Phillip Isola 访谈 | 3 | 有来源缺口 | [查看导读](Why%20Vision%20and%20Language%20Models%20Converge%20on%20One%20Reality%20%E2%80%94%20Phillip%20Isola.md) |
+| 2026-12-31 | \[AINews\] Grok 5 beats Neon, puts SpaceXSI back on … | Latent Space · AINews | 1 | 有来源缺口 | [查看导读](%5BAINews%5D%20Grok%205%20beats%20Neon%2C%20puts%20SpaceXSI%20back%20on%20the%20frontier_%20%233%20overall%2C%20%231%20in%20knowledge%20work%20and%20AI%20resear.md) |
+| 2026-12-30 | Meta-Rubrics: Learning to Discover Rubrics at Depl… | Meta MSL · CMU · Stanford · arXiv:2612.49083v1 | 2 | 有来源缺口 | [查看导读](Meta-Rubrics_%20Learning%20to%20Discover%20Rubrics%20at%20Deployment%20for%20Efficient%20Task%20Adaptation.md) |
 | 2026-12-27 | AI教父离职单干，用1亿小模型反杀720亿巨无霸！扒开底层数据，真相太黑色幽默 | arXiv:2610.39302 · LeCun & Balestriero | 2 | 有来源缺口 | [查看导读](AI%E6%95%99%E7%88%B6%E7%A6%BB%E8%81%8C%E5%8D%95%E5%B9%B2%EF%BC%8C%E7%94%A81%E4%BA%BF%E5%B0%8F%E6%A8%A1%E5%9E%8B%E5%8F%8D%E6%9D%80720%E4%BA%BF%E5%B7%A8%E6%97%A0%E9%9C%B8%EF%BC%81%E6%89%92%E5%BC%80%E5%BA%95%E5%B1%82%E6%95%B0%E6%8D%AE%EF%BC%8C%E7%9C%9F%E7%9B%B8%E5%A4%AA%E9%BB%91%E8%89%B2%E5%B9%BD%E9%BB%98.md) |
 | 2026-12-24 | google-deepmind/formal-conjectures — A collection … | Google DeepMind · GitHub | 1 | 已整理 | [查看导读](google-deepmind_formal-conjectures%20%E2%80%94%20A%20collection%20of%20formalized%20statements%20of%20conjectures%20in%20Lean..md) |
 | 2026-12-24 | Beating Neural Nets with Code（用代码击败神经网络） | Jiayi Weng 个人博客（n+e's blog） | 1 | 有来源缺口 | [查看导读](Beating%20Neural%20Nets%20with%20Code%EF%BC%88%E7%94%A8%E4%BB%A3%E7%A0%81%E5%87%BB%E8%B4%A5%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%EF%BC%89.md) |
