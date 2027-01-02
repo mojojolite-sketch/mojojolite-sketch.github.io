@@ -7,7 +7,7 @@
 | 主体分类 | 主体数量 | 覆盖一手材料数 | 关联文章数 | 说明 |
 | --- | --- | --- | --- | --- |
 | [👤 个人与学者 (People)](#people) | 67 | 53 | 49 | 学者、创始人、工程师与独立研究者档案；同名 arXiv 作者索引仅作论文署名聚合，不自动合并社交账号身份。 |
-| [🏢 公司与产业主体 (Companies)](#companies) | 87 | 125 | 102 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
+| [🏢 公司与产业主体 (Companies)](#companies) | 88 | 127 | 103 | 机器人本体、模型算法、传感器、自动化与算力基础设施公司档案。 |
 | [💰 基金与投资机构 (Funds)](#funds) | 8 | 22 | 17 | 风险投资机构、产业基金与二级市场投资载体档案。 |
 | [🏛️ 实验室、高校与机构平台 (Labs & Institutions)](#labs) | 35 | 42 | 32 | 高校实验室、企业研究院、开源合作组织、政府与行业研究机构档案。 |
 
@@ -206,6 +206,7 @@
 | Kenon Holdings | [Official Website](https://www.kenon-holdings.com/) | [Kenon Holdings Ltd. (KEN) (6-K) — 重大合同/订单披露 (…](https://www.sec.gov/Archives/edgar/data/1611005/000117891326005875/exhibit_99-1.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露渠道，主体归属于发行人官网。 | [查看档案](companies/Kenon%20Holdings.md) |
 | KULR Technology Group | [Official Website](https://kulr.ai/) | [KULR Technology Group, Inc. (KULR) (8-K) — 重大…](https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/tm2632825d1_ex99-1.htm) | 1 | 1 | 1 | SEC EDGAR 为法定披露渠道，主体归属于发行人官网。 | [查看档案](companies/KULR%20Technology%20Group.md) |
 | MarketBeat / TradingView | [Official Site](https://www.tradingview.com/) | [Cloudflare Lands Record \$8.6 Billion AI Deal …](https://www.tradingview.com/news/marketbeat:42d439d84094b:0-cloudflare-lands-record-8-6-billion-ai-deal-with-mystery-customer/) | 1 | 1 | 0 | — | [查看档案](companies/MarketBeat%20_%20TradingView.md) |
+| Mem | [官网](https://mem.ai/)、[官网](https://get.mem.ai/) | [Mem is shutting down \| A note from Kevin](https://get.mem.ai/blog/mem-is-shutting-down) +1 | 1 | 2 | 2 | Mem Labs, Inc. 官方站点，公司将于 2027 年 1 月 15 日停止服务。 官方产品介绍与博客站点。 | [查看档案](companies/Mem.md) |
 | Microsoft | [Official Docs](https://learn.microsoft.com/) | [Usage-based billing for Microsoft 365 Copilot…](https://learn.microsoft.com/en-us/partner-center/pricing/usage-based-billing-copilot) | 1 | 1 | 3 | Microsoft 365 Copilot Business CSP 用量计费规范一手出处 | [查看档案](companies/Microsoft.md) |
 | Miro | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Miro.md) |
 | Moonshot AI | — | 待补 | 1 | 0 | 3 | — | [查看档案](companies/Moonshot%20AI.md) |
