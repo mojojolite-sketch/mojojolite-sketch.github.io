@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 一手信源 (Primary Source) | 一手材料数 | 状态 | 导读入口 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | Tina Seelig《The Diary Of A CEO》访谈：fortune 与 luck 边… | The Diary Of A CEO · YouTube | 3 | 有来源缺口 | [查看导读](%E7%A0%94%E7%A9%B6%E8%BF%90%E6%B0%94%E7%9A%84%E7%A5%9E%E7%BB%8F%E7%A7%91%E5%AD%A6%E5%AE%B6%EF%BC%9A%E8%BF%90%E6%B0%94%E6%98%AF%E5%BE%AE%E5%B0%8F%E4%B9%A0%E6%83%AF%E9%95%BF%E6%9C%9F%E7%B4%AF%E7%A7%AF%E4%BA%A7%E7%94%9F%E7%9A%84%E5%A4%8D%E5%88%A9%E3%80%82%E8%BF%99%E4%BA%9B%E5%B0%8F%E4%B9%A0%E6%83%AF%EF%BC%8C%E6%AD%A3%E5%9C%A8%E5%86%B3%E5%AE%9A%E4%BD%A0%E7%9A%84%E6%9C%AA%E6%9D%A5%20_%20Tina%20Seelig%E5%8D%9A%E5%A3%AB.md) |
 | 2026-12-24 | Founders Podcast：重播《The Life of Jesus》（保罗·约翰逊传记解读） | Founders Podcast | 1 | 有来源缺口 | [查看导读](Founders%20Podcast%EF%BC%9A%E9%87%8D%E6%92%AD%E3%80%8AThe%20Life%20of%20Jesus%E3%80%8B%EF%BC%88%E4%BF%9D%E7%BD%97%C2%B7%E7%BA%A6%E7%BF%B0%E9%80%8A%E4%BC%A0%E8%AE%B0%E8%A7%A3%E8%AF%BB%EF%BC%89.md) |
 | 2026-12-10 | #441 The Mind of Warren Buffett | Founders Podcast (David Senra) · Warren Buffett | 2 | 有来源缺口 | [查看导读](%23441%20The%20Mind%20of%20Warren%20Buffett.md) |
 | 2026-12-08 | Why Great Companies Hire Former Founders | Founders Podcast (David Senra × Jacob Hirshman) · The Founders (Jimmy Soni) | 2 | 有来源缺口 | [查看导读](Why%20Great%20Companies%20Hire%20Former%20Founders.md) |
